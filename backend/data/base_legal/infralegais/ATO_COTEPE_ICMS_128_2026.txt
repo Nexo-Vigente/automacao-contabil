@@ -1,0 +1,18 @@
+Ato COTEPE/ICMS 128/2026 — manuais do SIGAS
+Fonte: inteiro teor oficial
+URL: https://www.confaz.fazenda.gov.br/legislacao/atos/2026/ato-cotepe-icms-128-26
+Data: 2026-11-27
+
+
+ATO COTEPE/ICMS 128/26
+ATO COTEPE/ICMS Nº 128, DE 26 DE NOVEMBRO DE 2026
+Publicado no DOU de 27.11.2026
+Aprova Manual de Instrução com orientações para o preenchimento das informações no Sistema de Informação – SIGAS de que trata a cláusula quarta do Ajuste Sinief nº 19, de 3 de julho de 2026.
+A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 206ª Reunião Ordinária, realizada nos dias 11 a 13 de novembro de 2026, em Florianópolis, SC, tendo em vista o disposto no art. 5º do Regimento dessa Comissão, aprovado pela Resolução nº 3, de 12 de dezembro de 1997, resolveu:
+Art. 1º Fica aprovado o Manual de Instrução a que se refere o § 6º da cláusula quarta do Ajuste Sinief nº 19, de 3 de julho de 2026, na forma do Anexo I deste ato.
+Art. 2º Fica aprovado o manual de carga e leiaute dos arquivos a serem importados para o SIGAS pelos estabelecimentos relacionados no “caput” da cláusula quarta do Ajuste Sinief nº 19/26, na forma do Anexo II deste ato.
+Art. 3º Os Anexos I e II, referidos nos arts. 1º e 2º, serão disponibilizados no sítio eletrônico do CONFAZ (www.confaz.fazenda.gov.br), com as seguintes identificações, e terão as respectivas chaves de codificação digital obtidas com a aplicação do algoritmo MD5 - "Message Digest" 5:
+I - Anexo I - Manual de Instrução do SIGAS - chave be9718ee4451c743499ed4a3740c0cfd;
+II - Anexo II - Manual de carga e leiaute dos arquivos a serem importados para o SIGAS - chave 5ac847bf69e4a7122c8fc9abb494bbe5.
+Art. 4º Este ato entra em vigor na data da sua publicação no Diário Oficial da União produzindo efeitos a partir do primeiro dia do mês subsequente ao da publicação.
+Presidente da COTEPE/ICMS - Mirelle Ribeiro Mendes de Carvalho; Secretaria Especial da Receita Federal do Brasil - Rafael Caetano Cardoso; Acre - Breno Geovane Azevedo Caetano; Alagoas - Marcelo da Rocha Sampaio; Amapá – Marcone Santiago N. de Arruda; Amazonas - Jonas Chaves Boaventura; Bahia - Ely Dantas de Souza Cruz; Ceará - Fernando Antônio Damasceno Lima; Distrito Federal - Leonardo Sá dos Santos; Espírito Santo - Rômulo Eugênio de Siqueira Chaves; Goiás - Elder Souto Silva Pinto; Maranhão - Luís Henrique Vigário Loureiro; Mato Grosso –Patrícia Bento Gonçalves Vilela; Mato Grosso do Sul – Miguel Antônio Marcon; Minas Gerais - Fausto Santana da Silva; Pará - Rafael Carlos Camèra; Paraíba - Fernando Pires Marinho Júnior; Paraná - José Luiz Simette Estephanes; Pernambuco - Artur Delgado de Souza; Piauí - Carlos Gomes de Oliveira; Rio de Janeiro – Nara Cristina Kroger Santos; Rio Grande do Norte - Luiz Augusto Dutra da Silva; Rio Grande do Sul - Leonardo Gaffrée Dias; Rondônia - Emerson Boritza; Roraima - Larissa Góes de Souza; Santa Catarina – Erich Rizza Ferraz; São Paulo - Luis Fernando dos Santos Martinelli; Sergipe - Daniel Alves Malta; Tocantins – Wagner Borges.

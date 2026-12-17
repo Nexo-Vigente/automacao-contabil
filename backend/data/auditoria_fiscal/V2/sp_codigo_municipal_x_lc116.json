@@ -1,0 +1,3649 @@
+{
+  "tema": "sp_codigo_municipal_x_lc116",
+  "municipio": "São Paulo/SP",
+  "fonte": "Anexo 1 da Instrução Normativa SF/SUREM nº 08/2011 — Tabela de Códigos de Serviço do ISS, atualizada até a IN SF/SUREM nº 03, de 27/03/2026.",
+  "fonte_arquivo": "_triangulacao_cnae_lc116/sp_anexo1_iss.pdf",
+  "metodo": "Parse do PDF oficial: coluna \"Código de Serviço\" × coluna \"Item da Lei 13.701/03\" (= subitem da LC 116). O anexo usa códigos de 4 e de 5 dígitos; linhas ambíguas são resolvidas pela largura predominante do bloco e, sem contexto, são descartadas (não se chuta).",
+  "gerado_em": "2026-08-05",
+  "total_codigos": 605,
+  "total_codigos_item_unico": 598,
+  "entradas": [
+    {
+      "codigo_municipal": "01015",
+      "itens_lc116": [
+        "07.02"
+      ]
+    },
+    {
+      "codigo_municipal": "01023",
+      "itens_lc116": [
+        "07.02"
+      ]
+    },
+    {
+      "codigo_municipal": "01024",
+      "itens_lc116": [
+        "07.02"
+      ]
+    },
+    {
+      "codigo_municipal": "01031",
+      "itens_lc116": [
+        "07.04"
+      ]
+    },
+    {
+      "codigo_municipal": "01032",
+      "itens_lc116": [
+        "07.04"
+      ]
+    },
+    {
+      "codigo_municipal": "01058",
+      "itens_lc116": [
+        "07.05"
+      ]
+    },
+    {
+      "codigo_municipal": "01059",
+      "itens_lc116": [
+        "07.05"
+      ]
+    },
+    {
+      "codigo_municipal": "01104",
+      "itens_lc116": [
+        "14.13"
+      ]
+    },
+    {
+      "codigo_municipal": "01105",
+      "itens_lc116": [
+        "14.13"
+      ]
+    },
+    {
+      "codigo_municipal": "01113",
+      "itens_lc116": [
+        "07.02"
+      ]
+    },
+    {
+      "codigo_municipal": "01114",
+      "itens_lc116": [
+        "07.02"
+      ]
+    },
+    {
+      "codigo_municipal": "01115",
+      "itens_lc116": [
+        "07.04"
+      ]
+    },
+    {
+      "codigo_municipal": "01116",
+      "itens_lc116": [
+        "07.05"
+      ]
+    },
+    {
+      "codigo_municipal": "01118",
+      "itens_lc116": [
+        "14.13"
+      ]
+    },
+    {
+      "codigo_municipal": "01119",
+      "itens_lc116": [
+        "07.17"
+      ]
+    },
+    {
+      "codigo_municipal": "01121",
+      "itens_lc116": [
+        "07.18"
+      ]
+    },
+    {
+      "codigo_municipal": "01139",
+      "itens_lc116": [
+        "07.11"
+      ]
+    },
+    {
+      "codigo_municipal": "01210",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "01228",
+      "itens_lc116": [
+        "07.06"
+      ]
+    },
+    {
+      "codigo_municipal": "01236",
+      "itens_lc116": [
+        "07.07"
+      ]
+    },
+    {
+      "codigo_municipal": "01244",
+      "itens_lc116": [
+        "07.08"
+      ]
+    },
+    {
+      "codigo_municipal": "01325",
+      "itens_lc116": [
+        "07.09"
+      ]
+    },
+    {
+      "codigo_municipal": "01384",
+      "itens_lc116": [
+        "07.10"
+      ]
+    },
+    {
+      "codigo_municipal": "01406",
+      "itens_lc116": [
+        "07.10"
+      ]
+    },
+    {
+      "codigo_municipal": "01422",
+      "itens_lc116": [
+        "07.10"
+      ]
+    },
+    {
+      "codigo_municipal": "01430",
+      "itens_lc116": [
+        "07.11"
+      ]
+    },
+    {
+      "codigo_municipal": "01449",
+      "itens_lc116": [
+        "07.11"
+      ]
+    },
+    {
+      "codigo_municipal": "01465",
+      "itens_lc116": [
+        "07.13"
+      ]
+    },
+    {
+      "codigo_municipal": "01473",
+      "itens_lc116": [
+        "07.16"
+      ]
+    },
+    {
+      "codigo_municipal": "01481",
+      "itens_lc116": [
+        "22.01"
+      ]
+    },
+    {
+      "codigo_municipal": "01504",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "0152",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "01538",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "01546",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "01589",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "0160",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "01627",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "01694",
+      "itens_lc116": [
+        "07.03"
+      ]
+    },
+    {
+      "codigo_municipal": "01724",
+      "itens_lc116": [
+        "07.12"
+      ]
+    },
+    {
+      "codigo_municipal": "01805",
+      "itens_lc116": [
+        "07.17"
+      ]
+    },
+    {
+      "codigo_municipal": "01821",
+      "itens_lc116": [
+        "07.18"
+      ]
+    },
+    {
+      "codigo_municipal": "01848",
+      "itens_lc116": [
+        "07.18"
+      ]
+    },
+    {
+      "codigo_municipal": "01856",
+      "itens_lc116": [
+        "07.18"
+      ]
+    },
+    {
+      "codigo_municipal": "01864",
+      "itens_lc116": [
+        "07.19"
+      ]
+    },
+    {
+      "codigo_municipal": "01872",
+      "itens_lc116": [
+        "07.20"
+      ]
+    },
+    {
+      "codigo_municipal": "01880",
+      "itens_lc116": [
+        "14.02"
+      ]
+    },
+    {
+      "codigo_municipal": "01899",
+      "itens_lc116": [
+        "17.03"
+      ]
+    },
+    {
+      "codigo_municipal": "01902",
+      "itens_lc116": [
+        "17.08"
+      ]
+    },
+    {
+      "codigo_municipal": "01903",
+      "itens_lc116": [
+        "17.08"
+      ]
+    },
+    {
+      "codigo_municipal": "02020",
+      "itens_lc116": [
+        "17.08"
+      ]
+    },
+    {
+      "codigo_municipal": "02038",
+      "itens_lc116": [
+        "17.16"
+      ]
+    },
+    {
+      "codigo_municipal": "02054",
+      "itens_lc116": [
+        "23.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02062",
+      "itens_lc116": [
+        "23.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02097",
+      "itens_lc116": [
+        "27.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02100",
+      "itens_lc116": [
+        "27.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02119",
+      "itens_lc116": [
+        "28.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02135",
+      "itens_lc116": [
+        "28.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02143",
+      "itens_lc116": [
+        "30.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02151",
+      "itens_lc116": [
+        "31.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02186",
+      "itens_lc116": [
+        "32.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02194",
+      "itens_lc116": [
+        "32.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02216",
+      "itens_lc116": [
+        "36.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02224",
+      "itens_lc116": [
+        "38.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02321",
+      "itens_lc116": [
+        "16.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02330",
+      "itens_lc116": [
+        "16.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02348",
+      "itens_lc116": [
+        "16.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02364",
+      "itens_lc116": [
+        "16.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02402",
+      "itens_lc116": [
+        "16.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02410",
+      "itens_lc116": [
+        "16.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02429",
+      "itens_lc116": [
+        "16.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02445",
+      "itens_lc116": [
+        "16.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02453",
+      "itens_lc116": [
+        "26.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02461",
+      "itens_lc116": [
+        "26.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02488",
+      "itens_lc116": [
+        "16.01",
+        "26.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02496",
+      "itens_lc116": [
+        "17.06"
+      ]
+    },
+    {
+      "codigo_municipal": "02500",
+      "itens_lc116": [
+        "23.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02526",
+      "itens_lc116": [
+        "35.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02534",
+      "itens_lc116": [
+        "35.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02542",
+      "itens_lc116": [
+        "17.06",
+        "23.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02658",
+      "itens_lc116": [
+        "01.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02666",
+      "itens_lc116": [
+        "01.02"
+      ]
+    },
+    {
+      "codigo_municipal": "02682",
+      "itens_lc116": [
+        "01.03"
+      ]
+    },
+    {
+      "codigo_municipal": "02691",
+      "itens_lc116": [
+        "01.04",
+        "01.05"
+      ]
+    },
+    {
+      "codigo_municipal": "02798",
+      "itens_lc116": [
+        "01.05"
+      ]
+    },
+    {
+      "codigo_municipal": "02836",
+      "itens_lc116": [
+        "02.01"
+      ]
+    },
+    {
+      "codigo_municipal": "02879",
+      "itens_lc116": [
+        "01.06"
+      ]
+    },
+    {
+      "codigo_municipal": "02917",
+      "itens_lc116": [
+        "01.07"
+      ]
+    },
+    {
+      "codigo_municipal": "02918",
+      "itens_lc116": [
+        "01.07"
+      ]
+    },
+    {
+      "codigo_municipal": "02933",
+      "itens_lc116": [
+        "01.08"
+      ]
+    },
+    {
+      "codigo_municipal": "03085",
+      "itens_lc116": [
+        "02.01"
+      ]
+    },
+    {
+      "codigo_municipal": "03093",
+      "itens_lc116": [
+        "17.01"
+      ]
+    },
+    {
+      "codigo_municipal": "03115",
+      "itens_lc116": [
+        "17.01"
+      ]
+    },
+    {
+      "codigo_municipal": "03123",
+      "itens_lc116": [
+        "17.02"
+      ]
+    },
+    {
+      "codigo_municipal": "03131",
+      "itens_lc116": [
+        "17.02"
+      ]
+    },
+    {
+      "codigo_municipal": "03158",
+      "itens_lc116": [
+        "17.02"
+      ]
+    },
+    {
+      "codigo_municipal": "03159",
+      "itens_lc116": [
+        "17.02"
+      ]
+    },
+    {
+      "codigo_municipal": "03166",
+      "itens_lc116": [
+        "17.02"
+      ]
+    },
+    {
+      "codigo_municipal": "03167",
+      "itens_lc116": [
+        "17.02"
+      ]
+    },
+    {
+      "codigo_municipal": "03174",
+      "itens_lc116": [
+        "17.02"
+      ]
+    },
+    {
+      "codigo_municipal": "03204",
+      "itens_lc116": [
+        "17.11"
+      ]
+    },
+    {
+      "codigo_municipal": "03205",
+      "itens_lc116": [
+        "17.11"
+      ]
+    },
+    {
+      "codigo_municipal": "03212",
+      "itens_lc116": [
+        "17.11"
+      ]
+    },
+    {
+      "codigo_municipal": "03220",
+      "itens_lc116": [
+        "17.13"
+      ]
+    },
+    {
+      "codigo_municipal": "03239",
+      "itens_lc116": [
+        "17.13"
+      ]
+    },
+    {
+      "codigo_municipal": "03379",
+      "itens_lc116": [
+        "17.13"
+      ]
+    },
+    {
+      "codigo_municipal": "03387",
+      "itens_lc116": [
+        "17.14"
+      ]
+    },
+    {
+      "codigo_municipal": "03395",
+      "itens_lc116": [
+        "17.15"
+      ]
+    },
+    {
+      "codigo_municipal": "03425",
+      "itens_lc116": [
+        "17.15"
+      ]
+    },
+    {
+      "codigo_municipal": "03433",
+      "itens_lc116": [
+        "17.15"
+      ]
+    },
+    {
+      "codigo_municipal": "03450",
+      "itens_lc116": [
+        "17.17"
+      ]
+    },
+    {
+      "codigo_municipal": "03468",
+      "itens_lc116": [
+        "17.17"
+      ]
+    },
+    {
+      "codigo_municipal": "03476",
+      "itens_lc116": [
+        "17.18"
+      ]
+    },
+    {
+      "codigo_municipal": "03611",
+      "itens_lc116": [
+        "17.18"
+      ]
+    },
+    {
+      "codigo_municipal": "03620",
+      "itens_lc116": [
+        "17.18"
+      ]
+    },
+    {
+      "codigo_municipal": "03638",
+      "itens_lc116": [
+        "17.18"
+      ]
+    },
+    {
+      "codigo_municipal": "03654",
+      "itens_lc116": [
+        "17.19"
+      ]
+    },
+    {
+      "codigo_municipal": "03670",
+      "itens_lc116": [
+        "17.19"
+      ]
+    },
+    {
+      "codigo_municipal": "03700",
+      "itens_lc116": [
+        "17.19"
+      ]
+    },
+    {
+      "codigo_municipal": "03719",
+      "itens_lc116": [
+        "17.20"
+      ]
+    },
+    {
+      "codigo_municipal": "03743",
+      "itens_lc116": [
+        "17.22"
+      ]
+    },
+    {
+      "codigo_municipal": "03751",
+      "itens_lc116": [
+        "17.23"
+      ]
+    },
+    {
+      "codigo_municipal": "03877",
+      "itens_lc116": [
+        "21.01"
+      ]
+    },
+    {
+      "codigo_municipal": "03878",
+      "itens_lc116": [
+        "21.01"
+      ]
+    },
+    {
+      "codigo_municipal": "03956",
+      "itens_lc116": [
+        "29.01"
+      ]
+    },
+    {
+      "codigo_municipal": "04030",
+      "itens_lc116": [
+        "04.01"
+      ]
+    },
+    {
+      "codigo_municipal": "04073",
+      "itens_lc116": [
+        "04.01"
+      ]
+    },
+    {
+      "codigo_municipal": "04111",
+      "itens_lc116": [
+        "04.01"
+      ]
+    },
+    {
+      "codigo_municipal": "04139",
+      "itens_lc116": [
+        "04.02"
+      ]
+    },
+    {
+      "codigo_municipal": "04140",
+      "itens_lc116": [
+        "04.02"
+      ]
+    },
+    {
+      "codigo_municipal": "04146",
+      "itens_lc116": [
+        "04.02"
+      ]
+    },
+    {
+      "codigo_municipal": "04154",
+      "itens_lc116": [
+        "04.02"
+      ]
+    },
+    {
+      "codigo_municipal": "04170",
+      "itens_lc116": [
+        "04.03"
+      ]
+    },
+    {
+      "codigo_municipal": "04189",
+      "itens_lc116": [
+        "04.03"
+      ]
+    },
+    {
+      "codigo_municipal": "04197",
+      "itens_lc116": [
+        "04.03"
+      ]
+    },
+    {
+      "codigo_municipal": "04219",
+      "itens_lc116": [
+        "04.03"
+      ]
+    },
+    {
+      "codigo_municipal": "04235",
+      "itens_lc116": [
+        "04.03"
+      ]
+    },
+    {
+      "codigo_municipal": "04251",
+      "itens_lc116": [
+        "04.04"
+      ]
+    },
+    {
+      "codigo_municipal": "04260",
+      "itens_lc116": [
+        "04.05"
+      ]
+    },
+    {
+      "codigo_municipal": "04278",
+      "itens_lc116": [
+        "04.05"
+      ]
+    },
+    {
+      "codigo_municipal": "04316",
+      "itens_lc116": [
+        "04.06"
+      ]
+    },
+    {
+      "codigo_municipal": "04340",
+      "itens_lc116": [
+        "04.06"
+      ]
+    },
+    {
+      "codigo_municipal": "04359",
+      "itens_lc116": [
+        "04.06"
+      ]
+    },
+    {
+      "codigo_municipal": "04375",
+      "itens_lc116": [
+        "04.06"
+      ]
+    },
+    {
+      "codigo_municipal": "04383",
+      "itens_lc116": [
+        "04.07"
+      ]
+    },
+    {
+      "codigo_municipal": "04391",
+      "itens_lc116": [
+        "04.08"
+      ]
+    },
+    {
+      "codigo_municipal": "04421",
+      "itens_lc116": [
+        "04.08"
+      ]
+    },
+    {
+      "codigo_municipal": "04430",
+      "itens_lc116": [
+        "04.08"
+      ]
+    },
+    {
+      "codigo_municipal": "04472",
+      "itens_lc116": [
+        "04.08"
+      ]
+    },
+    {
+      "codigo_municipal": "04499",
+      "itens_lc116": [
+        "04.08"
+      ]
+    },
+    {
+      "codigo_municipal": "04502",
+      "itens_lc116": [
+        "04.08"
+      ]
+    },
+    {
+      "codigo_municipal": "04510",
+      "itens_lc116": [
+        "04.08"
+      ]
+    },
+    {
+      "codigo_municipal": "04545",
+      "itens_lc116": [
+        "04.08"
+      ]
+    },
+    {
+      "codigo_municipal": "04553",
+      "itens_lc116": [
+        "04.08"
+      ]
+    },
+    {
+      "codigo_municipal": "04588",
+      "itens_lc116": [
+        "04.09"
+      ]
+    },
+    {
+      "codigo_municipal": "04596",
+      "itens_lc116": [
+        "04.09"
+      ]
+    },
+    {
+      "codigo_municipal": "04626",
+      "itens_lc116": [
+        "04.10"
+      ]
+    },
+    {
+      "codigo_municipal": "04634",
+      "itens_lc116": [
+        "04.11"
+      ]
+    },
+    {
+      "codigo_municipal": "04650",
+      "itens_lc116": [
+        "04.11"
+      ]
+    },
+    {
+      "codigo_municipal": "04677",
+      "itens_lc116": [
+        "04.11"
+      ]
+    },
+    {
+      "codigo_municipal": "04693",
+      "itens_lc116": [
+        "04.12"
+      ]
+    },
+    {
+      "codigo_municipal": "04723",
+      "itens_lc116": [
+        "04.12"
+      ]
+    },
+    {
+      "codigo_municipal": "04731",
+      "itens_lc116": [
+        "04.12"
+      ]
+    },
+    {
+      "codigo_municipal": "04774",
+      "itens_lc116": [
+        "04.13"
+      ]
+    },
+    {
+      "codigo_municipal": "04871",
+      "itens_lc116": [
+        "04.13"
+      ]
+    },
+    {
+      "codigo_municipal": "04901",
+      "itens_lc116": [
+        "04.13"
+      ]
+    },
+    {
+      "codigo_municipal": "05037",
+      "itens_lc116": [
+        "04.14"
+      ]
+    },
+    {
+      "codigo_municipal": "05053",
+      "itens_lc116": [
+        "04.14"
+      ]
+    },
+    {
+      "codigo_municipal": "05096",
+      "itens_lc116": [
+        "04.14"
+      ]
+    },
+    {
+      "codigo_municipal": "05100",
+      "itens_lc116": [
+        "04.15"
+      ]
+    },
+    {
+      "codigo_municipal": "05118",
+      "itens_lc116": [
+        "04.16"
+      ]
+    },
+    {
+      "codigo_municipal": "05134",
+      "itens_lc116": [
+        "04.16"
+      ]
+    },
+    {
+      "codigo_municipal": "05142",
+      "itens_lc116": [
+        "04.16"
+      ]
+    },
+    {
+      "codigo_municipal": "05150",
+      "itens_lc116": [
+        "04.17"
+      ]
+    },
+    {
+      "codigo_municipal": "05177",
+      "itens_lc116": [
+        "04.17"
+      ]
+    },
+    {
+      "codigo_municipal": "05185",
+      "itens_lc116": [
+        "04.17"
+      ]
+    },
+    {
+      "codigo_municipal": "05193",
+      "itens_lc116": [
+        "04.18"
+      ]
+    },
+    {
+      "codigo_municipal": "05223",
+      "itens_lc116": [
+        "04.19"
+      ]
+    },
+    {
+      "codigo_municipal": "05231",
+      "itens_lc116": [
+        "04.20"
+      ]
+    },
+    {
+      "codigo_municipal": "05266",
+      "itens_lc116": [
+        "04.21"
+      ]
+    },
+    {
+      "codigo_municipal": "05274",
+      "itens_lc116": [
+        "04.22"
+      ]
+    },
+    {
+      "codigo_municipal": "05312",
+      "itens_lc116": [
+        "04.23"
+      ]
+    },
+    {
+      "codigo_municipal": "05380",
+      "itens_lc116": [
+        "05.01"
+      ]
+    },
+    {
+      "codigo_municipal": "05398",
+      "itens_lc116": [
+        "05.01"
+      ]
+    },
+    {
+      "codigo_municipal": "05410",
+      "itens_lc116": [
+        "05.01"
+      ]
+    },
+    {
+      "codigo_municipal": "05428",
+      "itens_lc116": [
+        "05.02"
+      ]
+    },
+    {
+      "codigo_municipal": "05436",
+      "itens_lc116": [
+        "05.03"
+      ]
+    },
+    {
+      "codigo_municipal": "05460",
+      "itens_lc116": [
+        "05.04"
+      ]
+    },
+    {
+      "codigo_municipal": "05479",
+      "itens_lc116": [
+        "05.05"
+      ]
+    },
+    {
+      "codigo_municipal": "05495",
+      "itens_lc116": [
+        "05.06"
+      ]
+    },
+    {
+      "codigo_municipal": "05517",
+      "itens_lc116": [
+        "05.07"
+      ]
+    },
+    {
+      "codigo_municipal": "05533",
+      "itens_lc116": [
+        "05.09"
+      ]
+    },
+    {
+      "codigo_municipal": "05539",
+      "itens_lc116": [
+        "04.07"
+      ]
+    },
+    {
+      "codigo_municipal": "05540",
+      "itens_lc116": [
+        "04.10"
+      ]
+    },
+    {
+      "codigo_municipal": "05576",
+      "itens_lc116": [
+        "04.02"
+      ]
+    },
+    {
+      "codigo_municipal": "05584",
+      "itens_lc116": [
+        "04.17"
+      ]
+    },
+    {
+      "codigo_municipal": "05657",
+      "itens_lc116": [
+        "06.04"
+      ]
+    },
+    {
+      "codigo_municipal": "05665",
+      "itens_lc116": [
+        "06.04"
+      ]
+    },
+    {
+      "codigo_municipal": "05673",
+      "itens_lc116": [
+        "08.01"
+      ]
+    },
+    {
+      "codigo_municipal": "05720",
+      "itens_lc116": [
+        "08.01"
+      ]
+    },
+    {
+      "codigo_municipal": "05738",
+      "itens_lc116": [
+        "08.02"
+      ]
+    },
+    {
+      "codigo_municipal": "05754",
+      "itens_lc116": [
+        "08.02"
+      ]
+    },
+    {
+      "codigo_municipal": "05762",
+      "itens_lc116": [
+        "08.02"
+      ]
+    },
+    {
+      "codigo_municipal": "05771",
+      "itens_lc116": [
+        "15.01"
+      ]
+    },
+    {
+      "codigo_municipal": "05800",
+      "itens_lc116": [
+        "15.01"
+      ]
+    },
+    {
+      "codigo_municipal": "05820",
+      "itens_lc116": [
+        "15.01"
+      ]
+    },
+    {
+      "codigo_municipal": "05836",
+      "itens_lc116": [
+        "15.01"
+      ]
+    },
+    {
+      "codigo_municipal": "05837",
+      "itens_lc116": [
+        "15.01"
+      ]
+    },
+    {
+      "codigo_municipal": "05851",
+      "itens_lc116": [
+        "15.09"
+      ]
+    },
+    {
+      "codigo_municipal": "05870",
+      "itens_lc116": [
+        "15.03"
+      ]
+    },
+    {
+      "codigo_municipal": "05871",
+      "itens_lc116": [
+        "15.04"
+      ]
+    },
+    {
+      "codigo_municipal": "05872",
+      "itens_lc116": [
+        "15.05"
+      ]
+    },
+    {
+      "codigo_municipal": "05873",
+      "itens_lc116": [
+        "15.06"
+      ]
+    },
+    {
+      "codigo_municipal": "05874",
+      "itens_lc116": [
+        "15.07"
+      ]
+    },
+    {
+      "codigo_municipal": "05875",
+      "itens_lc116": [
+        "15.08"
+      ]
+    },
+    {
+      "codigo_municipal": "05876",
+      "itens_lc116": [
+        "15.10"
+      ]
+    },
+    {
+      "codigo_municipal": "05877",
+      "itens_lc116": [
+        "15.10"
+      ]
+    },
+    {
+      "codigo_municipal": "05878",
+      "itens_lc116": [
+        "15.02"
+      ]
+    },
+    {
+      "codigo_municipal": "05879",
+      "itens_lc116": [
+        "15.11"
+      ]
+    },
+    {
+      "codigo_municipal": "05881",
+      "itens_lc116": [
+        "15.13"
+      ]
+    },
+    {
+      "codigo_municipal": "05885",
+      "itens_lc116": [
+        "15.17"
+      ]
+    },
+    {
+      "codigo_municipal": "05886",
+      "itens_lc116": [
+        "15.18"
+      ]
+    },
+    {
+      "codigo_municipal": "05887",
+      "itens_lc116": [
+        "15.14"
+      ]
+    },
+    {
+      "codigo_municipal": "05888",
+      "itens_lc116": [
+        "15.12"
+      ]
+    },
+    {
+      "codigo_municipal": "05889",
+      "itens_lc116": [
+        "15.12"
+      ]
+    },
+    {
+      "codigo_municipal": "05890",
+      "itens_lc116": [
+        "15.15"
+      ]
+    },
+    {
+      "codigo_municipal": "05891",
+      "itens_lc116": [
+        "15.15"
+      ]
+    },
+    {
+      "codigo_municipal": "05892",
+      "itens_lc116": [
+        "15.16"
+      ]
+    },
+    {
+      "codigo_municipal": "05893",
+      "itens_lc116": [
+        "15.16"
+      ]
+    },
+    {
+      "codigo_municipal": "05894",
+      "itens_lc116": [
+        "17.11"
+      ]
+    },
+    {
+      "codigo_municipal": "05895",
+      "itens_lc116": [
+        "15.10"
+      ]
+    },
+    {
+      "codigo_municipal": "05916",
+      "itens_lc116": [
+        "18.01"
+      ]
+    },
+    {
+      "codigo_municipal": "05991",
+      "itens_lc116": [
+        "10.09"
+      ]
+    },
+    {
+      "codigo_municipal": "06009",
+      "itens_lc116": [
+        "10.09"
+      ]
+    },
+    {
+      "codigo_municipal": "06017",
+      "itens_lc116": [
+        "10.10"
+      ]
+    },
+    {
+      "codigo_municipal": "06041",
+      "itens_lc116": [
+        "10.10"
+      ]
+    },
+    {
+      "codigo_municipal": "06050",
+      "itens_lc116": [
+        "10.01"
+      ]
+    },
+    {
+      "codigo_municipal": "06076",
+      "itens_lc116": [
+        "10.01"
+      ]
+    },
+    {
+      "codigo_municipal": "06084",
+      "itens_lc116": [
+        "10.01"
+      ]
+    },
+    {
+      "codigo_municipal": "06092",
+      "itens_lc116": [
+        "10.01"
+      ]
+    },
+    {
+      "codigo_municipal": "06114",
+      "itens_lc116": [
+        "10.01"
+      ]
+    },
+    {
+      "codigo_municipal": "06122",
+      "itens_lc116": [
+        "10.01"
+      ]
+    },
+    {
+      "codigo_municipal": "06130",
+      "itens_lc116": [
+        "10.01"
+      ]
+    },
+    {
+      "codigo_municipal": "06149",
+      "itens_lc116": [
+        "10.01"
+      ]
+    },
+    {
+      "codigo_municipal": "06157",
+      "itens_lc116": [
+        "10.02"
+      ]
+    },
+    {
+      "codigo_municipal": "06165",
+      "itens_lc116": [
+        "10.02"
+      ]
+    },
+    {
+      "codigo_municipal": "06173",
+      "itens_lc116": [
+        "10.03"
+      ]
+    },
+    {
+      "codigo_municipal": "06181",
+      "itens_lc116": [
+        "10.03"
+      ]
+    },
+    {
+      "codigo_municipal": "06190",
+      "itens_lc116": [
+        "10.04"
+      ]
+    },
+    {
+      "codigo_municipal": "06220",
+      "itens_lc116": [
+        "10.04"
+      ]
+    },
+    {
+      "codigo_municipal": "06238",
+      "itens_lc116": [
+        "10.04"
+      ]
+    },
+    {
+      "codigo_municipal": "06262",
+      "itens_lc116": [
+        "10.04"
+      ]
+    },
+    {
+      "codigo_municipal": "06270",
+      "itens_lc116": [
+        "10.05"
+      ]
+    },
+    {
+      "codigo_municipal": "06297",
+      "itens_lc116": [
+        "10.05"
+      ]
+    },
+    {
+      "codigo_municipal": "06298",
+      "itens_lc116": [
+        "10.05"
+      ]
+    },
+    {
+      "codigo_municipal": "06319",
+      "itens_lc116": [
+        "10.05"
+      ]
+    },
+    {
+      "codigo_municipal": "06320",
+      "itens_lc116": [
+        "10.05"
+      ]
+    },
+    {
+      "codigo_municipal": "06335",
+      "itens_lc116": [
+        "10.06"
+      ]
+    },
+    {
+      "codigo_municipal": "06343",
+      "itens_lc116": [
+        "10.06"
+      ]
+    },
+    {
+      "codigo_municipal": "06351",
+      "itens_lc116": [
+        "10.07"
+      ]
+    },
+    {
+      "codigo_municipal": "06386",
+      "itens_lc116": [
+        "10.07"
+      ]
+    },
+    {
+      "codigo_municipal": "06394",
+      "itens_lc116": [
+        "10.08"
+      ]
+    },
+    {
+      "codigo_municipal": "06432",
+      "itens_lc116": [
+        "10.08"
+      ]
+    },
+    {
+      "codigo_municipal": "06475",
+      "itens_lc116": [
+        "17.04"
+      ]
+    },
+    {
+      "codigo_municipal": "06491",
+      "itens_lc116": [
+        "17.05"
+      ]
+    },
+    {
+      "codigo_municipal": "06513",
+      "itens_lc116": [
+        "17.05"
+      ]
+    },
+    {
+      "codigo_municipal": "06530",
+      "itens_lc116": [
+        "17.12"
+      ]
+    },
+    {
+      "codigo_municipal": "06556",
+      "itens_lc116": [
+        "17.12"
+      ]
+    },
+    {
+      "codigo_municipal": "06557",
+      "itens_lc116": [
+        "17.12"
+      ]
+    },
+    {
+      "codigo_municipal": "06564",
+      "itens_lc116": [
+        "17.21"
+      ]
+    },
+    {
+      "codigo_municipal": "06572",
+      "itens_lc116": [
+        "25.01"
+      ]
+    },
+    {
+      "codigo_municipal": "06599",
+      "itens_lc116": [
+        "25.02"
+      ]
+    },
+    {
+      "codigo_municipal": "06602",
+      "itens_lc116": [
+        "25.03"
+      ]
+    },
+    {
+      "codigo_municipal": "06610",
+      "itens_lc116": [
+        "25.04"
+      ]
+    },
+    {
+      "codigo_municipal": "06637",
+      "itens_lc116": [
+        "33.01"
+      ]
+    },
+    {
+      "codigo_municipal": "06645",
+      "itens_lc116": [
+        "33.01"
+      ]
+    },
+    {
+      "codigo_municipal": "06777",
+      "itens_lc116": [
+        "12.13"
+      ]
+    },
+    {
+      "codigo_municipal": "06807",
+      "itens_lc116": [
+        "13.02"
+      ]
+    },
+    {
+      "codigo_municipal": "06815",
+      "itens_lc116": [
+        "13.03"
+      ]
+    },
+    {
+      "codigo_municipal": "06816",
+      "itens_lc116": [
+        "13.03"
+      ]
+    },
+    {
+      "codigo_municipal": "06831",
+      "itens_lc116": [
+        "14.07"
+      ]
+    },
+    {
+      "codigo_municipal": "06840",
+      "itens_lc116": [
+        "14.07"
+      ]
+    },
+    {
+      "codigo_municipal": "06858",
+      "itens_lc116": [
+        "14.08"
+      ]
+    },
+    {
+      "codigo_municipal": "06890",
+      "itens_lc116": [
+        "14.08"
+      ]
+    },
+    {
+      "codigo_municipal": "06912",
+      "itens_lc116": [
+        "13.04"
+      ]
+    },
+    {
+      "codigo_municipal": "06920",
+      "itens_lc116": [
+        "13.04"
+      ]
+    },
+    {
+      "codigo_municipal": "06939",
+      "itens_lc116": [
+        "13.04"
+      ]
+    },
+    {
+      "codigo_municipal": "06955",
+      "itens_lc116": [
+        "13.04"
+      ]
+    },
+    {
+      "codigo_municipal": "06963",
+      "itens_lc116": [
+        "24.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07005",
+      "itens_lc116": [
+        "09.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07013",
+      "itens_lc116": [
+        "09.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07056",
+      "itens_lc116": [
+        "09.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07099",
+      "itens_lc116": [
+        "09.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07100",
+      "itens_lc116": [
+        "09.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07110",
+      "itens_lc116": [
+        "09.02"
+      ]
+    },
+    {
+      "codigo_municipal": "07129",
+      "itens_lc116": [
+        "09.02"
+      ]
+    },
+    {
+      "codigo_municipal": "07137",
+      "itens_lc116": [
+        "09.03"
+      ]
+    },
+    {
+      "codigo_municipal": "07153",
+      "itens_lc116": [
+        "09.03"
+      ]
+    },
+    {
+      "codigo_municipal": "07161",
+      "itens_lc116": [
+        "17.09"
+      ]
+    },
+    {
+      "codigo_municipal": "07170",
+      "itens_lc116": [
+        "17.09"
+      ]
+    },
+    {
+      "codigo_municipal": "07196",
+      "itens_lc116": [
+        "17.10"
+      ]
+    },
+    {
+      "codigo_municipal": "07218",
+      "itens_lc116": [
+        "12.17"
+      ]
+    },
+    {
+      "codigo_municipal": "07234",
+      "itens_lc116": [
+        "12.17",
+        "17.10"
+      ]
+    },
+    {
+      "codigo_municipal": "07285",
+      "itens_lc116": [
+        "14.06"
+      ]
+    },
+    {
+      "codigo_municipal": "07315",
+      "itens_lc116": [
+        "14.06"
+      ]
+    },
+    {
+      "codigo_municipal": "07323",
+      "itens_lc116": [
+        "14.06",
+        "14.14"
+      ]
+    },
+    {
+      "codigo_municipal": "07331",
+      "itens_lc116": [
+        "14.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07366",
+      "itens_lc116": [
+        "14.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07390",
+      "itens_lc116": [
+        "14.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07412",
+      "itens_lc116": [
+        "14.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07439",
+      "itens_lc116": [
+        "14.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07447",
+      "itens_lc116": [
+        "14.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07455",
+      "itens_lc116": [
+        "14.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07471",
+      "itens_lc116": [
+        "14.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07498",
+      "itens_lc116": [
+        "14.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07510",
+      "itens_lc116": [
+        "14.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07528",
+      "itens_lc116": [
+        "14.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07536",
+      "itens_lc116": [
+        "14.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07552",
+      "itens_lc116": [
+        "14.03"
+      ]
+    },
+    {
+      "codigo_municipal": "07560",
+      "itens_lc116": [
+        "14.04"
+      ]
+    },
+    {
+      "codigo_municipal": "07579",
+      "itens_lc116": [
+        "14.05"
+      ]
+    },
+    {
+      "codigo_municipal": "07595",
+      "itens_lc116": [
+        "14.09"
+      ]
+    },
+    {
+      "codigo_municipal": "07609",
+      "itens_lc116": [
+        "14.09"
+      ]
+    },
+    {
+      "codigo_municipal": "07617",
+      "itens_lc116": [
+        "14.10"
+      ]
+    },
+    {
+      "codigo_municipal": "07633",
+      "itens_lc116": [
+        "14.10"
+      ]
+    },
+    {
+      "codigo_municipal": "07641",
+      "itens_lc116": [
+        "14.11"
+      ]
+    },
+    {
+      "codigo_municipal": "07676",
+      "itens_lc116": [
+        "14.12"
+      ]
+    },
+    {
+      "codigo_municipal": "07692",
+      "itens_lc116": [
+        "14.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07773",
+      "itens_lc116": [
+        "03.02"
+      ]
+    },
+    {
+      "codigo_municipal": "07774",
+      "itens_lc116": [
+        "03.02"
+      ]
+    },
+    {
+      "codigo_municipal": "07790",
+      "itens_lc116": [
+        "03.03"
+      ]
+    },
+    {
+      "codigo_municipal": "07803",
+      "itens_lc116": [
+        "03.04"
+      ]
+    },
+    {
+      "codigo_municipal": "07811",
+      "itens_lc116": [
+        "11.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07838",
+      "itens_lc116": [
+        "11.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07846",
+      "itens_lc116": [
+        "11.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07854",
+      "itens_lc116": [
+        "11.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07870",
+      "itens_lc116": [
+        "11.02"
+      ]
+    },
+    {
+      "codigo_municipal": "07889",
+      "itens_lc116": [
+        "11.02"
+      ]
+    },
+    {
+      "codigo_municipal": "07897",
+      "itens_lc116": [
+        "11.03"
+      ]
+    },
+    {
+      "codigo_municipal": "07919",
+      "itens_lc116": [
+        "11.03"
+      ]
+    },
+    {
+      "codigo_municipal": "07927",
+      "itens_lc116": [
+        "11.04"
+      ]
+    },
+    {
+      "codigo_municipal": "07930",
+      "itens_lc116": [
+        "11.05"
+      ]
+    },
+    {
+      "codigo_municipal": "07931",
+      "itens_lc116": [
+        "11.05"
+      ]
+    },
+    {
+      "codigo_municipal": "07951",
+      "itens_lc116": [
+        "20.01"
+      ]
+    },
+    {
+      "codigo_municipal": "07960",
+      "itens_lc116": [
+        "20.02"
+      ]
+    },
+    {
+      "codigo_municipal": "07978",
+      "itens_lc116": [
+        "20.03"
+      ]
+    },
+    {
+      "codigo_municipal": "08037",
+      "itens_lc116": [
+        "03.02"
+      ]
+    },
+    {
+      "codigo_municipal": "08052",
+      "itens_lc116": [
+        "12.01"
+      ]
+    },
+    {
+      "codigo_municipal": "08079",
+      "itens_lc116": [
+        "12.02"
+      ]
+    },
+    {
+      "codigo_municipal": "08080",
+      "itens_lc116": [
+        "12.02"
+      ]
+    },
+    {
+      "codigo_municipal": "08087",
+      "itens_lc116": [
+        "12.03"
+      ]
+    },
+    {
+      "codigo_municipal": "08095",
+      "itens_lc116": [
+        "12.04"
+      ]
+    },
+    {
+      "codigo_municipal": "08117",
+      "itens_lc116": [
+        "12.05"
+      ]
+    },
+    {
+      "codigo_municipal": "08125",
+      "itens_lc116": [
+        "12.06"
+      ]
+    },
+    {
+      "codigo_municipal": "08133",
+      "itens_lc116": [
+        "12.07"
+      ]
+    },
+    {
+      "codigo_municipal": "08168",
+      "itens_lc116": [
+        "12.07"
+      ]
+    },
+    {
+      "codigo_municipal": "08176",
+      "itens_lc116": [
+        "12.08"
+      ]
+    },
+    {
+      "codigo_municipal": "08192",
+      "itens_lc116": [
+        "12.10"
+      ]
+    },
+    {
+      "codigo_municipal": "08206",
+      "itens_lc116": [
+        "12.11"
+      ]
+    },
+    {
+      "codigo_municipal": "08210",
+      "itens_lc116": [
+        "12.11"
+      ]
+    },
+    {
+      "codigo_municipal": "08211",
+      "itens_lc116": [
+        "12.11"
+      ]
+    },
+    {
+      "codigo_municipal": "08214",
+      "itens_lc116": [
+        "12.15"
+      ]
+    },
+    {
+      "codigo_municipal": "08230",
+      "itens_lc116": [
+        "12.16"
+      ]
+    },
+    {
+      "codigo_municipal": "08257",
+      "itens_lc116": [
+        "12.05"
+      ]
+    },
+    {
+      "codigo_municipal": "08272",
+      "itens_lc116": [
+        "12.11"
+      ]
+    },
+    {
+      "codigo_municipal": "08281",
+      "itens_lc116": [
+        "12.11"
+      ]
+    },
+    {
+      "codigo_municipal": "08290",
+      "itens_lc116": [
+        "12.11"
+      ]
+    },
+    {
+      "codigo_municipal": "08311",
+      "itens_lc116": [
+        "12.09"
+      ]
+    },
+    {
+      "codigo_municipal": "08320",
+      "itens_lc116": [
+        "12.09"
+      ]
+    },
+    {
+      "codigo_municipal": "08338",
+      "itens_lc116": [
+        "12.09"
+      ]
+    },
+    {
+      "codigo_municipal": "08354",
+      "itens_lc116": [
+        "12.09"
+      ]
+    },
+    {
+      "codigo_municipal": "08362",
+      "itens_lc116": [
+        "12.09"
+      ]
+    },
+    {
+      "codigo_municipal": "08370",
+      "itens_lc116": [
+        "12.09"
+      ]
+    },
+    {
+      "codigo_municipal": "08397",
+      "itens_lc116": [
+        "12.09"
+      ]
+    },
+    {
+      "codigo_municipal": "08400",
+      "itens_lc116": [
+        "12.12"
+      ]
+    },
+    {
+      "codigo_municipal": "08419",
+      "itens_lc116": [
+        "12.14"
+      ]
+    },
+    {
+      "codigo_municipal": "08478",
+      "itens_lc116": [
+        "19.01"
+      ]
+    },
+    {
+      "codigo_municipal": "08479",
+      "itens_lc116": [
+        "19.01"
+      ]
+    },
+    {
+      "codigo_municipal": "08480",
+      "itens_lc116": [
+        "19.01"
+      ]
+    },
+    {
+      "codigo_municipal": "08482",
+      "itens_lc116": [
+        "19.01"
+      ]
+    },
+    {
+      "codigo_municipal": "08483",
+      "itens_lc116": [
+        "19.01"
+      ]
+    },
+    {
+      "codigo_municipal": "08486",
+      "itens_lc116": [
+        "19.01"
+      ]
+    },
+    {
+      "codigo_municipal": "08488",
+      "itens_lc116": [
+        "19.01"
+      ]
+    },
+    {
+      "codigo_municipal": "08494",
+      "itens_lc116": [
+        "06.01"
+      ]
+    },
+    {
+      "codigo_municipal": "08516",
+      "itens_lc116": [
+        "06.02"
+      ]
+    },
+    {
+      "codigo_municipal": "08532",
+      "itens_lc116": [
+        "06.03"
+      ]
+    },
+    {
+      "codigo_municipal": "08567",
+      "itens_lc116": [
+        "06.05"
+      ]
+    },
+    {
+      "codigo_municipal": "08648",
+      "itens_lc116": [
+        "05.08"
+      ]
+    },
+    {
+      "codigo_municipal": "08656",
+      "itens_lc116": [
+        "05.08"
+      ]
+    },
+    {
+      "codigo_municipal": "08664",
+      "itens_lc116": [
+        "34.01"
+      ]
+    },
+    {
+      "codigo_municipal": "08672",
+      "itens_lc116": [
+        "34.01"
+      ]
+    },
+    {
+      "codigo_municipal": "08770",
+      "itens_lc116": [
+        "37.01"
+      ]
+    },
+    {
+      "codigo_municipal": "08842",
+      "itens_lc116": [
+        "37.01"
+      ]
+    },
+    {
+      "codigo_municipal": "08850",
+      "itens_lc116": [
+        "37.01"
+      ]
+    },
+    {
+      "codigo_municipal": "08885",
+      "itens_lc116": [
+        "39.01"
+      ]
+    },
+    {
+      "codigo_municipal": "08893",
+      "itens_lc116": [
+        "40.01"
+      ]
+    },
+    {
+      "codigo_municipal": "1122",
+      "itens_lc116": [
+        "07.02"
+      ]
+    },
+    {
+      "codigo_municipal": "1123",
+      "itens_lc116": [
+        "07.02"
+      ]
+    },
+    {
+      "codigo_municipal": "1124",
+      "itens_lc116": [
+        "07.04"
+      ]
+    },
+    {
+      "codigo_municipal": "1125",
+      "itens_lc116": [
+        "07.05"
+      ]
+    },
+    {
+      "codigo_municipal": "1126",
+      "itens_lc116": [
+        "07.17"
+      ]
+    },
+    {
+      "codigo_municipal": "1505",
+      "itens_lc116": [
+        "07.06"
+      ]
+    },
+    {
+      "codigo_municipal": "1506",
+      "itens_lc116": [
+        "07.06"
+      ]
+    },
+    {
+      "codigo_municipal": "1507",
+      "itens_lc116": [
+        "07.07"
+      ]
+    },
+    {
+      "codigo_municipal": "1508",
+      "itens_lc116": [
+        "07.08"
+      ]
+    },
+    {
+      "codigo_municipal": "1509",
+      "itens_lc116": [
+        "07.09"
+      ]
+    },
+    {
+      "codigo_municipal": "1510",
+      "itens_lc116": [
+        "07.09"
+      ]
+    },
+    {
+      "codigo_municipal": "1512",
+      "itens_lc116": [
+        "07.10"
+      ]
+    },
+    {
+      "codigo_municipal": "1513",
+      "itens_lc116": [
+        "07.11"
+      ]
+    },
+    {
+      "codigo_municipal": "1514",
+      "itens_lc116": [
+        "07.13"
+      ]
+    },
+    {
+      "codigo_municipal": "1515",
+      "itens_lc116": [
+        "07.18"
+      ]
+    },
+    {
+      "codigo_municipal": "1521",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "1522",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "1523",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "1539",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "1540",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "1541",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "1547",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "1548",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "1549",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "1590",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "1591",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "1601",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "1602",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "1628",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "1629",
+      "itens_lc116": [
+        "07.01"
+      ]
+    },
+    {
+      "codigo_municipal": "2144",
+      "itens_lc116": [
+        "30.01"
+      ]
+    },
+    {
+      "codigo_municipal": "2145",
+      "itens_lc116": [
+        "30.01"
+      ]
+    },
+    {
+      "codigo_municipal": "2146",
+      "itens_lc116": [
+        "30.01"
+      ]
+    },
+    {
+      "codigo_municipal": "2233",
+      "itens_lc116": [
+        "31.01"
+      ]
+    },
+    {
+      "codigo_municipal": "2234",
+      "itens_lc116": [
+        "07.03"
+      ]
+    },
+    {
+      "codigo_municipal": "2235",
+      "itens_lc116": [
+        "07.03"
+      ]
+    },
+    {
+      "codigo_municipal": "2236",
+      "itens_lc116": [
+        "07.12"
+      ]
+    },
+    {
+      "codigo_municipal": "2237",
+      "itens_lc116": [
+        "07.16"
+      ]
+    },
+    {
+      "codigo_municipal": "2238",
+      "itens_lc116": [
+        "07.19"
+      ]
+    },
+    {
+      "codigo_municipal": "2239",
+      "itens_lc116": [
+        "07.21"
+      ]
+    },
+    {
+      "codigo_municipal": "2241",
+      "itens_lc116": [
+        "07.22"
+      ]
+    },
+    {
+      "codigo_municipal": "2242",
+      "itens_lc116": [
+        "14.02"
+      ]
+    },
+    {
+      "codigo_municipal": "2243",
+      "itens_lc116": [
+        "17.03"
+      ]
+    },
+    {
+      "codigo_municipal": "2246",
+      "itens_lc116": [
+        "17.17"
+      ]
+    },
+    {
+      "codigo_municipal": "2247",
+      "itens_lc116": [
+        "30.01"
+      ]
+    },
+    {
+      "codigo_municipal": "2248",
+      "itens_lc116": [
+        "30.01"
+      ]
+    },
+    {
+      "codigo_municipal": "2249",
+      "itens_lc116": [
+        "30.01"
+      ]
+    },
+    {
+      "codigo_municipal": "2250",
+      "itens_lc116": [
+        "36.01"
+      ]
+    },
+    {
+      "codigo_municipal": "23401",
+      "itens_lc116": [
+        "06.01"
+      ]
+    },
+    {
+      "codigo_municipal": "2341",
+      "itens_lc116": [
+        "16.01"
+      ]
+    },
+    {
+      "codigo_municipal": "2342",
+      "itens_lc116": [
+        "16.01"
+      ]
+    },
+    {
+      "codigo_municipal": "2343",
+      "itens_lc116": [
+        "16.01"
+      ]
+    },
+    {
+      "codigo_municipal": "2344",
+      "itens_lc116": [
+        "16.01"
+      ]
+    },
+    {
+      "codigo_municipal": "2350",
+      "itens_lc116": [
+        "16.02"
+      ]
+    },
+    {
+      "codigo_municipal": "2366",
+      "itens_lc116": [
+        "16.02"
+      ]
+    },
+    {
+      "codigo_municipal": "2404",
+      "itens_lc116": [
+        "16.02"
+      ]
+    },
+    {
+      "codigo_municipal": "2412",
+      "itens_lc116": [
+        "16.02"
+      ]
+    },
+    {
+      "codigo_municipal": "24471",
+      "itens_lc116": [
+        "06.02"
+      ]
+    },
+    {
+      "codigo_municipal": "24891",
+      "itens_lc116": [
+        "06.02",
+        "26.01"
+      ]
+    },
+    {
+      "codigo_municipal": "2498",
+      "itens_lc116": [
+        "17.24"
+      ]
+    },
+    {
+      "codigo_municipal": "2499",
+      "itens_lc116": [
+        "17.24"
+      ]
+    },
+    {
+      "codigo_municipal": "2501",
+      "itens_lc116": [
+        "23.01"
+      ]
+    },
+    {
+      "codigo_municipal": "2502",
+      "itens_lc116": [
+        "23.01"
+      ]
+    },
+    {
+      "codigo_municipal": "2660",
+      "itens_lc116": [
+        "01.01"
+      ]
+    },
+    {
+      "codigo_municipal": "2668",
+      "itens_lc116": [
+        "01.02"
+      ]
+    },
+    {
+      "codigo_municipal": "2684",
+      "itens_lc116": [
+        "01.03"
+      ]
+    },
+    {
+      "codigo_municipal": "2686",
+      "itens_lc116": [
+        "01.09"
+      ]
+    },
+    {
+      "codigo_municipal": "2687",
+      "itens_lc116": [
+        "01.09"
+      ]
+    },
+    {
+      "codigo_municipal": "2688",
+      "itens_lc116": [
+        "01.09"
+      ]
+    },
+    {
+      "codigo_municipal": "2689",
+      "itens_lc116": [
+        "01.01"
+      ]
+    },
+    {
+      "codigo_municipal": "2692",
+      "itens_lc116": [
+        "01.04"
+      ]
+    },
+    {
+      "codigo_municipal": "2693",
+      "itens_lc116": [
+        "01.04",
+        "01.05"
+      ]
+    },
+    {
+      "codigo_municipal": "2694",
+      "itens_lc116": [
+        "01.04"
+      ]
+    },
+    {
+      "codigo_municipal": "2695",
+      "itens_lc116": [
+        "01.05"
+      ]
+    },
+    {
+      "codigo_municipal": "2696",
+      "itens_lc116": [
+        "01.02"
+      ]
+    },
+    {
+      "codigo_municipal": "2697",
+      "itens_lc116": [
+        "01.03"
+      ]
+    },
+    {
+      "codigo_municipal": "2698",
+      "itens_lc116": [
+        "01.03"
+      ]
+    },
+    {
+      "codigo_municipal": "2699",
+      "itens_lc116": [
+        "01.06"
+      ]
+    },
+    {
+      "codigo_municipal": "2700",
+      "itens_lc116": [
+        "01.08"
+      ]
+    },
+    {
+      "codigo_municipal": "2800",
+      "itens_lc116": [
+        "01.05"
+      ]
+    },
+    {
+      "codigo_municipal": "2881",
+      "itens_lc116": [
+        "01.06"
+      ]
+    },
+    {
+      "codigo_municipal": "2919",
+      "itens_lc116": [
+        "01.07"
+      ]
+    },
+    {
+      "codigo_municipal": "2920",
+      "itens_lc116": [
+        "01.07"
+      ]
+    },
+    {
+      "codigo_municipal": "2935",
+      "itens_lc116": [
+        "01.08"
+      ]
+    },
+    {
+      "codigo_municipal": "2961",
+      "itens_lc116": [
+        "01.09"
+      ]
+    },
+    {
+      "codigo_municipal": "2962",
+      "itens_lc116": [
+        "01.09"
+      ]
+    },
+    {
+      "codigo_municipal": "2963",
+      "itens_lc116": [
+        "01.09"
+      ]
+    },
+    {
+      "codigo_municipal": "2964",
+      "itens_lc116": [
+        "01.09"
+      ]
+    },
+    {
+      "codigo_municipal": "2965",
+      "itens_lc116": [
+        "01.09"
+      ]
+    },
+    {
+      "codigo_municipal": "2966",
+      "itens_lc116": [
+        "01.09"
+      ]
+    },
+    {
+      "codigo_municipal": "32061",
+      "itens_lc116": [
+        "07.11"
+      ]
+    },
+    {
+      "codigo_municipal": "32081",
+      "itens_lc116": [
+        "07.11"
+      ]
+    },
+    {
+      "codigo_municipal": "32101",
+      "itens_lc116": [
+        "07.11"
+      ]
+    },
+    {
+      "codigo_municipal": "32131",
+      "itens_lc116": [
+        "07.11"
+      ]
+    },
+    {
+      "codigo_municipal": "32141",
+      "itens_lc116": [
+        "07.11"
+      ]
+    },
+    {
+      "codigo_municipal": "3982",
+      "itens_lc116": [
+        "17.01"
+      ]
+    },
+    {
+      "codigo_municipal": "3983",
+      "itens_lc116": [
+        "17.15"
+      ]
+    },
+    {
+      "codigo_municipal": "3984",
+      "itens_lc116": [
+        "17.20"
+      ]
+    },
+    {
+      "codigo_municipal": "3985",
+      "itens_lc116": [
+        "17.21"
+      ]
+    },
+    {
+      "codigo_municipal": "3986",
+      "itens_lc116": [
+        "17.23"
+      ]
+    },
+    {
+      "codigo_municipal": "3987",
+      "itens_lc116": [
+        "17.24"
+      ]
+    },
+    {
+      "codigo_municipal": "3988",
+      "itens_lc116": [
+        "29.01"
+      ]
+    },
+    {
+      "codigo_municipal": "5544",
+      "itens_lc116": [
+        "04.03"
+      ]
+    },
+    {
+      "codigo_municipal": "5545",
+      "itens_lc116": [
+        "04.03"
+      ]
+    },
+    {
+      "codigo_municipal": "5546",
+      "itens_lc116": [
+        "04.03"
+      ]
+    },
+    {
+      "codigo_municipal": "5547",
+      "itens_lc116": [
+        "04.04"
+      ]
+    },
+    {
+      "codigo_municipal": "5548",
+      "itens_lc116": [
+        "04.15"
+      ]
+    },
+    {
+      "codigo_municipal": "5549",
+      "itens_lc116": [
+        "04.17"
+      ]
+    },
+    {
+      "codigo_municipal": "5551",
+      "itens_lc116": [
+        "04.17"
+      ]
+    },
+    {
+      "codigo_municipal": "5552",
+      "itens_lc116": [
+        "04.17"
+      ]
+    },
+    {
+      "codigo_municipal": "5553",
+      "itens_lc116": [
+        "04.17"
+      ]
+    },
+    {
+      "codigo_municipal": "5554",
+      "itens_lc116": [
+        "04.18"
+      ]
+    },
+    {
+      "codigo_municipal": "5555",
+      "itens_lc116": [
+        "04.19"
+      ]
+    },
+    {
+      "codigo_municipal": "5556",
+      "itens_lc116": [
+        "04.20"
+      ]
+    },
+    {
+      "codigo_municipal": "5557",
+      "itens_lc116": [
+        "04.21"
+      ]
+    },
+    {
+      "codigo_municipal": "5558",
+      "itens_lc116": [
+        "04.22"
+      ]
+    },
+    {
+      "codigo_municipal": "5559",
+      "itens_lc116": [
+        "04.23"
+      ]
+    },
+    {
+      "codigo_municipal": "5560",
+      "itens_lc116": [
+        "05.02"
+      ]
+    },
+    {
+      "codigo_municipal": "5561",
+      "itens_lc116": [
+        "05.02"
+      ]
+    },
+    {
+      "codigo_municipal": "5562",
+      "itens_lc116": [
+        "05.03"
+      ]
+    },
+    {
+      "codigo_municipal": "5563",
+      "itens_lc116": [
+        "05.04"
+      ]
+    },
+    {
+      "codigo_municipal": "5564",
+      "itens_lc116": [
+        "05.05"
+      ]
+    },
+    {
+      "codigo_municipal": "5565",
+      "itens_lc116": [
+        "05.06"
+      ]
+    },
+    {
+      "codigo_municipal": "5566",
+      "itens_lc116": [
+        "05.07"
+      ]
+    },
+    {
+      "codigo_municipal": "5567",
+      "itens_lc116": [
+        "05.09"
+      ]
+    },
+    {
+      "codigo_municipal": "58961",
+      "itens_lc116": [
+        "07.11"
+      ]
+    },
+    {
+      "codigo_municipal": "5909",
+      "itens_lc116": [
+        "15.03"
+      ]
+    },
+    {
+      "codigo_municipal": "5910",
+      "itens_lc116": [
+        "15.03"
+      ]
+    },
+    {
+      "codigo_municipal": "5911",
+      "itens_lc116": [
+        "15.03"
+      ]
+    },
+    {
+      "codigo_municipal": "5912",
+      "itens_lc116": [
+        "15.03"
+      ]
+    },
+    {
+      "codigo_municipal": "5913",
+      "itens_lc116": [
+        "15.03"
+      ]
+    },
+    {
+      "codigo_municipal": "5914",
+      "itens_lc116": [
+        "15.03"
+      ]
+    },
+    {
+      "codigo_municipal": "5915",
+      "itens_lc116": [
+        "15.03"
+      ]
+    },
+    {
+      "codigo_municipal": "5917",
+      "itens_lc116": [
+        "15.03"
+      ]
+    },
+    {
+      "codigo_municipal": "6221",
+      "itens_lc116": [
+        "10.04"
+      ]
+    },
+    {
+      "codigo_municipal": "6263",
+      "itens_lc116": [
+        "10.04"
+      ]
+    },
+    {
+      "codigo_municipal": "6299",
+      "itens_lc116": [
+        "10.05"
+      ]
+    },
+    {
+      "codigo_municipal": "6301",
+      "itens_lc116": [
+        "10.05"
+      ]
+    },
+    {
+      "codigo_municipal": "6302",
+      "itens_lc116": [
+        "10.05"
+      ]
+    },
+    {
+      "codigo_municipal": "6303",
+      "itens_lc116": [
+        "10.05"
+      ]
+    },
+    {
+      "codigo_municipal": "6321",
+      "itens_lc116": [
+        "10.05"
+      ]
+    },
+    {
+      "codigo_municipal": "6322",
+      "itens_lc116": [
+        "10.05"
+      ]
+    },
+    {
+      "codigo_municipal": "6323",
+      "itens_lc116": [
+        "10.05"
+      ]
+    },
+    {
+      "codigo_municipal": "6324",
+      "itens_lc116": [
+        "10.05"
+      ]
+    },
+    {
+      "codigo_municipal": "65221",
+      "itens_lc116": [
+        "07.07"
+      ]
+    },
+    {
+      "codigo_municipal": "6581",
+      "itens_lc116": [
+        "25.02"
+      ]
+    },
+    {
+      "codigo_municipal": "6613",
+      "itens_lc116": [
+        "25.05"
+      ]
+    },
+    {
+      "codigo_municipal": "66541",
+      "itens_lc116": [
+        "07.07"
+      ]
+    },
+    {
+      "codigo_municipal": "66551",
+      "itens_lc116": [
+        "07.04"
+      ]
+    },
+    {
+      "codigo_municipal": "6656",
+      "itens_lc116": [
+        "17.22"
+      ]
+    },
+    {
+      "codigo_municipal": "6660",
+      "itens_lc116": [
+        "25.03"
+      ]
+    },
+    {
+      "codigo_municipal": "68081",
+      "itens_lc116": [
+        "03.02"
+      ]
+    },
+    {
+      "codigo_municipal": "68171",
+      "itens_lc116": [
+        "03.03"
+      ]
+    },
+    {
+      "codigo_municipal": "69401",
+      "itens_lc116": [
+        "03.04"
+      ]
+    },
+    {
+      "codigo_municipal": "69561",
+      "itens_lc116": [
+        "03.04"
+      ]
+    },
+    {
+      "codigo_municipal": "6974",
+      "itens_lc116": [
+        "13.03"
+      ]
+    },
+    {
+      "codigo_municipal": "6975",
+      "itens_lc116": [
+        "12.13"
+      ]
+    },
+    {
+      "codigo_municipal": "6976",
+      "itens_lc116": [
+        "24.01"
+      ]
+    },
+    {
+      "codigo_municipal": "7109",
+      "itens_lc116": [
+        "09.02"
+      ]
+    },
+    {
+      "codigo_municipal": "7111",
+      "itens_lc116": [
+        "09.02"
+      ]
+    },
+    {
+      "codigo_municipal": "7123",
+      "itens_lc116": [
+        "09.02"
+      ]
+    },
+    {
+      "codigo_municipal": "7124",
+      "itens_lc116": [
+        "09.02"
+      ]
+    },
+    {
+      "codigo_municipal": "72351",
+      "itens_lc116": [
+        "07.10"
+      ]
+    },
+    {
+      "codigo_municipal": "7324",
+      "itens_lc116": [
+        "14.14"
+      ]
+    },
+    {
+      "codigo_municipal": "7327",
+      "itens_lc116": [
+        "14.14"
+      ]
+    },
+    {
+      "codigo_municipal": "7328",
+      "itens_lc116": [
+        "14.14"
+      ]
+    },
+    {
+      "codigo_municipal": "75611",
+      "itens_lc116": [
+        "04.04"
+      ]
+    },
+    {
+      "codigo_municipal": "75801",
+      "itens_lc116": [
+        "04.05"
+      ]
+    },
+    {
+      "codigo_municipal": "76881",
+      "itens_lc116": [
+        "04.11"
+      ]
+    },
+    {
+      "codigo_municipal": "7689",
+      "itens_lc116": [
+        "14.12"
+      ]
+    },
+    {
+      "codigo_municipal": "8038",
+      "itens_lc116": [
+        "03.02"
+      ]
+    },
+    {
+      "codigo_municipal": "8039",
+      "itens_lc116": [
+        "03.03"
+      ]
+    },
+    {
+      "codigo_municipal": "8040",
+      "itens_lc116": [
+        "03.03"
+      ]
+    },
+    {
+      "codigo_municipal": "8041",
+      "itens_lc116": [
+        "03.03"
+      ]
+    },
+    {
+      "codigo_municipal": "8042",
+      "itens_lc116": [
+        "03.03"
+      ]
+    },
+    {
+      "codigo_municipal": "8043",
+      "itens_lc116": [
+        "03.04"
+      ]
+    },
+    {
+      "codigo_municipal": "8046",
+      "itens_lc116": [
+        "12.05"
+      ]
+    },
+    {
+      "codigo_municipal": "8047",
+      "itens_lc116": [
+        "03.04"
+      ]
+    },
+    {
+      "codigo_municipal": "8048",
+      "itens_lc116": [
+        "03.04"
+      ]
+    },
+    {
+      "codigo_municipal": "80491",
+      "itens_lc116": [
+        "01.01"
+      ]
+    },
+    {
+      "codigo_municipal": "80531",
+      "itens_lc116": [
+        "01.04"
+      ]
+    },
+    {
+      "codigo_municipal": "8054",
+      "itens_lc116": [
+        "20.01"
+      ]
+    },
+    {
+      "codigo_municipal": "8056",
+      "itens_lc116": [
+        "20.02"
+      ]
+    },
+    {
+      "codigo_municipal": "8057",
+      "itens_lc116": [
+        "20.03"
+      ]
+    },
+    {
+      "codigo_municipal": "8058",
+      "itens_lc116": [
+        "12.04"
+      ]
+    },
+    {
+      "codigo_municipal": "8059",
+      "itens_lc116": [
+        "12.06"
+      ]
+    },
+    {
+      "codigo_municipal": "8061",
+      "itens_lc116": [
+        "12.09"
+      ]
+    },
+    {
+      "codigo_municipal": "8062",
+      "itens_lc116": [
+        "12.09"
+      ]
+    },
+    {
+      "codigo_municipal": "8063",
+      "itens_lc116": [
+        "12.10"
+      ]
+    },
+    {
+      "codigo_municipal": "8064",
+      "itens_lc116": [
+        "12.12"
+      ]
+    },
+    {
+      "codigo_municipal": "8065",
+      "itens_lc116": [
+        "12.14"
+      ]
+    },
+    {
+      "codigo_municipal": "8066",
+      "itens_lc116": [
+        "12.15"
+      ]
+    },
+    {
+      "codigo_municipal": "8067",
+      "itens_lc116": [
+        "12.16"
+      ]
+    },
+    {
+      "codigo_municipal": "8068",
+      "itens_lc116": [
+        "12.08"
+      ]
+    },
+    {
+      "codigo_municipal": "8069",
+      "itens_lc116": [
+        "12.01"
+      ]
+    },
+    {
+      "codigo_municipal": "8070",
+      "itens_lc116": [
+        "12.03"
+      ]
+    },
+    {
+      "codigo_municipal": "8071",
+      "itens_lc116": [
+        "03.04"
+      ]
+    },
+    {
+      "codigo_municipal": "8169",
+      "itens_lc116": [
+        "12.07"
+      ]
+    },
+    {
+      "codigo_municipal": "8275",
+      "itens_lc116": [
+        "12.01"
+      ]
+    },
+    {
+      "codigo_municipal": "8276",
+      "itens_lc116": [
+        "12.03"
+      ]
+    },
+    {
+      "codigo_municipal": "8277",
+      "itens_lc116": [
+        "12.07"
+      ]
+    },
+    {
+      "codigo_municipal": "84871",
+      "itens_lc116": [
+        "09.01"
+      ]
+    },
+    {
+      "codigo_municipal": "8576",
+      "itens_lc116": [
+        "06.01"
+      ]
+    },
+    {
+      "codigo_municipal": "8577",
+      "itens_lc116": [
+        "06.02"
+      ]
+    },
+    {
+      "codigo_municipal": "8578",
+      "itens_lc116": [
+        "06.03"
+      ]
+    },
+    {
+      "codigo_municipal": "8579",
+      "itens_lc116": [
+        "06.05"
+      ]
+    },
+    {
+      "codigo_municipal": "8658",
+      "itens_lc116": [
+        "06.06"
+      ]
+    },
+    {
+      "codigo_municipal": "8659",
+      "itens_lc116": [
+        "06.06"
+      ]
+    },
+    {
+      "codigo_municipal": "8900",
+      "itens_lc116": [
+        "39.01"
+      ]
+    },
+    {
+      "codigo_municipal": "8901",
+      "itens_lc116": [
+        "40.01"
+      ]
+    }
+  ]
+}

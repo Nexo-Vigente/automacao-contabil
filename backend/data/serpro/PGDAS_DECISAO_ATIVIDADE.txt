@@ -1,0 +1,84 @@
+# PGDAS — Documentos necessários para saber qual atividade tributar no Simples
+
+Gerado: 2026-06-10T23:05:54.949Z
+Projeto: Nexo Automação Contábil — consultor IA idAtividade
+
+---
+
+## Pergunta: o que preciso para escolher a atividade no PGDAS-D?
+
+A "atividade" no PGDAS **não é o CNAE**. É o **item 1–14 do Manual** (mapeado ao **idAtividade 1–43** da Serpro),
+segregando a receita do mês por natureza + tributação (ISS, ICMS, ST, anexo, fator R).
+
+---
+
+## Documentos / dados — por prioridade
+
+### Obrigatórios (decisão)
+
+| Fonte | O que traz | Para quê |
+|-------|------------|----------|
+| **NFS-e do mês (PA)** | Código serviço, discriminação, valor, ISS retido, tomador/endereço | Natureza LC 116, local ISS, tipo serviço |
+| **Manual PGDAS-D item 6.5** | Itens 1–14 e subitens | Qual linha marcar no PGDAS |
+| **Tabela idAtividade Serpro** | ids 1–43 (Integra Contador) | Código no JSON TRANSDECLARACAO11 |
+| **LC 116/2003** | Lista de serviços (16.01 transporte, 7.02 obra, 10.05 corretagem…) | Interpretar código da nota |
+| **Empresa — sede** | Município/UF do estabelecimento | ISS "próprio município" vs "outro" |
+
+### Importantes (refinam o id)
+
+| Fonte | O que traz | Para quê |
+|-------|------------|----------|
+| **CNAEs + anexos SN** | Anexo III/IV/V, fator R | Item 7: fator R sim/não; anexo III vs IV |
+| **LC 123/2006 art. 17** | Transporte intermunicipal SN | Item 11 (ids 34–35) vs item 8 (25–27) |
+| **Nota — ICMS** | ST substituto/substituído | ids 1↔2, 34↔35 |
+| **Regime apuração** | Competência ou caixa | Qual receita entra no PA |
+
+### Contexto (não decide sozinho)
+
+| Fonte | Uso |
+|-------|-----|
+| **CNPJ** | Identificar prestador; consultar Serpro |
+| **Declarações PGDAS anteriores** | Histórico (não traz idAtividade na API) |
+| **DEFIS** | Anual — não substitui classificação mensal |
+| **Resolução CGSN 140/2018** | Regras gerais SN |
+
+---
+
+## Os códigos Serpro (1–43) vêm de onde?
+
+Sim — são o **domínio oficial** do PGDAS-D / Integra Contador (campo idAtividade).
+Cada id = combinação de:
+- Item Manual (1–14)
+- Subitem (ISS próprio / outro / retido; ST ICMS; anexo; fator R…)
+
+O Manual **não usa o número 14 como id** — usa **item 7, subitem X**.
+A Serpro numera 1–43 para transmissão eletrônica.
+
+---
+
+## O que enviar à IA (checklist implementado)
+
+1. Empresa: razão, CNPJ, regime, município/UF sede
+2. CNAEs: todos + anexo SN + fator R
+3. Notas do PA: todas xml/manual (completo por nota)
+4. Classificação derivada: LC 116 inferida, item Manual, ids permitidos/proibidos
+5. Tabela completa ids 1–43
+6. Trecho Manual PGDAS item 6.5 (PGDAS_MANUAL_ATIVIDADES_EXCERPT.txt)
+7. Perfil/recorrência + tomadores novos
+8. Histórico declarações (opcional)
+
+Não enviar: XML bruto inteiro, notas de outros meses, catálogo completo códigos municipais.
+
+---
+
+## Arquivos locais (backend/data)
+
+- MANUAL_PGDAS_D_2018.txt — manual completo
+- PGDAS_MANUAL_ATIVIDADES_FULL.txt — seção 6.5 extraída
+- PGDAS_MANUAL_ATIVIDADES_EXCERPT.txt — trecho usado no prompt IA
+- PGDAS_REGRAS_ATIVIDADE.txt — árvore de decisão + mapeamento
+- base_legal/federal/LC_123_2006.txt
+- base_legal/federal/LC_116_2003.txt
+- utils/pgdasAtividadesDominio.js — ids 1–43
+
+Fonte PDF: https://www8.receita.fazenda.gov.br/simplesnacional/arquivos/manual/manual_pgdas-d_2018_v4.pdf

@@ -1,0 +1,330 @@
+Receita Federal — Roteiro do módulo "Receitas Brutas Anteriores à Opção" do PGDAS-D 2027 (publicado em 01/12/2026, atualizado em 02/12/2026)
+Fonte: inteiro teor oficial
+URL: https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Roteiro%20do%20M%C3%B3dulo%20de%20RB%20anteriores.pdf
+Página oficial: https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/modulo-de-receitas-anteriores-do-pgdas-d-entra-em-producao
+Data: 2026-12-03
+Publicação: Portal do Simples Nacional; módulo em produção conforme notícia da Receita Federal de 03/12/2026, 16h47
+Formato: texto corrido oficial
+
+                  Roteiro do Módulo
+“Receitas Brutas Anteriores à Opção” do PGDAS-D 2027
+
+
+
+
+                                   Publicado em 1º de dezembro de 2026
+                                         Atualizado em 2 de dezembro de 2026
+Sumário
+Clique no título para acessar diretamente o item desejado.
+Sumário ................................................................................................................................ 2
+1. Apresentação .................................................................................................................... 3
+2. Contribuintes que Devem Preencher as Informações ........................................................ 4
+   2.1. Opção com efeitos em 1º de janeiro de 2027 ............................................................................................ 4
+   2.2. Desenquadramento do Simei ..................................................................................................................... 4
+3. Acesso ao sistema ............................................................................................................. 5
+   3.1. e-CAC........................................................................................................................................................... 5
+   3.2. Portal do Simples Nacional ......................................................................................................................... 6
+4. Prazos para prestação das informações ............................................................................ 8
+5. Ausência de manifestação do contribuinte ....................................................................... 9
+6. Verificação ou Alteração das Informações....................................................................... 10
+   6.1. Conferência dos dados apresentados ...................................................................................................... 10
+   6.2. Alterar ou complementar as informações ................................................................................................ 10
+   6.3. Salvar as informações ............................................................................................................................... 11
+7. Retificação do módulo .................................................................................................... 12
+8. Consulta ao histórico ...................................................................................................... 13
+9. Exemplos ........................................................................................................................ 14
+   9.1. Exemplo 1: contribuinte sem histórico de opção pelo Simples Nacional, com ingresso no regime a
+   partir de 1º de janeiro de 2027. ...................................................................................................................... 14
+   9.2. Exemplo 2: o contribuinte já era optante pelo Simples Nacional em dezembro de 2025 e permaneceu
+   no regime até março de 2026. Ficou fora do Simples de abril a dezembro de 2026. Sua nova opção
+   produzirá efeitos em 1º de janeiro de 2027. ................................................................................................... 16
+   9.3. Enquadrado no Simei durante todo o ano de 2026 que passa a apurar pelo Simples Nacional em 1º de
+   janeiro de 2027 ................................................................................................................................................ 18
+1. Apresentação
+Este roteiro orienta o preenchimento do módulo Receitas Anteriores à Opção, que integra o PGDAS-D 2027 e fornece à
+apuração mensal os dados de receita bruta e de folha de salários dos períodos anteriores.
+As informações solicitadas serão utilizadas pelo PGDAS-D para viabilizar a aplicação das regras introduzidas pela Resolução
+CGSN nº 190/2026, especialmente aquelas relacionadas à determinação das alíquotas efetivas do Simples Nacional no
+contexto da Reforma Tributária do Consumo (RTC).
+Os dados informados servirão de base para os cálculos realizados pelo sistema e para a disponibilização, a partir de janeiro
+de 2027, das alíquotas efetivas e demais informações tributárias necessárias à emissão dos documentos fiscais eletrônicos
+e à integração com os sistemas relacionados à RTC.
+
+
+
+
+Voltar ao Sumário                                                                                                         3
+2. Contribuintes que Devem Preencher as Informações
+
+2.1. Opção com efeitos em 1º de janeiro de 2027
+Deverão prestar as informações os contribuintes cuja opção pelo Simples Nacional produza efeitos em 01/01/2027,
+inclusive aqueles com opção pendente em razão de discussão administrativa ou judicial e que, no ano-calendário de 2026:
+    a. Não tenham estado enquadrados no regime; ou
+    b. Tenham estado enquadrados no regime em apenas parte do ano-calendário.
+Base legal: Art. 144-D, inciso I, da Resolução CGSN nº 140/2018 e Art. 2º, inciso VII, da Resolução CGSN nº 196
+
+
+Atenção!
+A empresa que iniciou suas atividades em 2026 e permaneceu no Simples Nacional desde a inscrição no CNPJ até
+31/12/2026 fica dispensada de preencher o módulo.
+Base legal: art. 144-D, § 1º, da Resolução CGSN nº 140/2018.
+
+
+
+2.2. Desenquadramento do Simei
+Deverão prestar as informações os MEI que passarem a ser optantes pelo Simples Nacional em 01/01/2027 em razão de
+desenquadramento do Sistema de Recolhimento em Valores Fixos Mensais (Simei).
+
+
+
+
+Voltar ao Sumário                                                                                                    4
+3. Acesso ao sistema
+O Módulo poderá ser acessado pelo e-CAC e Portal do Simples Nacional.
+
+
+3.1. e-CAC
+No Portal do Simples Nacional, clique na imagem que indica os serviços do Simples Nacional, e depois em Acesso via e-
+CAC:
+
+
+
+
+Ou acesse o endereço https://cav.receita.fazenda.gov.br/autenticacao/login/index e clique em Entrar com gov.br.
+
+
+
+
+Voltar ao Sumário                                                                                                  5
+ Importante!
+ Se acessar o e-CAC como pessoa física, ou como procurador digital, clique em “Alterar perfil de acesso”, no canto
+ superior direito da tela inicial para acessar como Procurador ou Responsável Legal do CNPJ perante a RFB. Informe o
+ CNPJ e clique em alterar.
+
+
+Selecione o grupo Simples Nacional e, em seguida, Declarar Receitas Antes do Simples
+
+
+
+
+3.2. Portal do Simples Nacional
+   ✓ No Portal do Simples Nacional, clique na imagem que indica os serviços do Simples Nacional:
+
+
+
+
+   ✓ Em seguida, efetue o login com CNPJ, CPF do responsável e Código de Acesso:
+
+
+
+
+Voltar ao Sumário                                                                                                      6
+   ✓ Clique em Cálculo e Declaração:
+
+
+
+
+   ✓ Acesse Receitas Anteriores à Opção -PGDAS-D
+
+
+
+
+Voltar ao Sumário                                  7
+4. Prazos para prestação das informações
+   ✓ Até 20/12/2026
+Confirmar, corrigir ou complementar os dados de receitas e folha de salários das competências de dezembro/2025 a
+novembro/2026.
+
+
+   ✓ Até 20/01/2027
+Informar os dados de receitas e folha de salários da competência dezembro/2026.
+
+
+
+
+Voltar ao Sumário                                                                                             8
+5. Ausência de manifestação do contribuinte
+Na falta de manifestação do contribuinte dentro do prazo, serão utilizados os valores pré-preenchidos pela administração
+tributária, inclusive para o cálculo da alíquota efetiva. As informações poderão ser corrigidas posteriormente, com a
+apuração de eventuais diferenças a pagar.
+Base legal: art. 144-E, § 3º, da Resolução CGSN nº 140/2018
+
+
+
+
+Voltar ao Sumário                                                                                                     9
+6. Verificação ou Alteração das Informações
+O fluxo simplificado da prestação de informações está descrito na ilustração:
+
+
+
+
+6.1. Conferência dos dados apresentados
+O sistema prevê a recuperação, caso disponíveis, de informações já transmitidas no PGDAS-D, da EFD-Contribuições
+(receita bruta) ou do eSocial (folha de salários). As informações recuperadas do PGDAS-D refletem sempre os dados mais
+atualizados disponíveis no sistema no momento da consulta, enquanto os dados recuperados da EFD-Contribuições e do
+eSocial correspondem às informações disponíveis na base em 18/11/2026. O usuário deverá conferir, mês a mês, se os
+valores do módulo Receitas Anteriores à Opção estão de acordo com os registros da empresa.
+Atenção!
+Caso concorde com as informações pré-preenchidas, sem qualquer alteração, o botão SALVAR ficará desabilitado, pois
+serão utilizados os dados do pré-preenchimento.
+Não havendo recuperação de informações, ou este pré-preenchimento seja parcial, veja como proceder no item 6.2.
+
+
+Importante!
+Preenchimento dos Valores de Folha de Salários (Cálculo do Fator r)
+Os valores exibidos automaticamente neste campo são pré-preenchidos pela Receita Federal com base nas informações
+enviadas ao eSocial, com o objetivo de facilitar o preenchimento da declaração.
+Contudo, lembre-se de que, para fins de apuração do Fator r, a legislação do Simples Nacional exige que sejam
+considerados os valores efetivamente pagos em cada período de apuração, os quais podem divergir dos valores apurados
+ou fechados na competência do eSocial.
+Portanto, o contribuinte deve revisar os dados recuperados e, sempre que necessário, ajustá-los manualmente, tanto
+para adequar os montantes aos valores efetivamente pagos no mês quanto para incluir eventuais parcelas que não
+constem no eSocial, mas que integrem o conceito legal de folha de salários (como pró-labore, encargos patronais
+incidentes, FGTS recolhido, entre outros previstos na norma). Para detalhamento do conceito de Folha de Salários no
+Simples nacional, ver pergunta 5.11 do arquivo Perguntas e respostas do Simples Nacional.
+
+
+6.2. Alterar ou complementar as informações
+Confira se os valores estão corretos. Se houver divergências ou campos em branco, corrija ou complemente as informações
+nos campos editáveis antes de prosseguir. Os dados recuperados do PGDAS-D ficam disponíveis apenas para consulta.
+Para corrigi-los, retifique a declaração da competência correspondente no próprio PGDAS-D.
+
+
+Voltar ao Sumário                                                                                                   10
+Atenção!
+Alterações de dados realizadas no Módulo de Receitas Brutas não refletirão na EFD-Contribuições (receita bruta) ou no
+eSocial (folha de salários). Da mesma forma, as alterações naqueles sistemas não alterarão o Módulo.
+
+
+6.3. Salvar as informações
+Concluída a conferência e realizados os ajustes necessários, clique em “Salvar”.
+
+
+Atenção!
+Uma vez salvos os dados, não será mais possível retornar, automaticamente, às informações pré-preenchidas. Para
+consultar essas informações, verificar o histórico (ver item 8).
+
+
+
+
+Voltar ao Sumário                                                                                                  11
+7. Retificação do módulo
+Antes de realizar a retificação, verifique a origem da informação:
+Dados recuperados do PGDAS-D: os dados recuperados do PGDAS-D são exibidos no módulo apenas para consulta. A
+correção deve ser realizada por meio da retificação da declaração da competência correspondente no próprio PGDAS-D.
+Dados informados no módulo Receitas Anteriores à Opção: a correção deve ser efetuada no próprio módulo. Localize a
+competência correspondente, atualize os valores e clique em “Salvar”.
+
+
+Atenção!
+Alterações de dados realizadas no Módulo de Receitas Brutas não refletirão na EFD-Contribuições (receita bruta) ou no
+eSocial (folha de salários). Da mesma forma, as alterações naqueles sistemas não alterarão o Módulo.
+
+
+
+
+Voltar ao Sumário                                                                                                  12
+8. Consulta ao histórico
+Para consultar as alterações realizadas nas receitas brutas anteriores e na folha de salários, clique no botão Consultar
+Histórico de Receitas.
+
+
+
+
+Nessa tela serão exibidas todas as versões registradas, contendo as seguintes informações:
+   • Sequencial: número identificador da versão do registro;
+   • Data e Hora: data e horário em que o registro foi efetuado;
+   • Responsável: identificação do responsável pelo registro. Os registros gerados automaticamente pelo sistema em
+      decorrência do pré-preenchimento das informações são identificados como "Sistemas RFB". Os demais registros
+      apresentam a identificação do contribuinte que realizou a inclusão ou alteração dos dados;
+   • Visualizar: permite consultar os dados gravados na versão selecionada.
+O histórico mantém todos os registros realizados, inclusive aqueles gerados automaticamente pelo sistema durante o pré-
+preenchimento das informações. Para consultar os dados de uma versão específica, clique no ícone Visualizar
+correspondente ao registro desejado.
+Cada alteração gera um novo registro no histórico, preservando as versões anteriores para fins de consulta e
+rastreabilidade das informações. Para visualizar o conteúdo de uma versão específica, clique no ícone de visualização
+correspondente ao registro desejado.
+
+
+
+
+Voltar ao Sumário                                                                                                    13
+9. Exemplos
+Existe diferença entre campo em branco e campo com valor zero.
+   • Campo em branco (apenas “R$”): o sistema não recuperou um valor para esse campo. Não é possível salvar
+      enquanto houver campos em branco. Consulte os registros da empresa e informe o valor correspondente, inclusive
+      R$ 0,00 quando for o caso.
+   • Campo pré-preenchido com R$ 0,00: o sistema recuperou um valor igual a zero. Confira esse valor com os registros
+      da empresa e corrija-o se houver divergência.
+
+
+9.1. Exemplo 1: contribuinte sem histórico de opção pelo Simples Nacional, com ingresso no
+regime a partir de 1º de janeiro de 2027.
+Cenário:
+   • Empresa aberta em 10/07/2024, sem histórico de entrega de PGDAS-D no período.
+   • Empresa acessou o Módulo de Receita Bruta Anteriores em 12/2026.
+   • Há informações de Receita Bruta importadas da EFD-C referentes ao período de 04/2026 a 10/2026.
+   • Há informações de Folha de Salários importadas do eSocial referentes ao período de 04/2026 a 10/2026.
+
+
+
+
+Nota: neste exemplo, R$ 0,00 no PA Julho/2026 indica que o módulo recuperou um valor de Folha de salários igual a
+zero. Se o campo exibe apenas R$ (em branco), nenhum valor foi recuperado. Ver mais explicações no início do item 9.
+
+Voltar ao Sumário                                                                                                 14
+Ajustes efetuados: após conferir os dados mês a mês, o contribuinte identificou que:
+   • Para os meses 12/2025 a 03/2026 não houve faturamento. Então preencheu com zero.
+   • Identificou divergência com os valores recuperados para de Mercado Interno de 10/2026 no valor de R$ 3.284,66.
+     Então corrigiu para R$ 12.500,00.
+   • Para o mês 11/2026, verificou que não haviam sido importadas informações. Então preencheu os campos de Receita
+     Bruta de acordo com seus registros.
+   • Após concluir os ajustes, o contribuinte clicou em Salvar.
+
+
+
+
+Voltar ao Sumário                                                                                               15
+9.2. Exemplo 2: o contribuinte já era optante pelo Simples Nacional em dezembro de 2025 e
+permaneceu no regime até março de 2026. Ficou fora do Simples de abril a dezembro de
+2026. Sua nova opção produzirá efeitos em 1º de janeiro de 2027.
+Quando acessou o módulo Receitas Anteriores à Opção, a tela exibiu três situações nas seções Mercado Interno, Mercado
+Externo e Folha de Salários.
+   • Para 12/2025 a 03/2026, os valores recuperados do PGDAS-D 2018 estavam disponíveis apenas para consulta.
+   • Para 04/2026 a 07/2026, os campos editáveis vieram em branco.
+   • Para 08/2026 a 11/2026, os campos estavam pré-preenchidos e podiam ser editados. Os valores de receita bruta
+     vieram da EFD-Contribuições (EFD-C), e os de folha de salários, do eSocial.
+
+
+
+
+Após conferir os dados mês a mês, a empresa fez os seguintes ajustes e conferências.
+   1. Conferiu os valores recuperados do PGDAS-D 2018, que estavam de acordo com seus registros.
+
+Voltar ao Sumário                                                                                                 16
+   2. Preencheu os campos em branco de 04 a 07/2026 com os valores apurados para cada mês.
+   3. Corrigiu a receita de Mercado Interno de 11/2026 de R$ 71.823,22 para R$ 85.000,00, conforme seus registros, e
+     manteve os demais valores pré-preenchidos, pois estavam corretos.
+
+
+
+
+Atenção!
+Para corrigir um valor recuperado do PGDAS-D, retifique a competência correspondente no próprio PGDAS-D.
+
+
+
+
+Voltar ao Sumário                                                                                                17
+9.3. Enquadrado no Simei durante todo o ano de 2026 que passa a apurar pelo Simples
+Nacional em 1º de janeiro de 2027
+Ao acessar o módulo Receitas Anteriores à Opção, o contribuinte verificou que os campos de Mercado Interno, Mercado
+Externo e Folha de Salários estavam em branco, pois não há pré-preenchimento para as competências em que esteve
+enquadrada no Simei. Em seguida, consultar seus registros, preencher os campos aplicáveis de cada mês e clicar em Salvar.
+
+
+
+
+Voltar ao Sumário                                                                                                     18
+

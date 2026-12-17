@@ -1,0 +1,141 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "262",
+  "metadata": {
+    "bloco_normativo": "imoveis",
+    "tema": "Operações com bens imóveis",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "apuracao_incorporacao_parcelamento",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Regra auditada contra a redação compilada da LC 214/2025, com alterações da LC 227/2026. Aplicação depende dos gates documentais e regulamentares expressos."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "262",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 262. Na\nincorporação imobiliária e no parcelamento de solo, o IBS e a CBS\nincidentes na alienação das unidades imobiliárias serão devidos em cada\npagamento.\n§ 1º\nConsidera-se unidade imobiliária:\nI - o terreno\nadquirido para venda, com ou sem construção;\nII - cada\nlote oriundo de desmembramento de terreno;\nIII - cada\nterreno decorrente de loteamento;\nIV - cada\nunidade distinta resultante de incorporação imobiliária; e\nV - o prédio\nconstruído para venda como unidade isolada ou autônoma.\n§ 2º Dos\nvalores de IBS e de CBS devidos em cada período de apuração, o alienante\npoderá compensar os créditos apropriados relativos ao IBS e à CBS pagos\nsobre a aquisição de bens e serviços.\n§ 3º Eventual\nsaldo credor poderá ser objeto:\nI - de pedido\nde ressarcimento, desde que o ressarcimento seja realizado diretamente\nem conta-corrente vinculada ao patrimônio de afetação, na forma dos\narts. 31-A a 31-E da Lei nº 4.591, de 16 de dezembro de 1964, e dos\narts. 18-A a 18-E da Lei nº 6.766, de 19 de dezembro de 1979, até a\nconclusão, respectivamente, da incorporação ou do parcelamento do solo;\nou\nII - de\npedido de ressarcimento ou compensação com os valores do IBS e da CBS\nrelativos a outras operações tributadas do contribuinte, após a\nconclusão da incorporação ou do parcelamento do solo.\n§ 4º Na\nalienação de imóveis de que trata este artigo, o redutor de ajuste de\nque trata o art. 258 e, quando cabível, o redutor social de que trata o\nart. 259 desta Lei Complementar deverão ser deduzidos da base de cálculo\nrelativa a cada parcela, de forma proporcional ao valor total do bem\nimóvel.\n§ 5º No caso\nde lotes residenciais e imóveis residenciais novos cujo pagamento tenha\nsido iniciado antes de 1º de janeiro de 2027, a aplicação dos redutores\nde que trata o § 4º deste artigo dar-se-á proporcionalmente ao valor\ntotal do imóvel, inclusive de parcelas pagas anteriormente à referida\ndata.\nSeção VI\nDa Sujeição Passiva"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "31",
+        "origem": "remissao_expressa_no_texto"
+      },
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "18",
+        "origem": "remissao_expressa_no_texto"
+      },
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "258",
+        "origem": "remissao_expressa_no_texto"
+      },
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "259",
+        "origem": "remissao_expressa_no_texto"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "IBS/CBS devidos a cada pagamento da unidade imobiliária.",
+      "Compensar créditos de aquisições no período.",
+      "Até conclusão, ressarcimento de saldo credor vai à conta vinculada ao patrimônio de afetação; após conclusão, admite ressarcimento/compensação geral.",
+      "Deduzir redutores de ajuste/social proporcionalmente em cada parcela.",
+      "Para pagamentos iniciados antes de 2027, proporcionalidade considera o valor total, inclusive parcelas anteriores."
+    ],
+    "estado": "auditado_com_duvidas_deliberadas"
+  },
+  "pdf": {
+    "resumo_curto": "Determina o pagamento do IBS e da CBS a cada recebimento na incorporação imobiliária e no parcelamento do solo.",
+    "explicacao_cliente": "Determina o pagamento do IBS e da CBS a cada recebimento na incorporação imobiliária e no parcelamento do solo. A aplicação depende da leitura conjunta das condições e remissões expressas, com validação do contador responsável.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e memória de cálculo da operação",
+      "Contrato, matrícula e histórico de aquisição do imóvel"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "Texto compilado local preservado integralmente",
+      "Resumo, gates e remissões derivados do próprio artigo",
+      "LC 214/2025 compilada com alterações da LC 227/2026",
+      "Fontes oficiais do Planalto registradas na base normativa"
+    ],
+    "decisoes": [
+      "O artigo preserva crédito e disciplina o destino temporal do saldo credor.",
+      "Redutores não são consumidos integralmente na primeira parcela."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Regulamentação e prova da conclusão/patrimônio de afetação.",
+    "Integração ao motor bloqueada até deliberação."
+  ],
+  "leitura_operacional": {
+    "objeto": "Determina o pagamento do IBS e da CBS a cada recebimento na incorporação imobiliária e no parcelamento do solo.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "IBS/CBS devidos a cada pagamento da unidade imobiliária.",
+      "Compensar créditos de aquisições no período.",
+      "Até conclusão, ressarcimento de saldo credor vai à conta vinculada ao patrimônio de afetação; após conclusão, admite ressarcimento/compensação geral.",
+      "Deduzir redutores de ajuste/social proporcionalmente em cada parcela.",
+      "Para pagamentos iniciados antes de 2027, proporcionalidade considera o valor total, inclusive parcelas anteriores."
+    ],
+    "remissoes_expressas": [
+      "31",
+      "18",
+      "258",
+      "259"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": true,
+      "trechos": [
+        "§ 2º Dos valores de IBS e de CBS devidos em cada período de apuração, o alienante poderá compensar os créditos apropriados relativos ao IBS e à CBS pagos sobre a aquisição de bens e serviços.",
+        "I - de pedido de ressarcimento, desde que o ressarcimento seja realizado diretamente em conta-corrente vinculada ao patrimônio de afetação, na forma dos arts. 31-A a 31-E da Lei nº 4.591, de 16 de dezembro de 1964, e dos arts. 18-A a 18-E da Lei nº 6.766, de 19 de dezembro de 1979, até a conclusão, respectivamente, da incorporação ou do parcelamento do solo; ou II - de pedido de ressarcimento ou compensação com os valores do IBS e da CBS relativos a outras operações tributadas do contribuinte, após a conclusão da incorporação ou do parcelamento do solo."
+      ]
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

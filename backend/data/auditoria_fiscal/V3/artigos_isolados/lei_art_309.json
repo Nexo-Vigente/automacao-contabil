@@ -1,0 +1,134 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "309",
+  "metadata": {
+    "bloco_normativo": "automotivo_regional",
+    "tema": "Projetos automotivos regionais",
+    "papel": "ancora",
+    "camada": "credito_presumido",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "credito_presumido_cbs_automotivo_regional",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Habilita até 2032 projetos automotivos regionais elegíveis ao crédito presumido de CBS, sujeito a projeto aprovado, tecnologia, investimento em P&D e regularidade fiscal."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "309",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 309.\nAté 31 de dezembro de 2032, farão jus a crédito presumido da CBS,\nnos termos desta Lei Complementar, os projetos habilitados à fruição dos\nbenefícios estabelecidos pelo art. 11-C da Lei nº 9.440, de 14 de março\nde 1997, e pelos arts. 1º a 4º da Lei nº 9.826, de 23 de agosto de 1999.\nProdução\nde efeitos\n§ 1º O\ncrédito presumido de que trata o caput:\nI -\nincentivará exclusivamente a produção de veículos equipados com motor\nelétrico que tenha capacidade de tracionar o veículo somente com energia\nelétrica, permitida a associação com motor de combustão interna que\nutilize biocombustíveis isolada ou simultaneamente com combustíveis\nderivados de petróleo; e\nII - será\nconcedido exclusivamente a:\na) projetos\naprovados até 31 de dezembro de 2024, de pessoas jurídicas que, em 20 de\ndezembro de 2023, estavam habilitadas à fruição dos benefícios\nestabelecidos pelo art. 11-C da Lei nº 9.440, de 14 de março de 1997, e\npelos arts. 1º a 4º da Lei nº 9.826, de 23 de agosto de 1999; e\nb) novos\nprojetos, aprovados até 31 de dezembro de 2025, que ampliem ou reiniciem\na produção em planta industrial utilizada em projetos ativos ou inativos\nhabilitados à fruição dos benefícios de que trata a alínea a deste\ninciso.\n§ 2º O\nbenefício de que trata este artigo será estendido a projetos de pessoas\njurídicas de que trata a alínea a do inciso II do § 1º relacionados à\nprodução de veículos tracionados por motor de combustão interna que\nutilizem biocombustíveis isolada ou cumulativamente com combustíveis\nderivados de petróleo, desde que a pessoa jurídica habilitada:\nI - inicie a\nprodução de veículos de que trata o inciso I do § 1º até 1º de janeiro\nde 2028, no estabelecimento incentivado; e\nII - assuma,\nnos termos do ato concessório do benefício, compromissos relativos:\na) ao volume\nmínimo de investimentos;\nb) ao volume\nmínimo de produção;\nc) ao\ncumprimento de processo produtivo básico; e\nd) à\nmanutenção da produção por prazo mínimo, inclusive após o encerramento\ndo benefício.\n§ 3º O\nbenefício de que trata o caput fica condicionado:\nI - à\nrealização de investimentos em pesquisa, desenvolvimento e inovação\ntecnológica na região, inclusive na área de engenharia automotiva,\ncorrespondentes a, no mínimo, 10% (dez por cento) do valor do crédito\npresumido apurado, nos termos regulamentados pelo Ministério do\nDesenvolvimento, Indústria, Comércio e Serviços - MDIC; e\nII - à\nregularidade fiscal da pessoa jurídica quanto a tributos federais.\n§ 4º Ato do\nPoder Executivo da União definirá os requisitos e condições das\nexigências contidas no inciso II do § 2º e no inciso I do § 3º.\n§ 5º O\ncumprimento dos requisitos e condições de que tratam o inciso II do § 2º\ne o inciso I do § 3º será comprovado perante o MDIC.\n§ 6º O MDIC\nencaminhará à RFB, anualmente, os resultados das auditorias relativas ao\ncumprimento dos requisitos referidos no § 4º."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "11",
+        "origem": "remissao_expressa_no_texto"
+      },
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "1",
+        "origem": "remissao_expressa_no_texto"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra cumulativamente os requisitos materiais do art. 309."
+    ],
+    "duvida": [
+      "Operação sem prova documental suficiente, conflito entre regimes ou dependência de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo material ou que descumpra gate expresso do art. 309."
+    ],
+    "gates": [
+      "Projeto deve derivar dos benefícios legais citados e estar aprovado nos prazos e condições do § 1º.",
+      "Produto/tecnologia e, quando aplicável, extensão a combustão devem cumprir os requisitos dos §§ 1º e 2º.",
+      "Investir em P&D regional no mínimo 10% do crédito presumido apurado.",
+      "Manter regularidade fiscal federal.",
+      "Comprovar compromissos e condições perante o MDIC."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Habilita até 2032 projetos automotivos regionais elegíveis ao crédito presumido de CBS, sujeito a projeto aprovado, tecnologia, investimento em P&D e regularidade fiscal.",
+    "explicacao_cliente": "Habilita até 2032 projetos automotivos regionais elegíveis ao crédito presumido de CBS, sujeito a projeto aprovado, tecnologia, investimento em P&D e regularidade fiscal. A aplicação exige validar os requisitos e documentos do caso concreto.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e memória de cálculo da operação",
+      "Ato de habilitação, projeto, investimentos e produção comprovados"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e sanções"
+    ],
+    "decisoes": [
+      "Benefício termina em 31/12/2032 e não decorre apenas de NCM ou atividade automotiva.",
+      "O ato concessório, auditoria do MDIC e habilitação são gates indispensáveis."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar ato do Executivo/MDIC, ato concessório, auditorias anuais e produção de efeitos aplicável.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Define requisitos e compromissos para habilitação ao incentivo automotivo regional.",
+    "papel_no_bloco": "abre e delimita o tratamento do bloco",
+    "condicoes_e_gates": [
+      "Projeto deve derivar dos benefícios legais citados e estar aprovado nos prazos e condições do § 1º.",
+      "Produto/tecnologia e, quando aplicável, extensão a combustão devem cumprir os requisitos dos §§ 1º e 2º.",
+      "Investir em P&D regional no mínimo 10% do crédito presumido apurado.",
+      "Manter regularidade fiscal federal.",
+      "Comprovar compromissos e condições perante o MDIC."
+    ],
+    "remissoes_expressas": [
+      "11",
+      "1"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": true,
+      "trechos": [
+        "Art. 309.\nAté 31 de dezembro de 2032, farão jus a crédito presumido da CBS,\nnos termos desta Lei Complementar, os projetos habilitados à fruição dos\nbenefícios estabelecidos pelo art. 11-C da Lei nº 9.440, de 14 de março\nde 1997, e pelos arts. 1º a 4º da Lei nº 9.826, de 23 de agosto de 1999.\nProdução\nde efeitos\n§ 1º O\ncrédito presumido de que trata o caput:\nI -\nincentivará exclusivamente a produção de veículos equipados com motor\nelétrico que tenha capacidade de tracionar o veículo somente com energia\nelétrica, permitida a associação com motor de combustão interna que\nutilize biocombustíveis isolada ou simultaneamente com combustíveis\nderivados de petróleo; e\nII - será\nconcedido exclusivamente a:\na) projetos\naprovados até 31 de dezembro de 2024, de pessoas jurídicas que, em 20 de\ndezembro de 2023, estavam habilitadas à fruição dos benefícios\nestabelecidos pelo art. 11-C da Lei nº 9.440, de 14 de março de 1997, e\npelos arts. 1º a 4º da Lei nº 9.826, de 23 de agosto de 1999; e\nb) novos\nprojetos, aprovados até 31 de dezembro de 2025, que ampliem ou reiniciem\na produção em planta industrial utilizada em projetos ativos ou inativos\nhabilitados à fruição dos benefícios de que trata a alínea a deste\ninciso.\n§ 2º O\nbenefício de que trata este artigo será estendido a projetos de pessoas\njurídicas de que trata a alínea a do inciso II do § 1º relacionados à\nprodução de veículos tracionados por motor de combustão interna que\nutilizem biocombustíveis isolada ou cumulativamente com combustíveis\nderivados de petróleo, desde que a pessoa jurídica habilitada:\nI - inicie a\nprodução de veículos de que trata o inciso I do § 1º até 1º de janeiro\nde 2028, no estabelecimento incentivado; e\nII - assuma,\nnos termos do ato concessório do benefício, compromissos relativos:\na) ao volume\nmínimo de investimentos;\nb) ao volume\nmínimo de produção;\nc) ao\ncumprimento de processo produtivo básico; e\nd) à\nmanutenção da produção por prazo mínimo, inclusive após o encerramento\ndo benefício.\n§ 3º O\nbenefício de que trata o caput fica condicionado:\nI - à\nrealização de investimentos em pesquisa, desenvolvimento e inovação\ntecnológica na região, inclusive na área de engenharia automotiva,\ncorrespondentes a, no mínimo, 10% (dez por cento) do valor do crédito\npresumido apurado, nos termos regulamentados pelo Ministério do\nDesenvolvimento, Indústria, Comércio e Serviços - MDIC; e\nII - à\nregularidade fiscal da pessoa jurídica quanto a tributos federais.\n§ 4º Ato do\nPoder Executivo da União definirá os requisitos e condições das\nexigências contidas no inciso II do § 2º e no inciso I do § 3º.\n§ 5º O\ncumprimento dos requisitos e condições de que tratam o inciso II do § 2º\ne o inciso I do § 3º será comprovado perante o MDIC.\n§ 6º O MDIC\nencaminhará à RFB, anualmente, os resultados das auditorias relativas ao\ncumprimento dos requisitos referidos no § 4º."
+      ],
+      "nota": "Habilita até 2032 projetos automotivos regionais elegíveis ao crédito presumido de CBS, sujeito a projeto aprovado, tecnologia, investimento em P&D e regularidade fiscal."
+    },
+    "producao_de_efeitos": {
+      "expressa": true,
+      "nota": "O texto compilado contém marcador de produção de efeitos; confirmar a nota oficial de vigência antes da automação."
+    }
+  }
+}

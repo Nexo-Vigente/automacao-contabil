@@ -1,0 +1,471 @@
+{
+  "schema": "serv_art_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "157",
+  "metadata": {
+    "tipo": "REGIME_CNAE",
+    "tema": "Isenção do transporte público coletivo rodoviário e metroviário urbano, semiurbano e metropolitano",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "escopo_pre_auditado": "Art. 157, fronteira com arts. 284–286, efeitos creditícios e mapa CNAE de suspeita já fechado no catálogo atual.",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "metodo": "serv_art_v1 — regra legal, cadeia normativa, gates, operação real, mapa entra/duvida/excluido e tratamento no PDF",
+    "aviso": "Arquivo documental. Não consumido pelo motor; CNAE/NBS/cClassTrib são ponte de evidência e não concedem tratamento sem a operação e os requisitos legais."
+  },
+  "regra_tributaria": {
+    "tipo": "isencao",
+    "rotulo": "Isenção",
+    "fator": null,
+    "reducao_percentual": null,
+    "objeto": "Fornecimento de transporte público coletivo de passageiros rodoviário ou metroviário, urbano, semiurbano ou metropolitano, sob autorização, permissão ou concessão pública.",
+    "gates_cumulativos": [
+      "Serviço acessível a toda a população, com cobrança individualizada.",
+      "Itinerários e preços fixados pelo poder público.",
+      "Modal rodoviário ou metroviário, conforme definições do parágrafo único.",
+      "Caráter urbano, semiurbano ou metropolitano.",
+      "Prestação sob autorização, permissão ou concessão pública."
+    ],
+    "efeito_credito": "Isenção anula proporcionalmente os créditos das operações anteriores conforme art. 51, salvo as exceções legais; não confundir com alíquota zero do art. 52.",
+    "fronteira": "Transporte ferroviário/hidroviário urbano e transporte intermunicipal/interestadual fora do núcleo do art. 157 devem ser analisados nos arts. 284–286."
+  },
+  "base_normativa": {
+    "principal": [
+      {
+        "ato": "LC 214/2025, compilada",
+        "dispositivo": "art. 157, caput e parágrafo único I–VI",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm",
+        "arquivo_local": "backend/data/auditoria_fiscal/fontes_sessao_157_transporte/LC_214_2025_art157_e_fronteira_284.txt",
+        "nota": "Define objeto, modais, caráter territorial e regime público."
+      }
+    ],
+    "correlacionada": [
+      {
+        "ato": "LC 214/2025, compilada",
+        "dispositivo": "arts. 51 e 52",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm",
+        "arquivo_local": "backend/data/base_legal/federal/LC_214_2025.txt",
+        "nota": "Distingue efeito creditício da isenção e da alíquota zero."
+      },
+      {
+        "ato": "LC 214/2025, compilada",
+        "dispositivo": "arts. 284–286",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm",
+        "arquivo_local": "backend/data/auditoria_fiscal/fontes_sessao_157_transporte/LC_214_2025_art157_e_fronteira_284.txt",
+        "nota": "Fronteira com outros transportes coletivos."
+      }
+    ],
+    "alteracoes": [
+      {
+        "ato": "LC 227/2026",
+        "dispositivo": "alterações da LC 214/2025",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
+        "arquivo_local": "backend/data/base_legal/federal/LC_227_2026.txt",
+        "nota": "Conferência da redação compilada vigente."
+      }
+    ],
+    "regulamentacao": [
+      {
+        "ato": "Decreto 12.955/2026",
+        "dispositivo": "art. 233",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm",
+        "arquivo_local": "backend/data/base_legal/infralegais/DECRETO_12955_2026.txt",
+        "nota": "Regulamentação da CBS."
+      },
+      {
+        "ato": "Resolução CGIBS 6/2026",
+        "dispositivo": "dispositivo correspondente ao art. 157 da LC",
+        "url": "https://www.in.gov.br/en/web/dou/-/resolucao-cgibs-n-6-de-2026",
+        "arquivo_local": "backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_6_2026.txt",
+        "nota": "Regulamentação do IBS."
+      }
+    ],
+    "codigos_evidencia": {
+      "cClassTrib": [
+        "400001"
+      ],
+      "observacao": "Código fiscal e CNAE auxiliam o reconhecimento; os cinco gates da operação continuam obrigatórios."
+    }
+  },
+  "mapa_operacional": {
+    "modelo": "cnae_proxy_com_gate_operacional",
+    "status": "migrado_de_estudo_fechado_para_novo_schema",
+    "regra": "ENTRA apenas como candidato quando CNAE e operação forem aderentes; DÚVIDA exige simulação/validação; EXCLUÍDO não usa a isenção do art. 157.",
+    "classificacoes": {
+      "entra": [
+        {
+          "cnae": "4921301",
+          "forma": "4921-3/01",
+          "nome_completo": "4921-3/01 — TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, COM ITINERÁRIO FIXO, MUNICIPAL",
+          "concla": "TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, COM ITINERÁRIO FIXO, MUNICIPAL",
+          "eixo": "rodoviario_urbano_art157",
+          "nbs": [
+            {
+              "codigo": "1.0401.11.11",
+              "descricao": "Serviços de transporte rodoviário local prestados exclusivamente por meio de ônibus"
+            },
+            {
+              "codigo": "1.0401.11.19",
+              "descricao": "Serviços de transporte rodoviário local regular de passageiros, exceto em áreas metropolitanas não classificados em subitens anteriores"
+            }
+          ],
+          "item_lc116": "16.01",
+          "item_lc116_nome": "16.01 — Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros",
+          "cClassTrib": "400001",
+          "cClassTrib_nome": "400001 — Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário",
+          "vira_flag": false,
+          "porque": "ENTRA (nossa posição) — art. 157 isenção (cClassTrib 400001). Tese completa.\n\nLeis: LC 214/2025 art.157 caput (isenção IBS/CBS do fornecimento de transporte público coletivo de passageiros rodoviário e metroviário de caráter urbano, semiurbano e metropolitano, sob autorização/permissão/concessão); parágrafo único I (coletivo = acessível a toda a população, cobrança individualizada, itinerários e preços fixados pelo poder público); II (rodoviário = terrestre sobre vias urbanas e rurais); IV (caráter urbano = serviço de característica urbana no território do Município); art.51 (isenção anula créditos — ≠ alíquota zero art.52).\n\n1) Cadeia júri: art.157 × LC116 16.01 × NBS 1.0401.11.* × cClassTrib 400001 → CNAE 4921-3/01 (CONCLA + v2 prefeitura 16.01).\n\n2) CONCLA nomeia coletivo com itinerário fixo municipal — bate limpo com caráter urbano (IV) + rodoviário (II). Condição operacional (autorização/permissão/concessão + preços/itinerários do poder público) confirma na nota/ato — CNAE propõe, não prova sozinho.\n\n3) Por que entra: evidência limpa lei + CNAE próprio. Não confundir com fretamento (4929), táxi (4923), escolar (4924) nem com regime 284/286 (intermunicipal/interestadual fora do núcleo urbano/metropolitano limpo).\n\nRecomendação: simular isenção (400001) quando a operação for linha pública municipal sob ato público. Contador confirma ato + NBS + anulação de crédito (art.51).\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 4921-3/01 — Transporte Rodoviário Coletivo de Passageiros, Com Itinerário Fixo, Municipal pode entrar no redutor de isenção de transporte público coletivo rodoviário/metroviário urbano (art. 157).\n\nCadeia (como se liga):\n\nCódigo de serviço 16.01 — Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros.\n  NBS 1.0401.11.11 — Serviços de transporte rodoviário local prestados exclusivamente por meio de ônibus\n  NBS 1.0401.11.19 — Serviços de transporte rodoviário local regular de passageiros, exceto em áreas metropolitanas não classificados em subitens anteriores\n  cClassTrib 400001 — Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário\n  → liga ao CNAE 4921-3/01 — TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, COM ITINERÁRIO FIXO, MUNICIPAL\n\nPOR QUE ENTRA\nIsenção de IBS/CBS para transporte público coletivo urbano/semiurbano/metropolitano sob autorização/permissão/concessão.\ncClassTrib 400001 — Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário.\nEixo do mapa: rodoviario_urbano_art157.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "4921302",
+          "forma": "4921-3/02",
+          "nome_completo": "4921-3/02 — TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, COM ITINERÁRIO FIXO, INTERMUNICIPAL EM REGIÃO METROPOLITANA",
+          "concla": "TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, COM ITINERÁRIO FIXO, INTERMUNICIPAL EM REGIÃO METROPOLITANA",
+          "eixo": "rodoviario_metropolitano_art157",
+          "nbs": [
+            {
+              "codigo": "1.0401.11.11",
+              "descricao": "Serviços de transporte rodoviário local prestados exclusivamente por meio de ônibus"
+            },
+            {
+              "codigo": "1.0401.11.19",
+              "descricao": "Serviços de transporte rodoviário local regular de passageiros, exceto em áreas metropolitanas não classificados em subitens anteriores"
+            }
+          ],
+          "item_lc116": "16.01",
+          "item_lc116_nome": "16.01 — Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros",
+          "cClassTrib": "400001",
+          "cClassTrib_nome": "400001 — Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário",
+          "vira_flag": false,
+          "porque": "ENTRA (nossa posição) — art. 157 isenção (cClassTrib 400001). Tese completa.\n\nLeis: LC 214/2025 art.157 caput; p.ú. I (coletivo público); II (rodoviário); VI (caráter metropolitano = serviço prestado entre municípios da mesma região metropolitana); art.51 (isenção anula créditos).\n\n1) Cadeia júri: art.157 VI × LC116 16.01 × NBS 1.0401.11.* × 400001 → CNAE 4921-3/02.\n\n2) CONCLA fixa «intermunicipal em região metropolitana» — espelho literal do inciso VI. Não é o intermunicipal «exceto RM» (4922-1/01), que fica em dúvida (semiurbano 157 V × regime 284/286).\n\n3) Por que entra: limpo metropolitano + rodoviário coletivo itinerário fixo. Condição autorização/permissão/concessão permanece operacional.\n\nRecomendação: simular isenção 400001 na linha metropolitana pública. Contador confirma RM + ato público + art.51.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 4921-3/02 — Transporte Rodoviário Coletivo de Passageiros, Com Itinerário Fixo, Intermunicipal em Região Metropolitana pode entrar no redutor de isenção de transporte público coletivo rodoviário/metroviário urbano (art. 157).\n\nCadeia (como se liga):\n\nCódigo de serviço 16.01 — Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros.\n  NBS 1.0401.11.11 — Serviços de transporte rodoviário local prestados exclusivamente por meio de ônibus\n  NBS 1.0401.11.19 — Serviços de transporte rodoviário local regular de passageiros, exceto em áreas metropolitanas não classificados em subitens anteriores\n  cClassTrib 400001 — Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário\n  → liga ao CNAE 4921-3/02 — TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, COM ITINERÁRIO FIXO, INTERMUNICIPAL EM REGIÃO METROPOLITANA\n\nPOR QUE ENTRA\nIsenção de IBS/CBS para transporte público coletivo urbano/semiurbano/metropolitano sob autorização/permissão/concessão.\ncClassTrib 400001 — Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário.\nEixo do mapa: rodoviario_metropolitano_art157.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "4912403",
+          "forma": "4912-4/03",
+          "nome_completo": "4912-4/03 — TRANSPORTE METROVIÁRIO",
+          "concla": "TRANSPORTE METROVIÁRIO",
+          "eixo": "metroviario_art157",
+          "nbs": [
+            {
+              "codigo": "1.0401.16.20",
+              "descricao": "Serviços de transporte metroviário (metrô) local de passageiros"
+            },
+            {
+              "codigo": "1.0401.16.90",
+              "descricao": "Serviços de transporte local de passageiros por veículos sobre trilhos não classificados em itens anteriores"
+            }
+          ],
+          "item_lc116": "16.01",
+          "item_lc116_nome": "16.01 — Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros",
+          "cClassTrib": "400001",
+          "cClassTrib_nome": "400001 — Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário",
+          "vira_flag": false,
+          "porque": "ENTRA (nossa posição) — art. 157 isenção (cClassTrib 400001). Tese completa.\n\nLeis: LC 214/2025 art.157 caput (isenção rodoviário e metroviário); p.ú. III (metroviário = ferrovias abrangendo trens urbanos, metrôs, VLT e monotrilhos); I (coletivo público); art.51.\n\n1) Cadeia júri: art.157 III × LC116 16.01 (desdobro metroviário) × NBS 1.0401.16.20 / 16.90 × 400001 → CNAE 4912-4/03.\n\n2) CONCLA «TRANSPORTE METROVIÁRIO» — CNAE próprio e nominal do modal do caput. Distinto de 4912-4/02 (ferroviário municipal/RM), que fica em dúvida por colisão com art.285 (−100% / cClassTrib 200021).\n\n3) Por que entra: lei cita metroviário no caput; CNAE é o recipiente CONCLA do metrô/VLT/monotrilho.\n\nRecomendação: simular isenção 400001. Contador confirma operação metroviária pública + art.51 (não misturar com 200021).\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 4912-4/03 — Transporte Metroviário pode entrar no redutor de isenção de transporte público coletivo rodoviário/metroviário urbano (art. 157).\n\nCadeia (como se liga):\n\nCódigo de serviço 16.01 — Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros.\n  NBS 1.0401.16.20 — Serviços de transporte metroviário (metrô) local de passageiros\n  NBS 1.0401.16.90 — Serviços de transporte local de passageiros por veículos sobre trilhos não classificados em itens anteriores\n  cClassTrib 400001 — Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário\n  → liga ao CNAE 4912-4/03 — TRANSPORTE METROVIÁRIO\n\nPOR QUE ENTRA\nIsenção de IBS/CBS para transporte público coletivo urbano/semiurbano/metropolitano sob autorização/permissão/concessão.\ncClassTrib 400001 — Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário.\nEixo do mapa: metroviario_art157.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        }
+      ],
+      "duvida": [
+        {
+          "cnae": "4912402",
+          "forma": "4912-4/02",
+          "nome_completo": "4912-4/02 — TRANSPORTE FERROVIÁRIO DE PASSAGEIROS MUNICIPAL E EM REGIÃO METROPOLITANA",
+          "concla": "TRANSPORTE FERROVIÁRIO DE PASSAGEIROS MUNICIPAL E EM REGIÃO METROPOLITANA",
+          "eixo": "fronteira_157_III_vs_285",
+          "nbs": [
+            {
+              "codigo": "1.0401.16.10",
+              "descricao": "Serviços de transporte ferroviário local de passageiros"
+            },
+            {
+              "codigo": "1.0401.16.90",
+              "descricao": "Serviços de transporte local de passageiros por veículos sobre trilhos não classificados em itens anteriores"
+            }
+          ],
+          "item_lc116": "16.01",
+          "item_lc116_nome": "16.01 — Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros",
+          "cClassTrib": "400001",
+          "cClassTrib_nome": "400001 — Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário",
+          "vira_flag": true,
+          "porque": "DÚVIDA (nossa posição) — ponte art.157 III («trens urbanos» na definição de metroviário) × art.285 (ferroviário urbano/semiurbano/metropolitano −100% · cClassTrib 200021). vira_flag: true.\n\nLeis: art.157 p.ú. III inclui «trens urbanos» no metroviário (isenção 400001); arts.284 III e 285 tratam «ferroviário» urbano/semiurbano/metropolitano com redução 100% e vedação de créditos (fornecedor e adquirente). NBS 16.01 lista 1.0401.16.10 (ferroviário) e 1.0401.16.20 (metro) com cClassTrib distintos (400001 vs 200021).\n\nCONCLA 4912-4/02 é «ferroviário» municipal/RM — não o código «metroviário» (4912-4/03). Na dúvida = dúvida: não cravar isenção 157 nem −100% 285 só pelo CNAE.\n\nRecomendação: Folha 4 — simular art.157 (400001) e art.285 (200021); contador decide com NBS/natureza da linha (trem urbano/CPTM-like vs metrô) e ato público. Cruzar sessão 284.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 4912-4/02 — Transporte Ferroviário de Passageiros Municipal e em Região Metropolitana pode ser transporte público coletivo rodoviário/metroviário urbano (art. 157) — mas a prova não fecha. DÚVIDA (isenção COM e SEM).\n\nCadeia (como se liga):\n\nCódigo de serviço 16.01 — Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros.\n  NBS 1.0401.16.10 — Serviços de transporte ferroviário local de passageiros\n  NBS 1.0401.16.90 — Serviços de transporte local de passageiros por veículos sobre trilhos não classificados em itens anteriores\n  cClassTrib 400001 — Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário\n  → liga ao CNAE 4912-4/02 — TRANSPORTE FERROVIÁRIO DE PASSAGEIROS MUNICIPAL E EM REGIÃO METROPOLITANA\n\nPOR QUE É DÚVIDA\nO CNAE aparece no mapa, porém a operação efetiva (NBS/item/contrato) precisa fechar o enquadramento.\nSimular COM e SEM o redutor até o contador confirmar.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "4922101",
+          "forma": "4922-1/01",
+          "nome_completo": "4922-1/01 — TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, COM ITINERÁRIO FIXO, INTERMUNICIPAL, EXCETO EM REGIÃO METROPOLITANA",
+          "concla": "TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, COM ITINERÁRIO FIXO, INTERMUNICIPAL, EXCETO EM REGIÃO METROPOLITANA",
+          "eixo": "fronteira_157_V_vs_286",
+          "nbs": [
+            {
+              "codigo": "1.0401.11.11",
+              "descricao": "Serviços de transporte rodoviário local prestados exclusivamente por meio de ônibus"
+            },
+            {
+              "codigo": "1.0401.11.19",
+              "descricao": "Serviços de transporte rodoviário local regular de passageiros, exceto em áreas metropolitanas não classificados em subitens anteriores"
+            }
+          ],
+          "item_lc116": "16.01",
+          "item_lc116_nome": "16.01 — Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros",
+          "cClassTrib": "400001",
+          "cClassTrib_nome": "400001 — Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário",
+          "vira_flag": true,
+          "porque": "DÚVIDA (nossa posição) — ponte art.157 V (semiurbano: intermunicipal entre localidades próximas urbanas/metropolitanas → isenção) × arts.284 I / 286 (rodoviário intermunicipal → −40%). vira_flag: true.\n\nCONCLA exclui explicitamente «região metropolitana» (que seria 4921-3/02, entra limpo). Sem prova de «localidades próximas» do inciso V, o caminho natural é regime 284/286; com prova, pode caber 157.\n\nRecomendação: Folha 4 — simular isenção 157 e −40% 286; contador confirma distância/caráter semiurbano + ato público.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 4922-1/01 — Transporte Rodoviário Coletivo de Passageiros, Com Itinerário Fixo, Intermunicipal, Exceto em Região Metropolitana pode ser transporte público coletivo rodoviário/metroviário urbano (art. 157) — mas a prova não fecha. DÚVIDA (isenção COM e SEM).\n\nCadeia (como se liga):\n\nCódigo de serviço 16.01 — Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros.\n  NBS 1.0401.11.11 — Serviços de transporte rodoviário local prestados exclusivamente por meio de ônibus\n  NBS 1.0401.11.19 — Serviços de transporte rodoviário local regular de passageiros, exceto em áreas metropolitanas não classificados em subitens anteriores\n  cClassTrib 400001 — Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário\n  → liga ao CNAE 4922-1/01 — TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, COM ITINERÁRIO FIXO, INTERMUNICIPAL, EXCETO EM REGIÃO METROPOLITANA\n\nPOR QUE É DÚVIDA\nO CNAE aparece no mapa, porém a operação efetiva (NBS/item/contrato) precisa fechar o enquadramento.\nSimular COM e SEM o redutor até o contador confirmar.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "4922102",
+          "forma": "4922-1/02",
+          "nome_completo": "4922-1/02 — TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, COM ITINERÁRIO FIXO, INTERESTADUAL",
+          "concla": "TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, COM ITINERÁRIO FIXO, INTERESTADUAL",
+          "eixo": "fronteira_157_V_vs_286",
+          "nbs": [
+            {
+              "codigo": "1.0401.11.11",
+              "descricao": "Serviços de transporte rodoviário local prestados exclusivamente por meio de ônibus"
+            },
+            {
+              "codigo": "1.0401.11.19",
+              "descricao": "Serviços de transporte rodoviário local regular de passageiros, exceto em áreas metropolitanas não classificados em subitens anteriores"
+            }
+          ],
+          "item_lc116": "16.01",
+          "item_lc116_nome": "16.01 — Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros",
+          "cClassTrib": "400001",
+          "cClassTrib_nome": "400001 — Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário",
+          "vira_flag": true,
+          "porque": "DÚVIDA (nossa posição) — art.157 V cita deslocamento interestadual semiurbano entre localidades próximas; arts.284 I / 286 cobrem rodoviário interestadual com −40%. vira_flag: true.\n\nCNAE «interestadual» sozinho não prova «localidades próximas» do semiurbano. Na dúvida = dúvida.\n\nRecomendação: Folha 4 — simular 157 e 286; contador decide com rota/ato.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 4922-1/02 — Transporte Rodoviário Coletivo de Passageiros, Com Itinerário Fixo, Interestadual pode ser transporte público coletivo rodoviário/metroviário urbano (art. 157) — mas a prova não fecha. DÚVIDA (isenção COM e SEM).\n\nCadeia (como se liga):\n\nCódigo de serviço 16.01 — Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros.\n  NBS 1.0401.11.11 — Serviços de transporte rodoviário local prestados exclusivamente por meio de ônibus\n  NBS 1.0401.11.19 — Serviços de transporte rodoviário local regular de passageiros, exceto em áreas metropolitanas não classificados em subitens anteriores\n  cClassTrib 400001 — Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário\n  → liga ao CNAE 4922-1/02 — TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, COM ITINERÁRIO FIXO, INTERESTADUAL\n\nPOR QUE É DÚVIDA\nO CNAE aparece no mapa, porém a operação efetiva (NBS/item/contrato) precisa fechar o enquadramento.\nSimular COM e SEM o redutor até o contador confirmar.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "4922103",
+          "forma": "4922-1/03",
+          "nome_completo": "4922-1/03 — TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, COM ITINERÁRIO FIXO, INTERNACIONAL",
+          "concla": "TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, COM ITINERÁRIO FIXO, INTERNACIONAL",
+          "eixo": "fronteira_157_V_internacional",
+          "nbs": [
+            {
+              "codigo": "1.0401.11.11",
+              "descricao": "Serviços de transporte rodoviário local prestados exclusivamente por meio de ônibus"
+            },
+            {
+              "codigo": "1.0401.11.19",
+              "descricao": "Serviços de transporte rodoviário local regular de passageiros, exceto em áreas metropolitanas não classificados em subitens anteriores"
+            }
+          ],
+          "item_lc116": "16.01",
+          "item_lc116_nome": "16.01 — Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros",
+          "cClassTrib": "400001",
+          "cClassTrib_nome": "400001 — Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário",
+          "vira_flag": true,
+          "porque": "DÚVIDA (nossa posição) — art.157 V menciona internacional semiurbano entre localidades próximas; art.284 I (rodoviário) elenca intermunicipal e interestadual, sem «internacional». vira_flag: true.\n\nPonte larga: pode ser 157 (se semiurbano) ou fora do regime 284 (tributação regular / outro enquadramento). Não cravar entra nem excluído cego.\n\nRecomendação: Folha 4 — contador confirma caráter semiurbano + ato público; cruzar sessão 284.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 4922-1/03 — Transporte Rodoviário Coletivo de Passageiros, Com Itinerário Fixo, Internacional pode ser transporte público coletivo rodoviário/metroviário urbano (art. 157) — mas a prova não fecha. DÚVIDA (isenção COM e SEM).\n\nCadeia (como se liga):\n\nCódigo de serviço 16.01 — Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros.\n  NBS 1.0401.11.11 — Serviços de transporte rodoviário local prestados exclusivamente por meio de ônibus\n  NBS 1.0401.11.19 — Serviços de transporte rodoviário local regular de passageiros, exceto em áreas metropolitanas não classificados em subitens anteriores\n  cClassTrib 400001 — Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário\n  → liga ao CNAE 4922-1/03 — TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, COM ITINERÁRIO FIXO, INTERNACIONAL\n\nPOR QUE É DÚVIDA\nO CNAE aparece no mapa, porém a operação efetiva (NBS/item/contrato) precisa fechar o enquadramento.\nSimular COM e SEM o redutor até o contador confirmar.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "4929999",
+          "forma": "4929-9/99",
+          "nome_completo": "4929-9/99 — OUTROS TRANSPORTES RODOVIÁRIOS DE PASSAGEIROS NÃO ESPECIFICADOS ANTERIORMENTE",
+          "concla": "OUTROS TRANSPORTES RODOVIÁRIOS DE PASSAGEIROS NÃO ESPECIFICADOS ANTERIORMENTE",
+          "eixo": "residual_4929",
+          "nbs": [
+            {
+              "codigo": "1.0401.19.00",
+              "descricao": "Serviços de transporte terrestre local de passageiros não classificados em subposições anteriores"
+            }
+          ],
+          "item_lc116": "16.01",
+          "item_lc116_nome": "16.01 — Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros",
+          "cClassTrib": "400001",
+          "cClassTrib_nome": "400001 — Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário",
+          "vira_flag": true,
+          "porque": "DÚVIDA (nossa posição) — residual CONCLA 4929-9/99 (v2 também liga a LC116 16.02). Pode abrigar linha pública atípica ou serviço fora do art.157 I. vira_flag: true.\n\nRecomendação: Folha 4 — só simular isenção 157 com prova de coletivo público (I) + modal rodoviário + caráter urbano/semiurbano/metropolitano + ato; senão fora do mapa 157.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 4929-9/99 — Outros Transportes Rodoviários de Passageiros Não Especificados Anteriormente pode ser transporte público coletivo rodoviário/metroviário urbano (art. 157) — mas a prova não fecha. DÚVIDA (isenção COM e SEM).\n\nCadeia (como se liga):\n\nCódigo de serviço 16.01 — Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros.\n  NBS 1.0401.19.00 — Serviços de transporte terrestre local de passageiros não classificados em subposições anteriores\n  cClassTrib 400001 — Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário\n  → liga ao CNAE 4929-9/99 — OUTROS TRANSPORTES RODOVIÁRIOS DE PASSAGEIROS NÃO ESPECIFICADOS ANTERIORMENTE\n\nPOR QUE É DÚVIDA\nO CNAE aparece no mapa, porém a operação efetiva (NBS/item/contrato) precisa fechar o enquadramento.\nSimular COM e SEM o redutor até o contador confirmar.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        }
+      ],
+      "excluido": [
+        {
+          "cnae": "4912401",
+          "forma": "4912-4/01",
+          "nome_completo": "4912-4/01 — TRANSPORTE FERROVIÁRIO DE PASSAGEIROS INTERMUNICIPAL E INTERESTADUAL",
+          "concla": "TRANSPORTE FERROVIÁRIO DE PASSAGEIROS INTERMUNICIPAL E INTERESTADUAL",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.157 (nossa posição). EXCLUÍDO.\n\nMotivo: art.157 cobre rodoviário e metroviário urbano/semiurbano/metropolitano — não o ferroviário intermunicipal/interestadual de longa distância. Vai aos arts.284 II / 286 (−40%). CNAE 4912-4/01.\n\nRecomendação: mapa sessão 284, não isenção 157.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "sessao_destino": "284",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 4912-4/01 — Transporte Ferroviário de Passageiros Intermunicipal e Interestadual pode entrar no redutor de isenção de transporte público coletivo rodoviário/metroviário urbano (art. 157).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nIsenção de IBS/CBS para transporte público coletivo urbano/semiurbano/metropolitano sob autorização/permissão/concessão.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "4923001",
+          "forma": "4923-0/01",
+          "nome_completo": "4923-0/01 — SERVIÇO DE TÁXI",
+          "concla": "SERVIÇO DE TÁXI",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.157 (nossa posição). EXCLUÍDO.\n\nMotivo: art.157 I exige transporte público coletivo acessível a toda a população com itinerários e preços fixados pelo poder público. Táxi (NBS 1.0401.13.00 / LC116 16.02) não é essa figura. CNAE 4923-0/01.\n\nRecomendação: não simular isenção 157.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 4923-0/01 — Serviço de Táxi pode entrar no redutor de isenção de transporte público coletivo rodoviário/metroviário urbano (art. 157).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nIsenção de IBS/CBS para transporte público coletivo urbano/semiurbano/metropolitano sob autorização/permissão/concessão.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "4923002",
+          "forma": "4923-0/02",
+          "nome_completo": "4923-0/02 — SERVIÇO DE TRANSPORTE DE PASSAGEIROS - LOCAÇÃO DE AUTOMÓVEIS COM MOTORISTA",
+          "concla": "SERVIÇO DE TRANSPORTE DE PASSAGEIROS - LOCAÇÃO DE AUTOMÓVEIS COM MOTORISTA",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.157 (nossa posição). EXCLUÍDO.\n\nMotivo: locação com motorista / app-ride (NBS 1.0401.14.00) ≠ coletivo público art.157 I. CNAE 4923-0/02.\n\nRecomendação: não simular isenção 157.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 4923-0/02 — Serviço de Transporte de Passageiros - Locação de Automóveis Com Motorista pode entrar no redutor de isenção de transporte público coletivo rodoviário/metroviário urbano (art. 157).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nIsenção de IBS/CBS para transporte público coletivo urbano/semiurbano/metropolitano sob autorização/permissão/concessão.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "4924800",
+          "forma": "4924-8/00",
+          "nome_completo": "4924-8/00 — TRANSPORTE ESCOLAR",
+          "concla": "TRANSPORTE ESCOLAR",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.157 (nossa posição). EXCLUÍDO.\n\nMotivo: transporte escolar (NBS 1.0401.12.10) não é acessível a toda a população com itinerários/preços fixados pelo poder público no sentido do art.157 I — público-alvo escolar. CNAE 4924-8/00.\n\nRecomendação: não simular isenção 157.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 4924-8/00 — Transporte Escolar pode entrar no redutor de isenção de transporte público coletivo rodoviário/metroviário urbano (art. 157).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nIsenção de IBS/CBS para transporte público coletivo urbano/semiurbano/metropolitano sob autorização/permissão/concessão.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "4929901",
+          "forma": "4929-9/01",
+          "nome_completo": "4929-9/01 — TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, SOB REGIME DE FRETAMENTO, MUNICIPAL",
+          "concla": "TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, SOB REGIME DE FRETAMENTO, MUNICIPAL",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.157 (nossa posição). EXCLUÍDO.\n\nMotivo: fretamento (NBS 1.0401.15.*) ≠ itinerários e preços fixados pelo poder público / acessível a toda a população (art.157 I). CNAE 4929-9/01.\n\nRecomendação: não simular isenção 157.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 4929-9/01 — Transporte Rodoviário Coletivo de Passageiros, Sob Regime de Fretamento, Municipal pode entrar no redutor de isenção de transporte público coletivo rodoviário/metroviário urbano (art. 157).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nIsenção de IBS/CBS para transporte público coletivo urbano/semiurbano/metropolitano sob autorização/permissão/concessão.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "4929902",
+          "forma": "4929-9/02",
+          "nome_completo": "4929-9/02 — TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, SOB REGIME DE FRETAMENTO, INTERMUNICIPAL, INTERESTADUAL E INTERNACIONAL",
+          "concla": "TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS, SOB REGIME DE FRETAMENTO, INTERMUNICIPAL, INTERESTADUAL E INTERNACIONAL",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.157 (nossa posição). EXCLUÍDO.\n\nMotivo: fretamento intermunicipal/interestadual/internacional — mesma exclusão do art.157 I. CNAE 4929-9/02.\n\nRecomendação: não simular isenção 157.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 4929-9/02 — Transporte Rodoviário Coletivo de Passageiros, Sob Regime de Fretamento, Intermunicipal, Interestadual e Internacional pode entrar no redutor de isenção de transporte público coletivo rodoviário/metroviário urbano (art. 157).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nIsenção de IBS/CBS para transporte público coletivo urbano/semiurbano/metropolitano sob autorização/permissão/concessão.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "4929903",
+          "forma": "4929-9/03",
+          "nome_completo": "4929-9/03 — ORGANIZAÇÃO DE EXCURSÕES EM VEÍCULOS RODOVIÁRIOS PRÓPRIOS, MUNICIPAL",
+          "concla": "ORGANIZAÇÃO DE EXCURSÕES EM VEÍCULOS RODOVIÁRIOS PRÓPRIOS, MUNICIPAL",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.157 (nossa posição). EXCLUÍDO.\n\nMotivo: excursão/turismo — não é transporte público coletivo art.157 I. CNAE 4929-9/03.\n\nRecomendação: não simular isenção 157 (órbita turismo/288 se couber).\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 4929-9/03 — Organização de Excursões em Veículos Rodoviários Próprios, Municipal pode entrar no redutor de isenção de transporte público coletivo rodoviário/metroviário urbano (art. 157).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nIsenção de IBS/CBS para transporte público coletivo urbano/semiurbano/metropolitano sob autorização/permissão/concessão.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "4929904",
+          "forma": "4929-9/04",
+          "nome_completo": "4929-9/04 — ORGANIZAÇÃO DE EXCURSÕES EM VEÍCULOS RODOVIÁRIOS PRÓPRIOS, INTERMUNICIPAL, INTERESTADUAL E INTERNACIONAL",
+          "concla": "ORGANIZAÇÃO DE EXCURSÕES EM VEÍCULOS RODOVIÁRIOS PRÓPRIOS, INTERMUNICIPAL, INTERESTADUAL E INTERNACIONAL",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.157 (nossa posição). EXCLUÍDO.\n\nMotivo: excursão inter — idem. CNAE 4929-9/04.\n\nRecomendação: não simular isenção 157.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 4929-9/04 — Organização de Excursões em Veículos Rodoviários Próprios, Intermunicipal, Interestadual e Internacional pode entrar no redutor de isenção de transporte público coletivo rodoviário/metroviário urbano (art. 157).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nIsenção de IBS/CBS para transporte público coletivo urbano/semiurbano/metropolitano sob autorização/permissão/concessão.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "4950700",
+          "forma": "4950-7/00",
+          "nome_completo": "4950-7/00 — TRENS TURÍSTICOS, TELEFÉRICOS E SIMILARES",
+          "concla": "TRENS TURÍSTICOS, TELEFÉRICOS E SIMILARES",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.157 (nossa posição). EXCLUÍDO.\n\nMotivo: trens turísticos/teleférico — lazer/turismo, não linha pública coletiva com preços/itinerários do poder público (art.157 I). CNAE 4950-7/00 (aparece em 16.02 v2).\n\nRecomendação: não simular isenção 157.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 4950-7/00 — Trens Turísticos, Teleféricos e Similares pode entrar no redutor de isenção de transporte público coletivo rodoviário/metroviário urbano (art. 157).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nIsenção de IBS/CBS para transporte público coletivo urbano/semiurbano/metropolitano sob autorização/permissão/concessão.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "5022001",
+          "forma": "5022-0/01",
+          "nome_completo": "5022-0/01 — TRANSPORTE POR NAVEGAÇÃO INTERIOR DE PASSAGEIROS EM LINHAS REGULARES, MUNICIPAL, EXCETO TRAVESSIA",
+          "concla": "TRANSPORTE POR NAVEGAÇÃO INTERIOR DE PASSAGEIROS EM LINHAS REGULARES, MUNICIPAL, EXCETO TRAVESSIA",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.157 (nossa posição). EXCLUÍDO → sessão 284/285.\n\nMotivo: art.157 = rodoviário e metroviário. Hidroviário urbano = arts.284 III / 285 (−100% · 200021). CNAE 5022-0/01.\n\nRecomendação: mapa 284/285, não isenção 157.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "sessao_destino": "284",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 5022-0/01 — Transporte Por Navegação Interior de Passageiros em Linhas Regulares, Municipal, Exceto Travessia pode entrar no redutor de isenção de transporte público coletivo rodoviário/metroviário urbano (art. 157).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nIsenção de IBS/CBS para transporte público coletivo urbano/semiurbano/metropolitano sob autorização/permissão/concessão.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "5022002",
+          "forma": "5022-0/02",
+          "nome_completo": "5022-0/02 — TRANSPORTE POR NAVEGAÇÃO INTERIOR DE PASSAGEIROS EM LINHAS REGULARES, INTERMUNICIPAL, INTERESTADUAL E INTERNACIONAL, EXCETO TRAVESSIA",
+          "concla": "TRANSPORTE POR NAVEGAÇÃO INTERIOR DE PASSAGEIROS EM LINHAS REGULARES, INTERMUNICIPAL, INTERESTADUAL E INTERNACIONAL, EXCETO TRAVESSIA",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.157 (nossa posição). EXCLUÍDO → sessão 284/286.\n\nMotivo: hidroviário intermunicipal/interestadual — arts.284 II / 286 (−40%). CNAE 5022-0/02.\n\nRecomendação: mapa 284, não isenção 157.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "sessao_destino": "284",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 5022-0/02 — Transporte Por Navegação Interior de Passageiros em Linhas Regulares, Intermunicipal, Interestadual e Internacional, Exceto Travessia pode entrar no redutor de isenção de transporte público coletivo rodoviário/metroviário urbano (art. 157).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nIsenção de IBS/CBS para transporte público coletivo urbano/semiurbano/metropolitano sob autorização/permissão/concessão.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "5091201",
+          "forma": "5091-2/01",
+          "nome_completo": "5091-2/01 — TRANSPORTE POR NAVEGAÇÃO DE TRAVESSIA, MUNICIPAL",
+          "concla": "TRANSPORTE POR NAVEGAÇÃO DE TRAVESSIA, MUNICIPAL",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.157 (nossa posição). EXCLUÍDO → sessão 284/285.\n\nMotivo: travessia aquaviária = hidroviário (NBS 1.0401.21.10), não rodoviário/metroviário do art.157. CNAE 5091-2/01.\n\nRecomendação: mapa 284/285.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "sessao_destino": "284",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 5091-2/01 — Transporte Por Navegação de Travessia, Municipal pode entrar no redutor de isenção de transporte público coletivo rodoviário/metroviário urbano (art. 157).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nIsenção de IBS/CBS para transporte público coletivo urbano/semiurbano/metropolitano sob autorização/permissão/concessão.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "5091202",
+          "forma": "5091-2/02",
+          "nome_completo": "5091-2/02 — TRANSPORTE POR NAVEGAÇÃO DE TRAVESSIA INTERMUNICIPAL, INTERESTADUAL E INTERNACIONAL",
+          "concla": "TRANSPORTE POR NAVEGAÇÃO DE TRAVESSIA INTERMUNICIPAL, INTERESTADUAL E INTERNACIONAL",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.157 (nossa posição). EXCLUÍDO → sessão 284.\n\nMotivo: travessia inter — hidroviário fora do art.157. CNAE 5091-2/02.\n\nRecomendação: mapa 284.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe a isenção do art. 157. O contador (cliente), com o serviço efetivo da nota (NBS de transporte coletivo + cClassTrib 400001), a natureza da operação (art. 157 caput + parágrafo único I–VI: coletivo público acessível a toda a população com itinerários e preços fixados pelo poder público; modal rodoviário ou metroviário; caráter urbano, semiurbano ou metropolitano; sob autorização, permissão ou concessão) e o efeito da isenção no crédito (art. 51 anula créditos das operações anteriores — diferente de alíquota zero art. 52), decide se aplica. Se discordar do mapa, pedimos simular com e sem isenção; o mapa permanece como referência auditável.",
+          "sessao_destino": "284",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 5091-2/02 — Transporte Por Navegação de Travessia Intermunicipal, Interestadual e Internacional pode entrar no redutor de isenção de transporte público coletivo rodoviário/metroviário urbano (art. 157).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nIsenção de IBS/CBS para transporte público coletivo urbano/semiurbano/metropolitano sob autorização/permissão/concessão.\n\nO QUE NÃO É\nNão confundir com outros transportes coletivos do regime art. 284+ (ferro/hidro/intermunicipal/aéreo).\n\nCONTADOR CONFIRMA\n1) Há autorização/permissão/concessão pública?\n2) É coletivo acessível à população com cobrança individualizada?\n3) O caráter é urbano/semiurbano/metropolitano (não intermunicipal genérico)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        }
+      ]
+    },
+    "totais": {
+      "entra": 3,
+      "duvida": 5,
+      "excluido": 13
+    },
+    "precedencia": [
+      "Gate da operação real",
+      "Modal e caráter territorial",
+      "Ato público",
+      "CNAE/NBS/cClassTrib como evidência"
+    ]
+  },
+  "teses": {
+    "geral_artigo": "A isenção pertence à operação pública coletiva definida no art. 157, não à empresa por possuir determinado CNAE.",
+    "leitura_contador": "Confirmar contrato/ato público, linha, tarifa, itinerário, modal e abrangência territorial antes de aplicar a isenção.",
+    "armazenamento": "Guardar ato de autorização/permissão/concessão e evidência da linha/tarifa junto da decisão."
+  },
+  "pdf": {
+    "resumo_cliente": "Transporte coletivo público rodoviário ou metroviário pode ser isento quando cumprir todos os requisitos do art. 157.",
+    "mostrar": [
+      "Art. 157 e requisitos cumulativos",
+      "Modal e caráter territorial",
+      "Ato público",
+      "Efeito nos créditos",
+      "Fronteira com arts. 284–286"
+    ],
+    "alerta": "O CNAE sozinho não comprova a isenção; o contador valida a operação e a documentação."
+  },
+  "auditoria": {
+    "status": "auditado_com_duvidas_deliberadas",
+    "verificado_em": "2026-08-19",
+    "fontes_primarias": true,
+    "certeza": {
+      "texto_normativo": "conferido_em_fonte_oficial_compilada_e_base_local",
+      "mapa_operacional": "herdado_do_estudo_preexistente_quando_indicado; CNAE permanece proxy",
+      "aplicacao_empresa": "depende_de_documentos_e_operacao_real"
+    },
+    "limites": [
+      "O art. 157 não fornece uma lista positiva de CNAEs.",
+      "Semiurbano pode colidir com regimes dos arts. 284–286 e exige leitura da operação.",
+      "Mapa CNAE é uma triagem conservadora e não substitui os requisitos cumulativos da operação.",
+      "Nos registros herdados, o campo porque e o grupo entra/duvida/excluido prevalecem; o texto tesev2 é explicativo genérico e não pode promover CNAE excluído."
+    ],
+    "verificacoes_pendentes": [
+      "Confirmar cClassTrib vigente na tabela oficial usada na emissão.",
+      "Validar produção de efeitos na competência analisada."
+    ]
+  },
+  "pendencias": [
+    {
+      "id": "classificacao_operacao",
+      "status": "pendente_operacional",
+      "descricao": "Confirmar ato público, linha, modal, território, itinerário e tarifa na operação concreta."
+    },
+    {
+      "id": "integracao_motor",
+      "status": "bloqueada",
+      "descricao": "Não plugar até aprovação expressa."
+    }
+  ]
+}

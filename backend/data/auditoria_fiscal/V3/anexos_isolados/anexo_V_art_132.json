@@ -1,0 +1,97 @@
+{
+  "schema": "reforma_anexo_isolado_v1",
+  "versao": "1.0.0",
+  "anexo": "V",
+  "artigo": "132",
+  "metadata": {
+    "diploma": "Lei Complementar 214/2025 compilada com alterações da LC 227/2026",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "tratamento": {
+    "tipo": "reducao",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ]
+  },
+  "objeto": "Dispositivos de acessibilidade",
+  "gates": [
+    "Confirmar referência NCM/SH literal no Anexo V.",
+    "Confirmar finalidade de acessibilidade e atendimento à norma do órgão público competente.",
+    "Testar antes o art. 145: comprovada a hipótese de zero, ela prevalece sobre o fator 0,4.",
+    "Não conceder por CNAE ou descrição comercial isolada."
+  ],
+  "parametros_especificos": null,
+  "codigos_expressos": {
+    "ncm_referencias_expressas": [
+      "8708.99.10",
+      "8708.29.99",
+      "8428.90.90",
+      "8425.31.10",
+      "6602.00.00",
+      "9102.11.10",
+      "9102.11.90",
+      "9102.91.00",
+      "9025.19.90",
+      "8470.10.00",
+      "8470.29.00",
+      "8543.70.99",
+      "9017.20.00",
+      "8471.60.90",
+      "8472.90.99",
+      "8443.32.22",
+      "8471.80.00",
+      "8517.1",
+      "9103.10.00",
+      "9105.11.00",
+      "8471.60.53"
+    ],
+    "nbs_referencias_expressas": [],
+    "capitulos_ncm_expressos": []
+  },
+  "linhas_com_referencias": [
+    "NCM/SH",
+    "8708.99.10",
+    "8708.99.10",
+    "8708.99.10",
+    "8708.99.10",
+    "8708.99.10",
+    "8708.29.99",
+    "8708.99.10",
+    "8708.29.99",
+    "8708.29.99",
+    "8708.29.99",
+    "8428.90.90",
+    "8708.29.99",
+    "8425.31.10",
+    "6602.00.00",
+    "9102.11.10",
+    "9102.11.90",
+    "9102.91.00",
+    "9025.19.90",
+    "8470.10.00",
+    "8470.29.00",
+    "8543.70.99",
+    "9017.20.00",
+    "8471.60.90",
+    "8472.90.99",
+    "8443.32.22",
+    "8471.80.00",
+    "8517.1",
+    "9103.10.00",
+    "9105.11.00",
+    "8471.60.53"
+  ],
+  "linhas_com_excecoes_ou_ressalvas": [],
+  "fonte": {
+    "local": "data/base_legal/federal/LC_214_2025.txt",
+    "oficial_lc214": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+    "oficial_lc227": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
+    "sha256_trecho": "81b7a90009c54a56489f35024487c17b207d32b7d67469733861a9d2145bc493"
+  },
+  "alerta": "Catálogo material conferido, mas a norma técnica aplicável e códigos amplos exigem prova por produto. Não expandido nem plugado."
+}

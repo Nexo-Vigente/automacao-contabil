@@ -1,0 +1,118 @@
+{
+  "regime": "lucro_presumido",
+  "nome": "Lucro Presumido - Fórmulas e Cenários",
+  "inputs_required": [
+    "receita",
+    "pct_base_irpj",
+    "pct_base_csll",
+    "aliquota_iss",
+    "retencoes_pis",
+    "retencoes_cofins",
+    "retencoes_csll",
+    "retencoes_iss"
+  ],
+  "formulas": {
+    "base_irpj": "base_irpj = receita * pct_base_irpj",
+    "irpj": "irpj = base_irpj * 0.15",
+    "limite_base_mensal": "limite_base_mensal = 20000.00",
+    "adicional_irpj": "adicional_irpj = max(0, base_irpj - limite_base_mensal) * 0.10",
+    "base_csll": "base_csll = receita * pct_base_csll",
+    "csll": "csll = base_csll * 0.09",
+    "pis": "pis = receita * 0.0065",
+    "cofins": "cofins = receita * 0.03",
+    "iss": "iss = receita * aliquota_iss",
+    "total": "total = irpj + adicional_irpj + csll + pis + cofins + iss - retencoes_pis - retencoes_cofins - retencoes_csll - retencoes_iss"
+  },
+  "scenarios": [
+    {
+      "name": "Serviço geral 32% base + ISS",
+      "assumptions": "Prestação de serviços gerais; base IRPJ/CSLL 32%; ISS 5%.",
+      "inputs": { "receita": 10000.00, "pct_base_irpj": 0.32, "pct_base_csll": 0.32, "aliquota_iss": 0.05 },
+      "steps": [
+        "base_irpj = 10000 * 0.32 = 3200",
+        "irpj = 3200 * 0.15 = 480",
+        "base_irpj <= 20000, adicional_irpj = 0",
+        "base_csll = 3200, csll = 3200 * 0.09 = 288",
+        "pis = 10000 * 0.0065 = 65",
+        "cofins = 10000 * 0.03 = 300",
+        "iss = 10000 * 0.05 = 500",
+        "total = 480 + 288 + 65 + 300 + 500 = 1633.00"
+      ],
+      "result": { "irpj": 480.00, "csll": 288.00, "pis": 65.00, "cofins": 300.00, "iss": 500.00, "adicional_irpj": 0, "total": 1633.00 },
+      "validation": { "base_percentual_correto": true, "adicional_nao_incide": true }
+    },
+    {
+      "name": "Comércio 8%/12% - receita 10000",
+      "assumptions": "Revenda; IRPJ 8%, CSLL 12%.",
+      "inputs": { "receita": 10000.00, "pct_base_irpj": 0.08, "pct_base_csll": 0.12 },
+      "steps": [
+        "base_irpj = 800, irpj = 800 * 0.15 = 120",
+        "base_csll = 1200, csll = 108",
+        "pis = 65, cofins = 300",
+        "total = 120 + 108 + 65 + 300 = 593.00"
+      ],
+      "result": { "irpj": 120.00, "csll": 108.00, "pis": 65.00, "cofins": 300.00, "total": 593.00 },
+      "validation": { "base_percentual_correto": true }
+    },
+    {
+      "name": "Indústria 8%/12%",
+      "assumptions": "Indústria; mesmos percentuais do comércio.",
+      "inputs": { "receita": 50000.00, "pct_base_irpj": 0.08, "pct_base_csll": 0.12 },
+      "steps": [
+        "base_irpj = 4000, irpj = 600",
+        "base_csll = 6000, csll = 540",
+        "pis = 325, cofins = 1500",
+        "total = 600 + 540 + 325 + 1500 = 2965.00"
+      ],
+      "result": { "irpj": 600.00, "csll": 540.00, "pis": 325.00, "cofins": 1500.00, "total": 2965.00 },
+      "validation": { "base_percentual_correto": true }
+    },
+    {
+      "name": "Transporte passageiros 16%/12%",
+      "assumptions": "Transporte de passageiros; IRPJ 16%, CSLL 12%.",
+      "inputs": { "receita": 30000.00, "pct_base_irpj": 0.16, "pct_base_csll": 0.12 },
+      "steps": [
+        "base_irpj = 4800, irpj = 720",
+        "base_csll = 3600, csll = 324",
+        "pis = 195, cofins = 900",
+        "total = 720 + 324 + 195 + 900 = 2139.00"
+      ],
+      "result": { "irpj": 720.00, "csll": 324.00, "pis": 195.00, "cofins": 900.00, "total": 2139.00 },
+      "validation": { "base_percentual_correto": true }
+    },
+    {
+      "name": "Com retenções na fonte",
+      "assumptions": "Receita com PIS/COFINS/CSLL e ISS retidos pelo tomador.",
+      "inputs": { "receita": 10000.00, "pct_base_irpj": 0.32, "pct_base_csll": 0.32, "retencoes_pis": 65.00, "retencoes_cofins": 300.00, "retencoes_csll": 90.00, "retencoes_iss": 500.00 },
+      "steps": [
+        "irpj = 480, csll = 288, pis = 65, cofins = 300, iss = 500",
+        "bruto = 1633",
+        "total = 1633 - 65 - 300 - 90 - 500 = 678.00 (líquido a recolher)"
+      ],
+      "result": { "total_bruto": 1633.00, "total_retencoes": 955.00, "total_liquido": 678.00 },
+      "validation": { "retencoes_deduzem_correto": true }
+    },
+    {
+      "name": "Adicional IRPJ - receita 100000",
+      "assumptions": "Base mensal excede 20.000; adicional 10% sobre o excedente.",
+      "inputs": { "receita": 100000.00, "pct_base_irpj": 0.32, "pct_base_csll": 0.32 },
+      "steps": [
+        "base_irpj = 32000",
+        "irpj = 32000 * 0.15 = 4800",
+        "excedente = 32000 - 20000 = 12000",
+        "adicional_irpj = 12000 * 0.10 = 1200",
+        "base_csll = 32000, csll = 2880",
+        "pis = 650, cofins = 3000",
+        "total = 4800 + 1200 + 2880 + 650 + 3000 = 12530.00"
+      ],
+      "result": { "irpj": 4800.00, "adicional_irpj": 1200.00, "csll": 2880.00, "pis": 650.00, "cofins": 3000.00, "total": 12530.00 },
+      "validation": { "adicional_incide": true, "limite_base_mensal": 20000.00 }
+    }
+  ],
+  "notes": [
+    "Limite base mensal adicional IRPJ: 20.000 (Lei 9.249/95).",
+    "Percentuais de presunção variam por atividade (RIR/1999, Lei 9.430/96).",
+    "PIS 0,65% e COFINS 3% cumulativos sobre receita bruta.",
+    "ISS conforme lei municipal; retenções quando aplicável."
+  ]
+}

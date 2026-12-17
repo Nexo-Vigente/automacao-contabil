@@ -1,0 +1,11 @@
+{
+  "schema":"reforma_artigo_isolado_v1","versao":"1.0.0-auditado","artigo":"153",
+  "metadata":{"bloco_normativo":"regimes_diferenciados","tema":"Reconhecimento do benefício de veículo","papel":"gate","camada":"autorizacao_fiscal","prioridade":"P0","status_auditoria":"auditado","plugado_no_motor":false,"gerado_em":"2026-08-19"},
+  "regra_tributaria":{"tipo":"reconhecimento_previo","reducao_percentual":null,"fator":null,"objeto":"Reconhecimento administrativo prévio do direito do art. 149.","efeito_credito":"nao_aplicavel_diretamente","producao_efeitos":null,"tributos":["IBS","CBS"],"observacao":"Exige dupla verificação: administração tributária estadual ou distrital do domicílio do requerente e RFB."},
+  "base_normativa":{"principal":{"diploma":"LC 214/2025 compilada","artigo":"153","fonte_local":"backend/data/base_legal/federal/LC_214_2025.txt","fontes_oficiais":["https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"],"data_consulta":"2026-08-19"},"correlacionada":["Arts. 149 a 152 e 155"]},
+  "codigos_expressos":{"ncm":[],"nbs":[],"cnae":[],"cclasstrib":[]},
+  "mapa_operacional":{"entra":["Requerente previamente reconhecido por ambas as administrações competentes."],"duvida":[],"excluido":["Pedido sem reconhecimento estadual/distrital ou sem reconhecimento da RFB."],"gates":["Domicílio do requerente","Decisão estadual ou distrital","Decisão da RFB","Requisitos dos arts. 149 a 152"],"estado":"auditado"},
+  "pdf":{"resumo_curto":"O benefício depende de reconhecimento prévio pelo fisco local e pela Receita Federal.","explicacao_cliente":"A nota não deve receber o tratamento apenas por autodeclaração do comprador.","documentos_para_confirmar":["Reconhecimento estadual ou distrital","Reconhecimento da RFB","Processo e documentos do requerente"],"disclaimer":"Sem as duas aprovações, o benefício não está reconhecido."},
+  "auditoria":{"revisado_por":["Codex — auditoria jurídica estruturada"],"evidencias":["backend/data/base_legal/federal/LC_214_2025.txt"],"decisoes":["A conjunção 'e' foi tratada como exigência cumulativa das duas administrações."],"ultima_revisao":"2026-08-19"},
+  "pendencias":["Integração ao motor bloqueada até aprovação expressa."]
+}

@@ -1,0 +1,6 @@
+# Fins de linha: scripts do Mac/Linux sempre LF (com CRLF o bash quebra no Git Bash);
+# scripts do PowerShell em CRLF, o padrão do Windows. Ícones são binários.
+*.sh  text eol=lf
+*.ps1 text eol=crlf
+*.ico  binary
+*.icns binary

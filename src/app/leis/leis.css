@@ -1,0 +1,329 @@
+/* Base Jurídica — largura total (padrão Dashboard / Simples) */
+.leis-page {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 8px 0 32px;
+  color: var(--text-primary);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(191, 161, 74, 0.5) rgba(255, 255, 255, 0.06);
+}
+
+.app-main:has(.leis-page--wide) {
+  max-width: none;
+  padding: 12px 16px 24px;
+}
+
+.leis-page::-webkit-scrollbar {
+  width: 3px;
+  height: 3px;
+}
+
+.leis-page::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 4px;
+}
+
+.leis-page::-webkit-scrollbar-thumb {
+  background: rgba(191, 161, 74, 0.4);
+  border-radius: 4px;
+}
+
+.leis-page::-webkit-scrollbar-thumb:hover {
+  background: rgba(191, 161, 74, 0.6);
+}
+
+.leis-header {
+  margin-bottom: 24px;
+}
+
+.leis-title {
+  font-size: var(--fs-3xl);
+  font-weight: 700;
+  margin: 0;
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+}
+
+.leis-title::before {
+  content: '';
+  display: inline-block;
+  width: 5px;
+  height: 24px;
+  background: var(--accent);
+  margin-right: 15px;
+  border-radius: 3px;
+}
+
+.leis-subtitle {
+  font-size: var(--fs-lg);
+  color: var(--text-secondary);
+  margin-top: 8px;
+}
+
+.leis-loading,
+.leis-erro {
+  padding: 40px 24px;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.leis-erro {
+  color: var(--error);
+}
+
+/* Container de categorias */
+.leis-container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* Seção de categoria (Leis Federais, Normas RFB, etc.) */
+.leis-secao {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.leis-secao__titulo {
+  font-size: var(--fs-xl);
+  font-weight: 600;
+  color: var(--accent);
+  margin: 0;
+  padding-left: 4px;
+}
+
+/* Toasts individuais (cada lei/norma) - estilo Ato Declaratório */
+.leis-toast {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  border-left: 4px solid var(--accent);
+  margin-bottom: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.leis-toast:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.leis-toast__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  gap: 12px;
+}
+
+.leis-toast__titulo {
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.leis-toast__badge {
+  color: var(--text-secondary);
+  font-weight: 500;
+  font-size: var(--fs-lg);
+}
+
+.leis-toast__chevron {
+  flex-shrink: 0;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  transition: transform 0.2s;
+}
+
+.leis-toast__chevron.open {
+  transform: rotate(180deg);
+  color: var(--accent);
+}
+
+.leis-toast__body {
+  padding: 0 20px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  animation: leisSlideDown 0.25s ease-out;
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+@keyframes leisSlideDown {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Link "Ver fonte oficial" + iframe da página do Planalto */
+.leis-fonte-link {
+  display: inline-block;
+  font-size: var(--fs-lg);
+  color: var(--accent);
+  margin-bottom: 12px;
+  text-decoration: none;
+}
+
+.leis-fonte-link:hover {
+  text-decoration: underline;
+}
+
+/* Wrapper do iframe: corta overflow e mantém só scroll vertical */
+.leis-iframe-wrap {
+  width: 100%;
+  max-width: 100%;
+  height: 88vh;
+  overflow: hidden;
+  margin-bottom: 0;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius);
+}
+
+/* Zoom para baixo (~90%) para o conteúdo caber na largura e não ter scroll horizontal */
+.leis-iframe {
+  width: 111.11%;
+  height: 98vh;
+  border: none;
+  border-radius: 0;
+  background: #fff;
+  box-sizing: border-box;
+  transform: scale(0.9);
+  transform-origin: 0 0;
+}
+
+.leis-iframe-fallback {
+  margin-top: 12px;
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+}
+
+.leis-iframe-fallback a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.leis-iframe-fallback a:hover {
+  text-decoration: underline;
+}
+
+.leis-sem-url {
+  padding: 24px 0;
+  color: var(--text-secondary);
+  font-size: var(--fs-lg);
+}
+
+/* Barras de rolagem no corpo do card — padrão da plataforma */
+.leis-toast__body {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(191, 161, 74, 0.5) rgba(255, 255, 255, 0.06);
+}
+
+.leis-toast__body::-webkit-scrollbar {
+  width: 3px;
+  height: 3px;
+}
+
+.leis-toast__body::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 4px;
+}
+
+.leis-toast__body::-webkit-scrollbar-thumb {
+  background: rgba(191, 161, 74, 0.4);
+  border-radius: 4px;
+}
+
+.leis-toast__body::-webkit-scrollbar-thumb:hover {
+  background: rgba(191, 161, 74, 0.6);
+}
+
+/* ——— APENAS MOBILE ——— */
+@media (max-width: 768px) {
+  .leis-page {
+    padding: 0 12px 24px;
+  }
+
+  .leis-header {
+    margin-bottom: 18px;
+  }
+
+  .leis-title {
+    font-size: var(--fs-xl);
+    flex-wrap: wrap;
+  }
+
+  .leis-title::before {
+    height: 18px;
+    margin-right: 10px;
+  }
+
+  .leis-subtitle {
+    font-size: var(--fs-md);
+    margin-top: 6px;
+  }
+
+  .leis-loading,
+  .leis-erro {
+    padding: 24px 12px;
+    font-size: var(--fs-md);
+  }
+
+  .leis-container {
+    gap: 24px;
+  }
+
+  .leis-secao {
+    gap: 12px;
+  }
+
+  .leis-secao__titulo {
+    font-size: var(--fs-lg);
+    padding-left: 0;
+  }
+
+  .leis-toast__header {
+    padding: 12px 16px;
+    gap: 8px;
+  }
+
+  .leis-toast__titulo {
+    font-size: var(--fs-lg);
+    word-break: break-word;
+  }
+
+  .leis-toast__badge {
+    font-size: var(--fs-md);
+    display: block;
+    margin-bottom: 2px;
+  }
+
+  .leis-toast__body {
+    padding: 0 16px 16px;
+  }
+
+  .leis-fonte-link {
+    font-size: var(--fs-md);
+    margin-bottom: 10px;
+  }
+
+  .leis-iframe-wrap {
+    height: 70vh;
+    margin: 0 -4px;
+    border-radius: 8px;
+  }
+
+  .leis-iframe {
+    height: 76vh;
+  }
+
+  .leis-iframe-fallback {
+    font-size: var(--fs-sm);
+    margin-top: 10px;
+  }
+
+  .leis-sem-url {
+    padding: 18px 0;
+    font-size: var(--fs-md);
+  }
+}
+

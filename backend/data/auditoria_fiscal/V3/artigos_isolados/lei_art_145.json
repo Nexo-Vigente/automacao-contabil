@@ -1,0 +1,79 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "145",
+  "metadata": {
+    "bloco_normativo": "regimes_diferenciados",
+    "tema": "Regimes diferenciados e alíquota zero",
+    "papel": "ancora",
+    "camada": "beneficio_setorial",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "aliquota_zero",
+    "reducao_percentual": 100,
+    "fator": 0,
+    "objeto": "Dispositivos de acessibilidade do Anexo XIII e, para adquirentes públicos ou entidades CEBAS-SUS elegíveis, dispositivos do Anexo V.",
+    "efeito_credito": "adquirente_sem_credito_da_operacao_zerada_art_49_fornecedor_mantem_creditos_anteriores_art_52",
+    "producao_efeitos": null,
+    "anexos": [
+      "XIII",
+      "V"
+    ],
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Tratamento preliminar extraído do inventário. Confirmar caput, parágrafos, remissões, vigência e efeito sobre créditos antes de promover o status."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "145",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 145.\nFicam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre\no fornecimento dos dispositivos de acessibilidade próprios para pessoas\ncom deficiência relacionados:\nI - no\nAnexo\nXIII desta Lei Complementar, com a especificação das respectivas\nclassificações da NCM/SH; e\nII - no\nAnexo\nV desta Lei Complementar, com a especificação das respectivas\nclassificações da NCM/SH, quando adquiridos por:\na) órgãos da\nadministração pública direta, autarquias e fundações públicas; e\nb) as\nentidades de saúde imunes ao IBS e à CBS que possuam CEBAS por\ncomprovarem a prestação de serviços ao SUS, nos termos dos\narts. 9º a 11 da Lei Complementar nº 187, de\n2021.\n§ 1º A\nredução de alíquotas prevista no caput deste artigo\nsomente se aplica aos dispositivos de acessibilidade listados nos\nAnexos\nV e XIII desta Lei Complementar que atendam aos requisitos previstos em\nnorma de órgão público competente.\n§ 2º\nAplica-se aos produtos de que trata esta Seção o disposto no § 2º do\nart. 132 desta Lei Complementar.\nSeção IV\nDos Medicamentos"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Dispositivo do Anexo XIII que atenda à norma competente.", "Dispositivo do Anexo V adquirido por órgão público abrangido ou entidade imune com CEBAS-SUS, atendida a norma competente."],
+    "duvida": [],
+    "excluido": ["Dispositivo do Anexo V adquirido por destinatário não previsto no inciso II."],
+    "gates": ["Confirmar NCM/SH nos Anexos XIII ou V.", "Confirmar requisitos do órgão público competente.", "Para Anexo V, confirmar natureza do adquirente e, se entidade de saúde, imunidade e CEBAS por serviços ao SUS.", "Observar a revisão remetida ao § 2º do art. 132."],
+    "estado": "auditado_com_gates_operacionais"
+  },
+  "pdf": {
+    "resumo_curto": "Zera IBS e CBS dos dispositivos de acessibilidade do Anexo XIII e, para adquirentes qualificados, também dos itens do Anexo V.",
+    "explicacao_cliente": "A alíquota zero depende do enquadramento material do produto e do cumprimento cumulativo dos requisitos legais; a classificação fiscal isolada não concede o benefício.",
+    "documentos_para_confirmar": ["Documento fiscal e NCM/SH.", "Descrição técnica e comprovação dos requisitos do órgão competente.", "Para o Anexo V: prova de órgão público ou de entidade imune com CEBAS-SUS."],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria jurídica assistida"],
+    "evidencias": ["LC 214/2025 compilada, arts. 49, 52 e 145.", "LC 227/2026 oficial."],
+    "decisoes": ["Fator 0 somente após confirmação cumulativa dos gates do artigo.", "O adquirente não se credita da operação zerada (art. 49); o fornecedor mantém créditos anteriores (art. 52)."],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Integração técnica futura somente após autorização expressa.",
+    "Detalhar a norma do órgão público competente e sua evidência operacional."
+  ]
+}

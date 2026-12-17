@@ -1,0 +1,116 @@
+================================================================================
+PESQUISA COMPLETA — OBRIGAÇÕES ACESSÓRIAS POR REGIME TRIBUTÁRIO
+================================================================================
+Data da pesquisa: fevereiro 2026
+Objetivo: Identificar fontes oficiais que listem obrigações acessórias por regime
+          (Simples Nacional, MEI, Lucro Presumido, Lucro Real) para montar um
+          JSON com base exclusivamente em fontes verificáveis.
+
+--------------------------------------------------------------------------------
+1. FONTES OFICIAIS CONSULTADAS
+--------------------------------------------------------------------------------
+
+1.1 Receita Federal — Agenda Tributária
+    URL: https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria
+    Conteúdo: Prazos e vencimentos por mês; link para o Ato Declaratório Executivo
+    (CORAT) e para o "Anexo (incluindo obrigações acessórias)" em planilha .xlsx.
+    Conclusão: A lista oficial de obrigações do mês (com datas, códigos, descrição,
+    documento de arrecadação, etc.) é a planilha publicada pela Receita. O projeto
+    já importa essa planilha (agenda_mensal). A planilha NÃO traz uma coluna
+    explícita "Regime tributário"; traz "Doc. Arrecadação" (DAS, DARF, DAE, etc.).
+
+1.2 Ato Declaratório Executivo (CORAT)
+    Fonte no projeto: backend/agendas/01_2026/ato_declaratorio.txt (e demais meses).
+    Texto oficial (ex.: § 2º do Art. 1º) diz:
+    - "Documento de Arrecadação do Simples Nacional — DAS" para Simples Nacional e
+      Simei (MEI);
+    - "Documento de Arrecadação do eSocial — DAE" para Simples Doméstico, Segurado
+      Especial e MEI com empregado;
+    - "Documento de Arrecadação de Receitas Federais — Darf" para os demais
+      tributos federais (Lucro Presumido, Lucro Real, etc.).
+    Conclusão: O vínculo documento → tipo de regime é OFICIAL: DAS = Simples/MEI;
+    DARF = demais (Lucro Presumido/Lucro Real); DAE = eSocial.
+
+1.3 Lei Complementar nº 123/2006 (Estatuto Nacional da ME e EPP)
+    URL: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm
+    Conteúdo: Art. 1º menciona "obrigações acessórias" no regime único de arrecadação;
+    Art. 2º atribui ao Comitê Gestor do Simples Nacional (CGSN) a competência para
+    regulamentar opção, tributação, fiscalização, arrecadação, etc.; Art. 9º e
+    seguintes tratam de declaração única e recolhimento unificado (DAS).
+    Conclusão: A lei NÃO enumera uma a uma as obrigações acessórias do Simples;
+    delega ao CGSN. Para lista detalhada é necessário consultar Resoluções do CGSN.
+
+1.4 Sítios Receita Federal (Simples Nacional, serviços)
+    URL testada: https://www8.receita.fazenda.gov.br/SimplesNacional/Servicos/default.aspx
+    Resultado: "Página não encontrada".
+    Outras URLs gov.br/receitafederal para "obrigações acessórias" ou "declarações
+    por regime": buscas site:gov.br e site:receita.fazenda.gov.br não retornaram
+    resultado com lista estruturada "obrigações por regime".
+
+--------------------------------------------------------------------------------
+2. FONTES NÃO OFICIAIS CONSULTADAS (apenas referência)
+--------------------------------------------------------------------------------
+
+2.1 Portal Tributário (portaltributario.com.br)
+    URL: https://www.portaltributario.com.br/guia/simples_obrig_acessorias.html
+    Conteúdo: Lista de obrigações do Simples Nacional (DEFIS, DES, Livro Caixa,
+    Livro Inventário, Livro Entradas, NF, etc.) com prazos e observações.
+    Conclusão: Fonte privada, não oficial. Pode ser usada como referência para
+    conferência, mas NÃO foi autorizada como base única para o JSON.
+
+--------------------------------------------------------------------------------
+3. O QUE NÃO FOI ENCONTRADO (lacunas)
+--------------------------------------------------------------------------------
+
+- Nenhum documento único oficial (Receita ou CGSN) que liste, em um só lugar:
+  "Simples Nacional: declarações X, Y, Z" e "Lucro Presumido: declarações A, B, C"
+  e "Lucro Real: declarações ...".
+
+- Resoluções do CGSN (ex.: Resolução CGSN nº 140) que regulamentam DEFIS, prazos,
+  etc.: não foram acessadas página a página para extrair cada obrigação com número
+  de resolução e artigo.
+
+- Instruções Normativas da RFB sobre EFD-Contribuições, ECF, ECD, DCTFWeb: não
+  foi feita varredura completa para "obrigatório para Lucro Presumido" vs "Lucro
+  Real" com citação de IN e artigo.
+
+- Lista oficial "MEI: obrigações" em um único link gov.br: busca não retornou
+  resultado direto.
+
+--------------------------------------------------------------------------------
+4. RECOMENDAÇÕES
+--------------------------------------------------------------------------------
+
+A) Usar como base oficial apenas:
+   - Planilha mensal da Receita (já importada em agenda_mensal), que contém as
+     obrigações do mês com coluna documento_arrecadacao (DAS, DARF, DAE).
+   - Mapeamento documento → regime extraído do texto do Ato Declaratório (CORAT):
+     DAS → Simples Nacional / MEI; DARF → Lucro Presumido / Lucro Real; DAE → eSocial.
+
+B) Para um JSON completo "obrigações acessórias por regime" com base 100% oficial:
+   - Consultar Resoluções do CGSN (Simples/MEI) no sítio do Comitê Gestor ou
+     Receita Federal e extrair cada obrigação com citação (resolução, artigo).
+   - Consultar Instruções Normativas da RFB sobre SPED (EFD-Contribuições, ECF,
+     ECD), DCTFWeb, DIRF, eSocial e anotar para quais regimes cada uma é obrigatória.
+   - Consultar legislação do MEI (Lei Complementar 123, art. 18-A e regulamentação)
+     e listar obrigações com citação.
+
+C) O arquivo obrigacoes-por-regime.json foi consolidado (fev/2026) com:
+   - Lista detalhada de obrigações por regime (MEI, Simples, Lucro Presumido,
+     Lucro Real) com fontes e "quando_se_aplica";
+   - Mapeamento documento → regime (DAS, DARF, DAE) do CORAT;
+   - Seção _normas_resolucoes com INs e Resoluções: LC 123/2006, LC 214/2025,
+     Res. CGSN 183/2025 (Simples); IN RFB 2.248/2025 (DCTFWeb), IN 2.043/2021 e
+     2.181/2024 (EFD-Reinf), IN 1.252/2012 (EFD-Contribuições), IN 2.003/2021 (ECD);
+   - _citacoes_oficiais e _notas_criticas_2026 para uso pela IA.
+
+--------------------------------------------------------------------------------
+5. REFERÊNCIAS (URLs)
+--------------------------------------------------------------------------------
+
+- Agenda Tributária: https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria
+- Anexo CORAT (planilha do mês): link mensal na própria página da agenda (ex.: fev/2026)
+- Lei Complementar 123/2006: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm
+- Ato Declaratório (CORAT): publicado no DOU; texto obtido via normasinternet2.receita.fazenda.gov.br (link na agenda)
+
+================================================================================

@@ -1,0 +1,87 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "240",
+  "metadata": {
+    "bloco_normativo": "planos_saude",
+    "tema": "Planos de assistência à saúde",
+    "papel": "incidencia",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "regime_especifico",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Objeto: Os serviços de intermediação de planos de assistência à saúde ficam sujeitos à incidência do IBS e da CBS sobre o valor da operação pela mesma alíquota aplicável ao plano de assistência à saúde. Créditos: o artigo não expressa efeito autônomo sobre créditos. Produção de efeitos: o artigo não expressa marco temporal autônomo; observar a vigência geral e as remissões."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "240",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 240.\nOs serviços de intermediação de planos de assistência à saúde ficam\nsujeitos à incidência do IBS e da CBS sobre o valor da operação pela\nmesma alíquota aplicável ao plano de assistência à saúde.\nParágrafo\núnico. Os prestadores de serviços de intermediação de planos de\nassistência à saúde que forem optantes pelo Simples Nacional:\nI -\npermanecerão tributados de acordo com as regras do Simples Nacional, na\nhipótese de não exercerem a opção pelo regime regular do IBS e da CBS; e\nII - ficarão\nsujeitos à mesma alíquota do IBS e da CBS aplicável aos serviços de\nplanos de assistência à saúde, na hipótese de exercerem a opção pelo\nregime regular do IBS e da CBS."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Os serviços de intermediação de planos de assistência à saúde ficam sujeitos à incidência do IBS e da CBS sobre o valor da operação pela mesma alíquota aplicável ao plano de assistência à saúde."
+    ],
+    "duvida": [
+      "Confirmar na auditoria a aplicação do art. 240 à operação concreta e a documentação de seus requisitos."
+    ],
+    "excluido": [],
+    "gates": [
+      "I - permanecerão tributados de acordo com as regras do Simples Nacional, na hipótese de não exercerem a opção pelo regime regular do IBS e da CBS; e II - ficarão sujeitos à mesma alíquota do IBS e da CBS aplicável aos serviços de planos de assistência à saúde, na hipótese de exercerem a opção pelo regime regular do IBS e da CBS."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Os serviços de intermediação de planos de assistência à saúde ficam sujeitos à incidência do IBS e da CBS sobre o valor da operação pela mesma alíquota aplicável ao plano de assistência à saúde.",
+    "explicacao_cliente": "O art. 240 os serviços de intermediação de planos de assistência à saúde ficam sujeitos à incidência do IBS e da CBS sobre o valor da operação pela mesma alíquota aplicável ao plano de assistência à saúde. A aplicação depende da confirmação dos fatos, documentos e demais dispositivos expressamente relacionados.",
+    "documentos_para_confirmar": [
+      "Contrato do plano, identificação do prestador e beneficiário, contraprestações, indenizações e pagamentos."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material por texto compilado"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada com alterações da LC 227/2026 — texto local e fontes oficiais registradas na base normativa."
+    ],
+    "decisoes": [
+      "Intermediação de plano incide sobre o valor da operação pela mesma alíquota do plano.",
+      "Optante do Simples permanece nele sem opção regular; com opção, segue a alíquota do plano."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar intermediação real, valor da operação e opção do Simples.",
+    "Manter fora do motor até autorização após consolidação da auditoria."
+  ]
+}

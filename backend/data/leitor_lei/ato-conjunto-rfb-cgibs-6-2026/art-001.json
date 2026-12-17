@@ -1,0 +1,65 @@
+{
+  "tema": "Dispensa de cadastro e documentos fiscais",
+  "resumo": "Define que o Ato trata da dispensa de se inscrever no cadastro com identificação única e de emitir documentos fiscais eletrônicos ligados à CBS e ao IBS, conforme o Decreto nº 12.955/2026 e a Resolução CGIBS nº 6/2026.",
+  "pontos": [
+    {
+      "marcador": "Caput",
+      "texto": "Este Ato Conjunto trata da dispensa da obrigatoriedade (liberação de cumprir uma exigência legal) de inscrição no cadastro com identificação única (registro único para identificar o contribuinte perante CBS/IBS) e de emissão de documentos fiscais eletrônicos (notas fiscais eletrônicas e outros documentos fiscais digitais exigidos pelo fisco), de que tratam os arts. 105 e 112 do Decreto nº 12.955, de 29 de abril de 2026 (norma que regulamenta a CBS), e a Resolução CGIBS nº 6, de 30 de abril de 2026 (norma que regulamenta o IBS)."
+    }
+  ],
+  "naPratica": "Antes de inscrever clientes no cadastro com identificação única ou configurar emissão de documentos fiscais eletrônicos da CBS/IBS, verifique neste Ato se existe dispensa aplicável, conforme as normas citadas.",
+  "exemplo": "Padaria Pão Quente Ltda. (CNPJ 12.345.678/0001-90) emite 120 NF-e por mês. Em 10/05/2026, o escritório Alfa Contábil precisa decidir se abre o cadastro com identificação única e se ativa a emissão de documentos fiscais eletrônicos da CBS/IBS para a padaria. Lendo o art. 1º do Ato Conjunto RFB/CGIBS 6/2026, o escritório entende que o Ato trata da dispensa dessas duas obrigações, com base nos arts. 105 e 112 do Decreto nº 12.955/2026 e na Resolução CGIBS nº 6/2026. Em seguida, consulta os demais artigos do Ato para verificar se a padaria se enquadra na dispensa antes de tomar qualquer providência.",
+  "palavras": [
+    {
+      "termo": "dispensa da obrigatoriedade",
+      "definicao": "liberação de cumprir uma exigência legal"
+    },
+    {
+      "termo": "cadastro com identificação única",
+      "definicao": "registro único para identificar o contribuinte perante a CBS/IBS"
+    },
+    {
+      "termo": "documentos fiscais eletrônicos",
+      "definicao": "notas fiscais eletrônicas e outros documentos fiscais digitais exigidos pelo fisco"
+    },
+    {
+      "termo": "CBS",
+      "definicao": "Contribuição Social sobre Bens e Serviços"
+    },
+    {
+      "termo": "IBS",
+      "definicao": "Imposto sobre Bens e Serviços"
+    },
+    {
+      "termo": "Ato Conjunto",
+      "definicao": "ato emitido conjuntamente por órgãos públicos (aqui, RFB e CGIBS)"
+    },
+    {
+      "termo": "regulamentar",
+      "definicao": "detalhar como aplicar a lei por meio de norma"
+    }
+  ],
+  "referencias": [
+    {
+      "norma": "Art. 105 do Decreto nº 12.955/2026",
+      "explicacao": "Dispositivo do decreto citado por tratar de documentos fiscais eletrônicos; o art. 1º remete a ele para indicar de quais obrigações pode haver dispensa."
+    },
+    {
+      "norma": "Art. 112 do Decreto nº 12.955/2026",
+      "explicacao": "Dispositivo do decreto citado por tratar de documentos fiscais eletrônicos; o art. 1º remete a ele para a mesma finalidade."
+    },
+    {
+      "norma": "Resolução CGIBS nº 6/2026",
+      "explicacao": "Norma do CGIBS citada por tratar de documentos fiscais eletrônicos e regulamentar o IBS; o art. 1º remete a ela ao delimitar a dispensa."
+    }
+  ],
+  "artigo": "1",
+  "rotulo": "Art. 1º",
+  "gerado": {
+    "em": "2026-08-30T15:17:05.865Z",
+    "modelo": "gpt-5",
+    "versao": 1,
+    "tokensEntrada": 737,
+    "tokensSaida": 5352
+  }
+}

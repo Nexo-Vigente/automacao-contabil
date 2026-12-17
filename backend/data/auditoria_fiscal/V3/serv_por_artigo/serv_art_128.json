@@ -1,0 +1,118 @@
+{
+  "schema": "serv_art_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "128",
+  "metadata": {
+    "tipo": "REGRA_GERAL_REDUCAO_60",
+    "tema": "Grupo de redução de 60% — treze categorias",
+    "status_auditoria": "auditado",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19",
+    "fonte_metodo": "LC 214/2025 compilada local + fontes oficiais registradas; sem inferência CNAE"
+  },
+  "regra_tributaria": {
+    "tipo": "grupo_reducao_aliquota",
+    "rotulo": "redução de 60%",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "categorias": [
+      { "inciso": "I", "objeto": "serviços de educação", "detalhamento": "art. 129", "anexo": "II", "classificacao": "NBS" },
+      { "inciso": "II", "objeto": "serviços de saúde", "detalhamento": "art. 130", "anexo": "III", "classificacao": "NBS" },
+      { "inciso": "III", "objeto": "dispositivos médicos", "detalhamento": "art. 131", "anexo": "IV", "classificacao": "NCM/SH" },
+      { "inciso": "IV", "objeto": "dispositivos de acessibilidade próprios para pessoas com deficiência", "detalhamento": "art. 132", "anexo": "V", "classificacao": "NCM/SH" },
+      { "inciso": "V", "objeto": "medicamentos", "detalhamento": "arts. 133 e 134", "anexo": "VI quando exigido pelo art. 133", "classificacao": "NCM/SH e requisitos sanitários" },
+      { "inciso": "VI", "objeto": "alimentos destinados ao consumo humano", "detalhamento": "art. 135", "anexo": "VII", "classificacao": "NCM/SH" },
+      { "inciso": "VII", "objeto": "produtos de higiene pessoal e limpeza majoritariamente consumidos por famílias de baixa renda", "detalhamento": "art. 136", "anexo": "VIII", "classificacao": "NCM/SH" },
+      { "inciso": "VIII", "objeto": "produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura", "detalhamento": "art. 137", "anexo": null, "classificacao": "condições legais do produto e da operação" },
+      { "inciso": "IX", "objeto": "insumos agropecuários e aquícolas", "detalhamento": "art. 138", "anexo": "IX", "classificacao": "NCM/SH e NBS" },
+      { "inciso": "X", "objeto": "produções nacionais artísticas, culturais, de eventos, jornalísticas e audiovisuais", "detalhamento": "art. 139", "anexo": "X", "classificacao": "NCM/SH e NBS" },
+      { "inciso": "XI", "objeto": "comunicação institucional", "detalhamento": "art. 140", "anexo": null, "classificacao": "operação e contratante definidos em lei" },
+      { "inciso": "XII", "objeto": "atividades desportivas", "detalhamento": "art. 141", "anexo": null, "classificacao": "operações e NBS expressamente indicados no artigo" },
+      { "inciso": "XIII", "objeto": "bens e serviços relacionados à soberania e à segurança nacional, da informação e cibernética", "detalhamento": "art. 142", "anexo": "XI", "classificacao": "NCM/SH, NBS e destinatários/requisitos legais" }
+    ],
+    "efeito_credito": "O art. 128 não cria regra especial de crédito. Aplicam-se as regras gerais e as disposições específicas de cada artigo setorial; não presumir vedação ou crédito adicional a partir deste artigo.",
+    "condicoes": [
+      "Observar as definições e demais disposições do Capítulo III.",
+      "Confirmar o artigo setorial e, quando houver, o anexo legal correspondente."
+    ],
+    "excecoes": [],
+    "regra_operacional": "O art. 128 define percentual e famílias, mas não concede enquadramento autônomo. Selecionar o artigo setorial correspondente e validar operação, anexo, código e gates próprios. NCM, NBS, descrição ou grupo são evidências de escopo, nunca concessão automática."
+  },
+  "base_normativa": {
+    "principal": [
+      {
+        "norma": "LC 214/2025, compilada com alterações posteriores",
+        "artigo": "128",
+        "texto": "Art. 128.\nDesde que observadas as definições e demais disposições deste Capítulo,\nficam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da CBS\nincidentes sobre operações com:\nI - serviços\nde educação;\nII - serviços\nde saúde;\nIII -\ndispositivos médicos;\nIV -\ndispositivos de acessibilidade próprios para pessoas com deficiência;\nV -\nmedicamentos;\nVI -\nalimentos destinados ao consumo humano;\nVII -\nprodutos de higiene pessoal e limpeza majoritariamente consumidos por\nfamílias de baixa renda;\nVIII -\nprodutos agropecuários, aquícolas, pesqueiros, florestais e\nextrativistas vegetais in natura;\nIX - insumos\nagropecuários e aquícolas;\nX - produções\nnacionais artísticas, culturais, de eventos, jornalísticas e\naudiovisuais;\nXI -\ncomunicação institucional;\nXII -\natividades desportivas; e\nXIII - bens e\nserviços relacionados à soberania e à segurança nacional, à segurança da\ninformação e à segurança cibernética.\nSeção II\nDos Serviços de Educação",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+        "fontes_oficiais": [
+          "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+        ]
+      }
+    ],
+    "correlacionada": [
+      {
+        "norma": "LC 214/2025",
+        "artigo": "129 a 142",
+        "funcao": "Seções seguintes que delimitam as 13 categorias do caput; o art. 134 disciplina revisão periódica do Anexo VI."
+      }
+    ],
+    "anexos": []
+  },
+  "mapa_operacional": {
+    "modelo": "lei_operacao_primeiro",
+    "entra": [
+      "Operação pertencente a uma das 13 famílias do caput e que satisfaça o artigo setorial correspondente."
+    ],
+    "duvida": [
+      "Descrição fiscal genérica, classificação incompleta, ausência de prova do destinatário/prestador ou conflito entre regimes."
+    ],
+    "excluido": [],
+    "gates": [
+      "Observar as definições e demais disposições do Capítulo III.",
+      "Confirmar o artigo setorial e, quando houver, o anexo legal correspondente.",
+      "Não aplicar o fator 0,40 apenas pela família genérica descrita no art. 128."
+    ],
+    "prioridade": "Operação e lei prevalecem; NBS é prova de escopo; CNAE não foi inferido."
+  },
+  "codigos_expressos": {
+    "nbs": [],
+    "cnae": []
+  },
+  "pdf": {
+    "resumo_curto": "Redução de 60% para 13 famílias, condicionada às regras dos arts. 129 a 142",
+    "explicacao_cliente": "O art. 128 reduz em 60% as alíquotas do IBS e da CBS para 13 famílias de bens e serviços. Isso significa aplicar 40% da alíquota-padrão, desde que a operação cumpra o artigo setorial e, quando houver, o anexo e a classificação legal correspondentes.",
+    "documentos_para_confirmar": [
+      "Nota fiscal e descrição do serviço.",
+      "Contrato e identificação de prestador e adquirente.",
+      "Prova do gate setorial aplicável."
+    ],
+    "disclaimer": "Material tecnológico e informativo; a aplicação deve ser validada pelo contador responsável com base na operação e na legislação vigente."
+  },
+  "teses": [],
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria documental"
+    ],
+    "evidencias": [
+      "backend/data/base_legal/federal/LC_214_2025.txt"
+    ],
+    "decisoes": [
+      "Classificado como regra geral/guarda-chuva; não gera perfil autônomo no motor.",
+      "Fator 0,40 confirmado; redução de 60% não significa alíquota final fixa de 60%.",
+      "As 13 famílias foram ligadas aos arts. 129 a 142 sem inferir CNAE, NCM ou NBS ausente."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Auditar individualmente os arts. 129 a 142 e seus anexos antes da integração.",
+    "Não criar ponte CNAE sem fonte oficial e auditoria específica.",
+    "Manter desligado do motor até deliberação."
+  ]
+}

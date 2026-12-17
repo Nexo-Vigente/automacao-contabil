@@ -1,0 +1,270 @@
+Nota Técnica eSocial S-1.3 nº 07/2026 — revisão de 20/10/2026
+Fonte: inteiro teor oficial
+URL: https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/nota-tecnica-s-1-3-07-2026-rev-20-10-2026.pdf
+Página oficial: https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/nota-tecnica-s-1-3-07-2026-rev-20-10-2026.pdf
+Data: 2026-10-20
+Formato: texto corrido oficial
+
+NOTA TÉCNICA S-1.3 Nº 07/2026 (rev. 20/10/2026)
+Ajustes dos Leiautes Versão S-1.3
+20/10/2026
+Nota Técnica S-1.3 nº 07/2026 (rev. 20/10/2026)
+1. Objetivo e considerações iniciais
+Esta Nota Técnica revisada tem como objetivo apresentar os ajustes dos leiautes do eSocial que se
+fazem necessários.
+Nesta revisão houve novo ajuste na validação do campo {infoMesmoMtv} do evento S-2230, de
+forma mais flexível. De acordo com essa nova validação, caso a data de início do afastamento seja igual
+ou posterior a 26/10/2026:
+• se o código do motivo de afastamento for diferente de [01, 03], o campo {infoMesmoMtv} não
+deverá ser informado;
+• se o código do motivo de afastamento for igual a [01, 03] e se houver para o mesmo contrato do
+trabalhador outro afastamento anterior dentro do período de 60 (sessenta) dias com o mesmo
+código de motivo de afastamento, o campo {infoMesmoMtv} deverá ser informado com um dos
+valores [S, N];
+• se o código do motivo de afastamento for igual a [01, 03] e se não existir para o mesmo contrato
+do trabalhador outro afastamento anterior dentro do período de 60 (sessenta) dias com o mesmo
+código de motivo de afastamento, o campo {infoMesmoMtv} não deverá ser preenchido ou
+deverá ser informado o valor [N].
+As alterações da revisão em 24/09/2026 são as seguintes:
+a) Exclusão do valor "I - Indeterminado (não consta CID)" do campo {infoMesmoMtv} do evento S-
+2230;
+b) Inclusão dos códigos [52, 53] na Tabela 18; e
+c) Alteração de descrição dos códigos [18, 20, 47, 48, 51] da Tabela 18.
+2. Leiautes, Tabelas, Regras de validação e esquemas XSD
+Juntamente com esta Nota Técnica são publicados os seguintes documentos:
+• Leiautes do eSocial v. S-1.3 (cons. até NT 07.2026 rev. 20/10/2026)
+• Leiautes do eSocial v. S-1.3 - Anexo I - Tabelas (cons. até NT 07.2026 rev. 20/10/2026)
+• Leiautes do eSocial v. S-1.3 - Anexo II - Regras (cons. até NT 07.2026 rev. 20/10/2026)
+• Esquemas XSD v. S-1.3 (NT 07.2026 rev. 20/10/2026)
+Página 2 de 7
+Nota Técnica S-1.3 nº 07/2026 (rev. 20/10/2026)
+3. Alterações introduzidas nesta Nota Técnica e previsão de implantação
+3.1 Alterações já implantadas nos ambientes de produção restrita e produção:
+• Esquemas XSD: não há
+LEIAUTE DESCRIÇÃO DA ALTERAÇÃO MOTIVO
+1) Possibilitar a informação de um evento S-
+2500 com 2 contratos (sendo um deles por
+responsabilidade indireta).
+Campo {infoContr/tpContr} – alterada validação.
+2) Possibilitar a informação de evento S-
+S-2500 2500 relativo a contrato de servidor público
+declarado nulo.
+Possibilitar a informação de um evento S-
+Campo {indContr} – alterada validação. 2500 com 2 contratos (sendo um deles por
+responsabilidade indireta).
+Campo {consolidApurMen/descRendimento} – Não retornar o campo se
+S-5002
+alterada origem e incluída validação. {consolidApurMen/vlrIsenOutros} = 0.
+Melhoria de redação, para contemplar
+Tabela 01 – alterada descrição do código [313]. demais atividades vinculadas ao regime
+TABELAS próprio.
+Inclusão de código referente à contribuição
+Tabela 29 – incluído código [166451].
+adicional ao SENAI.
+3.2 Alterações previstas para serem implantadas nas seguintes datas:
+• Ambiente de produção restrita: 25/09/2026
+• Ambientes de produção: 29/09/2026
+• Esquemas XSD: não há
+LEIAUTE DESCRIÇÃO DA ALTERAÇÃO MOTIVO
+Não exigir o preenchimento do grupo nos
+Grupo {instPenMorte} – alterada condição. casos de transferência de benefício para
+outro órgão ou de mudança de CPF.
+S-2410 Possibilitar o envio de transferência de
+Campo {dtIniBeneficio} – alterada validação da benefício iniciado antes da obrigatoriedade
+alínea "c". dos eventos não periódicos para o ente
+público no eSocial.
+Possibilitar o uso de código do grupo [08] da
+Tabela 25 nos casos de transferência de
+S-2410 e S-2416 Campo {tpBeneficio} – alterada validação.
+benefício para outro órgão ou de mudança
+de CPF.
+3.3 Alterações previstas para serem implantadas nas seguintes datas:
+• Ambiente de produção restrita: 13/10/2026
+• Ambiente de produção: 26/10/2026
+• Esquemas XSD: link "Esquemas XSD eSocial - Leiautes v. S-1.3 (até NT 07/2026 rev.) - produção em
+26/10/2026"
+Página 3 de 7
+Nota Técnica S-1.3 nº 07/2026 (rev. 20/10/2026)
+LEIAUTE DESCRIÇÃO DA ALTERAÇÃO MOTIVO
+Grupo {evtRmnRPPS} – incluída
+Inclusão de regra ao evento.
+REGRA_RUBRICA_COMPATIVEL_DECTERCEIRO.
+Flexibilização de validação, permitindo
+S-1202 informar número de inscrição igual a
+Campo {cnpjOrgaoAnt} – alterada validação. estabelecimento cadastrado no evento S-
+1005 se a natureza jurídica do declarante for
+Administração Pública.
+S-2200 e S-2205 Campo {infoCota} – alterada validação. O campo deixará de ser informado.
+Exigir o preenchimento do grupo caso haja
+S-2205 Grupo {infoDeficiencia} – alterada condição. informação de deficiência no Registro de
+Eventos Trabalhistas (RET).
+Campo {infoMesmoMtv} – incluída validação e
+1) Melhoria de redação da descrição.
+alterada descrição.
+S-2230 2) Inclusão de validação, conforme ajuste
+OBS: A inclusão de valor válido, trazida pela Nota
+mencionado no item 1 desta revisão.
+Técnica nº 07/2026, foi excluída.
+Flexibilização de validação, permitindo
+informar número de inscrição igual a
+S-2231 Campo {cnpjCess} – alterada validação. estabelecimento cadastrado no evento S-
+1005 se a natureza jurídica do declarante for
+Administração Pública.
+Possibilitar a mudança de CPF quando o
+S-2299, S-2399
+Campo {indCPFDesvinc} – criado. novo CPF não possui vinculação com o
+e S-2420
+antigo CPF na base da RFB.
+S-2300 Campo {cnpjCednt} – alterada validação. Flexibilização de validação, permitindo
+informar número de inscrição igual a
+S-2410 Campo {cnpjOrgaoAnt} – alterada validação.
+estabelecimento cadastrado no evento S-
+S-2420 Campo {cnpjOrgaoSuc} – alterada validação. 1005 se a natureza jurídica do declarante for
+Administração Pública.
+Criado o grupo {localTrabalho} e respectivos Grupo criado para possibilitar a informação
+subgrupos e campos. do local de trabalho.
+Campo criado para possibilitar a informação
+Campo {nmSoc} – criado.
+do nome social.
+Campo criado para possibilitar a informação
+Campo {nmCargo} – criado.
+do nome do cargo.
+Melhoria de redação da descrição e ajuste
+S-2500 Campo {codCBO} – alteradas descrição e validação. de validação para contemplar {codCateg} =
+[906].
+Campo criado para possibilitar a informação
+Campo {nmFuncao} – criado. do nome da função de confiança/cargo em
+comissão.
+Campo criado para possibilitar a informação
+Campo {CBOFuncao} – criado. da CBO da função de confiança/cargo em
+comissão.
+Campo criado para possibilitar a informação
+Campo {nmCargo} – criado.
+do nome do cargo.
+S-8200
+Inclusão do código de motivo de
+Campo {codMotAfast} – alterada validação.
+afastamento [43] na validação.
+Página 4 de 7
+Nota Técnica S-1.3 nº 07/2026 (rev. 20/10/2026)
+LEIAUTE DESCRIÇÃO DA ALTERAÇÃO MOTIVO
+Regra alterada para exigir identidade entre
+REGRA_DESLIG_JA_EXISTE_BAIXA – alterada os campos {dtDeslig}, {mtvDeslig} e, se for o
+descrição. caso, {dtProjFimAPI} dos eventos S-8200 e S-
+2299.
+REGRAS
+REGRA_DESLIG_TRABALHADOR_AFASTADO – Inclusão dos códigos de motivo de
+alterada descrição. desligamento [01, 17] na regra.
+REGRA_VALIDA_FECHAMENTO_FOPAG – alterada Inclusão dos códigos de motivo de
+descrição da alínea "b1". afastamento [44, 45] na alínea.
+3.4 Alterações previstas para serem implantadas nas seguintes datas:
+• Ambiente de produção restrita: 09/11/2026
+• Ambiente de produção: 23/11/2026
+• Esquemas XSD: link "Esquemas XSD eSocial - Leiautes v. S-1.3 (até NT 07/2026 rev.) - produção em
+23/11/2026"
+LEIAUTE DESCRIÇÃO DA ALTERAÇÃO MOTIVO
+Campo {indOptRegEletron} – alterada ocorrência e
+S-1000 O campo deixará de ser informado.
+incluída validação.
+O campo precisará ser informado no caso de
+S-1010 Campo {observacao} – incluída validação.
+rubrica informativa dedutora.
+O CPF do dependente será validado na base
+S-1210 e S-2501 Campo {infoDep/cpfDep} – alterada validação.
+da RFB.
+Inclusão de valor relativo a ressarcimento
+S-1210 e S-5002 Campo {indOrgReemb} – incluído valor [3]. pelo empregador de despesas com plano de
+saúde do trabalhador.
+Permitir rendimento tributável sem rubrica
+Campo {frmTribut} – alterada validação.
+de IRRF nos casos de pensão/aposentadoria.
+S-1210 Campos {dedDepen/cpfDep}, {penAlim/cpfDep},
+{benefPen/cpfDep} e {infoDepSau/cpfDep} – Não permitir a informação de CPF inválido.
+alterada validação.
+S-2200, S-2205,
+O CPF do dependente será validado na base
+S-2300, S-2400 Campo {cpfDep} – alterada validação.
+da RFB.
+e S-2405
+Tornar o preenchimento do campo
+Campo {qtdHrsSem} – alterada validação.
+compatível com o campo {tmpParc}.
+S-2200 e S-2206
+Tornar o preenchimento do campo
+Campo {tmpParc} – alterada validação.
+compatível com o tipo de jornada 12 X 36.
+Verificar se o empregador sucessor existe na
+S-2299 Campo {sucessaoVinc/nrInsc} – alterada validação.
+base da RFB.
+Campos {dedDepen/cpfDep}, {penAlim/cpfDep} e
+S-2501 Não permitir a informação de CPF inválido.
+{benefPen/cpfDep} – alterada validação.
+REGRA_RUBRICA_COMPATIVEL_CATEGORIA – Não permitir informar rubricas com
+alterada numeração do item "1" (para "1a"), {codIncCP} em S-1010 = [21, 22] para
+REGRAS
+incluídos itens "1b" e "1c", e alterada descrição do trabalhadores avulsos, contribuintes
+último parágrafo. individuais e MEI.
+Página 5 de 7
+Nota Técnica S-1.3 nº 07/2026 (rev. 20/10/2026)
+3.5 Alterações previstas para serem implantadas nas seguintes datas:
+• Ambiente de produção restrita: 07/12/2026
+• Ambiente de produção: 14/12/2026
+• Esquemas XSD: link "Esquemas XSD eSocial - Leiautes v. S-1.3 (até NT 07/2026 rev.) - produção em
+14/12/2026"
+LEIAUTE DESCRIÇÃO DA ALTERAÇÃO MOTIVO
+Campo criado para o órgão da
+Administração Pública Federal indicar se
+S-1000 Campo {indSiafi} – criado.
+utiliza o SIAFI (Sistema Integrado de
+Administração Financeira).
+Campo {codIncCP} – incluídos valores [23, 24, 27, Inclusão de valores referentes a salário-
+S-1010
+28]. paternidade.
+Restringir valores a recolher no FGTS Digital
+a determinados códigos de categoria e tipos
+Grupo {infoFGTS} – alterada condição.
+de regime trabalhista, análogo à condição do
+S-2500
+grupo {infoBaseFGTS} do S-5003.
+Inclusão de valor relativo a contrato de
+Campo {tpRegTrab} – incluído valor [3].
+servidor público declarado nulo.
+Campo {vrCR13} – alterada validação.
+Campo {vrRendMoleGrave13} – alterada validação Não permitir o preenchimento do campo
+S-2501 Campo {vrRendIsen65Dec} – alterada validação. caso o Código de Receita seja a [188951] -
+Campo {vrJurosMora13} – alterada validação. IRRF - RRA.
+Campo {vrPrevOficial13} – alterada validação.
+Campo {tpValor} – incluído valor [33].
+Campo {valor} – alterada validação. Inclusão de valor referente a salário-
+S-5001
+Campo {tpVrPerRef} – incluído valor [33]. paternidade.
+Campo {vrPerRef} – alterada validação.
+Criação de campo relativo ao valor do
+S-5011 Campo {vrSalPat} – criado.
+salário-paternidade.
+Tabela 03 – incluídos códigos [4052, 4053, 9928, Incluídas naturezas de rubrica relativas a
+9929]. salário-paternidade.
+1) Incluídos motivos de afastamento refe-
+rentes a licença-paternidade.
+Tabela 18 – incluídos códigos [46, 47, 48, 49, 50, 51,
+2) Incluído motivo de afastamento relativo a
+TABELAS 52, 53] e alterada descrição dos códigos [18, 20].
+licença-maternidade quando houver
+OBS: Nesta Nota Técnica revisada houve inclusão
+afastamento de atividade insalubre em caso
+dos códigos [52, 53] e alteração de descrição dos
+de inexistência de atividade/local salubre.
+códigos [18, 20, 47, 48, 51].
+3) Alterações de descrição decorrentes da
+Lei 15.371/2026.
+Página 6 de 7
+Nota Técnica S-1.3 nº 07/2026 (rev. 20/10/2026)
+3.6 Alterações previstas para serem implantadas nas seguintes datas:
+• Ambiente de produção: 18/01/2027
+• Esquema XSD: link "Esquemas XSD eSocial - Leiautes v. S-1.3 (até NT 07/2026 rev.) - produção em
+18/01/2027"
+LEIAUTE DESCRIÇÃO DA ALTERAÇÃO MOTIVO
+Possibilitar a informação de condições
+S-8200 Criado o grupo {observacoes} e respectivo campo.
+especiais de trabalho.
+Página 7 de 7

@@ -1,0 +1,68 @@
+.suporte-content .suporte-canais {
+  margin-bottom: 0;
+}
+
+.suporte-card {
+  display: flex;
+  align-items: center;
+  gap: var(--card-head-gap);
+  padding: var(--card-pad);
+  margin-bottom: var(--body-gap);
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--success-border);
+  text-decoration: none;
+  color: var(--text-primary);
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.suporte-card:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.suporte-card__icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: var(--success-soft);
+  border-radius: var(--radius-md);
+  color: var(--success);
+}
+
+.suporte-card--whatsapp .suporte-card__icon {
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.suporte-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.suporte-card__body strong {
+  font-size: var(--fs-lg);
+  color: var(--text-primary);
+}
+
+.suporte-card__body span {
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+}
+
+.suporte-info {
+  padding: var(--card-pad);
+  background: var(--accent-soft);
+  border-radius: var(--radius-md);
+  border-left: 4px solid var(--accent);
+}
+
+.suporte-info p {
+  margin: 0;
+  font-size: var(--fs-lg);
+  color: var(--text-secondary);
+}

@@ -1,0 +1,123 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "449",
+  "metadata": {
+    "bloco_normativo": "zona_franca_manaus",
+    "tema": "Zona Franca de Manaus",
+    "papel": "complementar_gate",
+    "camada": "territorial",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "credito_presumido_intermediario_zfm",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Crédito presumido de IBS de 7,5% na aquisição de intermediário produzido na ZFM, beneficiado pelo art. 448 e usado em bem final."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "449",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 449.\nFica concedido à indústria incentivada na Zona Franca de Manaus, sujeita\nao regime regular do IBS e da CBS, crédito presumido de IBS relativo à\naquisição de bem intermediário produzido na referida área, desde que o\nbem esteja contemplado pela redução a zero de alíquota estabelecida pelo\nart. 448 desta Lei Complementar e seja utilizado para incorporação ou\nconsumo na produção de bens finais.\nProdução de efeitos\n§ 1º O\ncrédito presumido de que trata o caput será calculado\nmediante aplicação do percentual de 7,5% (sete inteiros e cinco décimos\npor cento) sobre o valor da operação contemplada pela redução a zero da\nalíquota do IBS estabelecida pelo art. 448 desta Lei Complementar.\n§ 2º No\nmomento do retorno ao encomendante, de bens submetidos a\nindustrialização por encomenda, o crédito presumido de que trata o\ncaput se aplica, tão somente, ao valor agregado neste\nprocesso de industrialização."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "artigo": "448",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra os requisitos materiais, territoriais e documentais do art. 449."
+    ],
+    "duvida": [
+      "Operação sem prova territorial/documental suficiente ou dependente de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo ou que descumpra gate expresso do art. 449."
+    ],
+    "gates": [
+      "Exigir produção local, art. 448 e uso produtivo; encomenda limitada ao valor agregado."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Crédito presumido de IBS de 7,5% na aquisição de intermediário produzido na ZFM, beneficiado pelo art. 448 e usado em bem final.",
+    "explicacao_cliente": "Crédito presumido de IBS de 7,5% na aquisição de intermediário produzido na ZFM, beneficiado pelo art. 448 e usado em bem final. A aplicação exige confirmar operação, território, habilitação e documentos.",
+    "documentos_para_confirmar": [
+      "Projeto",
+      "Documento do intermediário",
+      "Uso produtivo"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e recaptura"
+    ],
+    "decisoes": [
+      "Crédito presumido de IBS de 7,5% na aquisição de intermediário produzido na ZFM, beneficiado pelo art. 448 e usado em bem final.",
+      "Exigir produção local, art. 448 e uso produtivo; encomenda limitada ao valor agregado.",
+      "Não há crédito fora da destinação produtiva comprovada.",
+      "CNAE, NCM, descrição ou localização isolada não substituem enquadramento material e documental."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar documentação, habilitação, território e atos regulamentares no caso concreto.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Crédito presumido de IBS de 7,5% na aquisição de intermediário produzido na ZFM, beneficiado pelo art. 448 e usado em bem final.",
+    "papel_no_bloco": "regra territorial específica",
+    "condicoes_e_gates": [
+      "Exigir produção local, art. 448 e uso produtivo; encomenda limitada ao valor agregado."
+    ],
+    "remissoes_expressas": [
+      "448"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": true,
+      "trechos": [
+        "Não há crédito fora da destinação produtiva comprovada."
+      ],
+      "nota": "Não há crédito fora da destinação produtiva comprovada."
+    },
+    "producao_de_efeitos": {
+      "expressa": true,
+      "nota": "Validar a data operacional no bloco de vigência da norma."
+    }
+  }
+}

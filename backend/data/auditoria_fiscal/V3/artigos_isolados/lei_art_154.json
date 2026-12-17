@@ -1,0 +1,11 @@
+{
+  "schema":"reforma_artigo_isolado_v1","versao":"1.0.0-auditado","artigo":"154",
+  "metadata":{"bloco_normativo":"regimes_diferenciados","tema":"Acessórios de veículo beneficiado","papel":"exclusao","camada":"segregacao_operacao","prioridade":"P0","status_auditoria":"auditado","plugado_no_motor":false,"gerado_em":"2026-08-19"},
+  "regra_tributaria":{"tipo":"exclusao_do_beneficio","reducao_percentual":null,"fator":null,"objeto":"Acessórios opcionais não originais do automóvel beneficiado.","efeito_credito":"tributacao_normal_do_item_excluido","producao_efeitos":null,"tributos":["IBS","CBS"],"observacao":"Acessório opcional não original deve ser segregado e tributado normalmente; o artigo não recaptura o benefício do automóvel elegível."},
+  "base_normativa":{"principal":{"diploma":"LC 214/2025 compilada","artigo":"154","fonte_local":"backend/data/base_legal/federal/LC_214_2025.txt","fontes_oficiais":["https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"],"data_consulta":"2026-08-19"},"correlacionada":["Art. 149"]},
+  "codigos_expressos":{"ncm":[],"nbs":[],"cnae":[],"cclasstrib":[]},
+  "mapa_operacional":{"entra":[],"duvida":["Classificação como equipamento original deve ser comprovada na especificação e na nota."],"excluido":["Acessório opcional não original."],"gates":["Identificar item separadamente","Verificar se é equipamento original","Tributar normalmente se não original"],"estado":"auditado_com_gate_documental"},
+  "pdf":{"resumo_curto":"Acessório opcional não original paga IBS e CBS normalmente.","explicacao_cliente":"O benefício do veículo não se estende automaticamente a acessórios adicionados.","documentos_para_confirmar":["Nota fiscal itemizada","Especificação de fábrica"],"disclaimer":"A origem do equipamento precisa ser comprovada."},
+  "auditoria":{"revisado_por":["Codex — auditoria jurídica estruturada"],"evidencias":["backend/data/base_legal/federal/LC_214_2025.txt"],"decisoes":["Regra tratada como segregação, não como perda integral do benefício do veículo."],"ultima_revisao":"2026-08-19"},
+  "pendencias":["Integração ao motor bloqueada até aprovação expressa."]
+}

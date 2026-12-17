@@ -1,0 +1,471 @@
+# Fonte: https://apicenter.estaleiro.serpro.gov.br/documentacao/api-integra-contador/pt/integra_contador/
+# Baixado: 2026-06-08T12:44:11.538Z
+# HTTP 200
+
+Integra Contador - Integra Contador Ir para o conteúdo
+ Integra Contador
+ Integra Contador
+ Integra Contador Introdução
+ Como contratar
+ Guias rápidos Guias rápidos Como autenticar na API
+ Como usar a demonstração da API
+ Cenários de demonstração Cenários de demonstração AUTENTICAPROCURADOR
+ CAIXAPOSTAL
+ CCMEI
+ DCTFWEB
+ DEFIS
+ DTE
+ E-PROCESSO
+ EVENTOSATUALIZACAO
+ MIT
+ PAGTOWEB
+ PARCMEI-ESP
+ PARCMEI
+ PARCSN-ESP
+ PARCSN
+ PERTMEI
+ PERTSN
+ PGDASD
+ PGMEI
+ PNRCONTADOR
+ PROCURACOES
+ REGIMEAPURACAO
+ RELPMEI
+ RELPSN
+ SICALC
+ SITFIS
+ Modelos de autenticação Modelos de autenticação Dotnet
+ Python
+ Demonstração
+ Api Reference
+ Documentação Documentação Integra Contador Integra Contador Índice Base URL
+ Caminhos Apoiar
+ Consultar
+ Declarar
+ Emitir
+ Monitorar
+ Padrões
+ Body
+ Catálogo de Serviços
+ Serviços x Procurações
+ Códigos de retorno
+ Mensagens do Gerenciador
+ Identificador opcional de Requisições
+ Soluções Soluções Visão geral
+ Integra-SN Integra-SN Contexto
+ DEFIS DEFIS Introdução
+ Serviços Serviços Transmitir declaração Transmitir declaração Entrada
+ Saida
+ Consultar declarações
+ Consultar última declaração e recibo
+ Consultar declaração e recibo
+ Exemplos Exemplos Retorno Transmitir declaração
+ Retorno Consultar declarações
+ Retorno Consultar última declaração e recibo
+ Retorno Consultar declaração e recibo
+ Regra da Informação Opcional
+ Mensagens
+ Dados de domínio
+ Changelog
+ PGDAS-D PGDAS-D Introdução
+ Serviços Serviços Entregar declaração mensal Entregar declaração mensal Entrada
+ Saída
+ Gerar DAS
+ Consultar declaração por ano
+ Consultar última declaração recibo
+ Consultar declaração recibo
+ Consultar extrato do DAS
+ Gerar DAS cobrança
+ Gerar DAS de processo
+ Gerar DAS avulso
+ Exemplos Exemplos Retorno Entregar declaração mensal
+ Retorno Gerar DAS
+ Retorno Consultar declaração por ano
+ Retorno Consultar última declaração recibo
+ Retorno Consultar declaração recibo
+ Retorno Consultar extrato do DAS
+ Retorno Gerar DAS Cobrança
+ Retorno Gerar DAS de Processo
+ Retorno Gerar DAS Avulso
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ REGIMEAPURACAO REGIMEAPURACAO Introdução
+ Serviços Serviços Efetuar opção regime
+ Consultar opção regime
+ Consultar anos-calendários
+ Consultar resolução
+ Exemplos Exemplos Retorno Efetuar opção regime
+ Retorno Consultar opção regime
+ Retorno Consultar anos-calendários
+ Retorno Consultar resolução
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-MEI Integra-MEI Contexto
+ PGMEI PGMEI Introdução
+ Serviços Serviços Gerar DAS
+ Gerar DAS código de barras
+ Atualizar benefício
+ Consultar dívida ativa
+ Exemplos Exemplos Retorno Gerar DAS
+ Retorno Gerar DAS código de barras
+ Retorno Atualizar benefício
+ Retorno Consultar dívida ativa
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ CCMEI CCMEI Introdução
+ Serviços Serviços Emitir CCMEI
+ Consultar dados CCMEI
+ Consultar situação cadastral CCMEI
+ Exemplos Exemplos Retorno Emitir CCMEI
+ Retorno Consultar dados CCMEI
+ Retorno Consultar situação cadastral CCMEI
+ Mensagens
+ Glossário
+ Changelog
+ DASN-SIMEI DASN-SIMEI Introdução
+ Serviços Serviços Entregar Declaração
+ Consultar Declaração
+ Emitir DAS de Excesso
+ Exemplos Exemplos Retorno Entregar Declaração
+ Retorno Consultar Declaração
+ Retorno Emitir DAS de Excesso
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-DCTFWeb Integra-DCTFWeb Contexto
+ DCTFWEB DCTFWEB Introdução
+ Serviços Serviços Gerar Documento de Arrecadação
+ Consultar Recibo Transmissão
+ Consultar Relatório Declaração Completa
+ Consultar o XML da Declaração
+ Transmitir Declaração
+ Gerar Documento de Arrecadação para Declaração em Andamento
+ Mensagens
+ Erros comuns ao usar o serviço
+ Dados de domínio
+ Glossário
+ Changelog
+ MIT MIT Introdução
+ Serviços Serviços Encerrar Apuração
+ Consultar Situação Encerramento
+ Consultar apuração
+ Consultar apuração por ano ou mês
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-Parcelamento Integra-Parcelamento Contexto
+ PARCSN PARCSN Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ PARCSN ESPECIAL PARCSN ESPECIAL Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ PERTSN PERTSN Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ RELPSN RELPSN Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ PARCMEI PARCMEI Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ PARCMEI ESPECIAL PARCMEI ESPECIAL Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ PERTMEI PERTMEI Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ RELPMEI RELPMEI Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ Integra-Procurações Integra-Procurações Contexto
+ PROCURACOES PROCURACOES Introdução
+ Serviços Serviços Obter procuração
+ Exemplos Exemplos Retorno obter Procuração - entrada
+ Retorno obter Procuração - saída
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-Sicalc Integra-Sicalc Contexto
+ SICALC SICALC Introdução
+ Serviços Serviços Consolidar Emitir um DARF
+ Apoio de consulta receitas do SICALC
+ Consolidar Emitir o código de barras de um DARF calculado
+ Exemplos Exemplos Apoio de consulta receitas do SICALC
+ Consolidar Emitir o código de barras de um DARF calculado
+ Consolidar emitir um DARF de pessoa física
+ Consolidar emitir um DARF de pessoa jurídica
+ Consolidar emitir um DARF de pessoa jurídica com QRCode
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-CaixaPostal Integra-CaixaPostal Contexto
+ CAIXAPOSTAL CAIXAPOSTAL Introdução
+ Serviços Serviços Obter Lista de Mensagens por Contribuintes
+ Obter Detalhes de uma Mensagem Específica
+ Obter Indicador de Novas Mensagens
+ Exemplos Exemplos Retorno Obter Lista de Mensagens por Contribuintes
+ Retorno Obter Detalhes de uma Mensagem Específica
+ Retorno Obter Indicador de Novas Mensagens
+ Mensagens
+ Glossário
+ Changelog
+ DTE DTE Introdução
+ Serviços Serviços Obter indicador DTE
+ Mensagens
+ Exemplo Exemplo Retorno Obter indicador DTE
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-Pagamento Integra-Pagamento Contexto
+ PGTOWEB PGTOWEB Introdução
+ Serviços Serviços Consulta Pagamentos
+ Conta Consulta Pagamentos
+ Emite Comprovante Pagamento
+ Exemplos Exemplos Retorno Consulta Pagamentos
+ Retorno Conta Consulta Pagamentos
+ Retorno Emite Comprovante Pagamento
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-Sitfis Integra-Sitfis Contexto
+ SITFIS SITFIS Introdução
+ Serviços Serviços Solicitar relatório de situação fiscal
+ Emitir relatório de situação fiscal
+ Exemplos Exemplos Retorno Solicitar relatório de situação fiscal
+ Retorno Emitir relatório de situação fiscal
+ Mensagens
+ Tempo de espera
+ Cache
+ Glossário
+ Changelog
+ Integra-Redesim Integra-Redesim Contexto
+ PNRCONTADOR PNRCONTADOR Introdução
+ Serviços Serviços Consultar Vínculos
+ Emitir Comprovante
+ Consultar Renúncias
+ Solicitar Renúncia
+ Situação Solicitar Renúncia
+ Exemplos Exemplos Retorno Consultar Vínculos
+ Retorno Emitir Comprovante
+ Retorno Consultar Renúncias
+ Retorno Solicitar Renúncia
+ Retorno Situação Solicitar Renúncia
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-eProcesso Integra-eProcesso Contexto
+ E-PROCESSO E-PROCESSO Introdução
+ Serviços Serviços Consultar Processos
+ Exemplos Exemplos Retorno Consultar Processos
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-Contador-Gerenciador Integra-Contador-Gerenciador Contexto
+ AUTENTICAPROCURADOR AUTENTICAPROCURADOR Introdução
+ Termo de Autorização Termo de Autorização Cache
+ Padrões Técnicos
+ Modelo de Assinador Digital Modelo de Assinador Digital Dotnet
+ PHP
+ Serviço Serviço Envio de Termo de Autorização com assinatura digital
+ Exemplo Exemplo Retorno envio XML assinado
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ EVENTOSATUALIZACAO EVENTOSATUALIZACAO Introdução
+ Mapa de eventos
+ Serviços Serviços Solicitar eventos de PF
+ Obter eventos de PF
+ Solicitar eventos de PJ
+ Obter eventos de PJ
+ Exemplos Exemplos Retorno Solicitar eventos de PF
+ Retorno Obter eventos de PF
+ Retorno Solicitar eventos de PJ
+ Retorno Obter eventos de PJ
+ Mensagens
+ Limites
+ Dados de domínio
+ Glossário
+ Changelog
+ Suporte Suporte Como pedir ajuda
+ Dúvidas/FAQ
+ Índice Base URL
+ Caminhos Apoiar
+ Consultar
+ Declarar
+ Emitir
+ Monitorar
+ Padrões
+ Body
+ Integra Contador
+ Base URL
+ Base URL do endereço da Loja de APIs do Serpro:
+ https://gateway.apiserpro.serpro.gov.br/integra-contador/v1/
+ IMPORTANTE
+ Acesse a seção do swagger de Demonstração para experimentar a API.
+ Caminhos
+ Os caminhos para acionar qualquer serviço de negócio estão organizados nos tipos definidos logo abaixo.
+ Apoiar
+ Este tipo refere-se aos serviços auxiliares ou de suporte.
+ URL: https://gateway.apiserpro.serpro.gov.br/integra-contador/v1/Apoiar
+ Consultar
+ É o caminho para os serviços do tipo consulta.
+ URL: https://gateway.apiserpro.serpro.gov.br/integra-contador/v1/Consultar
+ Declarar
+ Este tipo refere-se aos serviços de entrega ou transmissão de declaração.
+ URL: https://gateway.apiserpro.serpro.gov.br/integra-contador/v1/Declarar
+ Emitir
+ É o caminho para os serviços relacionados a emissão de comprovantes, relatórios, guia de recolhimento ou documento de arrecadação.
+ URL: https://gateway.apiserpro.serpro.gov.br/integra-contador/v1/Emitir
+ Monitorar
+ Este tipo refere-se aos serviços de monitoração.
+ URL: https://gateway.apiserpro.serpro.gov.br/integra-contador/v1/Monitorar
+ Informação
+ Acesse a seção do Catálogo de Serviços para descobrir todos os serviços e o tipo de caminho que deve ser utilizado.
+ Padrões
+ RESTFUL/JSON (JavaScript Object Notation);
+ Application/json;
+ URL HTTPS;
+ Método: POST;
+ camelCase;
+ Encode UTF-8;
+ SCAPED STRING para o json do objeto "dados", exemplo:
+ {
+ "dados" : "{\"cnpjBasico\": \"23478643\", \"pa\": \"202001\", \"dataConsolidacao\": null}"
+ }
+ Body
+ O corpo da mensagem de entrada é representado por um objeto JSON com a seguinte estrutura obrigatória:
+ {
+ "contratante" : {
+ "numero" : "string" ,
+ "tipo" : 1
+ },
+ "autorPedidoDados" : {
+ "numero" : "string" ,
+ "tipo" : 1
+ },
+ "contribuinte" : {
+ "numero" : "string" ,
+ "tipo" : 1
+ },
+ "pedidoDados" : {
+ "idSistema" : "string" ,
+ "idServico" : "string" ,
+ "versaoSistema" : "string" ,
+ "dados" : "string"
+ }
+ }
+ Objeto Contratante:
+ Campo Descrição Tipo Obrigatório
+ numero Número do CNPJ completo (incluindo o DV) do contratante do produto na Loja Serpro. Só são aceitos números e sem a máscara de formatação. String (14) SIM
+ tipo Tipo do NI. Só é aceito o valor 2 que significa que o tipo do NI (número indicador) é CNPJ. Number (1) SIM
+ Objeto AutorPedidoDados:
+ Campo Descrição Tipo Obrigatório
+ numero Autor da requisição com o pedido de dados. Pode ser o próprio Contratante, Procurador ou Contribuinte. Esse campo aceita um número de CPF ou CNPJ completo (incluindo o DV). Só são aceitos números e sem a máscara de formatação. String (11) - CPF / String (14) - CNPJ SIM
+ tipo Tipo do NI. Tipo 1 representa o CPF e tipo 2 é CNPJ. Number (1) SIM
+ Objeto Contribuinte:
+ Campo Descrição Tipo Obrigatório
+ numero Número do CNPJ completo (incluindo o DV) do Contribuinte que está sendo realizado alguma operação de obrigação fiscal ou consulta de dados. Esse campo aceita um número de CPF ou CNPJ completo (incluindo o DV). Só são aceitos números e sem a máscara de formatação. String (11) - CPF / String (14) - CNPJ SIM
+ tipo Tipo do NI. Tipo 1 representa o CPF e tipo 2 é CNPJ. Em serviços com envio de contribuinte em lote ou lista é representado por tipo 3 lista de PF e tipo 4 lista PJ. Number (1) SIM
+ Objeto PedidoDados:
+ Campo Descrição Tipo Obrigatório
+ idSistema Identificador do sistema. String SIM
+ idServico Identificador do serviço que contém a funcionalidade do sistema. String SIM
+ versaoSistema Versão do sistema acionado String SIM
+ dados Contém os parâmetros de entrada no sistema acionado. String (SCAPED STRING JSON) SIM
+ 10 de abril de 2026
+ Made with Material for MkDocs

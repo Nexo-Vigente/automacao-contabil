@@ -1,0 +1,150 @@
+{
+  "schema": "serv_art_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "126",
+  "metadata": {
+    "tipo": "SERVICO_ISOLADO_LEI",
+    "tema": "Regras gerais dos regimes diferenciados",
+    "status_auditoria": "auditado",
+    "escopo_auditado": "LC 214/2025 art. 126, caput e §§ 1º a 6º, na redação compilada com a LC 227/2026.",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "fonte_metodo": "LC 214/2025 compilada local + fontes oficiais registradas; sem inferência CNAE"
+  },
+  "regra_tributaria": {
+    "tipo": "regra_geral_regimes_diferenciados",
+    "rotulo": "regra geral dos regimes diferenciados",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "condicoes": [
+      "Atender aos requisitos próprios do regime específico.",
+      "Importação somente no que couber e para bens e serviços previstos.",
+      "Reduções percentuais são aplicadas sobre as alíquotas-padrão do IBS e da CBS de cada ente federativo.",
+      "Crédito presumido condicionado a documento fiscal eletrônico emitido pelo adquirente, identificação do fornecedor e efetivo pagamento ao fornecedor.",
+      "Acréscimo, exclusão ou substituição de operações beneficiadas depende do procedimento constitucional, ressalvadas as hipóteses e o limite do § 3º."
+    ],
+    "excecoes": [
+      "Remessas internacionais no RTS não recebem a extensão do § 1º, ressalvados produtos acabados pertencentes a classes de medicamentos importados por pessoa física para uso próprio ou individual.",
+      "As exceções do § 3º à regra de alteração do § 2º somente operam se o efeito conjunto de cada período de revisão não elevar em mais de 0,02 ponto percentual nenhuma das três alíquotas de referência indicadas."
+    ],
+    "regra_operacional": "NBS, descrição ou grupo são evidência de escopo, nunca concessão automática; validar operação, destinatário, prestador e documentação."
+  },
+  "base_normativa": {
+    "principal": [
+      {
+        "norma": "LC 214/2025, compilada com alterações posteriores",
+        "artigo": "126",
+        "texto": "Art. 126.\nFicam instituídos regimes diferenciados do IBS e da CBS, de maneira\nuniforme em todo o território nacional, conforme estabelecido neste\nTítulo, com a aplicação de alíquotas reduzidas ou com a concessão de\ncréditos presumidos, assegurados os respectivos ajustes nas alíquotas de\nreferência do IBS e da CBS, com vistas a reequilibrar a arrecadação.\n§ 1º\nAtendidos os requisitos próprios, os regimes diferenciados de que trata\neste Capítulo aplicam-se, no que couber, à importação dos bens e\nserviços nele previstos.\n§ 2º A\nalteração das operações com bens ou com serviços beneficiadas pelos\nregimes diferenciados de que trata este Capítulo, mediante acréscimo,\nexclusão ou substituição, somente entrará em vigor após o cumprimento do\ndisposto nos §§ 9º e\n11 do art. 156-A da Constituição Federal.\n§ 3º O\ndisposto no § 2º deste artigo não se aplica às hipóteses de que tratam o\n§ 2º do art. 131, o § 2º do art. 132, o art. 134, o § 10 do art. 138, o\n§ 2º do art. 144, o § 2º do art. 145 e o § 3º do art. 146 desta Lei\nComplementar desde que seus efeitos, considerados conjuntamente a cada\nperíodo de revisão, não resultem em elevação superior a 0,02 (dois\ncentésimos) ponto percentual da alíquota de referência da CBS, da\nalíquota de referência estadual do IBS ou da alíquota de referência\nmunicipal do IBS.\n§ 4º As\nreduções de alíquotas de que trata este Título serão aplicadas sobre as\nalíquotas-padrão do IBS e da CBS de cada ente federativo, fixadas na\nforma do art. 14 desta Lei Complementar.\n§ 5º A\napropriação dos créditos presumidos previstos neste Título fica\ncondicionada:\nI - à emissão\nde documento fiscal eletrônico relativo à operação pelo adquirente, com\nidentificação do respectivo fornecedor; e\nII - ao\nefetivo pagamento ao fornecedor.\n§ 6º O disposto no § 1º deste artigo não se aplica às remessas\ninternacionais sujeitas ao Regime de Tributação Simplificada (RTS),\nexceto na hipótese de produtos acabados pertencentes a classes de\nmedicamentos importados por pessoa física para uso próprio ou\nindividual.\n(Incluído pela Lei Complementar nº\n227, de 2026)\nCAPÍTULO II\nDA REDUÇÃO EM TRINTA POR CENTO DAS ALÍQUOTAS DO IBS E DA CBS",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+        "fontes_oficiais": [
+          "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+        ]
+      }
+    ],
+    "correlacionada": [
+      {
+        "norma": "LC 214/2025",
+        "artigo": "14",
+        "funcao": "remissão expressa ou bloco necessário ao tratamento"
+      },
+      {
+        "norma": "LC 214/2025",
+        "artigo": "131",
+        "funcao": "remissão expressa ou bloco necessário ao tratamento"
+      },
+      {
+        "norma": "LC 214/2025",
+        "artigo": "132",
+        "funcao": "remissão expressa ou bloco necessário ao tratamento"
+      },
+      {
+        "norma": "LC 214/2025",
+        "artigo": "134",
+        "funcao": "remissão expressa ou bloco necessário ao tratamento"
+      },
+      {
+        "norma": "LC 214/2025",
+        "artigo": "138",
+        "funcao": "remissão expressa ou bloco necessário ao tratamento"
+      },
+      {
+        "norma": "LC 214/2025",
+        "artigo": "144",
+        "funcao": "remissão expressa ou bloco necessário ao tratamento"
+      },
+      {
+        "norma": "LC 214/2025",
+        "artigo": "145",
+        "funcao": "remissão expressa ou bloco necessário ao tratamento"
+      },
+      {
+        "norma": "LC 214/2025",
+        "artigo": "146",
+        "funcao": "remissão expressa ou bloco necessário ao tratamento"
+      }
+    ],
+    "anexos": []
+  },
+  "mapa_operacional": {
+    "modelo": "lei_operacao_primeiro",
+    "entra": [
+      "Operação abrangida por um benefício previsto nos capítulos seguintes e que satisfaça cumulativamente os requisitos próprios desse benefício e as regras gerais aplicáveis do art. 126."
+    ],
+    "duvida": [
+      "Descrição fiscal genérica, classificação incompleta, ausência de prova do destinatário/prestador ou conflito entre regimes."
+    ],
+    "excluido": [
+      "Extensão à importação para remessas internacionais no RTS, ressalvada a exceção legal de medicamentos acabados importados por pessoa física para uso próprio ou individual."
+    ],
+    "gates": [
+      "Atender aos requisitos próprios do regime específico.",
+      "Importação somente no que couber e para bens e serviços previstos.",
+      "Redução calculada sobre a alíquota-padrão de cada ente, conforme art. 14.",
+      "Crédito presumido condicionado a documento fiscal eletrônico emitido pelo adquirente, identificação do fornecedor e efetivo pagamento.",
+      "Alterações de listas ou operações submetidas ao procedimento constitucional ou à exceção limitada do § 3º."
+    ],
+    "prioridade": "Operação e lei prevalecem; NBS é prova de escopo; CNAE não foi inferido."
+  },
+  "codigos_expressos": {
+    "nbs": [],
+    "cnae": []
+  },
+  "pdf": {
+    "resumo_curto": "Define as regras gerais dos regimes diferenciados; não concede sozinho redução ou crédito presumido.",
+    "explicacao_cliente": "O art. 126 organiza como os benefícios dos artigos seguintes funcionam: exige os requisitos próprios de cada regime, permite sua aplicação às importações no que couber, define a base percentual da redução e condiciona créditos presumidos à documentação e ao pagamento. Ele não enquadra uma atividade ou produto por si só.",
+    "documentos_para_confirmar": [
+      "Nota fiscal e descrição do serviço.",
+      "Contrato e identificação de prestador e adquirente.",
+      "Prova do gate setorial aplicável."
+    ],
+    "disclaimer": "Material tecnológico e informativo; a aplicação deve ser validada pelo contador responsável com base na operação e na legislação vigente."
+  },
+  "teses": [],
+  "auditoria": {
+    "revisado_por": [
+      "OpenAI Codex — revisão técnica assistida; decisão profissional permanece com o contador responsável"
+    ],
+    "evidencias": [
+      "backend/data/base_legal/federal/LC_214_2025.txt"
+    ],
+    "decisoes": [
+      "Classificado como regra geral de regimes diferenciados, não como regime específico nem benefício autônomo.",
+      "Nenhum percentual, fator, NCM, NBS ou CNAE foi atribuído ao art. 126.",
+      "A extensão às importações depende simultaneamente do benefício setorial, de seus requisitos e da expressão legal 'no que couber'.",
+      "O § 5º disciplina somente a apropriação dos créditos presumidos deste Título; não é regra geral para crédito ordinário.",
+      "A exclusão do RTS limita a extensão do § 1º e preserva apenas a exceção literal de medicamentos do § 6º."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Monitorar alterações normativas e regulamentação superveniente.",
+    "Não criar ponte CNAE/NBS/NCM: o artigo não contém rol de códigos e não concede benefício autônomo.",
+    "Na futura integração, aplicar esta fonte como gate compartilhado, nunca como perfil tributário isolado.",
+    "Manter desligado do motor até deliberação."
+  ]
+}

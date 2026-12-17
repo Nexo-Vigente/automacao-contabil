@@ -1,0 +1,227 @@
+# PGDAS — Regras para escolha de idAtividade (gerado localmente)
+# Fonte principal: Manual PGDAS-D 2018 item 6.5 + domínio Serpro Integra Contador (ids 1–43)
+# Gerado: 2026-06-10T23:05:54.949Z
+
+## Árvore de decisão (ordem prática)
+
+1. NATUREZA DA RECEITA (o que foi vendido/prestado)
+   → Revenda / industrialização / locação / serviço / comunicação+transporte interestadual / IPI+ISS
+   → Define o ITEM do Manual (1 a 14), não o id numérico ainda.
+
+2. NFS-e DO MÊS (fato gerador ISS — LC 116/2003)
+   → Código de serviço municipal ou cTribNac (lista LC 116)
+   → Discriminação (obra, evento, transporte, construção)
+   → Ex.: 16.01 = transporte municipal → Manual item 8 (NÃO item 7 genérico)
+
+3. ISS NA NOTA
+   → Retido? (sim → id com retenção/substituição ISS)
+   → Devido ao município do prestador ou de outro? (par 25↔26, 13↔14, etc.)
+
+4. CNAE + ANEXO SIMPLES (LC 123/2006)
+   → Anexo III / IV / V — define alíquota e se tem Fator R
+   → Auxiliar: não substitui código LC 116 da nota
+
+5. ICMS (quando item 1, 3, 11)
+   → ST/substituto vs substituído → ids 1↔2, 4↔5, 34↔35
+
+6. REGIME DE APURAÇÃO
+   → Competência vs caixa (qual receita entra no PA)
+
+## Mapeamento Manual item 6.5 → ids Serpro (Integra Contador)
+
+| Item Manual | Descrição resumida | ids Serpro |
+|-------------|-------------------|------------|
+| 1 | Revenda sem ST/monofásica | 1 |
+| 1 | Revenda com ST/monofásica (substituído ICMS) | 2 |
+| 2 | Revenda exterior | 3 |
+| 3 | Industrializada sem ST | 4 |
+| 3 | Industrializada com ST | 5 |
+| 4 | Industrializada exterior | 6 |
+| 5 | Locação móveis | 7 |
+| 6 | Locação exterior | 8 |
+| 7 | Serviços genéricos (Anexo III/IV, fator R, ISS próprio/outro/retido) | 9–18 |
+| 8 | Construção 7.02/7.05 LC 116 | 19–24 |
+| 8 | Transporte coletivo municipal 16.01 LC 116 | 25–27 |
+| 9 | Serviços exterior | 28–31 |
+| 10 | Construção exterior | 32–33 |
+| 11 | Comunicação / transporte intermunicipal art. 17 VI LC 123 | 34–37 |
+| 12 | Comunicação/transporte exterior | 38–39 |
+| 13 | IPI + ISS simultâneos | 40–42 |
+| 14 | IPI + ISS exterior | 43 |
+
+## O que NÃO basta sozinho
+
+- CNPJ / razão social → identifica empresa, não classifica receita do mês
+- Só CNAE principal → pode divergir da nota (ex.: CNAE fretamento intermunicipal + NFS-e código 16.01)
+- Só tabela ids Serpro → sem nota não dá para saber ISS próprio vs outro município
+- Só valor da receita → não define natureza
+
+## O que é obrigatório por competência
+
+- Todas as NFS-e xml/manual do PA (código, tomador, endereço, ISS, discriminação)
+- Sede do prestador (município/UF)
+- CNAEs cadastrados + anexo SN
+- Tabela ids 1–43 + trecho Manual item 6.5 (abaixo)
+
+---
+
+6.5. ATIVIDADES ECONÔMICAS COM RECEITA NO PERÍODO DE APURAÇÃO
+
+As atividades econômicas e as receitas correspondentes deverão ser informadas por estabelecimento (matriz e filiais). O
+aplicativo apresenta uma aba para cada estabelecimento, conforme seta abaixo, para que sejam indicadas as atividades
+econômicas com receita no período de apuração (PA).
+
+Para empresa que optou pelo Regime de Competência: selecione as atividades com receita auferida no PA.
+
+Para empresa que optou pelo Regime de Caixa: selecione as atividades com receita recebida no PA.
+
+
+
+
+O contribuinte deverá considerar, destacadamente, para fins de cálculo, as receitas conforme abaixo:
+
+1 - Revenda de mercadorias, exceto para o exterior:
+    •   Sem substituição tributária/tributação monofásica/antecipação com encerramento de tributação (o substituto
+        tributário do ICMS deve utilizar essa opção)
+    •   Com substituição tributária/tributação monofásica/antecipação com encerramento de tributação (o substituído
+        tributário do ICMS deve utilizar essa opção)
+
+2 - Revenda de mercadorias para o exterior
+
+3 - Venda de mercadorias industrializadas pelo contribuinte, exceto para o exterior:
+     • Sem substituição tributária/tributação monofásica/antecipação com encerramento de tributação (o substituto
+        tributário do ICMS deve utilizar essa opção)
+     • Com substituição tributária/tributação monofásica/antecipação com encerramento de tributação (o substituído
+        tributário do ICMS deve utilizar essa opção)
+
+4 - Venda de mercadorias industrializadas pelo contribuinte para o exterior
+
+5 - Locação de bens móveis, exceto para o exterior
+
+6 - Locação de bens móveis para o exterior
+
+
+
+
+Voltar ao Sumário                                                                                                   23
+7 - Prestação de Serviços, exceto para o exterior:
+     • Escritórios de serviços contábeis autorizados pela legislação municipal a pagar o ISS em valor fixo em guia do
+        Município
+     • Sujeitos ao fator “r”, sem retenção/substituição tributária de ISS, com ISS devido a outro(s) Município(s)
+     • Sujeitos ao fator “r”, sem retenção/substituição tributária de ISS, com ISS devido ao próprio Município do
+        estabelecimento
+     • Sujeitos ao fator “r”, com retenção/substituição tributária de ISS
+     • Não sujeitos ao fator “r” e tributados pelo Anexo III, sem retenção/substituição tributária de ISS, com ISS devido
+        a outro(s) Município(s)
+     • Não sujeitos ao fator “r” e tributados pelo Anexo III, sem retenção/substituição tributária de ISS, com ISS devido
+        ao próprio Município do estabelecimento
+     • Não sujeitos ao fator “r” e tributados pelo Anexo III, com retenção/substituição tributária de ISS
+     • Sujeitos ao Anexo IV, sem retenção/substituição tributária de ISS, com ISS devido a outro(s) Município(s)
+     • Sujeitos ao Anexo IV, sem retenção/substituição tributária de ISS, com ISS devido ao próprio Município do
+        estabelecimento
+     • Sujeitos ao Anexo IV, com retenção/substituição tributária de ISS
+
+8 - Prestação de Serviços relacionados nos subitens 7.02, 7.05 e 16.1 da lista anexa à LC 116/2003, exceto para o exterior
+     • Serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e
+         tributados pelo Anexo III, sem retenção/substituição tributária de ISS, com ISS devido a outro(s) Município(s)
+     • Serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e
+         tributados pelo Anexo III, sem retenção/substituição tributária de ISS, com ISS devido ao próprio Município do
+         estabelecimento
+     • Serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e
+         tributados pelo Anexo III, com retenção/substituição tributária de ISS
+     • Serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e
+         tributados pelo Anexo IV, sem retenção/substituição tributária de ISS, com ISS devido a outro(s) Município(s)
+     • Serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e
+         tributados pelo Anexo IV, sem retenção/substituição tributária de ISS, com ISS devido ao próprio Município do
+         estabelecimento
+     • Serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e
+         tributados pelo Anexo IV, com retenção/substituição tributária de ISS
+     • Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros, sem
+         retenção/substituição tributária de ISS, com ISS devido a outro(s) Município(s)
+     • Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros, sem
+         retenção/substituição tributária de ISS, com ISS devido ao próprio Município do estabelecimento
+     • Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros, com
+         retenção/substituição tributária de ISS
+
+9 - Prestação de Serviços para o exterior:
+     • Escritórios de serviços contábeis autorizados pela legislação municipal a pagar o ISS em valor fixo em guia do
+        Município
+     • Sujeitos ao fator “r”
+     • Não sujeitos ao fator “r” e tributados pelo Anexo III
+     • Sujeitos ao Anexo IV
+
+10 - Prestação de Serviços relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003, para o exterior
+    • Serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e
+        tributados pelo Anexo III
+
+
+
+Voltar ao Sumário                                                                                                      24
+    •   Serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e
+        tributados pelo Anexo IV
+
+11 - Serviços de comunicação; de transporte intermunicipal e interestadual de carga; e de transporte intermunicipal e
+interestadual de passageiros autorizados no inciso VI do art. 17 da LC 123, exceto para o exterior
+     • Transporte sem substituição tributária de ICMS (o substituto tributário deve utilizar essa opção)
+     • Transporte com substituição tributária de ICMS (o substituído tributário deve utilizar essa opção)
+     • Comunicação sem substituição tributária de ICMS (o substituto tributário deve utilizar essa opção)
+     • Comunicação com substituição tributária de ICMS (o substituído tributário deve utilizar essa opção)
+
+12 - Serviços de comunicação; de transporte intermunicipal e interestadual de carga; e de transporte intermunicipal e
+interestadual de passageiros autorizados no inciso VI do art. 17 da LC 123, para o exterior
+     • Transporte
+     • Comunicação
+
+13 - Atividades com incidência simultânea de IPI e de ISS, exceto para o exterior
+    • Sem retenção/substituição tributária de ISS, com ISS devido a outro(s) Município(s)
+    • Sem retenção/substituição tributária de ISS, com ISS devido ao próprio Município do estabelecimento
+    • Com retenção/substituição tributária de ISS
+
+14 - Atividades com incidência simultânea de IPI e de ISS para o exterior
+
+     ATENÇÃO!
+ Considera-se exportação de serviços para o exterior a prestação de serviços para pessoa física ou jurídica residente
+ ou domiciliada no exterior, cujo pagamento represente ingresso de divisas, exceto quanto aos serviços desenvolvidos
+ no Brasil cujo resultado aqui se verifique. (Base Normativa: art. 25, §4º da Resolução CGSN 140/2018)
+
+Para obter INFORMAÇÕES sobre as atividades econômicas enquadradas em cada item, clicar sobre o botão “?”,
+conforme figura abaixo:
+
+
+
+
+Voltar ao Sumário                                                                                                  25
+Serão exibidas informações adicionais sobre o item.
+
+
+
+
+Se assinalado Com substituição tributária/tributação monofásica/antecipação com encerramento de tributação,
+pelo menos uma das opções abaixo deverá ser selecionada, para que o aplicativo prossiga:
+
+    •   COFINS – Tributação monofásica;
+    •   COFINS – Substituição tributária;
+    •   PIS – Tributação monofásica;
+    •   PIS – Substituição tributária;
+    •   ICMS – Antecipação com encerramento de tributação; e
+    •   ICMS – Substituição tributária.
+
+Se assinalado “Transporte sem substituição tributária de ICMS”, o usuário selecionará a Unidade da Federação (UF)
+onde se iniciou a prestação do serviço (por padrão), consta a UF do estabelecimento).
+
+Se assinalado “Comunicação sem substituição tributária de ICMS”, o usuário selecionará a Unidade da Federação
+(UF) para a qual o ICMS é devido (por padrão), consta a UF do estabelecimento)
+
+Se precisar subdividir o valor da receita COM substituição tributária (parte da receita tem substituição de ICMS e a outra
+parte tem tributação monofásica de PIS e Cofins, hipoteticamente), basta clicar no botão “+” na extremidade direita da
+tela.
+
+
+
+
+      ATENÇÃO!
+ Ao selecionar as opções de detalhamento da receita, esteja certo de que sua escolha atende a legislação
+ referente aos tributos incidentes.
+
+
+Voltar ao Sumário                                                                                                      26

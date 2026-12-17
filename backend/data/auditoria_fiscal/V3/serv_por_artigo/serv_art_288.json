@@ -1,0 +1,58 @@
+{
+  "schema": "serv_art_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "288",
+  "metadata": {"tipo":"REGIME_CNAE_OPERACAO","tema":"Agências de turismo","status_auditoria":"auditado_com_duvidas_deliberadas","escopo_auditado":"LC 214/2025 compilada, arts. 288 a 291; Resolução CGIBS nº 6/2026 e Decreto nº 12.955/2026, arts. 417 a 420.","escopo_pendente":"Integração futura; proxies CNAE/NBS permanecem subordinados à operação e à documentação.","plugado_no_motor":false,"gerado_em":"2026-08-19","fonte_decisoes":"decisoes_estudo_enquadramento.md § 0-SERV-ART"},
+  "regra_tributaria": {
+    "tipo": "regime_especifico_agencias_turismo",
+    "rotulo": "−40%",
+    "fator": 0.6,
+    "reducao_percentual": 40,
+    "artigo_percentual": "289, II, combinado com 281",
+    "base_calculo": {"intermediacao":"Valor total da operação menos repasses documentados aos fornecedores intermediados.","fornecimento_direto":"Valor integral da operação.","adicoes":"Margem, acréscimos, comissões e incentivos de terceiros vinculados à atuação da agência integram a base."},
+    "creditos": {"adquirente":"Permitido no serviço de intermediação (art. 290).","agencia":"Permitidos nas aquisições, vedado crédito sobre valores deduzidos da base (art. 291)."},
+    "nota_critica": "O art. 288 institui o regime; a base e a remissão à redução de 40% estão no art. 289. Intermediação e fornecimento direto têm bases diferentes."
+  },
+  "base_normativa": {
+    "principal": [
+      {"norma":"LC 214/2025 compilada","artigo":"288","funcao":"institui regime específico para serviços de agências de turismo","fonte":"backend/data/base_legal/federal/LC_214_2025.txt"},
+      {"norma":"LC 214/2025 compilada","artigo":"289","funcao":"base líquida da intermediação e alíquota da hotelaria/parques, reduzida em 40% pelo art. 281","fonte":"backend/data/base_legal/federal/LC_214_2025.txt"},
+      {"norma":"LC 214/2025 compilada","artigo":"290","funcao":"crédito do adquirente na intermediação","fonte":"backend/data/base_legal/federal/LC_214_2025.txt"},
+      {"norma":"LC 214/2025 compilada","artigo":"291","funcao":"créditos da agência e vedação sobre repasses deduzidos","fonte":"backend/data/base_legal/federal/LC_214_2025.txt"}
+    ],
+    "correlacionada": [
+      {"norma":"LC 214/2025 compilada","artigo":"281","funcao":"reduz em 40% as alíquotas de hotelaria e parques, às quais o art. 289, II remete","fonte":"backend/data/base_legal/federal/LC_214_2025.txt"},
+      {"norma":"Resolução CGIBS nº 6/2026","tributo":"IBS","fonte":"backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_6_2026.txt","dispositivos":[{"artigo":"417","funcao":"define intermediação remunerada, fornecimento direto e exemplos"},{"artigo":"418","funcao":"bases e documentação dos repasses"},{"artigo":"419","funcao":"crédito do adquirente"},{"artigo":"420","funcao":"créditos da agência"}]},
+      {"norma":"Decreto nº 12.955/2026","tributo":"CBS","fonte":"backend/data/base_legal/infralegais/DECRETO_12955_2026.txt","dispositivos":[{"artigo":"417","funcao":"define intermediação remunerada, fornecimento direto e exemplos"},{"artigo":"418","funcao":"bases e documentação dos repasses"},{"artigo":"419","funcao":"crédito do adquirente"},{"artigo":"420","funcao":"créditos da agência"}]}
+    ],
+    "anexos": [],
+    "codigos_expressos_na_lei": [],
+    "codigos_indicativos_externos": {"item_lc116":"09.02","nbs_familia":"1.1805.*","cClassTrib":"200051","nota":"Códigos são pontes operacionais, não texto expresso da LC 214."}
+  },
+  "blocos_operacionais": {
+    "intermediacao_remunerada": {"gates_cumulativos":["agência atua entre fornecedor e usuário","operação é serviço turístico do art. 417, §2º","repasses coincidem com documentos fiscais dos fornecedores","documento do fornecedor referencia o documento da agência","comissões e incentivos são incluídos na base"],"base":"valor total menos repasses comprovados","credito_adquirente":true},
+    "fornecimento_direto": {"gates_cumulativos":["a agência fornece diretamente serviço turístico","não há dedução de repasses como se fosse mera intermediação","receitas e acréscimos vinculados integram a base"],"base":"valor integral da operação","credito_adquirente":"Não estender automaticamente a permissão específica do art. 290, que menciona intermediação."}
+  },
+  "mapa_operacional": {
+    "regra": "Regime da operação, não benefício concedido por CNAE. CNAEs 7911/7912 são proxies fortes; 7990 é residual e fica em dúvida.",
+    "metodo": "CONCLA + item/NBS + contrato + documento fiscal + identificação intermediação versus fornecimento direto.",
+    "entra": [
+      {"cnae":"7911200","forma":"7911-2/00","nome_completo":"Agências de viagens","bloco":"intermediacao_remunerada","certeza":"candidato_forte_condicionado","porque":"CNAE nominativo; confirmar operação do art. 417 e documentação dos repasses."},
+      {"cnae":"7912100","forma":"7912-1/00","nome_completo":"Operadores turísticos","bloco":"fornecimento_direto","certeza":"candidato_forte_condicionado","porque":"CNAE nominativo de operador; confirmar se fornece diretamente ou intermedeia, pois a base muda."}
+    ],
+    "duvida": [
+      {"cnae":"7990200","forma":"7990-2/00","nome_completo":"Serviços de reservas e outros serviços de turismo não especificados anteriormente","bloco":"residual_reservas_outros","vira_flag":true,"porque":"Pode ser reserva/agenciamento abrangido ou guia/outro serviço. CNAE residual não fecha a natureza da operação."}
+    ],
+    "excluido": [
+      {"cnae":"4929901","forma":"4929-9/01","nome_completo":"Fretamento rodoviário municipal","porque":"Transporte com veículo próprio não é, por si, agência de turismo."},
+      {"cnae":"4929902","forma":"4929-9/02","nome_completo":"Fretamento intermunicipal, interestadual e internacional","porque":"Operação de transporte; analisar regime próprio."},
+      {"cnae":"4929903","forma":"4929-9/03","nome_completo":"Excursões em veículos próprios, municipal","porque":"Veículo próprio caracteriza transporte, não intermediação de agência."},
+      {"cnae":"4929904","forma":"4929-9/04","nome_completo":"Excursões em veículos próprios, intermunicipal, interestadual e internacional","porque":"Veículo próprio caracteriza transporte, não intermediação de agência."},
+      {"codigo_servico":"09.03","nbs":"1.1805.50.00","nome_completo":"Guias de turismo","porque":"Guia isolado não integra automaticamente a definição de agência do art. 417; tabela fiscal não amplia a norma."}
+    ]
+  },
+  "teses": {"status":"auditadas","geral_artigo":"O regime alcança a operação real de agência: intermediação remunerada ou fornecimento direto de serviço turístico. A redução é de 40%, por remissão do art. 289, II ao art. 281; a base líquida só vale para repasses comprovados na intermediação.","resumo_didatico":"Agência que intermedeia tributa sua receita líquida documentada; operadora que fornece diretamente tributa o valor integral. Ambas usam 60% da alíquota de referência, mas a prova e a base são diferentes.","preferencia_pdf":["tesev2","porque"]},
+  "pdf": {"leitura_normativa":{"regra_geral":"Mostrar −40%, tipo da operação, base utilizada e documentos dos repasses.","separacoes_obrigatorias":["intermediação x fornecimento direto","repasses dedutíveis x margem/comissão","agência x hotelaria","agência x transporte próprio","agência x guia"]},"alertas":["Dedução depende de coincidência e referência entre documentos fiscais.","Crédito do adquirente está expressamente permitido na intermediação.","CNAE 7990 exige confirmação."],"exemplos_cliente":[{"titulo":"Passagem e hotel intermediados","resultado":"−40% sobre valor menos repasses documentados","base":"arts. 289 e 281"},{"titulo":"Pacote fornecido diretamente pela operadora","resultado":"−40% sobre valor integral","base":"Reg. arts. 417–418"},{"titulo":"Excursão em ônibus próprio","resultado":"Fora deste regime; analisar transporte","base":"operação efetiva"}]},
+  "auditoria": {"status":"auditado_com_duvidas_deliberadas","data_consulta_fontes":"2026-08-19","fontes_oficiais_online":["https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm","https://www.cgibs.gov.br/resolucoes","https://legislacao.presidencia.gov.br/atos/?ano=2026&ato=e6bcXWE50djpWT8ec&data=29%2F04%2F2026&numero=12955&tipo=DEC"],"certeza":{"texto_normativo":"100_lei_regulamento","percentual":"100_lei_por_remissao","bases_calculo":"100_lei_regulamento","classificacao_cnae":"auditada_com_duvida_residual"},"limites":["A LC não lista CNAEs ou NBS.","Código fiscal não substitui contrato e documentos.","O art. 290 permite crédito do adquirente apenas na intermediação."],"conteudo_anterior_preservado":{"schema":"serv_art","versao":"0.1.0-stub","status":"pendente_refazer","plugado_no_motor":false}},
+  "pendencias": [{"id":"cnae_7990","status":"duvida_deliberada","descricao":"Manter com e sem redutor até confirmar reserva/agenciamento versus guia/outro."},{"id":"integracao_motor","status":"pendente_tecnica","descricao":"Não compilar nem plugar antes de auditoria final e aprovação."}]
+}

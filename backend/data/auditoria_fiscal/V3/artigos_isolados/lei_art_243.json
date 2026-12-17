@@ -1,0 +1,91 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "243",
+  "metadata": {
+    "bloco_normativo": "planos_saude",
+    "tema": "Planos de assistência à saúde",
+    "papel": "aplicacao_extensiva",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "aplicacao_extensiva",
+    "reducao_percentual": 30,
+    "fator": 0.7,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Objeto: Os planos de assistência à saúde de animais domésticos ficam sujeitos ao disposto nos arts. 234 a 242 desta Lei Complementar, com exceção das alíquotas aplicáveis, que serão nacionalmente uniformes e corresponderão à soma das alíquotas de referência de cada esfera federativa, reduzidas em 30%… Créditos: Os planos de assistência à saúde de animais domésticos ficam sujeitos ao disposto nos arts. 234 a 242 desta Lei Complementar, com exceção das alíquotas aplicáveis, que serão nacionalmente uniformes e corresponderão à soma das alíquotas de referência de cada esfera federativa, reduzidas em 30% (trinta por cento), vedado o crédito ao adquirente. Produção de efeitos: o artigo não expressa marco temporal autônomo; observar a vigência geral e as remissões."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "243",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 243.\nOs planos de\nassistência à saúde de animais domésticos ficam sujeitos ao disposto nos\narts. 234 a 242 desta Lei Complementar, com exceção das alíquotas\naplicáveis, que serão nacionalmente uniformes e corresponderão à soma\ndas alíquotas de referência de cada esfera federativa, reduzidas em 30%\n(trinta por cento), vedado o crédito ao adquirente.\nCAPÍTULO IV\nDOS CONCURSOS DE PROGNÓSTICOS\nSeção I\nDisposições Gerais"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      "Remissão expressa ao art. 234 a 242; confirmar diploma e contexto na auditoria sistemática."
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Os planos de assistência à saúde de animais domésticos ficam sujeitos ao disposto nos arts. 234 a 242 desta Lei Complementar, com exceção das alíquotas aplicáveis, que serão nacionalmente uniformes e corresponderão à soma das alíquotas de referência de cada esfera federativa, reduzidas em 30%…"
+    ],
+    "duvida": [
+      "Confirmar na auditoria a aplicação do art. 243 à operação concreta e a documentação de seus requisitos.",
+      "Verificar conjuntamente as remissões expressas aos arts. 234 a 242."
+    ],
+    "excluido": [
+      "Os planos de assistência à saúde de animais domésticos ficam sujeitos ao disposto nos arts. 234 a 242 desta Lei Complementar, com exceção das alíquotas aplicáveis, que serão nacionalmente uniformes e corresponderão à soma das alíquotas de referência de cada esfera federativa, reduzidas em 30% (trinta por cento), vedado o crédito ao adquirente."
+    ],
+    "gates": [],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Os planos de assistência à saúde de animais domésticos ficam sujeitos ao disposto nos arts. 234 a 242 desta Lei Complementar, com exceção das alíquotas aplicáveis, que serão nacionalmente uniformes e corresponderão à soma das alíquotas de referência de cada esfera federativa, reduzidas em 30%…",
+    "explicacao_cliente": "O art. 243 os planos de assistência à saúde de animais domésticos ficam sujeitos ao disposto nos arts. 234 a 242 desta Lei Complementar, com exceção das alíquotas aplicáveis, que serão nacionalmente uniformes e corresponderão à soma das alíquotas de referência de cada esfera federativa, reduzidas em 30%… A aplicação depende da confirmação dos fatos, documentos e demais dispositivos expressamente relacionados.",
+    "documentos_para_confirmar": [
+      "Contrato do plano, identificação do prestador e beneficiário, contraprestações, indenizações e pagamentos.",
+      "Memória de cálculo e escrituração dos créditos de IBS e CBS."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material por texto compilado"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada com alterações da LC 227/2026 — texto local e fontes oficiais registradas na base normativa."
+    ],
+    "decisoes": [
+      "Plano de animal doméstico herda arts. 234–242, mas usa redução de 30%, fator 0,70, e veda crédito ao adquirente.",
+      "Atendimento veterinário avulso não é plano."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar contrato de plano para animal doméstico e entidade/operador abrangido.",
+    "Manter fora do motor até autorização após consolidação da auditoria."
+  ]
+}

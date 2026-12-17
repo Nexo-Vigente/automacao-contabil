@@ -1,0 +1,964 @@
+{
+  "schema": "ncm_art_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "144",
+  "tipo": "LISTA",
+  "status": "auditado_com_duvidas_deliberadas",
+  "plugado_no_motor": false,
+  "gerado_em": "2026-08-12",
+  "gerado_como": "gerar-ncm-art-por-artigo.js — LC_214 + helpers reforma-gerar-ncm-redutor-v2 + universo Siscomex + cruzamento ncm_redutor_v2 — SEM OpenAI",
+  "fonte_decisoes": "decisoes_estudo_enquadramento.md § 0-NCM-ART",
+  "ideia": {
+    "o_que": "Dispositivos médicos com alíquota zero — Anexo XII",
+    "porque_arquivo_separado": "Um JSON por artigo de produto para auditar e, depois, plugar sem misturar com atividade/CNAE.",
+    "camada": "PRODUTO (NCM) — CNAE não concede o redutor.",
+    "nao_confundir": [
+      "131"
+    ]
+  },
+  "lei": {
+    "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+    "caput": "Art. 144 — hipótese própria de alíquota zero; conferir adquirente, anexo e demais condições legais.",
+    "paragrafos": [],
+    "artigos_relacionados": [
+      {
+        "artigo": "131",
+        "papel": "Redução de 60% em hipótese distinta; não combinar os tratamentos."
+      }
+    ]
+  },
+  "regra_operacional": {
+    "entra": "NCM do Anexo XII com todos os gates do art. 144 comprovados.",
+    "duvida": "NCM compatível sem prova dos demais requisitos → dúvida.",
+    "excluido": "Hipótese apenas do art. 131 ou fora do anexo.",
+    "prioridade": "Alíquota zero do art. 144 somente após confirmação dos gates."
+  },
+  "anexos": [
+    {
+      "anexo": "XII",
+      "titulo": "Dispositivos médicos zero (art.144 I · Anexo XII) — fronteira",
+      "artigo_caput": "144",
+      "redutor": "zero",
+      "fator": 0,
+      "itens": [
+        {
+          "item": 1,
+          "descricao": "Aparelhos de eletrodiagnóstico (incluídos os aparelhos de exploração funcional e os de verificação de parâmetros fisiológicos) 1.1 Eletrocardiógrafos 9018.11.00 1.2 Eletroencefalógrafos 9018.19.80 …",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "144",
+          "condicao": "Zero pelo art.144 I. Anexo IV também pode zerar pelo 144 II (AP/CEBAS) — não é o caso geral do 131.",
+          "ncm_sh_lei": [
+            "90181100",
+            "90181980"
+          ],
+          "ncm_excluidos_lei": [
+            "90181100",
+            "90181210",
+            "90181290",
+            "90181300",
+            "90181410",
+            "90181420",
+            "90181490",
+            "90181910",
+            "90181920"
+          ],
+          "ncm_universo_expandidos": [
+            "90181980"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 9
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90181100",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "90181210",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "90181290",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "90181410",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "90181420",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "90181490",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "90181910",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "90181920",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "90181980",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90181980",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 2,
+          "descricao": "Aparelhos de raios ultravioleta ou infravermelhos 9018.20",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "144",
+          "condicao": "Zero pelo art.144 I. Anexo IV também pode zerar pelo 144 II (AP/CEBAS) — não é o caso geral do 131.",
+          "ncm_sh_lei": [
+            "901820"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90182010",
+            "90182020",
+            "90182090"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 3,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "901820",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90182010",
+              "descricao": "Para cirurgia, que operem por laser"
+            },
+            {
+              "ncm": "90182020",
+              "descricao": "Outros, para tratamento bucal, que operem por laser"
+            },
+            {
+              "ncm": "90182090",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 3,
+          "descricao": "Artigos e aparelhos ortopédicos 9021.10.10",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "144",
+          "condicao": "Zero pelo art.144 I. Anexo IV também pode zerar pelo 144 II (AP/CEBAS) — não é o caso geral do 131.",
+          "ncm_sh_lei": [
+            "90211010"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90211010"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90211010",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90211010",
+              "descricao": "Artigos e aparelhos ortopédicos"
+            }
+          ]
+        },
+        {
+          "item": 4,
+          "descricao": "Artigos e aparelhos para fraturas 9021.10.20",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "144",
+          "condicao": "Zero pelo art.144 I. Anexo IV também pode zerar pelo 144 II (AP/CEBAS) — não é o caso geral do 131.",
+          "ncm_sh_lei": [
+            "90211020"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90211020"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90211020",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90211020",
+              "descricao": "Artigos e aparelhos para fraturas"
+            }
+          ]
+        },
+        {
+          "item": 5,
+          "descricao": "Artigos e aparelhos de prótese, exceto os dentários e os produtos classificados nos códigos 9021.39.91 e 9021.39.99 9021.3",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "144",
+          "condicao": "Zero pelo art.144 I. Anexo IV também pode zerar pelo 144 II (AP/CEBAS) — não é o caso geral do 131.",
+          "ncm_sh_lei": [
+            "90213"
+          ],
+          "ncm_excluidos_lei": [
+            "90213991",
+            "90213999"
+          ],
+          "ncm_universo_expandidos": [
+            "90213110",
+            "90213120",
+            "90213190",
+            "90213911",
+            "90213919",
+            "90213920",
+            "90213930",
+            "90213940",
+            "90213980"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 9,
+            "no_redutor_v2": 3
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90213",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "90213991",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "90213999",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90213110",
+              "descricao": "Femurais"
+            },
+            {
+              "ncm": "90213120",
+              "descricao": "Mioelétricas"
+            },
+            {
+              "ncm": "90213190",
+              "descricao": "Outras"
+            },
+            {
+              "ncm": "90213911",
+              "descricao": "Mecânicas"
+            },
+            {
+              "ncm": "90213919",
+              "descricao": "Outras"
+            },
+            {
+              "ncm": "90213920",
+              "descricao": "Lentes intraoculares"
+            },
+            {
+              "ncm": "90213930",
+              "descricao": "Próteses de artérias vasculares revestidas"
+            },
+            {
+              "ncm": "90213940",
+              "descricao": "Próteses mamárias não implantáveis"
+            }
+          ]
+        },
+        {
+          "item": 6,
+          "descricao": "Tomógrafo computadorizado 9022.12.00",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "144",
+          "condicao": "Zero pelo art.144 I. Anexo IV também pode zerar pelo 144 II (AP/CEBAS) — não é o caso geral do 131.",
+          "ncm_sh_lei": [
+            "90221200"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90221200"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90221200",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90221200",
+              "descricao": "-- Aparelhos de tomografia computadorizada"
+            }
+          ]
+        },
+        {
+          "item": 7,
+          "descricao": "Aparelhos de raio X, móveis, exceto os produtos classificados no código 9022.19.91 9022.13 9022.14 9022.19",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "144",
+          "condicao": "Zero pelo art.144 I. Anexo IV também pode zerar pelo 144 II (AP/CEBAS) — não é o caso geral do 131.",
+          "ncm_sh_lei": [
+            "902213",
+            "902214",
+            "902219"
+          ],
+          "ncm_excluidos_lei": [
+            "90221991"
+          ],
+          "ncm_universo_expandidos": [
+            "90221311",
+            "90221319",
+            "90221390",
+            "90221411",
+            "90221412",
+            "90221413",
+            "90221419",
+            "90221490",
+            "90221910",
+            "90221999"
+          ],
+          "totais": {
+            "prefixos_lei": 3,
+            "ncms_8dig": 10,
+            "no_redutor_v2": 4
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "902213",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "902214",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "902219",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "90221991",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90221311",
+              "descricao": "De tomadas maxilares panorâmicas"
+            },
+            {
+              "ncm": "90221319",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "90221390",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "90221411",
+              "descricao": "Para mamografia"
+            },
+            {
+              "ncm": "90221412",
+              "descricao": "Para angiografia"
+            },
+            {
+              "ncm": "90221413",
+              "descricao": "Para densitometria óssea, computadorizados"
+            },
+            {
+              "ncm": "90221419",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "90221490",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 8,
+          "descricao": "Aparelho de radiocobalto (bomba de cobalto) 9022.21.10",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "144",
+          "condicao": "Zero pelo art.144 I. Anexo IV também pode zerar pelo 144 II (AP/CEBAS) — não é o caso geral do 131.",
+          "ncm_sh_lei": [
+            "90222110"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90222110"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90222110",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90222110",
+              "descricao": "Aparelhos de radiocobalto (bombas de cobalto)"
+            }
+          ]
+        },
+        {
+          "item": 9,
+          "descricao": "Aparelho de crioterapia 9018.90.99",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "144",
+          "condicao": "Zero pelo art.144 I. Anexo IV também pode zerar pelo 144 II (AP/CEBAS) — não é o caso geral do 131.",
+          "ncm_sh_lei": [
+            "90189099"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90189099"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90189099",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90189099",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 10,
+          "descricao": "Aparelho de gamaterapia 9022.21.20",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "144",
+          "condicao": "Zero pelo art.144 I. Anexo IV também pode zerar pelo 144 II (AP/CEBAS) — não é o caso geral do 131.",
+          "ncm_sh_lei": [
+            "90222120"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90222120"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90222120",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90222120",
+              "descricao": "Outros, para gamaterapia"
+            }
+          ]
+        },
+        {
+          "item": 11,
+          "descricao": "Aparelhos que utilizem radiações alfa, beta, gama ou outras radiações ionizantes, para usos médicos, cirúrgicos, odontológicos ou veterinários, incluídos os aparelhos de radiofotografia ou de radio…",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "144",
+          "condicao": "Zero pelo art.144 I. Anexo IV também pode zerar pelo 144 II (AP/CEBAS) — não é o caso geral do 131.",
+          "ncm_sh_lei": [
+            "90222190"
+          ],
+          "ncm_excluidos_lei": [
+            "90222110",
+            "90222120"
+          ],
+          "ncm_universo_expandidos": [
+            "90222190"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90222190",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90222190",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 12,
+          "descricao": "Densímetros, areômetros, pesa-líquidos e instrumentos flutuantes semelhantes, termômetros, pirômetros, barômetros, higrômetros e psicômetros, registradores ou não, mesmo combinados entre si 90.25",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "144",
+          "condicao": "Zero pelo art.144 I. Anexo IV também pode zerar pelo 144 II (AP/CEBAS) — não é o caso geral do 131.",
+          "ncm_sh_lei": [
+            "9025"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90251111",
+            "90251119",
+            "90251191",
+            "90251199",
+            "90251910",
+            "90251990",
+            "90258000",
+            "90259010",
+            "90259090"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 9,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "9025",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90251111",
+              "descricao": "Que contenham mercúrio"
+            },
+            {
+              "ncm": "90251119",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "90251191",
+              "descricao": "Que contenham mercúrio"
+            },
+            {
+              "ncm": "90251199",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "90251910",
+              "descricao": "Pirômetros ópticos"
+            },
+            {
+              "ncm": "90251990",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "90258000",
+              "descricao": "- Outros instrumentos"
+            },
+            {
+              "ncm": "90259010",
+              "descricao": "De termômetros"
+            }
+          ]
+        },
+        {
+          "item": 13,
+          "descricao": "Respirador 9019.20.40",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "144",
+          "condicao": "Zero pelo art.144 I. Anexo IV também pode zerar pelo 144 II (AP/CEBAS) — não é o caso geral do 131.",
+          "ncm_sh_lei": [
+            "90192040"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90192040"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90192040",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90192040",
+              "descricao": "Respiradores automáticos (pulmões de aço)"
+            }
+          ]
+        },
+        {
+          "item": 14,
+          "descricao": "Monitor multiparâmetros 9018.19.80",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "144",
+          "condicao": "Zero pelo art.144 I. Anexo IV também pode zerar pelo 144 II (AP/CEBAS) — não é o caso geral do 131.",
+          "ncm_sh_lei": [
+            "90181980"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90181980"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90181980",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 15,
+          "descricao": "Bomba de infusão 9018.90.10",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "144",
+          "condicao": "Zero pelo art.144 I. Anexo IV também pode zerar pelo 144 II (AP/CEBAS) — não é o caso geral do 131.",
+          "ncm_sh_lei": [
+            "90189010"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90189010"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90189010",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90189010",
+              "descricao": "Para transfusão de sangue ou infusão intravenosa"
+            }
+          ]
+        },
+        {
+          "item": 16,
+          "descricao": "Aparelhos de diagnóstico por visualização de ressonância magnética 9018.13.00",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "144",
+          "condicao": "Zero pelo art.144 I. Anexo IV também pode zerar pelo 144 II (AP/CEBAS) — não é o caso geral do 131.",
+          "ncm_sh_lei": [
+            "90181300"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90181300"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90181300",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90181300",
+              "descricao": "-- Aparelhos de diagnóstico de imagem por ressonância magnética"
+            }
+          ]
+        },
+        {
+          "item": 17,
+          "descricao": "Aparelhos de ultrassom 9018.12",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "144",
+          "condicao": "Zero pelo art.144 I. Anexo IV também pode zerar pelo 144 II (AP/CEBAS) — não é o caso geral do 131.",
+          "ncm_sh_lei": [
+            "901812"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90181210",
+            "90181290"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "901812",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90181210",
+              "descricao": "Ecógrafos com análise espectral Doppler"
+            },
+            {
+              "ncm": "90181290",
+              "descricao": "Outros"
+            }
+          ]
+        }
+      ],
+      "totais": {
+        "itens_lei": 17,
+        "ncms_8dig_unicos": 44,
+        "prefixos_redutor_v2": 29
+      }
+    }
+  ],
+  "totais_artigo": {
+    "prefixos_no_redutor_v2_tag": 0,
+    "ncms_8dig_unicos": 44,
+    "anexos": [
+      {
+        "anexo": "XII",
+        "itens": 17,
+        "ncms": 44
+      }
+    ]
+  },
+  "metadata": {
+    "tipo": "PRODUTO_NCM_LISTA_LEGAL",
+    "tema": "Dispositivos médicos com alíquota zero — Anexo XII",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "auditado_em": "2026-08-19",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "origem_migracao": "Envelope auditável aplicado sobre extração determinística preexistente; itens e cruzamentos preservados."
+  },
+  "regra_tributaria": {
+    "tipo": "aliquota_zero",
+    "reducao_percentual": 100,
+    "fator": 0,
+    "objeto": "Dispositivos médicos com alíquota zero — Anexo XII",
+    "condicoes": [
+      {
+        "anexo": "XII",
+        "artigo_efeito": "144",
+        "condicao": "Zero pelo art.144 I. Anexo IV também pode zerar pelo 144 II (AP/CEBAS) — não é o caso geral do 131."
+      }
+    ],
+    "regra_operacional": {
+      "entra": "NCM do Anexo XII com todos os gates do art. 144 comprovados.",
+      "duvida": "NCM compatível sem prova dos demais requisitos → dúvida.",
+      "excluido": "Hipótese apenas do art. 131 ou fora do anexo.",
+      "prioridade": "Alíquota zero do art. 144 somente após confirmação dos gates."
+    }
+  },
+  "base_normativa": {
+    "principal": {
+      "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+      "caput": "Art. 144 — hipótese própria de alíquota zero; conferir adquirente, anexo e demais condições legais.",
+      "paragrafos": [],
+      "artigos_relacionados": [
+        {
+          "artigo": "131",
+          "papel": "Redução de 60% em hipótese distinta; não combinar os tratamentos."
+        }
+      ]
+    },
+    "fontes_oficiais": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    ],
+    "data_consulta": "2026-08-19",
+    "correlacionada": [
+      {
+        "artigo": "131",
+        "papel": "Redução de 60% em hipótese distinta; não combinar os tratamentos."
+      }
+    ],
+    "anexos": [
+      "XII"
+    ]
+  },
+  "pdf": {
+    "resumo_cliente": "Dispositivos médicos com alíquota zero — Anexo XII",
+    "mostrar": [
+      "artigo e percentual",
+      "produto/NCM e descrição",
+      "anexo legal",
+      "condições e documentos de confirmação"
+    ],
+    "alerta": "NCM é evidência do produto; descrição, destinação, regularização e demais gates legais devem ser confirmados."
+  },
+  "auditoria": {
+    "status": "auditado_com_duvidas_deliberadas",
+    "data_consulta_fontes": "2026-08-19",
+    "fontes_oficiais": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    ],
+    "decisoes": ["Anexo XII é rota geral; Anexo IV exige adquirente público ou entidade imune com CEBAS-SUS.", "Regularização Anvisa é gate obrigatório em ambas as rotas.", "Adquirente sem crédito da saída zerada; fornecedor mantém créditos anteriores."],
+    "limites": [
+      "Expansão de prefixo para NCM de 8 dígitos deve ser amostrada.",
+      "A presença do NCM não substitui gates de destinação, registro ou adquirente."
+    ]
+  },
+  "pendencias": [
+    {
+      "id": "legado_1",
+      "status": "pendente",
+      "descricao": "Validar amostra de itens × TXT do anexo."
+    },
+    {
+      "id": "legado_2",
+      "status": "pendente",
+      "descricao": "Integração técnica futura somente após autorização expressa do revisor."
+    }
+  ]
+}

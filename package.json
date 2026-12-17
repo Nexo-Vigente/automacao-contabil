@@ -1,0 +1,39 @@
+{
+  "name": "nexo-automacao-contabil",
+  "version": "1.0.0",
+  "description": "Nexo Automação Contábil - 100% offline, Windows, Next.js + Node.js + PostgreSQL + Ollama",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=24.22.1 <26"
+  },
+  "scripts": {
+    "dev": "node scripts/next-dev.js 4096 --webpack",
+    "dev:turbo": "node scripts/next-dev.js 4096 --turbopack",
+    "dev:full": "node scripts/next-dev.js 10240 --webpack",
+    "dev:light": "node scripts/next-dev.js 2048 --webpack",
+    "build": "next build && npm run build:standalone",
+    "check:undef": "ESLINT_USE_FLAT_CONFIG=true eslint -c eslint.undef.config.mjs --quiet src/",
+    "build:standalone": "node -e \"const fs=require('fs');for(const[a,b]of[['public','.next/standalone/public'],['.next/static','.next/standalone/.next/static']])if(fs.existsSync(a))fs.cpSync(a,b,{recursive:true})\"",
+    "start": "next start",
+    "clean": "node -e \"const fs=require('fs');for(const d of['.next','node_modules/.cache'])fs.rmSync(d,{recursive:true,force:true})\"",
+    "clean:all": "npm run clean && npm cache clean --force",
+    "restart": "npm run clean && npm run dev"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.10",
+    "dotenv": "^16.4.5",
+    "multer": "^1.4.5-lts.1",
+    "next": "^16.1.6",
+    "node-fetch": "^2.7.0",
+    "pdf-parse": "^1.1.1",
+    "pg": "^8.11.3",
+    "pgvector": "^0.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^16.1.6"
+  }
+}

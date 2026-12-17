@@ -1,0 +1,122 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "259",
+  "metadata": {
+    "bloco_normativo": "imoveis",
+    "tema": "Operações com bens imóveis",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "redutor_social_alienacao_residencial",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Regra auditada contra a redação compilada da LC 214/2025, com alterações da LC 227/2026. Aplicação depende dos gates documentais e regulamentares expressos."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "259",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 259. Na\nalienação de bem imóvel residencial novo ou de lote residencial\nrealizada por contribuinte sujeito ao regime regular do IBS e da CBS,\npoderá ser deduzido da base de cálculo do IBS e da CBS redutor social no\nvalor de R$ 100.000,00 (cem mil reais) por bem imóvel residencial novo e\nde R$ 30.000,00 (trinta mil reais) por lote residencial, até o limite do\nvalor da base de cálculo, após a dedução do redutor de ajuste.\n§ 1º\nConsidera-se:\nI - bem\nimóvel residencial a unidade construída em zona urbana ou rural para\nfins residenciais, segundo as normas disciplinadoras das edificações da\nlocalidade em que se situe e seja ocupada por pessoa como local de\nresidência;\nII - lote\nresidencial a unidade imobiliária resultante de parcelamento do solo\nurbano nos termos da Lei nº 6.766, de 19 de dezembro de 1979, ou objeto\nde condomínio de lotes, nos termos do\nart. 1.358-A da Lei nº 10.406, de\n10 de janeiro de 2002 (Código Civil); e\nIII - bem\nimóvel novo aquele que não tenha sido ocupado ou utilizado, nos termos\ndo regulamento.\n§ 2º Para\ncada bem imóvel, o redutor social de que trata este artigo poderá ser\nutilizado uma única vez.\n§ 3º O valor\ndo redutor social previsto no caput deste artigo será\natualizado mensalmente a partir da publicação desta Lei Complementar\npelo IPCA ou por outro índice que vier a substituí-lo.\n§ 4º Quando a\natividade de loteamento for realizada por meio de contrato de parceria,\no redutor social será aplicado proporcionalmente à operação de cada\nparceiro, tomando-se por base os percentuais definidos no contrato de\nparceria."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "1",
+        "origem": "remissao_expressa_no_texto"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "Alienação por contribuinte regular de imóvel residencial novo: R$ 100.000,00 por bem.",
+      "Alienação de lote residencial: R$ 30.000,00 por lote.",
+      "Deduzir após o redutor de ajuste, limitado à base.",
+      "Usar uma única vez por imóvel e atualizar mensalmente pelo IPCA.",
+      "Em parceria de loteamento, ratear conforme percentuais contratuais."
+    ],
+    "estado": "auditado_com_duvidas_deliberadas"
+  },
+  "pdf": {
+    "resumo_curto": "Institui redutor social na alienação de imóvel residencial novo e de lote residencial, observados os limites legais.",
+    "explicacao_cliente": "Institui redutor social na alienação de imóvel residencial novo e de lote residencial, observados os limites legais. A aplicação depende da leitura conjunta das condições e remissões expressas, com validação do contador responsável.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e memória de cálculo da operação",
+      "Contrato, matrícula e histórico de aquisição do imóvel"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "Texto compilado local preservado integralmente",
+      "Resumo, gates e remissões derivados do próprio artigo",
+      "LC 214/2025 compilada com alterações da LC 227/2026",
+      "Fontes oficiais do Planalto registradas na base normativa"
+    ],
+    "decisoes": [
+      "Imóvel novo exige não ocupação/não utilização conforme regulamento.",
+      "Os valores são redutores de base, não créditos nem reduções percentuais."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Regulamento do conceito de imóvel novo.",
+    "Atualização monetária dos valores por competência.",
+    "Integração ao motor bloqueada até deliberação."
+  ],
+  "leitura_operacional": {
+    "objeto": "Institui redutor social na alienação de imóvel residencial novo e de lote residencial, observados os limites legais.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "Alienação por contribuinte regular de imóvel residencial novo: R$ 100.000,00 por bem.",
+      "Alienação de lote residencial: R$ 30.000,00 por lote.",
+      "Deduzir após o redutor de ajuste, limitado à base.",
+      "Usar uma única vez por imóvel e atualizar mensalmente pelo IPCA.",
+      "Em parceria de loteamento, ratear conforme percentuais contratuais."
+    ],
+    "remissoes_expressas": [
+      "1"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "schema": "reforma_operacoes_mercantis_v1",
+  "versao": "1.0.0",
+  "metadata": {
+    "tema": "Comércio, revenda, indústria, importação e prestação",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "escopo": "Camada de estudo isolada; não produz enquadramento, cálculo, PDF ou lançamento.",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "principios": {
+    "unidade_decisao": "item_operacao_documentada",
+    "cfop": "evidencia_do_sentido_e_natureza_documental_nao_concede_direito",
+    "ncm": "evidencia_de_triagem_nao_concede_direito",
+    "cnae": "evidencia_de_atividade_nao_concede_direito",
+    "descricao_documento": "evidencia_necessaria_mas_nao_suficiente",
+    "destinacao": "deve_ser_confirmada_quando_integrar_a_hipotese_legal",
+    "precedencia": "tratamento_especifico_do_item_servico_ou_operacao_prevalece_sobre_residual",
+    "regra_residual": "tratamento_geral_somente_apos_excluir_tratamentos_especificos",
+    "segregacao": "apurar separadamente itens e operações com tratamentos distintos"
+  },
+  "ordem_avaliacao": [
+    "regime_especifico_da_operacao",
+    "imunidade_ou_aliquota_zero",
+    "reducao_por_item_servico_ou_destinatario",
+    "credito_presumido_por_aquisicao",
+    "regra_geral_residual"
+  ],
+  "regras": [
+    {
+      "id": "GERAL_RESIDUAL",
+      "fluxos": ["comercio", "revenda", "industria", "importacao", "prestacao"],
+      "artigos": ["126", "304", "307"],
+      "tratamento": "regra_geral_sem_beneficio_inferido",
+      "gates_obrigatorios": ["nenhum_regime_especifico_aplicavel", "nenhum_item_de_anexo_confirmado", "nenhuma_condicao_de_destinatario_ou_finalidade_confirmada"],
+      "evidencias": ["documento_fiscal", "CFOP_como_indicio_de_sentido_e_natureza", "descricao_item_servico", "contrato_quando_houver", "NCM_ou_NBS_como_indicio"],
+      "saida_conservadora": "duvida_se_inventario_especifico_nao_foi_concluido"
+    },
+    {
+      "id": "CESTA_BASICA_ZERO",
+      "fluxos": ["comercio", "revenda", "industria", "importacao"],
+      "artigos": ["125", "126"],
+      "tratamento": "aliquota_zero_somente_item_anexo_I",
+      "gates_obrigatorios": ["item_consta_no_Anexo_I_vigente", "classificacao_e_descricao_coincidem", "apresentacao_do_produto_atende_ao_anexo"],
+      "evidencias": ["NCM_como_indicio", "descricao_comercial", "GTIN_quando_existir", "documento_fiscal", "anexo_vigente"],
+      "saida_conservadora": "duvida_se_NCM_generico_ou_descricao_insuficiente"
+    },
+    {
+      "id": "BENS_REDUCAO_60",
+      "fluxos": ["comercio", "revenda", "industria", "importacao"],
+      "artigos": ["128", "131", "132", "133", "134", "135", "136", "137", "138", "139", "142"],
+      "tratamento": "reducao_60_apenas_na_categoria_e_anexo_correspondentes",
+      "gates_obrigatorios": ["identificar_artigo_e_anexo_exatos", "confirmar_item_na_lista_vigente", "confirmar_registro_regularizacao_destinacao_ou_adquirente_quando_exigidos"],
+      "evidencias": ["NCM_como_indicio", "descricao_tecnica", "registro_Anvisa_MAPA_ou_orgao_competente_quando_exigido", "destinatario", "documento_fiscal"],
+      "saida_conservadora": "segregar_por_item_e_enviar_a_duvida_quando_gate_material_faltar"
+    },
+    {
+      "id": "BENS_ALIQUOTA_ZERO",
+      "fluxos": ["comercio", "revenda", "industria", "importacao"],
+      "artigos": ["143", "144", "145", "146", "147", "148"],
+      "tratamento": "aliquota_zero_apenas_nas_hipoteses_e_anexos_expressos",
+      "gates_obrigatorios": ["identificar_hipotese_legal", "confirmar_lista_ou_codigo_expresso", "confirmar_adquirente_registro_destinacao_e_apresentacao_quando_exigidos"],
+      "evidencias": ["documento_fiscal", "NCM_como_indicio", "descricao_e_apresentacao", "registro_regulatorio", "qualificacao_do_adquirente"],
+      "saida_conservadora": "nao_zerar_por_CNAE_ou_NCM_isolado"
+    },
+    {
+      "id": "SERVICOS_DIFERENCIADOS",
+      "fluxos": ["prestacao", "importacao"],
+      "artigos": ["127", "128", "129", "130", "140", "141", "156", "157", "158", "159", "160", "161", "162", "163"],
+      "tratamento": "reducao_isencao_ou_aliquota_zero_somente_no_servico_operacao_e_destinatario_legalmente_abrangidos",
+      "gates_obrigatorios": ["identificar_servico_efetivamente_prestado", "confirmar_requisitos_pessoais_societarios_institucionais_territoriais_ou_de_destinatario", "confirmar_anexo_ou_projeto_quando_exigido", "segregar_receitas_nao_abrangidas"],
+      "evidencias": ["contrato", "NFS_e", "NBS_como_indicio", "CNAE_como_indicio", "habilitacao_registro_ou_aprovacao", "identificacao_do_destinatario"],
+      "saida_conservadora": "CNAE_nao_substitui_descricao_do_servico_e_gate_legal"
+    },
+    {
+      "id": "VEICULO_BENEFICIARIO_ZERO",
+      "fluxos": ["comercio", "revenda", "industria", "importacao"],
+      "artigos": ["149", "150", "151", "152", "153", "154", "155"],
+      "tratamento": "aliquota_zero_condicionada_ao_veiculo_beneficiario_e_reconhecimento_previo",
+      "gates_obrigatorios": ["veiculo_elegivel", "beneficiario_elegivel", "laudo_quando_exigido", "intervalo_legal", "reconhecimento_previo", "acessorios_opcionais_segregados"],
+      "evidencias": ["nota_fiscal", "dados_do_veiculo", "laudo", "ato_de_reconhecimento", "historico_de_aquisicoes", "destinacao"],
+      "saida_conservadora": "duvida_ate_validacao_integral_dos_gates"
+    },
+    {
+      "id": "PRODUTOR_RURAL_NAO_CONTRIBUINTE",
+      "fluxos": ["industria", "comercio", "revenda"],
+      "artigos": ["164", "165", "166", "167", "168"],
+      "tratamento": "credito_presumido_na_aquisicao_quando_fornecedor_nao_contribuinte_e_documentacao_valida",
+      "gates_obrigatorios": ["fornecedor_produtor_rural_ou_integrado", "nao_contribuinte_no_periodo", "limite_ou_opcao_confirmados", "bem_destinado_a_atividade_elegivel", "documento_fiscal_e_percentual_oficial_do_ano"],
+      "evidencias": ["cadastro_do_fornecedor", "receita_ou_declaracao_de_condicao", "nota_de_entrada", "destinacao_do_insumo", "ato_anual_do_percentual"],
+      "saida_conservadora": "nao_calcular_sem_percentual_anual_e_condicao_do_fornecedor"
+    },
+    {
+      "id": "FRETE_AUTONOMO_OU_MEI",
+      "fluxos": ["comercio", "revenda", "industria", "importacao", "prestacao"],
+      "artigos": ["169"],
+      "tratamento": "credito_presumido_do_frete_elegivel",
+      "gates_obrigatorios": ["transportador_autonomo_nao_contribuinte_ou_MEI", "servico_de_transporte_vinculado_a_atividade_do_adquirente", "documentacao_do_frete", "percentual_oficial_aplicavel"],
+      "evidencias": ["CTe_ou_documento_equivalente", "contrato", "comprovante_de_pagamento", "cadastro_do_transportador", "vinculo_com_a_operacao"],
+      "saida_conservadora": "duvida_sem_prova_da_condicao_do_transportador"
+    },
+    {
+      "id": "RESIDUOS_RECICLAGEM",
+      "fluxos": ["industria", "comercio", "revenda"],
+      "artigos": ["170"],
+      "tratamento": "credito_presumido_na_aquisicao_ambiental_elegivel",
+      "gates_obrigatorios": ["fornecedor_elegivel", "material_elegivel", "destinacao_a_reciclagem_reutilizacao_ou_logistica_reversa", "rastreabilidade", "percentual_oficial_aplicavel"],
+      "evidencias": ["nota_de_entrada", "identificacao_do_fornecedor", "laudo_ou_descricao_do_material", "controle_de_estoque", "prova_de_destinacao"],
+      "saida_conservadora": "duvida_sem_rastreabilidade_material_e_destinacao"
+    },
+    {
+      "id": "BEM_MOVEL_USADO_REVENDA",
+      "fluxos": ["revenda", "comercio"],
+      "artigos": ["171"],
+      "tratamento": "credito_presumido_na_compra_para_revenda_de_bem_usado_elegivel",
+      "gates_obrigatorios": ["bem_movel_usado", "aquisicao_de_pessoa_fisica_ou_MEI_nas_condicoes_legais", "finalidade_de_revenda", "identificacao_individual_do_bem", "base_e_percentual_confirmados"],
+      "evidencias": ["documento_de_aquisicao", "identificacao_do_vendedor", "prova_de_uso_anterior", "estoque_para_revenda", "documento_de_saida"],
+      "saida_conservadora": "nao_aplicar_a_ativo_novo_consumo_ou_imobilizado"
+    },
+    {
+      "id": "COMBUSTIVEIS_MONOFASICOS",
+      "fluxos": ["industria", "importacao", "comercio", "revenda"],
+      "artigos": ["172", "173", "174", "175", "176", "177", "178", "179", "180"],
+      "tratamento": "regime_especifico_monofasico_por_combustivel_e_elo_da_cadeia",
+      "gates_obrigatorios": ["produto_consta_no_rol_legal", "quantidade_e_unidade_corretas", "identificar_contribuinte_responsavel", "mistura_retencao_ou_solidariedade_quando_aplicavel", "vedacao_de_credito_na_distribuicao_comercializacao_ou_revenda"],
+      "evidencias": ["NCM_como_indicio", "descricao_e_especificacao_ANP", "volume", "elo_da_cadeia", "documentos_de_retencao_e_recolhimento"],
+      "saida_conservadora": "regime_especifico_prevalece_sobre_regra_residual"
+    },
+    {
+      "id": "OPERACAO_IMOBILIARIA",
+      "fluxos": ["comercio", "industria", "prestacao"],
+      "artigos": ["251", "252", "253", "254", "255", "256", "257", "258", "259", "260", "261", "262", "263", "264", "265", "266", "267", "268", "269", "270"],
+      "tratamento": "regime_especifico_quando_a_operacao_for_imobiliaria",
+      "gates_obrigatorios": ["natureza_da_operacao", "condicao_de_contribuinte", "momento_do_fato", "base_e_redutores_documentados", "empreendimento_ou_imovel_identificado"],
+      "evidencias": ["contrato", "matricula", "CIB", "documentos_de_aquisicao_e_custos", "pagamentos", "documento_fiscal"],
+      "saida_conservadora": "nao_confundir_venda_de_mercadoria_com_alienacao_de_imovel"
+    },
+    {
+      "id": "BARES_RESTAURANTES",
+      "fluxos": ["prestacao", "comercio"],
+      "artigos": ["273", "274", "275", "276"],
+      "tratamento": "regime_especifico_de_alimentacao_preparada_com_base_e_creditos_proprios",
+      "gates_obrigatorios": ["fornecimento_abrangido", "exclusoes_do_artigo_273", "parcelas_excluidas_da_base_documentadas", "segregacao_de_operacoes_fora_do_regime"],
+      "evidencias": ["documento_fiscal", "cardapio_descricao", "contrato_com_plataforma", "controle_de_gorjetas", "segregacao_de_bebidas_e_mercadorias"],
+      "saida_conservadora": "CNAE_de_bar_restaurante_nao_submete_toda_receita_automaticamente"
+    },
+    {
+      "id": "HOTELARIA_PARQUES_TURISMO",
+      "fluxos": ["prestacao", "comercio"],
+      "artigos": ["277", "278", "279", "280", "281", "282", "283", "288", "289", "290", "291"],
+      "tratamento": "regimes_especificos_com_segregacao_de_hospedagem_parques_alimentacao_e_intermediacao",
+      "gates_obrigatorios": ["identificar_servico_principal", "separar_fornecimento_direto_de_intermediacao", "base_liquida_somente_com_repasses_documentados", "aplicar_regras_de_credito_do_subregime"],
+      "evidencias": ["contrato", "voucher", "nota_fiscal", "comprovantes_de_repasse", "identificacao_do_fornecedor_intermediado"],
+      "saida_conservadora": "segregar_receitas_mistas"
+    },
+    {
+      "id": "REGIMES_ESPECIFICOS_E_REGRAS_COMUNS",
+      "fluxos": ["comercio", "revenda", "industria", "prestacao", "importacao"],
+      "artigos": ["181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "198", "199", "200", "201", "202", "203", "204", "205", "206", "207", "208", "209", "210", "211", "212", "213", "214", "215", "216", "217", "218", "218-A", "219", "219-A", "220", "221", "222", "223", "224", "225", "226", "227", "228", "229", "230", "231", "232", "233", "234", "235", "236", "237", "238", "239", "240", "241", "242", "243", "244", "245", "246", "247", "248", "249", "250", "271", "272", "284", "285", "286", "287", "288", "289", "290", "291", "292", "293", "294", "295", "296", "297", "298", "299", "300", "301", "302", "303", "304", "305", "306", "307"],
+      "tratamento": "encaminhar_ao_subregime_especifico_antes_da_regra_geral",
+      "gates_obrigatorios": ["natureza_real_do_servico", "fornecedor_e_adquirente", "base_propria", "regra_de_credito", "importacao_ou_exportacao_quando_houver"],
+      "evidencias": ["contrato", "documento_fiscal", "regulacao_setorial", "fluxo_financeiro", "local_do_fornecimento"],
+      "saida_conservadora": "duvida_ate_identificar_subregime_e_artigos_de_calculo"
+    }
+  ],
+  "auditoria": {
+    "revisao": "material_regra_a_regra",
+    "regras_revisadas": 15,
+    "fonte_de_conferencia": "artigos isolados auditados da LC 214/2025 compilada com alterações da LC 227/2026",
+    "decisoes": [
+      "CFOP e natureza fiscal servem para identificar o sentido e a espécie da operação, mas não concedem benefício.",
+      "NCM, NBS e CNAE permanecem evidências de ligação e nunca substituem a operação, a destinação, o destinatário ou os demais requisitos legais.",
+      "Regime específico e tratamento do item ou serviço prevalecem sobre a regra geral residual.",
+      "Receitas mistas devem ser segregadas antes de qualquer cálculo.",
+      "Percentual dependente de ato anual ou regulamentação permanece sem valor inferido."
+    ],
+    "duvidas_deliberadas": [
+      "Anexos, atos conjuntos, registros regulatórios, reconhecimento prévio e percentuais anuais precisam ser confirmados na competência.",
+      "A associação documental por CFOP, NCM, NBS ou CNAE deve retornar candidato, dúvida ou excluído; nunca benefício confirmado."
+    ]
+  },
+  "resultado_permitido": ["candidato", "duvida", "excluido"],
+  "resultado_proibido": ["beneficio_confirmado_por_CNAE", "beneficio_confirmado_por_NCM_isolado", "calculo_sem_gate_documental"]
+}

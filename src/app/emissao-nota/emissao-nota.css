@@ -1,0 +1,240 @@
+/* Emissor NFS-e — DPS v1.01 + reforma IBS/CBS */
+.nfse-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: rgba(217, 119, 6, 0.1);
+  border: 1px solid rgba(217, 119, 6, 0.35);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  font-size: var(--fs-md);
+  line-height: 1.5;
+  color: var(--accent-hover);
+}
+
+.nfse-banner strong {
+  color: var(--warning);
+}
+
+.nfse-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.nfse-step {
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: rgba(59, 130, 246, 0.12);
+  color: var(--info);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+.nfse-section {
+  margin-bottom: 12px;
+}
+
+.nfse-section__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--card-head-gap);
+  margin-bottom: 14px;
+}
+
+.nfse-section__title {
+  font-size: var(--fs-lg);
+  font-weight: 700;
+  margin: 0;
+  color: var(--text-primary);
+}
+
+.nfse-section__tag {
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: rgba(14, 116, 144, 0.2);
+  color: var(--regime-lp);
+}
+
+.nfse-section__tag--reforma {
+  background: rgba(45, 212, 191, 0.2);
+  color: var(--regime-lp);
+}
+
+.nfse-prestador-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px 16px;
+  font-size: var(--fs-md);
+}
+
+.nfse-prestador-grid dt {
+  color: var(--text-secondary);
+  font-weight: 600;
+  margin: 0 0 2px;
+  font-size: var(--fs-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.nfse-prestador-grid dd {
+  margin: 0 0 10px;
+  color: var(--text-primary);
+}
+
+/* Campo: label → input alinhados; hint abaixo (não empurra o input) */
+.nfse-field {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.nfse-field .fis-label {
+  margin-bottom: 6px;
+  line-height: 1.25;
+}
+
+.nfse-form-grid .nfse-field .fis-label {
+  min-height: 2.5em;
+  display: flex;
+  align-items: flex-end;
+}
+
+.nfse-field__control {
+  min-width: 0;
+}
+
+.nfse-field__control .fis-input,
+.nfse-field__control .fis-select {
+  margin-bottom: 0;
+}
+
+.nfse-hint {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  margin: 6px 0 0;
+  line-height: 1.35;
+}
+
+.nfse-hint--warn {
+  color: var(--warning, #d97706);
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(217, 119, 6, 0.35);
+  background: rgba(217, 119, 6, 0.08);
+}
+
+.nfse-section__intro {
+  margin: 0 0 14px;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+/* Grade 3 colunas — alinhamento vertical entre linhas */
+.nfse-form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px 16px;
+  align-items: start;
+}
+
+.nfse-field--spacer {
+  pointer-events: none;
+}
+
+@media (max-width: 900px) {
+  .nfse-form-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .nfse-field--spacer {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .nfse-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nfse-form-grid .nfse-field .fis-label {
+    min-height: 0;
+  }
+}
+
+.nfse-field-readonly {
+  background: rgba(15, 20, 25, 0.6) !important;
+  color: var(--text-secondary) !important;
+  cursor: not-allowed;
+}
+
+.nfse-calc-title {
+  margin: 18px 0 10px;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.nfse-ibscbs-calc {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px 14px;
+  padding: 14px;
+  background: var(--bg-main);
+  border: 1px dashed #3a4556;
+  border-radius: 8px;
+}
+
+.nfse-ibscbs-calc .nfse-field .fis-label {
+  min-height: 0;
+  margin-bottom: 6px;
+}
+
+.nfse-ibscbs-calc .fis-input {
+  margin-bottom: 0;
+}
+
+@media (max-width: 900px) {
+  .nfse-ibscbs-calc {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .nfse-ibscbs-calc {
+    grid-template-columns: 1fr;
+  }
+}
+
+.nfse-tomador-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.nfse-footer-emit {
+  position: sticky;
+  bottom: 0;
+  background: linear-gradient(180deg, transparent, var(--bg-main) 24%);
+  padding: 20px 0 8px;
+  margin-top: 8px;
+}
+
+.nfse-footer-emit .fis-btn {
+  width: 100%;
+  justify-content: center;
+  font-size: var(--fs-lg);
+  padding: 14px 24px;
+}

@@ -1,0 +1,2363 @@
+{
+  "schema": "serv_art_v1",
+  "versao": "1.0.0",
+  "artigo": "129",
+  "metadata": {
+    "tipo": "B_NBS",
+    "tema": "Serviços de educação do Anexo II (NBS).",
+    "status_auditoria": "auditado",
+    "escopo_auditado": "Texto do art. 129, Anexo II, 13 NBS expressas, ponte documental para 30 CNAEs e mapa operacional com teses.",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-12",
+    "ultima_reauditoria": "2026-08-19",
+    "origem_migracao": "lei(Anexo) + ponte NBS→nbs_x_codigo_servico→item LC116→cnae_x_codigo_servico_v2 — SEM mapa catálogo, SEM OpenAI",
+    "fonte_catalogo": {
+      "arquivo": "backend/data/auditoria_fiscal/V3/catalogo_enquadramento_v2.json",
+      "sessao": "129",
+      "versao_catalogo": "3.2.50-tesev2"
+    },
+    "fonte_decisoes": "decisoes_estudo_enquadramento.md § 0-SERV-ART",
+    "fonte_decisoes_item9": "decisoes_estudo_enquadramento.md § 0-SERV-ART-129-ITEM9"
+  },
+  "regra_tributaria": {
+    "tipo": "reducao_aliquota_servico_listado_em_anexo_nbs",
+    "rotulo": "−60%",
+    "fator": 0.4,
+    "reducao_percentual": 60,
+    "cClassTrib": "200028",
+    "cClassTrib_nome": "200028 — Fornecimento dos serviços de educação (Anexo II)",
+    "condicoes": [
+      "somente se aplica sobre os valores devidos pela contraprestação dos serviços listados no Anexo II desta Lei Complementar; e",
+      "não se aplica a outras operações eventualmente ocorridas no âmbito das escolas, das instituições ou dos estabelecimentos do fornecedor de serviços."
+    ],
+    "regra_operacional": "Aplicar somente à contraprestação do serviço listado no Anexo II e classificado na NBS correspondente; outras operações do estabelecimento ficam fora."
+  },
+  "base_normativa": {
+    "principal": [
+      {
+        "norma": "LC 214/2025",
+        "artigo": "128",
+        "funcao": "regra geral da redução de 60% para os setores enumerados, incluindo educação",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt"
+      },
+      {
+        "norma": "LC 214/2025",
+        "artigo": "129",
+        "funcao": "serviços de educação do Anexo II, limites da contraprestação e das demais operações",
+        "texto": {
+          "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+          "artigo": "129",
+          "rotulo": "−60%",
+          "fator": 0.4,
+          "cClassTrib": "200028",
+          "cClassTrib_nome": "200028 — Fornecimento dos serviços de educação (Anexo II)",
+          "anexo": "II",
+          "caput": "Ficam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da CBS incidentes sobre o fornecimento dos serviços de educação relacionados no Anexo II desta Lei Complementar, com a especificação das respectivas classificações da Nomenclatura Brasileira de Serviços, Intangíveis e Outras Operações que Produzam Variações no Patrimônio (NBS).",
+          "paragrafo_unico": {
+            "I": "somente se aplica sobre os valores devidos pela contraprestação dos serviços listados no Anexo II desta Lei Complementar; e",
+            "II": "não se aplica a outras operações eventualmente ocorridas no âmbito das escolas, das instituições ou dos estabelecimentos do fornecedor de serviços."
+          }
+        },
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt"
+      }
+    ],
+    "correlacionada": [
+      {
+        "norma": "Resolução CGIBS nº 6/2026",
+        "tributo": "IBS",
+        "artigos": [
+          "203",
+          "204"
+        ],
+        "correlacao": [
+          "LC 214/2025 art. 128",
+          "LC 214/2025 art. 129"
+        ],
+        "fonte": "backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_6_2026.txt"
+      },
+      {
+        "norma": "Decreto nº 12.955/2026",
+        "tributo": "CBS",
+        "artigos": [
+          "203",
+          "204"
+        ],
+        "correlacao": [
+          "LC 214/2025 art. 128",
+          "LC 214/2025 art. 129"
+        ],
+        "fonte": "backend/data/base_legal/infralegais/DECRETO_12955_2026.txt"
+      }
+    ],
+    "anexos": [
+      {
+        "anexo": "II",
+        "tipo_classificacao": "NBS",
+        "itens": [
+          {
+            "item": 1,
+            "descricao": "Ensino Infantil, inclusive creche e pré-escola",
+            "nbs_lei": [
+              "1.2201.1"
+            ],
+            "ponte": [
+              {
+                "nbs": "1.2201.11.00",
+                "nbs_descricao": "Serviços de creche ou entidade equivalente",
+                "match": "prefixo",
+                "nbs_lei": "1.2201.1",
+                "items_lc116": [
+                  {
+                    "item": "04.17",
+                    "descricao": "Casas De Repouso E De Recuperação, Creches, Asilos E Congêneres."
+                  },
+                  {
+                    "item": "08.01",
+                    "descricao": "Ensino Regular Pré-Escolar, Fundamental, Médio E Superior."
+                  }
+                ],
+                "cnaes": [
+                  {
+                    "cnae": "8511200",
+                    "cnae_fmt": "8511-2/00",
+                    "descricao": "SERVIÇOS DE CRECHE",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8711502",
+                    "cnae_fmt": "8711-5/02",
+                    "descricao": "INSTITUICOES DE LONGA PERMANENCIA PARA IDOSOS",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8730101",
+                    "cnae_fmt": "8730-1/01",
+                    "descricao": "ORFANATOS",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8730199",
+                    "cnae_fmt": "8730-1/99",
+                    "descricao": "ATIVIDADES DE ASSISTENCIA SOCIAL PRESTADAS EM RESIDENCIAS COLETIVAS E PARTICULARES NAO ESPECIFICADAS ANTERIORMENTE",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8720499",
+                    "cnae_fmt": "8720-4/99",
+                    "descricao": "ATIVIDADES DE ASSISTENCIA PSICOSSOCIAL E A SAUDE A PORTADORES DE DISTURBIOS PSIQUICOS, DEFICIENCIA MENTAL E DEPENDENCIA QUIMICA E GRUPOS SIMILARES NAO ESPECIFICADAS ANTERIORMENTE",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8730102",
+                    "cnae_fmt": "8730-1/02",
+                    "descricao": "ALBERGUES ASSISTENCIAIS",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8711503",
+                    "cnae_fmt": "8711-5/03",
+                    "descricao": "ATIVIDADES DE ASSISTENCIA A DEFICIENTES FISICOS, IMUNODEPRIMIDOS E CONVALESCENTES",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8711505",
+                    "cnae_fmt": "8711-5/05",
+                    "descricao": "CONDOMINIOS RESIDENCIAIS PARA IDOSOS",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8711501",
+                    "cnae_fmt": "8711-5/01",
+                    "descricao": "CLINICAS E RESIDENCIAS GERIATRICAS",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8513900",
+                    "cnae_fmt": "8513-9/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL FUNDAMENTAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8533300",
+                    "cnae_fmt": "8533-3/00",
+                    "descricao": "EDUCACAO SUPERIOR - POS-GRADUACAO E EXTENSAO- MODALIDADE A DISTANCIA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8520100",
+                    "cnae_fmt": "8520-1/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL MEDIO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8542200",
+                    "cnae_fmt": "8542-2/00",
+                    "descricao": "EDUCACAO SUPERIOR PROFISSIONAL DE NIVEL TECNOLOGICO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8541400",
+                    "cnae_fmt": "8541-4/00",
+                    "descricao": "EDUCACAO PROFISSIONAL DE NIVEL MÉDIO TECNICO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8512100",
+                    "cnae_fmt": "8512-1/00",
+                    "descricao": "EDUCACAO INFANTIL - PRE-ESCOLA - ENSINO ESPECIAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8532500",
+                    "cnae_fmt": "8532-5/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO E POS-GRADUACAO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8531700",
+                    "cnae_fmt": "8531-7/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  }
+                ]
+              },
+              {
+                "nbs": "1.2201.12.00",
+                "nbs_descricao": "Serviços de pré-escola",
+                "match": "prefixo",
+                "nbs_lei": "1.2201.1",
+                "items_lc116": [
+                  {
+                    "item": "08.01",
+                    "descricao": "Ensino Regular Pré-Escolar, Fundamental, Médio E Superior."
+                  }
+                ],
+                "cnaes": [
+                  {
+                    "cnae": "8513900",
+                    "cnae_fmt": "8513-9/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL FUNDAMENTAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8533300",
+                    "cnae_fmt": "8533-3/00",
+                    "descricao": "EDUCACAO SUPERIOR - POS-GRADUACAO E EXTENSAO- MODALIDADE A DISTANCIA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8520100",
+                    "cnae_fmt": "8520-1/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL MEDIO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8542200",
+                    "cnae_fmt": "8542-2/00",
+                    "descricao": "EDUCACAO SUPERIOR PROFISSIONAL DE NIVEL TECNOLOGICO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8541400",
+                    "cnae_fmt": "8541-4/00",
+                    "descricao": "EDUCACAO PROFISSIONAL DE NIVEL MÉDIO TECNICO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8512100",
+                    "cnae_fmt": "8512-1/00",
+                    "descricao": "EDUCACAO INFANTIL - PRE-ESCOLA - ENSINO ESPECIAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8532500",
+                    "cnae_fmt": "8532-5/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO E POS-GRADUACAO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8511200",
+                    "cnae_fmt": "8511-2/00",
+                    "descricao": "EDUCAÇÃO INFANTIL - CRECHE (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8531700",
+                    "cnae_fmt": "8531-7/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  }
+                ]
+              },
+              {
+                "nbs": "1.2201.19.00",
+                "nbs_descricao": "Serviços de educação infantil não classificados em subposições anteriores",
+                "match": "prefixo",
+                "nbs_lei": "1.2201.1",
+                "items_lc116": [
+                  {
+                    "item": "08.01",
+                    "descricao": "Ensino Regular Pré-Escolar, Fundamental, Médio E Superior."
+                  }
+                ],
+                "cnaes": [
+                  {
+                    "cnae": "8513900",
+                    "cnae_fmt": "8513-9/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL FUNDAMENTAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8533300",
+                    "cnae_fmt": "8533-3/00",
+                    "descricao": "EDUCACAO SUPERIOR - POS-GRADUACAO E EXTENSAO- MODALIDADE A DISTANCIA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8520100",
+                    "cnae_fmt": "8520-1/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL MEDIO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8542200",
+                    "cnae_fmt": "8542-2/00",
+                    "descricao": "EDUCACAO SUPERIOR PROFISSIONAL DE NIVEL TECNOLOGICO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8541400",
+                    "cnae_fmt": "8541-4/00",
+                    "descricao": "EDUCACAO PROFISSIONAL DE NIVEL MÉDIO TECNICO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8512100",
+                    "cnae_fmt": "8512-1/00",
+                    "descricao": "EDUCACAO INFANTIL - PRE-ESCOLA - ENSINO ESPECIAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8532500",
+                    "cnae_fmt": "8532-5/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO E POS-GRADUACAO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8511200",
+                    "cnae_fmt": "8511-2/00",
+                    "descricao": "EDUCAÇÃO INFANTIL - CRECHE (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8531700",
+                    "cnae_fmt": "8531-7/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "item": 2,
+            "descricao": "Ensino Fundamental",
+            "nbs_lei": [
+              "1.2201.20.00"
+            ],
+            "ponte": [
+              {
+                "nbs": "1.2201.20.00",
+                "nbs_descricao": "Serviços de ensino fundamental",
+                "match": "exato",
+                "nbs_lei": "1.2201.20.00",
+                "items_lc116": [
+                  {
+                    "item": "08.01",
+                    "descricao": "Ensino Regular Pré-Escolar, Fundamental, Médio E Superior."
+                  }
+                ],
+                "cnaes": [
+                  {
+                    "cnae": "8513900",
+                    "cnae_fmt": "8513-9/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL FUNDAMENTAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8533300",
+                    "cnae_fmt": "8533-3/00",
+                    "descricao": "EDUCACAO SUPERIOR - POS-GRADUACAO E EXTENSAO- MODALIDADE A DISTANCIA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8520100",
+                    "cnae_fmt": "8520-1/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL MEDIO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8542200",
+                    "cnae_fmt": "8542-2/00",
+                    "descricao": "EDUCACAO SUPERIOR PROFISSIONAL DE NIVEL TECNOLOGICO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8541400",
+                    "cnae_fmt": "8541-4/00",
+                    "descricao": "EDUCACAO PROFISSIONAL DE NIVEL MÉDIO TECNICO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8512100",
+                    "cnae_fmt": "8512-1/00",
+                    "descricao": "EDUCACAO INFANTIL - PRE-ESCOLA - ENSINO ESPECIAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8532500",
+                    "cnae_fmt": "8532-5/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO E POS-GRADUACAO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8511200",
+                    "cnae_fmt": "8511-2/00",
+                    "descricao": "EDUCAÇÃO INFANTIL - CRECHE (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8531700",
+                    "cnae_fmt": "8531-7/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "item": 3,
+            "descricao": "Ensino Médio",
+            "nbs_lei": [
+              "1.2201.30.00"
+            ],
+            "ponte": [
+              {
+                "nbs": "1.2201.30.00",
+                "nbs_descricao": "Serviços de ensino médio",
+                "match": "exato",
+                "nbs_lei": "1.2201.30.00",
+                "items_lc116": [
+                  {
+                    "item": "08.01",
+                    "descricao": "Ensino Regular Pré-Escolar, Fundamental, Médio E Superior."
+                  }
+                ],
+                "cnaes": [
+                  {
+                    "cnae": "8513900",
+                    "cnae_fmt": "8513-9/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL FUNDAMENTAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8533300",
+                    "cnae_fmt": "8533-3/00",
+                    "descricao": "EDUCACAO SUPERIOR - POS-GRADUACAO E EXTENSAO- MODALIDADE A DISTANCIA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8520100",
+                    "cnae_fmt": "8520-1/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL MEDIO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8542200",
+                    "cnae_fmt": "8542-2/00",
+                    "descricao": "EDUCACAO SUPERIOR PROFISSIONAL DE NIVEL TECNOLOGICO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8541400",
+                    "cnae_fmt": "8541-4/00",
+                    "descricao": "EDUCACAO PROFISSIONAL DE NIVEL MÉDIO TECNICO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8512100",
+                    "cnae_fmt": "8512-1/00",
+                    "descricao": "EDUCACAO INFANTIL - PRE-ESCOLA - ENSINO ESPECIAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8532500",
+                    "cnae_fmt": "8532-5/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO E POS-GRADUACAO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8511200",
+                    "cnae_fmt": "8511-2/00",
+                    "descricao": "EDUCAÇÃO INFANTIL - CRECHE (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8531700",
+                    "cnae_fmt": "8531-7/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "item": 4,
+            "descricao": "Ensino Técnico de Nível Médio",
+            "nbs_lei": [
+              "1.2202.00.00"
+            ],
+            "ponte": [
+              {
+                "nbs": "1.2202.00.00",
+                "nbs_descricao": "Serviços de educação técnica de nível médio",
+                "match": "exato",
+                "nbs_lei": "1.2202.00.00",
+                "items_lc116": [
+                  {
+                    "item": "08.01",
+                    "descricao": "Ensino Regular Pré-Escolar, Fundamental, Médio E Superior."
+                  }
+                ],
+                "cnaes": [
+                  {
+                    "cnae": "8513900",
+                    "cnae_fmt": "8513-9/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL FUNDAMENTAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8533300",
+                    "cnae_fmt": "8533-3/00",
+                    "descricao": "EDUCACAO SUPERIOR - POS-GRADUACAO E EXTENSAO- MODALIDADE A DISTANCIA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8520100",
+                    "cnae_fmt": "8520-1/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL MEDIO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8542200",
+                    "cnae_fmt": "8542-2/00",
+                    "descricao": "EDUCACAO SUPERIOR PROFISSIONAL DE NIVEL TECNOLOGICO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8541400",
+                    "cnae_fmt": "8541-4/00",
+                    "descricao": "EDUCACAO PROFISSIONAL DE NIVEL MÉDIO TECNICO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8512100",
+                    "cnae_fmt": "8512-1/00",
+                    "descricao": "EDUCACAO INFANTIL - PRE-ESCOLA - ENSINO ESPECIAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8532500",
+                    "cnae_fmt": "8532-5/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO E POS-GRADUACAO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8511200",
+                    "cnae_fmt": "8511-2/00",
+                    "descricao": "EDUCAÇÃO INFANTIL - CRECHE (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8531700",
+                    "cnae_fmt": "8531-7/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "item": 5,
+            "descricao": "Ensino para jovens e adultos destinado àqueles que não tiveram acesso ou continuidade de estudos no ensino fundamental e médio na idade própria",
+            "nbs_lei": [
+              "1.2203"
+            ],
+            "ponte": [
+              {
+                "nbs": "1.2203.10.00",
+                "nbs_descricao": "Serviços de ensino fundamental de jovens e adultos",
+                "match": "prefixo",
+                "nbs_lei": "1.2203",
+                "items_lc116": [
+                  {
+                    "item": "08.01",
+                    "descricao": "Ensino Regular Pré-Escolar, Fundamental, Médio E Superior."
+                  }
+                ],
+                "cnaes": [
+                  {
+                    "cnae": "8513900",
+                    "cnae_fmt": "8513-9/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL FUNDAMENTAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8533300",
+                    "cnae_fmt": "8533-3/00",
+                    "descricao": "EDUCACAO SUPERIOR - POS-GRADUACAO E EXTENSAO- MODALIDADE A DISTANCIA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8520100",
+                    "cnae_fmt": "8520-1/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL MEDIO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8542200",
+                    "cnae_fmt": "8542-2/00",
+                    "descricao": "EDUCACAO SUPERIOR PROFISSIONAL DE NIVEL TECNOLOGICO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8541400",
+                    "cnae_fmt": "8541-4/00",
+                    "descricao": "EDUCACAO PROFISSIONAL DE NIVEL MÉDIO TECNICO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8512100",
+                    "cnae_fmt": "8512-1/00",
+                    "descricao": "EDUCACAO INFANTIL - PRE-ESCOLA - ENSINO ESPECIAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8532500",
+                    "cnae_fmt": "8532-5/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO E POS-GRADUACAO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8511200",
+                    "cnae_fmt": "8511-2/00",
+                    "descricao": "EDUCAÇÃO INFANTIL - CRECHE (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8531700",
+                    "cnae_fmt": "8531-7/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  }
+                ]
+              },
+              {
+                "nbs": "1.2203.20.00",
+                "nbs_descricao": "Serviços de ensino médio de jovens e adultos",
+                "match": "prefixo",
+                "nbs_lei": "1.2203",
+                "items_lc116": [
+                  {
+                    "item": "08.01",
+                    "descricao": "Ensino Regular Pré-Escolar, Fundamental, Médio E Superior."
+                  }
+                ],
+                "cnaes": [
+                  {
+                    "cnae": "8513900",
+                    "cnae_fmt": "8513-9/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL FUNDAMENTAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8533300",
+                    "cnae_fmt": "8533-3/00",
+                    "descricao": "EDUCACAO SUPERIOR - POS-GRADUACAO E EXTENSAO- MODALIDADE A DISTANCIA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8520100",
+                    "cnae_fmt": "8520-1/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL MEDIO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8542200",
+                    "cnae_fmt": "8542-2/00",
+                    "descricao": "EDUCACAO SUPERIOR PROFISSIONAL DE NIVEL TECNOLOGICO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8541400",
+                    "cnae_fmt": "8541-4/00",
+                    "descricao": "EDUCACAO PROFISSIONAL DE NIVEL MÉDIO TECNICO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8512100",
+                    "cnae_fmt": "8512-1/00",
+                    "descricao": "EDUCACAO INFANTIL - PRE-ESCOLA - ENSINO ESPECIAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8532500",
+                    "cnae_fmt": "8532-5/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO E POS-GRADUACAO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8511200",
+                    "cnae_fmt": "8511-2/00",
+                    "descricao": "EDUCAÇÃO INFANTIL - CRECHE (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8531700",
+                    "cnae_fmt": "8531-7/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "item": 6,
+            "descricao": "Ensino Superior, compreendidos os cursos e programas de graduação, pós-graduação, de extensão e cursos sequenciais",
+            "nbs_lei": [
+              "1.2204"
+            ],
+            "ponte": [
+              {
+                "nbs": "1.2204.10.00",
+                "nbs_descricao": "Serviços educacionais de graduação",
+                "match": "prefixo",
+                "nbs_lei": "1.2204",
+                "items_lc116": [
+                  {
+                    "item": "08.01",
+                    "descricao": "Ensino Regular Pré-Escolar, Fundamental, Médio E Superior."
+                  }
+                ],
+                "cnaes": [
+                  {
+                    "cnae": "8513900",
+                    "cnae_fmt": "8513-9/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL FUNDAMENTAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8533300",
+                    "cnae_fmt": "8533-3/00",
+                    "descricao": "EDUCACAO SUPERIOR - POS-GRADUACAO E EXTENSAO- MODALIDADE A DISTANCIA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8520100",
+                    "cnae_fmt": "8520-1/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL MEDIO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8542200",
+                    "cnae_fmt": "8542-2/00",
+                    "descricao": "EDUCACAO SUPERIOR PROFISSIONAL DE NIVEL TECNOLOGICO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8541400",
+                    "cnae_fmt": "8541-4/00",
+                    "descricao": "EDUCACAO PROFISSIONAL DE NIVEL MÉDIO TECNICO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8512100",
+                    "cnae_fmt": "8512-1/00",
+                    "descricao": "EDUCACAO INFANTIL - PRE-ESCOLA - ENSINO ESPECIAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8532500",
+                    "cnae_fmt": "8532-5/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO E POS-GRADUACAO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8511200",
+                    "cnae_fmt": "8511-2/00",
+                    "descricao": "EDUCAÇÃO INFANTIL - CRECHE (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8531700",
+                    "cnae_fmt": "8531-7/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  }
+                ]
+              },
+              {
+                "nbs": "1.2204.20.00",
+                "nbs_descricao": "Serviços educacionais de pós-graduação",
+                "match": "prefixo",
+                "nbs_lei": "1.2204",
+                "items_lc116": [
+                  {
+                    "item": "08.01",
+                    "descricao": "Ensino Regular Pré-Escolar, Fundamental, Médio E Superior."
+                  }
+                ],
+                "cnaes": [
+                  {
+                    "cnae": "8513900",
+                    "cnae_fmt": "8513-9/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL FUNDAMENTAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8533300",
+                    "cnae_fmt": "8533-3/00",
+                    "descricao": "EDUCACAO SUPERIOR - POS-GRADUACAO E EXTENSAO- MODALIDADE A DISTANCIA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8520100",
+                    "cnae_fmt": "8520-1/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL MEDIO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8542200",
+                    "cnae_fmt": "8542-2/00",
+                    "descricao": "EDUCACAO SUPERIOR PROFISSIONAL DE NIVEL TECNOLOGICO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8541400",
+                    "cnae_fmt": "8541-4/00",
+                    "descricao": "EDUCACAO PROFISSIONAL DE NIVEL MÉDIO TECNICO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8512100",
+                    "cnae_fmt": "8512-1/00",
+                    "descricao": "EDUCACAO INFANTIL - PRE-ESCOLA - ENSINO ESPECIAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8532500",
+                    "cnae_fmt": "8532-5/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO E POS-GRADUACAO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8511200",
+                    "cnae_fmt": "8511-2/00",
+                    "descricao": "EDUCAÇÃO INFANTIL - CRECHE (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8531700",
+                    "cnae_fmt": "8531-7/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  }
+                ]
+              },
+              {
+                "nbs": "1.2204.30.00",
+                "nbs_descricao": "Serviços educacionais de extensão",
+                "match": "prefixo",
+                "nbs_lei": "1.2204",
+                "items_lc116": [
+                  {
+                    "item": "08.01",
+                    "descricao": "Ensino Regular Pré-Escolar, Fundamental, Médio E Superior."
+                  }
+                ],
+                "cnaes": [
+                  {
+                    "cnae": "8513900",
+                    "cnae_fmt": "8513-9/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL FUNDAMENTAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8533300",
+                    "cnae_fmt": "8533-3/00",
+                    "descricao": "EDUCACAO SUPERIOR - POS-GRADUACAO E EXTENSAO- MODALIDADE A DISTANCIA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8520100",
+                    "cnae_fmt": "8520-1/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL MEDIO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8542200",
+                    "cnae_fmt": "8542-2/00",
+                    "descricao": "EDUCACAO SUPERIOR PROFISSIONAL DE NIVEL TECNOLOGICO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8541400",
+                    "cnae_fmt": "8541-4/00",
+                    "descricao": "EDUCACAO PROFISSIONAL DE NIVEL MÉDIO TECNICO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8512100",
+                    "cnae_fmt": "8512-1/00",
+                    "descricao": "EDUCACAO INFANTIL - PRE-ESCOLA - ENSINO ESPECIAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8532500",
+                    "cnae_fmt": "8532-5/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO E POS-GRADUACAO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8511200",
+                    "cnae_fmt": "8511-2/00",
+                    "descricao": "EDUCAÇÃO INFANTIL - CRECHE (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8531700",
+                    "cnae_fmt": "8531-7/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  }
+                ]
+              },
+              {
+                "nbs": "1.2204.40.00",
+                "nbs_descricao": "Serviços educacionais de cursos sequenciais",
+                "match": "prefixo",
+                "nbs_lei": "1.2204",
+                "items_lc116": [
+                  {
+                    "item": "08.01",
+                    "descricao": "Ensino Regular Pré-Escolar, Fundamental, Médio E Superior."
+                  }
+                ],
+                "cnaes": [
+                  {
+                    "cnae": "8513900",
+                    "cnae_fmt": "8513-9/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL FUNDAMENTAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8533300",
+                    "cnae_fmt": "8533-3/00",
+                    "descricao": "EDUCACAO SUPERIOR - POS-GRADUACAO E EXTENSAO- MODALIDADE A DISTANCIA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8520100",
+                    "cnae_fmt": "8520-1/00",
+                    "descricao": "ENSINO REGULAR - NÍVEL MEDIO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8542200",
+                    "cnae_fmt": "8542-2/00",
+                    "descricao": "EDUCACAO SUPERIOR PROFISSIONAL DE NIVEL TECNOLOGICO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8541400",
+                    "cnae_fmt": "8541-4/00",
+                    "descricao": "EDUCACAO PROFISSIONAL DE NIVEL MÉDIO TECNICO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8512100",
+                    "cnae_fmt": "8512-1/00",
+                    "descricao": "EDUCACAO INFANTIL - PRE-ESCOLA - ENSINO ESPECIAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8532500",
+                    "cnae_fmt": "8532-5/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO E POS-GRADUACAO",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8511200",
+                    "cnae_fmt": "8511-2/00",
+                    "descricao": "EDUCAÇÃO INFANTIL - CRECHE (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8531700",
+                    "cnae_fmt": "8531-7/00",
+                    "descricao": "EDUCACAO SUPERIOR - GRADUACAO (ENSINO REGULAR)",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "item": 7,
+            "descricao": "Ensino de sistemas linguísticos de natureza visomotora e de escrita tátil",
+            "nbs_lei": [
+              "1.2205.13.00"
+            ],
+            "ponte": [
+              {
+                "nbs": "1.2205.13.00",
+                "nbs_descricao": "Serviços de educação em línguas estrangeiras e de sinais",
+                "match": "exato",
+                "nbs_lei": "1.2205.13.00",
+                "items_lc116": [
+                  {
+                    "item": "08.02",
+                    "descricao": "Instrução, Treinamento, Orientação Pedagógica E Educacional, Avaliação De Conhecimentos De Qualquer Natureza."
+                  }
+                ],
+                "cnaes": [
+                  {
+                    "cnae": "8592903",
+                    "cnae_fmt": "8592-9/03",
+                    "descricao": "ENSINO DE MUSICA - MODALIDADE A DISTANCIA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8599603",
+                    "cnae_fmt": "8599-6/03",
+                    "descricao": "TREINAMENTO EM INFORMATICA - MODALIDADE A DISTANCIA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8593700",
+                    "cnae_fmt": "8593-7/00",
+                    "descricao": "ENSINO DE IDIOMAS - MODALIDADE A DISTANCIA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8599601",
+                    "cnae_fmt": "8599-6/01",
+                    "descricao": "FORMACAO DE CONDUTORES",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8599605",
+                    "cnae_fmt": "8599-6/05",
+                    "descricao": "CURSOS PREPARATORIOS PARA CONCURSOS - MODALIDADE A DISTANCIA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8599699",
+                    "cnae_fmt": "8599-6/99",
+                    "descricao": "OUTRAS ATIVIDADES DE ENSINO NAO ESPECIFICADAS ANTERIORMENTE",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8599604",
+                    "cnae_fmt": "8599-6/04",
+                    "descricao": "TREINAMENTO EM DESENVOLVIMENTO PROFISSIONAL E GERENCIAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8592902",
+                    "cnae_fmt": "8592-9/02",
+                    "descricao": "ENSINO DE ARTES CENICAS, EXCETO DANCA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8592999",
+                    "cnae_fmt": "8592-9/99",
+                    "descricao": "ENSINO DE ARTE E CULTURA NAO ESPECIFICADO ANTERIORMENTE",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8591100",
+                    "cnae_fmt": "8591-1/00",
+                    "descricao": "ENSINO DE ESPORTES",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8550302",
+                    "cnae_fmt": "8550-3/02",
+                    "descricao": "ATIVIDADES DE APOIO A EDUCACAO, EXCETO CAIXAS ESCOLARES",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8599602",
+                    "cnae_fmt": "8599-6/02",
+                    "descricao": "CURSOS DE PILOTAGEM",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8592901",
+                    "cnae_fmt": "8592-9/01",
+                    "descricao": "ENSINO DE DANCA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "item": 8,
+            "descricao": "Ensino de línguas nativas de povos originários",
+            "nbs_lei": [
+              "1.2205.13.00"
+            ],
+            "ponte": [
+              {
+                "nbs": "1.2205.13.00",
+                "nbs_descricao": "Serviços de educação em línguas estrangeiras e de sinais",
+                "match": "exato",
+                "nbs_lei": "1.2205.13.00",
+                "items_lc116": [
+                  {
+                    "item": "08.02",
+                    "descricao": "Instrução, Treinamento, Orientação Pedagógica E Educacional, Avaliação De Conhecimentos De Qualquer Natureza."
+                  }
+                ],
+                "cnaes": [
+                  {
+                    "cnae": "8592903",
+                    "cnae_fmt": "8592-9/03",
+                    "descricao": "ENSINO DE MUSICA - MODALIDADE A DISTANCIA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8599603",
+                    "cnae_fmt": "8599-6/03",
+                    "descricao": "TREINAMENTO EM INFORMATICA - MODALIDADE A DISTANCIA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8593700",
+                    "cnae_fmt": "8593-7/00",
+                    "descricao": "ENSINO DE IDIOMAS - MODALIDADE A DISTANCIA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8599601",
+                    "cnae_fmt": "8599-6/01",
+                    "descricao": "FORMACAO DE CONDUTORES",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8599605",
+                    "cnae_fmt": "8599-6/05",
+                    "descricao": "CURSOS PREPARATORIOS PARA CONCURSOS - MODALIDADE A DISTANCIA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8599699",
+                    "cnae_fmt": "8599-6/99",
+                    "descricao": "OUTRAS ATIVIDADES DE ENSINO NAO ESPECIFICADAS ANTERIORMENTE",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8599604",
+                    "cnae_fmt": "8599-6/04",
+                    "descricao": "TREINAMENTO EM DESENVOLVIMENTO PROFISSIONAL E GERENCIAL",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8592902",
+                    "cnae_fmt": "8592-9/02",
+                    "descricao": "ENSINO DE ARTES CENICAS, EXCETO DANCA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8592999",
+                    "cnae_fmt": "8592-9/99",
+                    "descricao": "ENSINO DE ARTE E CULTURA NAO ESPECIFICADO ANTERIORMENTE",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8591100",
+                    "cnae_fmt": "8591-1/00",
+                    "descricao": "ENSINO DE ESPORTES",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8550302",
+                    "cnae_fmt": "8550-3/02",
+                    "descricao": "ATIVIDADES DE APOIO A EDUCACAO, EXCETO CAIXAS ESCOLARES",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8599602",
+                    "cnae_fmt": "8599-6/02",
+                    "descricao": "CURSOS DE PILOTAGEM",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  },
+                  {
+                    "cnae": "8592901",
+                    "cnae_fmt": "8592-9/01",
+                    "descricao": "ENSINO DE DANCA",
+                    "pref": [
+                      "caragua",
+                      "campinas"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "item": 9,
+            "descricao": "Educação especial destinada a pessoas com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação, de modo isolado ou agregado a qualquer das etapas de educação tratadas neste Anexo",
+            "nbs_lei": [],
+            "alerta": "lei não trouxe NBS neste item (coluna vazia no Anexo II — confirmado Planalto/republicações; não é erro de download)",
+            "ponte": [],
+            "pesquisa_documentada": {
+              "decisoes": "decisoes_estudo_enquadramento.md § 0-SERV-ART-129-ITEM9",
+              "porque": "Texto prevê isolado OU agregado às etapas do anexo: agregado usa NBS da etapa (1–8); isolado ficou sem NBS na coluna. NBS oficial sem código dedicado “educação especial”. LC 227 não preencheu.",
+              "regra": "Não inventar NBS. Agregado→ponte da etapa. Isolado→gap até ato/lei."
+            }
+          }
+        ]
+      }
+    ],
+    "fontes_complementares": {
+      "lei": "backend/data/base_legal/federal/LC_214_2025.txt",
+      "nbs_x": "backend/data/reforma_tributaria/nbs_x_codigo_servico.json",
+      "cnae_v2": "backend/data/auditoria_fiscal/V3/cnae_x_codigo_servico_v2.json",
+      "regra_match_nbs": "exato; se falhar, prefixo (normaliza removendo espaços)",
+      "regra_unica": "Anexo (lei) → NBS → nbs_x_codigo_servico → item LC 116 → cnae_x_codigo_servico_v2 → CNAEs. Sem mapas entra/dúvida/excluído do catálogo."
+    }
+  },
+  "mapa_operacional": {
+    "modelo": "classificacao_cnae_com_ponte_nbs_auditavel",
+    "classificacoes": {
+      "entra": [
+        {
+          "cnae": "8511200",
+          "forma": "8511-2/00",
+          "nome_completo": "8511-2/00 — EDUCAÇÃO INFANTIL - CRECHE",
+          "concla": "EDUCAÇÃO INFANTIL - CRECHE",
+          "anexo_II_item": 1,
+          "anexo_II_item_nome": "1 — Ensino Infantil, inclusive creche e pré-escola",
+          "nbs": [
+            {
+              "codigo": "1.2201.11.00",
+              "descricao": "Serviços de creche ou entidade equivalente"
+            }
+          ],
+          "item_lc116": "08.01",
+          "item_lc116_nome": "08.01 — Ensino regular pré-escolar, fundamental e médio.",
+          "cClassTrib": "200028",
+          "cClassTrib_nome": "200028 — Fornecimento dos serviços de educação (Anexo II)",
+          "vira_flag": false,
+          "porque": "ENTRA (nossa posição) — art.129 / Anexo II item 1. Tese completa.\n\nLeis: LC 214/2025 art.129 (redução 60% IBS/CBS sobre serviços de educação do Anexo II, com NBS indicadas); art.129 parágrafo único I–II (só contraprestação do serviço listado; não outras operações no âmbito da escola). cClassTrib 200028 — «Fornecimento dos serviços de educação (Anexo II)».\n\n1) Cadeia júri: Anexo II item 1 × NBS 1.2201.11.00 — «Serviços de creche ou entidade equivalente» × item LC 116 08.01 × cClassTrib 200028 → CNAE 8511-2/00 — «EDUCAÇÃO INFANTIL - CRECHE» (v2 08.01 + CONCLA).\n\n2) CONCLA 8511-2/00 descreve creche — bate limpo com o item 1 (creche).\n\n3) Por que entra: evidência limpa NBS Anexo II + CNAE que nomeia a etapa. Não confundir com item LC 116 04.17 (casas de repouso/creches — rota saúde/assistência); para art.129 preferir 08.01 + NBS 1.2201.11.\n\nRecomendação: simular −60% quando a nota for serviço de creche do Anexo II (NBS 1.2201.11 + 200028). Contador confirma natureza efetiva.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8511-2/00 — Educação Infantil - Creche pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia (como se liga):\n\nCódigo de serviço 08.01 — Ensino regular pré-escolar, fundamental e médio..\n  NBS 1.2201.11.00 — Serviços de creche ou entidade equivalente\n  cClassTrib 200028 — Fornecimento dos serviços de educação (Anexo II)\n  → liga ao CNAE 8511-2/00 — EDUCAÇÃO INFANTIL - CRECHE\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\ncClassTrib 200028 — Fornecimento dos serviços de educação (Anexo II).\nAnexo II item 1 — Ensino Infantil, inclusive creche e pré-escola.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "8512100",
+          "forma": "8512-1/00",
+          "nome_completo": "8512-1/00 — EDUCAÇÃO INFANTIL - PRÉESCOLA",
+          "concla": "EDUCAÇÃO INFANTIL - PRÉESCOLA",
+          "anexo_II_item": 1,
+          "anexo_II_item_nome": "1 — Ensino Infantil, inclusive creche e pré-escola",
+          "nbs": [
+            {
+              "codigo": "1.2201.12.00",
+              "descricao": "Serviços de pré-escola"
+            }
+          ],
+          "item_lc116": "08.01",
+          "item_lc116_nome": "08.01 — Ensino regular pré-escolar, fundamental e médio.",
+          "cClassTrib": "200028",
+          "cClassTrib_nome": "200028 — Fornecimento dos serviços de educação (Anexo II)",
+          "vira_flag": false,
+          "porque": "ENTRA (nossa posição) — art.129 / Anexo II item 1. Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II item 1; cClassTrib 200028.\n\n1) Cadeia: item 1 × NBS 1.2201.12.00 — «Serviços de pré-escola» × 08.01 × 200028 → 8512-1/00 — «EDUCAÇÃO INFANTIL - PRÉESCOLA».\n\n2) CONCLA nomeia pré-escola — bate limpo com o item 1.\n\nRecomendação: simular −60% quando a operação for pré-escola do Anexo II.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8512-1/00 — Educação Infantil - Préescola pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia (como se liga):\n\nCódigo de serviço 08.01 — Ensino regular pré-escolar, fundamental e médio..\n  NBS 1.2201.12.00 — Serviços de pré-escola\n  cClassTrib 200028 — Fornecimento dos serviços de educação (Anexo II)\n  → liga ao CNAE 8512-1/00 — EDUCAÇÃO INFANTIL - PRÉESCOLA\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\ncClassTrib 200028 — Fornecimento dos serviços de educação (Anexo II).\nAnexo II item 1 — Ensino Infantil, inclusive creche e pré-escola.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "8513900",
+          "forma": "8513-9/00",
+          "nome_completo": "8513-9/00 — ENSINO FUNDAMENTAL",
+          "concla": "ENSINO FUNDAMENTAL",
+          "anexo_II_item": 2,
+          "anexo_II_item_nome": "2 — Ensino Fundamental",
+          "nbs": [
+            {
+              "codigo": "1.2201.20.00",
+              "descricao": "Serviços de ensino fundamental"
+            }
+          ],
+          "item_lc116": "08.01",
+          "item_lc116_nome": "08.01 — Ensino regular pré-escolar, fundamental e médio.",
+          "cClassTrib": "200028",
+          "cClassTrib_nome": "200028 — Fornecimento dos serviços de educação (Anexo II)",
+          "vira_flag": false,
+          "flag_texto_contador": "EJA (item 5): se a nota for ensino fundamental de jovens e adultos (NBS 1.2203.10.00), o redutor art.129 ainda cabe pelo item 5 — o CNAE 8513-9/00 não distingue. Confirmar NBS/natureza; não confundir com preparatório (8599-6/05, excluído).",
+          "nota_eja": "EJA fundamental (Anexo II item 5 / NBS 1.2203.10.00) pode usar o mesmo CNAE na prática — sem subclasse CONCLA própria. Contador confere NBS/nota: se EJA, ainda é Anexo II item 5.",
+          "porque": "ENTRA (nossa posição) — art.129 / Anexo II item 2. Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II item 2 (Ensino Fundamental); item 5 (EJA) usa NBS 1.2203.* sem CNAE CONCLA próprio.\n\n1) Cadeia limpa item 2: NBS 1.2201.20.00 — «Serviços de ensino fundamental» × 08.01 × 200028 → 8513-9/00 — «ENSINO FUNDAMENTAL».\n\n2) CONCLA descreve ensino fundamental — bate com o item 2.\n\n3) Nota EJA (voto revisor Q2 — sem CNAE próprio → flag/nota no CNAE da etapa): EJA fundamental (item 5 / NBS 1.2203.10.00) opera na prática sob o mesmo 8513-9/00. Não inventamos CNAE de EJA. Se a operação for EJA, o redutor segue pelo item 5 (ainda Anexo II); contador lê NBS/natureza da nota. Não abrir dúvida CNAE separada sem código próprio.\n\nRecomendação: simular −60% para ensino fundamental regular (item 2). Se EJA, mesma simulação pelo item 5 após confirmar NBS 1.2203.10.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8513-9/00 — Ensino Fundamental pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia (como se liga):\n\nCódigo de serviço 08.01 — Ensino regular pré-escolar, fundamental e médio..\n  NBS 1.2201.20.00 — Serviços de ensino fundamental\n  cClassTrib 200028 — Fornecimento dos serviços de educação (Anexo II)\n  → liga ao CNAE 8513-9/00 — ENSINO FUNDAMENTAL\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\ncClassTrib 200028 — Fornecimento dos serviços de educação (Anexo II).\nAnexo II item 2 — Ensino Fundamental.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "8520100",
+          "forma": "8520-1/00",
+          "nome_completo": "8520-1/00 — ENSINO MÉDIO",
+          "concla": "ENSINO MÉDIO",
+          "anexo_II_item": 3,
+          "anexo_II_item_nome": "3 — Ensino Médio",
+          "nbs": [
+            {
+              "codigo": "1.2201.30.00",
+              "descricao": "Serviços de ensino médio"
+            }
+          ],
+          "item_lc116": "08.01",
+          "item_lc116_nome": "08.01 — Ensino regular pré-escolar, fundamental e médio.",
+          "cClassTrib": "200028",
+          "cClassTrib_nome": "200028 — Fornecimento dos serviços de educação (Anexo II)",
+          "vira_flag": false,
+          "flag_texto_contador": "EJA (item 5): se a nota for ensino médio de jovens e adultos (NBS 1.2203.20.00), redutor art.129 pelo item 5. CNAE 8520-1/00 não distingue. Confirmar NBS.",
+          "nota_eja": "EJA médio (Anexo II item 5 / NBS 1.2203.20.00) pode usar o mesmo CNAE — sem subclasse própria.",
+          "porque": "ENTRA (nossa posição) — art.129 / Anexo II item 3. Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II item 3; item 5 (EJA) NBS 1.2203.20.00.\n\n1) Cadeia limpa item 3: NBS 1.2201.30.00 — «Serviços de ensino médio» × 08.01 × 200028 → 8520-1/00 — «ENSINO MÉDIO».\n\n2) CONCLA descreve ensino médio — bate com o item 3.\n\n3) Nota EJA (voto revisor Q2): sem CNAE próprio de EJA → flag/nota neste CNAE da etapa. EJA médio (item 5) pode emitir sob 8520-1/00; redutor pelo item 5 se NBS 1.2203.20.\n\nRecomendação: simular −60% para ensino médio regular (item 3); EJA com confirmação NBS item 5.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8520-1/00 — Ensino Médio pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia (como se liga):\n\nCódigo de serviço 08.01 — Ensino regular pré-escolar, fundamental e médio..\n  NBS 1.2201.30.00 — Serviços de ensino médio\n  cClassTrib 200028 — Fornecimento dos serviços de educação (Anexo II)\n  → liga ao CNAE 8520-1/00 — ENSINO MÉDIO\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\ncClassTrib 200028 — Fornecimento dos serviços de educação (Anexo II).\nAnexo II item 3 — Ensino Médio.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "8541400",
+          "forma": "8541-4/00",
+          "nome_completo": "8541-4/00 — EDUCAÇÃO PROFISSIONAL DE NÍVEL TÉCNICO",
+          "concla": "EDUCAÇÃO PROFISSIONAL DE NÍVEL TÉCNICO",
+          "anexo_II_item": 4,
+          "anexo_II_item_nome": "4 — Ensino Técnico de Nível Médio",
+          "nbs": [
+            {
+              "codigo": "1.2202.00.00",
+              "descricao": "Serviços de educação técnica de nível médio"
+            }
+          ],
+          "item_lc116": "08.01",
+          "item_lc116_nome": "08.01 — Ensino regular pré-escolar, fundamental e médio.",
+          "cClassTrib": "200028",
+          "cClassTrib_nome": "200028 — Fornecimento dos serviços de educação (Anexo II)",
+          "vira_flag": false,
+          "porque": "ENTRA (nossa posição) — art.129 / Anexo II item 4. Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II item 4.\n\n1) Cadeia: NBS 1.2202.00.00 — «Serviços de educação técnica de nível médio» × 08.01 × 200028 → 8541-4/00 — «EDUCAÇÃO PROFISSIONAL DE NÍVEL TÉCNICO».\n\n2) CONCLA nomeia educação profissional de nível técnico — bate limpo com o item 4 (não confundir com 8542-2/00 tecnológico/superior item 6).\n\nRecomendação: simular −60% para técnico de nível médio do Anexo II.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8541-4/00 — Educação Profissional de Nível Técnico pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia (como se liga):\n\nCódigo de serviço 08.01 — Ensino regular pré-escolar, fundamental e médio..\n  NBS 1.2202.00.00 — Serviços de educação técnica de nível médio\n  cClassTrib 200028 — Fornecimento dos serviços de educação (Anexo II)\n  → liga ao CNAE 8541-4/00 — EDUCAÇÃO PROFISSIONAL DE NÍVEL TÉCNICO\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\ncClassTrib 200028 — Fornecimento dos serviços de educação (Anexo II).\nAnexo II item 4 — Ensino Técnico de Nível Médio.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "8531700",
+          "forma": "8531-7/00",
+          "nome_completo": "8531-7/00 — EDUCAÇÃO SUPERIOR - GRADUAÇÃO",
+          "concla": "EDUCAÇÃO SUPERIOR - GRADUAÇÃO",
+          "anexo_II_item": 6,
+          "anexo_II_item_nome": "6 — Ensino Superior — graduação, pós-graduação, extensão e cursos sequenciais",
+          "nbs": [
+            {
+              "codigo": "1.2204.10.00",
+              "descricao": "Serviços educacionais de graduação"
+            }
+          ],
+          "item_lc116": "08.01",
+          "item_lc116_nome": "08.01 — Ensino regular pré-escolar, fundamental e médio.",
+          "cClassTrib": "200028",
+          "cClassTrib_nome": "200028 — Fornecimento dos serviços de educação (Anexo II)",
+          "vira_flag": false,
+          "porque": "ENTRA (nossa posição) — art.129 / Anexo II item 6. Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II item 6.\n\n1) Cadeia: NBS 1.2204.10.00 — «Serviços educacionais de graduação» × 08.01 × 200028 → 8531-7/00 — «EDUCAÇÃO SUPERIOR - GRADUAÇÃO».\n\n2) CONCLA = graduação — bate limpo com o item 6.\n\nRecomendação: simular −60% para graduação do Anexo II.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8531-7/00 — Educação Superior - Graduação pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia (como se liga):\n\nCódigo de serviço 08.01 — Ensino regular pré-escolar, fundamental e médio..\n  NBS 1.2204.10.00 — Serviços educacionais de graduação\n  cClassTrib 200028 — Fornecimento dos serviços de educação (Anexo II)\n  → liga ao CNAE 8531-7/00 — EDUCAÇÃO SUPERIOR - GRADUAÇÃO\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\ncClassTrib 200028 — Fornecimento dos serviços de educação (Anexo II).\nAnexo II item 6 — Ensino Superior — graduação, pós-graduação, extensão e cursos sequenciais.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "8532500",
+          "forma": "8532-5/00",
+          "nome_completo": "8532-5/00 — EDUCAÇÃO SUPERIOR - GRADUAÇÃO E PÓS GRADUAÇÃO",
+          "concla": "EDUCAÇÃO SUPERIOR - GRADUAÇÃO E PÓS GRADUAÇÃO",
+          "anexo_II_item": 6,
+          "anexo_II_item_nome": "6 — Ensino Superior — graduação, pós-graduação, extensão e cursos sequenciais",
+          "nbs": [
+            {
+              "codigo": "1.2204.10.00",
+              "descricao": "Serviços educacionais de graduação"
+            },
+            {
+              "codigo": "1.2204.20.00",
+              "descricao": "Serviços educacionais de pós-graduação"
+            }
+          ],
+          "item_lc116": "08.01",
+          "item_lc116_nome": "08.01 — Ensino regular pré-escolar, fundamental e médio.",
+          "cClassTrib": "200028",
+          "cClassTrib_nome": "200028 — Fornecimento dos serviços de educação (Anexo II)",
+          "vira_flag": false,
+          "porque": "ENTRA (nossa posição) — art.129 / Anexo II item 6. Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II item 6.\n\n1) Cadeia: NBS 1.2204.10.00 / 1.2204.20.00 × 08.01 × 200028 → 8532-5/00 — «EDUCAÇÃO SUPERIOR - GRADUAÇÃO E PÓS GRADUAÇÃO».\n\n2) CONCLA cobre graduação e pós — bate com o item 6.\n\nRecomendação: simular −60% para graduação/pós do Anexo II.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8532-5/00 — Educação Superior - Graduação e Pós Graduação pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia (como se liga):\n\nCódigo de serviço 08.01 — Ensino regular pré-escolar, fundamental e médio..\n  NBS 1.2204.10.00 — Serviços educacionais de graduação\n  NBS 1.2204.20.00 — Serviços educacionais de pós-graduação\n  cClassTrib 200028 — Fornecimento dos serviços de educação (Anexo II)\n  → liga ao CNAE 8532-5/00 — EDUCAÇÃO SUPERIOR - GRADUAÇÃO E PÓS GRADUAÇÃO\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\ncClassTrib 200028 — Fornecimento dos serviços de educação (Anexo II).\nAnexo II item 6 — Ensino Superior — graduação, pós-graduação, extensão e cursos sequenciais.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "8533300",
+          "forma": "8533-3/00",
+          "nome_completo": "8533-3/00 — EDUCAÇÃO SUPERIOR - PÓS GRADUAÇÃO E EXTENSÃO",
+          "concla": "EDUCAÇÃO SUPERIOR - PÓS GRADUAÇÃO E EXTENSÃO",
+          "anexo_II_item": 6,
+          "anexo_II_item_nome": "6 — Ensino Superior — graduação, pós-graduação, extensão e cursos sequenciais",
+          "nbs": [
+            {
+              "codigo": "1.2204.20.00",
+              "descricao": "Serviços educacionais de pós-graduação"
+            },
+            {
+              "codigo": "1.2204.30.00",
+              "descricao": "Serviços educacionais de extensão"
+            }
+          ],
+          "item_lc116": "08.01",
+          "item_lc116_nome": "08.01 — Ensino regular pré-escolar, fundamental e médio.",
+          "cClassTrib": "200028",
+          "cClassTrib_nome": "200028 — Fornecimento dos serviços de educação (Anexo II)",
+          "vira_flag": false,
+          "porque": "ENTRA (nossa posição) — art.129 / Anexo II item 6. Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II item 6.\n\n1) Cadeia: NBS 1.2204.20.00 / 1.2204.30.00 × 08.01 × 200028 → 8533-3/00 — «EDUCAÇÃO SUPERIOR - PÓS GRADUAÇÃO E EXTENSÃO».\n\n2) CONCLA = pós e extensão — bate com o item 6 (também cobre cursos sequenciais NBS 1.2204.40.00 quando a operação for essa).\n\nRecomendação: simular −60% para pós/extensão do Anexo II.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8533-3/00 — Educação Superior - Pós Graduação e Extensão pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia (como se liga):\n\nCódigo de serviço 08.01 — Ensino regular pré-escolar, fundamental e médio..\n  NBS 1.2204.20.00 — Serviços educacionais de pós-graduação\n  NBS 1.2204.30.00 — Serviços educacionais de extensão\n  cClassTrib 200028 — Fornecimento dos serviços de educação (Anexo II)\n  → liga ao CNAE 8533-3/00 — EDUCAÇÃO SUPERIOR - PÓS GRADUAÇÃO E EXTENSÃO\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\ncClassTrib 200028 — Fornecimento dos serviços de educação (Anexo II).\nAnexo II item 6 — Ensino Superior — graduação, pós-graduação, extensão e cursos sequenciais.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "8542200",
+          "forma": "8542-2/00",
+          "nome_completo": "8542-2/00 — EDUCAÇÃO PROFISSIONAL DE NÍVEL TECNOLÓGICO",
+          "concla": "EDUCAÇÃO PROFISSIONAL DE NÍVEL TECNOLÓGICO",
+          "anexo_II_item": 6,
+          "anexo_II_item_nome": "6 — Ensino Superior — graduação, pós-graduação, extensão e cursos sequenciais",
+          "nbs": [
+            {
+              "codigo": "1.2204.10.00",
+              "descricao": "Serviços educacionais de graduação"
+            }
+          ],
+          "item_lc116": "08.01",
+          "item_lc116_nome": "08.01 — Ensino regular pré-escolar, fundamental e médio.",
+          "cClassTrib": "200028",
+          "cClassTrib_nome": "200028 — Fornecimento dos serviços de educação (Anexo II)",
+          "vira_flag": false,
+          "porque": "ENTRA (nossa posição) — art.129 / Anexo II item 6 (não item 4). Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II item 6. Voto revisor Q5: confirma entra no item 6 (superior tecnológico = graduação tecnológica).\n\n1) Cadeia: NBS 1.2204.10.00 (graduação) × 08.01 × 200028 → 8542-2/00 — «EDUCAÇÃO PROFISSIONAL DE NÍVEL TECNOLÓGICO».\n\n2) CONCLA = nível tecnológico (superior) — distinto de 8541-4/00 (técnico de nível médio / item 4).\n\nRecomendação: simular −60% como ensino superior (item 6), não como técnico médio (item 4).\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8542-2/00 — Educação Profissional de Nível Tecnológico pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia (como se liga):\n\nCódigo de serviço 08.01 — Ensino regular pré-escolar, fundamental e médio..\n  NBS 1.2204.10.00 — Serviços educacionais de graduação\n  cClassTrib 200028 — Fornecimento dos serviços de educação (Anexo II)\n  → liga ao CNAE 8542-2/00 — EDUCAÇÃO PROFISSIONAL DE NÍVEL TECNOLÓGICO\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\ncClassTrib 200028 — Fornecimento dos serviços de educação (Anexo II).\nAnexo II item 6 — Ensino Superior — graduação, pós-graduação, extensão e cursos sequenciais.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        }
+      ],
+      "duvida": [
+        {
+          "cnae": "8593700",
+          "forma": "8593-7/00",
+          "nome_completo": "8593-7/00 — ENSINO DE IDIOMAS",
+          "concla": "ENSINO DE IDIOMAS",
+          "vira_flag": true,
+          "anexo_II_itens_possiveis": [
+            7,
+            8
+          ],
+          "anexo_II_itens_nomes": [
+            "7 — Ensino de sistemas linguísticos de natureza visomotora e de escrita tátil",
+            "8 — Ensino de línguas nativas de povos originários"
+          ],
+          "nbs": [
+            {
+              "codigo": "1.2205.13.00",
+              "descricao": "Serviços de educação em línguas estrangeiras e de sinais"
+            }
+          ],
+          "item_lc116": "08.02",
+          "item_lc116_nome": "08.02 — Instrução, treinamento, orientação pedagógica e educacional, avaliação de conhecimentos de qualquer natureza.",
+          "cClassTrib": "200028",
+          "cClassTrib_nome": "200028 — Fornecimento dos serviços de educação (Anexo II)",
+          "cClassTrib_outras": [
+            {
+              "codigo": "000001",
+              "nome": "000001 — Situações tributadas integralmente pelo IBS e CBS."
+            }
+          ],
+          "flag_texto_contador": "Flag 8593-7/00 — ENSINO DE IDIOMAS: −60% art.129 só se o serviço efetivo for Libras/escrita tátil (item 7) ou línguas nativas (item 8). Curso de inglês/espanhol/idioma estrangeiro = FORA do Anexo II. Simular com e sem; contador documenta a natureza.",
+          "porque": "DÚVIDA + flag (nossa posição) — art.129 / Anexo II itens 7–8. Tese completa. Voto revisor Q1: «na dúvida, suba para CNAE em dúvida» — não excluir o CNAE inteiro.\n\nLeis: LC 214/2025 art.129; Anexo II item 7 (sistemas linguísticos visomotores e escrita tátil) e item 8 (línguas nativas de povos originários); ambos apontam NBS 1.2205.13.00. Descrição oficial do NBS («línguas estrangeiras e de sinais») é MAIS LARGA que os itens 7–8.\n\n1) Cadeia: NBS 1.2205.13.00 × item LC 116 08.02 (lista auxiliar larguíssima — NÃO prova redutor sozinha) × cClassTrib dual 000001+200028 → CNAE 8593-7/00 — «ENSINO DE IDIOMAS».\n\n2) CONCLA «ensino de idiomas» mistura: (i) inglês/espanhol/curso de idioma estrangeiro = FORA do Anexo II; (ii) Libras/escrita tátil = item 7; (iii) línguas nativas = item 8.\n\n3) Por que não entra: CNAE decide mal o «sim» — não cravar −60% no CNAE inteiro. Por que não exclui: fatias 7–8 existem e usam este CNAE na prática → dúvida + vira_flag (voto revisor).\n\nRecomendação: simular com e sem −60%. Só aplicar se a nota for item 7 ou 8; idioma estrangeiro comum = sem redutor 129.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8593-7/00 — Ensino de Idiomas pode ser serviços de educação (art. 129 + Anexo II) — mas a prova não fecha. DÚVIDA (−60% COM e SEM).\n\nCadeia (como se liga):\n\nCódigo de serviço 08.02 — Instrução, treinamento, orientação pedagógica e educacional, avaliação de conhecimentos de qualquer natureza..\n  NBS 1.2205.13.00 — Serviços de educação em línguas estrangeiras e de sinais\n  cClassTrib 200028 — Fornecimento dos serviços de educação (Anexo II)\n  → liga ao CNAE 8593-7/00 — ENSINO DE IDIOMAS\n\nPOR QUE É DÚVIDA\nO CNAE aparece no mapa, porém a operação efetiva (NBS/item/contrato) precisa fechar o enquadramento.\nSimular COM e SEM o redutor até o contador confirmar.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "tipo": "item_only",
+          "cnae": null,
+          "forma": null,
+          "nome_completo": "(sem CNAE CONCLA «Educação especial» isolado) — Anexo II item 9",
+          "vira_flag": true,
+          "anexo_II_item": 9,
+          "anexo_II_item_nome": "9 — Educação especial destinada a pessoas com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação, de modo isolado ou agregado a qualquer das etapas deste Anexo",
+          "nbs": null,
+          "flag_texto_contador": "Item 9 (educação especial): está no Anexo II sem NBS. Se agregado à etapa 1–6, o CNAE da etapa já entra — confirmar natureza especial. Se isolado, sem subclasse CONCLA própria → não inventar CNAE; contador analisa caso a caso (simular com e sem).",
+          "porque": "DÚVIDA estrutural / item_only (nossa posição) — art.129 / Anexo II item 9. Tese completa. Voto revisor Q3: bucket dúvida explícito (estilo IX/X sem porta CNAE própria).\n\nLeis: LC 214/2025 art.129; Anexo II item 9 — educação especial (deficiência, TGD, altas habilidades/superdotação), isolada ou agregada a qualquer etapa do Anexo. A lei NÃO indica NBS para o item 9. nbs_redutor cobre itens 1–7; item 8 compartilha NBS do 7; item 9 ausente.\n\n1) Sem CNAE CONCLA «Educação especial» isolado — não inventar código (§0-K / regra estudo).\n\n2) Agregado às etapas 1–6: o CNAE da etapa (8511–8542) já está em ENTRA; a condição especial é da operação — flag para o contador confirmar.\n\n3) Isolado: sem porta NBS/CNAE limpa → dúvida item_only (não some do mapa; não crava entra).\n\nRecomendação: PDF mostra o item 9 no rol do Anexo II com esta tese. Contador: se educação especial agregada à etapa, usa o CNAE da etapa + prova da natureza; se isolada, caso a caso / simular com e sem — sem de-para automático.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável."
+        },
+        {
+          "cnae": "8711502",
+          "forma": "8711-5/02",
+          "nome_completo": "8711-5/02 — INSTITUICOES DE LONGA PERMANENCIA PARA IDOSOS",
+          "concla": "INSTITUICOES DE LONGA PERMANENCIA PARA IDOSOS",
+          "vira_flag": true,
+          "nbs_candidata": "1.2201.11.00",
+          "anexo_II_item": 1,
+          "origem": "ponte_anexo_II_nbs_codigo_servico_cnae",
+          "flag_texto_contador": "CNAE 8711-5/02: a ponte alcança a NBS 1.2201.11.00 de educação infantil/creche, mas o CNAE descreve acolhimento, residência ou assistência. Simular com e sem −60%; aplicar somente se a operação efetiva e a documentação comprovarem serviço de educação infantil do Anexo II.",
+          "porque": "DÚVIDA + flag (nossa posição) — art.129 / Anexo II item 1.\n\nA LC 214/2025 traz expressamente a NBS 1.2201.11.00 para educação infantil, inclusive creche. A cadeia NBS → código de serviço municipal → CNAE alcançou 8711-5/02 — INSTITUICOES DE LONGA PERMANENCIA PARA IDOSOS.\n\nA ponte municipal é ampla e o CNAE não descreve, por si só, educação infantil; descreve atividade de acolhimento, residência ou assistência. Por isso, a ponte não autoriza classificar o CNAE inteiro como beneficiado.\n\nRecomendação: dúvida com flag. Simular com e sem −60%. Aplicar o art.129 somente quando a nota, o contrato e a operação efetiva comprovarem serviço de educação infantil correspondente à NBS 1.2201.11.00. CNAE sozinho não concede o redutor.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8711-5/02 — INSTITUICOES DE LONGA PERMANENCIA PARA IDOSOS chegou ao art. 129 pela ponte da NBS 1.2201.11.00 de educação infantil/creche, mas a prova não fecha pelo CNAE. DÚVIDA (−60% COM e SEM).\n\nCADEIA\nAnexo II item 1 → NBS 1.2201.11.00 → código de serviço municipal amplo → CNAE 8711-5/02.\n\nPOR QUE É DÚVIDA\nA NBS de educação infantil está expressamente na lei. Porém, este CNAE descreve acolhimento, residência ou assistência e não comprova sozinho a prestação de educação infantil.\n\nCONTADOR CONFIRMA\n1) A operação efetiva é educação infantil/creche?\n2) A nota e o contrato comprovam a NBS 1.2201.11.00?\n3) A receita está segregada das atividades assistenciais, residenciais ou de saúde?\n\nIsto é posição técnica para simulação — não concede o redutor sozinho."
+        },
+        {
+          "cnae": "8730101",
+          "forma": "8730-1/01",
+          "nome_completo": "8730-1/01 — ORFANATOS",
+          "concla": "ORFANATOS",
+          "vira_flag": true,
+          "nbs_candidata": "1.2201.11.00",
+          "anexo_II_item": 1,
+          "origem": "ponte_anexo_II_nbs_codigo_servico_cnae",
+          "flag_texto_contador": "CNAE 8730-1/01: a ponte alcança a NBS 1.2201.11.00 de educação infantil/creche, mas o CNAE descreve acolhimento, residência ou assistência. Simular com e sem −60%; aplicar somente se a operação efetiva e a documentação comprovarem serviço de educação infantil do Anexo II.",
+          "porque": "DÚVIDA + flag (nossa posição) — art.129 / Anexo II item 1.\n\nA LC 214/2025 traz expressamente a NBS 1.2201.11.00 para educação infantil, inclusive creche. A cadeia NBS → código de serviço municipal → CNAE alcançou 8730-1/01 — ORFANATOS.\n\nA ponte municipal é ampla e o CNAE não descreve, por si só, educação infantil; descreve atividade de acolhimento, residência ou assistência. Por isso, a ponte não autoriza classificar o CNAE inteiro como beneficiado.\n\nRecomendação: dúvida com flag. Simular com e sem −60%. Aplicar o art.129 somente quando a nota, o contrato e a operação efetiva comprovarem serviço de educação infantil correspondente à NBS 1.2201.11.00. CNAE sozinho não concede o redutor.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8730-1/01 — ORFANATOS chegou ao art. 129 pela ponte da NBS 1.2201.11.00 de educação infantil/creche, mas a prova não fecha pelo CNAE. DÚVIDA (−60% COM e SEM).\n\nCADEIA\nAnexo II item 1 → NBS 1.2201.11.00 → código de serviço municipal amplo → CNAE 8730-1/01.\n\nPOR QUE É DÚVIDA\nA NBS de educação infantil está expressamente na lei. Porém, este CNAE descreve acolhimento, residência ou assistência e não comprova sozinho a prestação de educação infantil.\n\nCONTADOR CONFIRMA\n1) A operação efetiva é educação infantil/creche?\n2) A nota e o contrato comprovam a NBS 1.2201.11.00?\n3) A receita está segregada das atividades assistenciais, residenciais ou de saúde?\n\nIsto é posição técnica para simulação — não concede o redutor sozinho."
+        },
+        {
+          "cnae": "8730199",
+          "forma": "8730-1/99",
+          "nome_completo": "8730-1/99 — ATIVIDADES DE ASSISTENCIA SOCIAL PRESTADAS EM RESIDENCIAS COLETIVAS E PARTICULARES NAO ESPECIFICADAS ANTERIORMENTE",
+          "concla": "ATIVIDADES DE ASSISTENCIA SOCIAL PRESTADAS EM RESIDENCIAS COLETIVAS E PARTICULARES NAO ESPECIFICADAS ANTERIORMENTE",
+          "vira_flag": true,
+          "nbs_candidata": "1.2201.11.00",
+          "anexo_II_item": 1,
+          "origem": "ponte_anexo_II_nbs_codigo_servico_cnae",
+          "flag_texto_contador": "CNAE 8730-1/99: a ponte alcança a NBS 1.2201.11.00 de educação infantil/creche, mas o CNAE descreve acolhimento, residência ou assistência. Simular com e sem −60%; aplicar somente se a operação efetiva e a documentação comprovarem serviço de educação infantil do Anexo II.",
+          "porque": "DÚVIDA + flag (nossa posição) — art.129 / Anexo II item 1.\n\nA LC 214/2025 traz expressamente a NBS 1.2201.11.00 para educação infantil, inclusive creche. A cadeia NBS → código de serviço municipal → CNAE alcançou 8730-1/99 — ATIVIDADES DE ASSISTENCIA SOCIAL PRESTADAS EM RESIDENCIAS COLETIVAS E PARTICULARES NAO ESPECIFICADAS ANTERIORMENTE.\n\nA ponte municipal é ampla e o CNAE não descreve, por si só, educação infantil; descreve atividade de acolhimento, residência ou assistência. Por isso, a ponte não autoriza classificar o CNAE inteiro como beneficiado.\n\nRecomendação: dúvida com flag. Simular com e sem −60%. Aplicar o art.129 somente quando a nota, o contrato e a operação efetiva comprovarem serviço de educação infantil correspondente à NBS 1.2201.11.00. CNAE sozinho não concede o redutor.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8730-1/99 — ATIVIDADES DE ASSISTENCIA SOCIAL PRESTADAS EM RESIDENCIAS COLETIVAS E PARTICULARES NAO ESPECIFICADAS ANTERIORMENTE chegou ao art. 129 pela ponte da NBS 1.2201.11.00 de educação infantil/creche, mas a prova não fecha pelo CNAE. DÚVIDA (−60% COM e SEM).\n\nCADEIA\nAnexo II item 1 → NBS 1.2201.11.00 → código de serviço municipal amplo → CNAE 8730-1/99.\n\nPOR QUE É DÚVIDA\nA NBS de educação infantil está expressamente na lei. Porém, este CNAE descreve acolhimento, residência ou assistência e não comprova sozinho a prestação de educação infantil.\n\nCONTADOR CONFIRMA\n1) A operação efetiva é educação infantil/creche?\n2) A nota e o contrato comprovam a NBS 1.2201.11.00?\n3) A receita está segregada das atividades assistenciais, residenciais ou de saúde?\n\nIsto é posição técnica para simulação — não concede o redutor sozinho."
+        },
+        {
+          "cnae": "8720499",
+          "forma": "8720-4/99",
+          "nome_completo": "8720-4/99 — ATIVIDADES DE ASSISTENCIA PSICOSSOCIAL E A SAUDE A PORTADORES DE DISTURBIOS PSIQUICOS, DEFICIENCIA MENTAL E DEPENDENCIA QUIMICA E GRUPOS SIMILARES NAO ESPECIFICADAS ANTERIORMENTE",
+          "concla": "ATIVIDADES DE ASSISTENCIA PSICOSSOCIAL E A SAUDE A PORTADORES DE DISTURBIOS PSIQUICOS, DEFICIENCIA MENTAL E DEPENDENCIA QUIMICA E GRUPOS SIMILARES NAO ESPECIFICADAS ANTERIORMENTE",
+          "vira_flag": true,
+          "nbs_candidata": "1.2201.11.00",
+          "anexo_II_item": 1,
+          "origem": "ponte_anexo_II_nbs_codigo_servico_cnae",
+          "flag_texto_contador": "CNAE 8720-4/99: a ponte alcança a NBS 1.2201.11.00 de educação infantil/creche, mas o CNAE descreve acolhimento, residência ou assistência. Simular com e sem −60%; aplicar somente se a operação efetiva e a documentação comprovarem serviço de educação infantil do Anexo II.",
+          "porque": "DÚVIDA + flag (nossa posição) — art.129 / Anexo II item 1.\n\nA LC 214/2025 traz expressamente a NBS 1.2201.11.00 para educação infantil, inclusive creche. A cadeia NBS → código de serviço municipal → CNAE alcançou 8720-4/99 — ATIVIDADES DE ASSISTENCIA PSICOSSOCIAL E A SAUDE A PORTADORES DE DISTURBIOS PSIQUICOS, DEFICIENCIA MENTAL E DEPENDENCIA QUIMICA E GRUPOS SIMILARES NAO ESPECIFICADAS ANTERIORMENTE.\n\nA ponte municipal é ampla e o CNAE não descreve, por si só, educação infantil; descreve atividade de acolhimento, residência ou assistência. Por isso, a ponte não autoriza classificar o CNAE inteiro como beneficiado.\n\nRecomendação: dúvida com flag. Simular com e sem −60%. Aplicar o art.129 somente quando a nota, o contrato e a operação efetiva comprovarem serviço de educação infantil correspondente à NBS 1.2201.11.00. CNAE sozinho não concede o redutor.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8720-4/99 — ATIVIDADES DE ASSISTENCIA PSICOSSOCIAL E A SAUDE A PORTADORES DE DISTURBIOS PSIQUICOS, DEFICIENCIA MENTAL E DEPENDENCIA QUIMICA E GRUPOS SIMILARES NAO ESPECIFICADAS ANTERIORMENTE chegou ao art. 129 pela ponte da NBS 1.2201.11.00 de educação infantil/creche, mas a prova não fecha pelo CNAE. DÚVIDA (−60% COM e SEM).\n\nCADEIA\nAnexo II item 1 → NBS 1.2201.11.00 → código de serviço municipal amplo → CNAE 8720-4/99.\n\nPOR QUE É DÚVIDA\nA NBS de educação infantil está expressamente na lei. Porém, este CNAE descreve acolhimento, residência ou assistência e não comprova sozinho a prestação de educação infantil.\n\nCONTADOR CONFIRMA\n1) A operação efetiva é educação infantil/creche?\n2) A nota e o contrato comprovam a NBS 1.2201.11.00?\n3) A receita está segregada das atividades assistenciais, residenciais ou de saúde?\n\nIsto é posição técnica para simulação — não concede o redutor sozinho."
+        },
+        {
+          "cnae": "8730102",
+          "forma": "8730-1/02",
+          "nome_completo": "8730-1/02 — ALBERGUES ASSISTENCIAIS",
+          "concla": "ALBERGUES ASSISTENCIAIS",
+          "vira_flag": true,
+          "nbs_candidata": "1.2201.11.00",
+          "anexo_II_item": 1,
+          "origem": "ponte_anexo_II_nbs_codigo_servico_cnae",
+          "flag_texto_contador": "CNAE 8730-1/02: a ponte alcança a NBS 1.2201.11.00 de educação infantil/creche, mas o CNAE descreve acolhimento, residência ou assistência. Simular com e sem −60%; aplicar somente se a operação efetiva e a documentação comprovarem serviço de educação infantil do Anexo II.",
+          "porque": "DÚVIDA + flag (nossa posição) — art.129 / Anexo II item 1.\n\nA LC 214/2025 traz expressamente a NBS 1.2201.11.00 para educação infantil, inclusive creche. A cadeia NBS → código de serviço municipal → CNAE alcançou 8730-1/02 — ALBERGUES ASSISTENCIAIS.\n\nA ponte municipal é ampla e o CNAE não descreve, por si só, educação infantil; descreve atividade de acolhimento, residência ou assistência. Por isso, a ponte não autoriza classificar o CNAE inteiro como beneficiado.\n\nRecomendação: dúvida com flag. Simular com e sem −60%. Aplicar o art.129 somente quando a nota, o contrato e a operação efetiva comprovarem serviço de educação infantil correspondente à NBS 1.2201.11.00. CNAE sozinho não concede o redutor.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8730-1/02 — ALBERGUES ASSISTENCIAIS chegou ao art. 129 pela ponte da NBS 1.2201.11.00 de educação infantil/creche, mas a prova não fecha pelo CNAE. DÚVIDA (−60% COM e SEM).\n\nCADEIA\nAnexo II item 1 → NBS 1.2201.11.00 → código de serviço municipal amplo → CNAE 8730-1/02.\n\nPOR QUE É DÚVIDA\nA NBS de educação infantil está expressamente na lei. Porém, este CNAE descreve acolhimento, residência ou assistência e não comprova sozinho a prestação de educação infantil.\n\nCONTADOR CONFIRMA\n1) A operação efetiva é educação infantil/creche?\n2) A nota e o contrato comprovam a NBS 1.2201.11.00?\n3) A receita está segregada das atividades assistenciais, residenciais ou de saúde?\n\nIsto é posição técnica para simulação — não concede o redutor sozinho."
+        },
+        {
+          "cnae": "8711503",
+          "forma": "8711-5/03",
+          "nome_completo": "8711-5/03 — ATIVIDADES DE ASSISTENCIA A DEFICIENTES FISICOS, IMUNODEPRIMIDOS E CONVALESCENTES",
+          "concla": "ATIVIDADES DE ASSISTENCIA A DEFICIENTES FISICOS, IMUNODEPRIMIDOS E CONVALESCENTES",
+          "vira_flag": true,
+          "nbs_candidata": "1.2201.11.00",
+          "anexo_II_item": 1,
+          "origem": "ponte_anexo_II_nbs_codigo_servico_cnae",
+          "flag_texto_contador": "CNAE 8711-5/03: a ponte alcança a NBS 1.2201.11.00 de educação infantil/creche, mas o CNAE descreve acolhimento, residência ou assistência. Simular com e sem −60%; aplicar somente se a operação efetiva e a documentação comprovarem serviço de educação infantil do Anexo II.",
+          "porque": "DÚVIDA + flag (nossa posição) — art.129 / Anexo II item 1.\n\nA LC 214/2025 traz expressamente a NBS 1.2201.11.00 para educação infantil, inclusive creche. A cadeia NBS → código de serviço municipal → CNAE alcançou 8711-5/03 — ATIVIDADES DE ASSISTENCIA A DEFICIENTES FISICOS, IMUNODEPRIMIDOS E CONVALESCENTES.\n\nA ponte municipal é ampla e o CNAE não descreve, por si só, educação infantil; descreve atividade de acolhimento, residência ou assistência. Por isso, a ponte não autoriza classificar o CNAE inteiro como beneficiado.\n\nRecomendação: dúvida com flag. Simular com e sem −60%. Aplicar o art.129 somente quando a nota, o contrato e a operação efetiva comprovarem serviço de educação infantil correspondente à NBS 1.2201.11.00. CNAE sozinho não concede o redutor.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8711-5/03 — ATIVIDADES DE ASSISTENCIA A DEFICIENTES FISICOS, IMUNODEPRIMIDOS E CONVALESCENTES chegou ao art. 129 pela ponte da NBS 1.2201.11.00 de educação infantil/creche, mas a prova não fecha pelo CNAE. DÚVIDA (−60% COM e SEM).\n\nCADEIA\nAnexo II item 1 → NBS 1.2201.11.00 → código de serviço municipal amplo → CNAE 8711-5/03.\n\nPOR QUE É DÚVIDA\nA NBS de educação infantil está expressamente na lei. Porém, este CNAE descreve acolhimento, residência ou assistência e não comprova sozinho a prestação de educação infantil.\n\nCONTADOR CONFIRMA\n1) A operação efetiva é educação infantil/creche?\n2) A nota e o contrato comprovam a NBS 1.2201.11.00?\n3) A receita está segregada das atividades assistenciais, residenciais ou de saúde?\n\nIsto é posição técnica para simulação — não concede o redutor sozinho."
+        },
+        {
+          "cnae": "8711505",
+          "forma": "8711-5/05",
+          "nome_completo": "8711-5/05 — CONDOMINIOS RESIDENCIAIS PARA IDOSOS",
+          "concla": "CONDOMINIOS RESIDENCIAIS PARA IDOSOS",
+          "vira_flag": true,
+          "nbs_candidata": "1.2201.11.00",
+          "anexo_II_item": 1,
+          "origem": "ponte_anexo_II_nbs_codigo_servico_cnae",
+          "flag_texto_contador": "CNAE 8711-5/05: a ponte alcança a NBS 1.2201.11.00 de educação infantil/creche, mas o CNAE descreve acolhimento, residência ou assistência. Simular com e sem −60%; aplicar somente se a operação efetiva e a documentação comprovarem serviço de educação infantil do Anexo II.",
+          "porque": "DÚVIDA + flag (nossa posição) — art.129 / Anexo II item 1.\n\nA LC 214/2025 traz expressamente a NBS 1.2201.11.00 para educação infantil, inclusive creche. A cadeia NBS → código de serviço municipal → CNAE alcançou 8711-5/05 — CONDOMINIOS RESIDENCIAIS PARA IDOSOS.\n\nA ponte municipal é ampla e o CNAE não descreve, por si só, educação infantil; descreve atividade de acolhimento, residência ou assistência. Por isso, a ponte não autoriza classificar o CNAE inteiro como beneficiado.\n\nRecomendação: dúvida com flag. Simular com e sem −60%. Aplicar o art.129 somente quando a nota, o contrato e a operação efetiva comprovarem serviço de educação infantil correspondente à NBS 1.2201.11.00. CNAE sozinho não concede o redutor.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8711-5/05 — CONDOMINIOS RESIDENCIAIS PARA IDOSOS chegou ao art. 129 pela ponte da NBS 1.2201.11.00 de educação infantil/creche, mas a prova não fecha pelo CNAE. DÚVIDA (−60% COM e SEM).\n\nCADEIA\nAnexo II item 1 → NBS 1.2201.11.00 → código de serviço municipal amplo → CNAE 8711-5/05.\n\nPOR QUE É DÚVIDA\nA NBS de educação infantil está expressamente na lei. Porém, este CNAE descreve acolhimento, residência ou assistência e não comprova sozinho a prestação de educação infantil.\n\nCONTADOR CONFIRMA\n1) A operação efetiva é educação infantil/creche?\n2) A nota e o contrato comprovam a NBS 1.2201.11.00?\n3) A receita está segregada das atividades assistenciais, residenciais ou de saúde?\n\nIsto é posição técnica para simulação — não concede o redutor sozinho."
+        },
+        {
+          "cnae": "8711501",
+          "forma": "8711-5/01",
+          "nome_completo": "8711-5/01 — CLINICAS E RESIDENCIAS GERIATRICAS",
+          "concla": "CLINICAS E RESIDENCIAS GERIATRICAS",
+          "vira_flag": true,
+          "nbs_candidata": "1.2201.11.00",
+          "anexo_II_item": 1,
+          "origem": "ponte_anexo_II_nbs_codigo_servico_cnae",
+          "flag_texto_contador": "CNAE 8711-5/01: a ponte alcança a NBS 1.2201.11.00 de educação infantil/creche, mas o CNAE descreve acolhimento, residência ou assistência. Simular com e sem −60%; aplicar somente se a operação efetiva e a documentação comprovarem serviço de educação infantil do Anexo II.",
+          "porque": "DÚVIDA + flag (nossa posição) — art.129 / Anexo II item 1.\n\nA LC 214/2025 traz expressamente a NBS 1.2201.11.00 para educação infantil, inclusive creche. A cadeia NBS → código de serviço municipal → CNAE alcançou 8711-5/01 — CLINICAS E RESIDENCIAS GERIATRICAS.\n\nA ponte municipal é ampla e o CNAE não descreve, por si só, educação infantil; descreve atividade de acolhimento, residência ou assistência. Por isso, a ponte não autoriza classificar o CNAE inteiro como beneficiado.\n\nRecomendação: dúvida com flag. Simular com e sem −60%. Aplicar o art.129 somente quando a nota, o contrato e a operação efetiva comprovarem serviço de educação infantil correspondente à NBS 1.2201.11.00. CNAE sozinho não concede o redutor.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8711-5/01 — CLINICAS E RESIDENCIAS GERIATRICAS chegou ao art. 129 pela ponte da NBS 1.2201.11.00 de educação infantil/creche, mas a prova não fecha pelo CNAE. DÚVIDA (−60% COM e SEM).\n\nCADEIA\nAnexo II item 1 → NBS 1.2201.11.00 → código de serviço municipal amplo → CNAE 8711-5/01.\n\nPOR QUE É DÚVIDA\nA NBS de educação infantil está expressamente na lei. Porém, este CNAE descreve acolhimento, residência ou assistência e não comprova sozinho a prestação de educação infantil.\n\nCONTADOR CONFIRMA\n1) A operação efetiva é educação infantil/creche?\n2) A nota e o contrato comprovam a NBS 1.2201.11.00?\n3) A receita está segregada das atividades assistenciais, residenciais ou de saúde?\n\nIsto é posição técnica para simulação — não concede o redutor sozinho."
+        }
+      ],
+      "excluido": [
+        {
+          "cnae": "8550301",
+          "forma": "8550-3/01",
+          "nome_completo": "8550-3/01 — ADMINISTRAÇÃO DE CAIXAS ESCOLARES",
+          "concla": "ADMINISTRAÇÃO DE CAIXAS ESCOLARES",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.129 (nossa posição). EXCLUÍDO. Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II (rol taxativo itens 1–9 com NBS onde indicado); art.129 § único II.\n\nMotivo: Apoio/administração — não é serviço de educação do Anexo II; art.129 § único II.\n\nRecomendação: não simular −60% do art.129 por este CNAE. Contador pode pedir override com prova de serviço Anexo II efetivo; mapa permanece.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8550-3/01 — Administração de Caixas Escolares pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "8550302",
+          "forma": "8550-3/02",
+          "nome_completo": "8550-3/02 — ATIVIDADES DE APOIO À EDUCAÇÃO, EXCETO CAIXAS ESCOLARES",
+          "concla": "ATIVIDADES DE APOIO À EDUCAÇÃO, EXCETO CAIXAS ESCOLARES",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.129 (nossa posição). EXCLUÍDO. Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II (rol taxativo itens 1–9 com NBS onde indicado); art.129 § único II.\n\nMotivo: NBS 1.2205.20.00 (apoio) — fora dos itens 1–9 do Anexo II. Disponibilidade 200028 na tabela NFS-e ≠ titularidade (voto Q4: lei prevalece).\n\nRecomendação: não simular −60% do art.129 por este CNAE. Contador pode pedir override com prova de serviço Anexo II efetivo; mapa permanece.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8550-3/02 — Atividades de Apoio à Educação, Exceto Caixas Escolares pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "8591100",
+          "forma": "8591-1/00",
+          "nome_completo": "8591-1/00 — ENSINO DE ESPORTES",
+          "concla": "ENSINO DE ESPORTES",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.129 (nossa posição). EXCLUÍDO. Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II (rol taxativo itens 1–9 com NBS onde indicado); art.129 § único II.\n\nMotivo: NBS 1.2205.12.00 → cClassTrib 200041 = art.141 (educação desportiva), NÃO art.129. Colisão 127-X = mapa vazio 0/0/0.\n\nRecomendação: não simular −60% do art.129 por este CNAE. Contador pode pedir override com prova de serviço Anexo II efetivo; mapa permanece.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8591-1/00 — Ensino de Esportes pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "8592901",
+          "forma": "8592-9/01",
+          "nome_completo": "8592-9/01 — ENSINO DE DANÇA",
+          "concla": "ENSINO DE DANÇA",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.129 (nossa posição). EXCLUÍDO. Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II (rol taxativo itens 1–9 com NBS onde indicado); art.129 § único II.\n\nMotivo: Curso livre/cultural — NBS 1.2205.11 típico; não está nos itens 1–9 do Anexo II (Q4: fora).\n\nRecomendação: não simular −60% do art.129 por este CNAE. Contador pode pedir override com prova de serviço Anexo II efetivo; mapa permanece.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8592-9/01 — Ensino de Dança pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "8592902",
+          "forma": "8592-9/02",
+          "nome_completo": "8592-9/02 — ENSINO DE ARTES CÊNICAS, EXCETO DANÇA",
+          "concla": "ENSINO DE ARTES CÊNICAS, EXCETO DANÇA",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.129 (nossa posição). EXCLUÍDO. Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II (rol taxativo itens 1–9 com NBS onde indicado); art.129 § único II.\n\nMotivo: Idem — fora do rol taxativo do Anexo II (Q4).\n\nRecomendação: não simular −60% do art.129 por este CNAE. Contador pode pedir override com prova de serviço Anexo II efetivo; mapa permanece.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8592-9/02 — Ensino de Artes Cênicas, Exceto Dança pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "8592903",
+          "forma": "8592-9/03",
+          "nome_completo": "8592-9/03 — ENSINO DE MÚSICA",
+          "concla": "ENSINO DE MÚSICA",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.129 (nossa posição). EXCLUÍDO. Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II (rol taxativo itens 1–9 com NBS onde indicado); art.129 § único II.\n\nMotivo: Idem — fora do Anexo II (Q4).\n\nRecomendação: não simular −60% do art.129 por este CNAE. Contador pode pedir override com prova de serviço Anexo II efetivo; mapa permanece.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8592-9/03 — Ensino de Música pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "8592999",
+          "forma": "8592-9/99",
+          "nome_completo": "8592-9/99 — ENSINO DE ARTE E CULTURA NÃO ESPECIFICADO ANTERIORMENTE",
+          "concla": "ENSINO DE ARTE E CULTURA NÃO ESPECIFICADO ANTERIORMENTE",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.129 (nossa posição). EXCLUÍDO. Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II (rol taxativo itens 1–9 com NBS onde indicado); art.129 § único II.\n\nMotivo: NBS 1.2205.11.00 pode aparecer com 200028 na NFS-e, mas NÃO está nos itens 1–8 do Anexo II → excluído (lei prevalece; voto Q4).\n\nRecomendação: não simular −60% do art.129 por este CNAE. Contador pode pedir override com prova de serviço Anexo II efetivo; mapa permanece.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8592-9/99 — Ensino de Arte e Cultura Não Especificado Anteriormente pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "8599601",
+          "forma": "8599-6/01",
+          "nome_completo": "8599-6/01 — FORMAÇÃO DE CONDUTORES",
+          "concla": "FORMAÇÃO DE CONDUTORES",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.129 (nossa posição). EXCLUÍDO. Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II (rol taxativo itens 1–9 com NBS onde indicado); art.129 § único II.\n\nMotivo: Curso livre / NBS 1.2205.19 residual — fora do Anexo II (Q4).\n\nRecomendação: não simular −60% do art.129 por este CNAE. Contador pode pedir override com prova de serviço Anexo II efetivo; mapa permanece.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8599-6/01 — Formação de Condutores pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "8599602",
+          "forma": "8599-6/02",
+          "nome_completo": "8599-6/02 — CURSOS DE PILOTAGEM",
+          "concla": "CURSOS DE PILOTAGEM",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.129 (nossa posição). EXCLUÍDO. Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II (rol taxativo itens 1–9 com NBS onde indicado); art.129 § único II.\n\nMotivo: Idem — fora do Anexo II (Q4).\n\nRecomendação: não simular −60% do art.129 por este CNAE. Contador pode pedir override com prova de serviço Anexo II efetivo; mapa permanece.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8599-6/02 — Cursos de Pilotagem pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "8599603",
+          "forma": "8599-6/03",
+          "nome_completo": "8599-6/03 — TREINAMENTO EM INFORMÁTICA",
+          "concla": "TREINAMENTO EM INFORMÁTICA",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.129 (nossa posição). EXCLUÍDO. Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II (rol taxativo itens 1–9 com NBS onde indicado); art.129 § único II.\n\nMotivo: Treinamento ≠ itens 1–9 — fora (Q4).\n\nRecomendação: não simular −60% do art.129 por este CNAE. Contador pode pedir override com prova de serviço Anexo II efetivo; mapa permanece.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8599-6/03 — Treinamento em Informática pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "8599604",
+          "forma": "8599-6/04",
+          "nome_completo": "8599-6/04 — TREINAMENTO EM DESENVOLVIMENTO PROFISSIONAL E GERENCIAL",
+          "concla": "TREINAMENTO EM DESENVOLVIMENTO PROFISSIONAL E GERENCIAL",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.129 (nossa posição). EXCLUÍDO. Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II (rol taxativo itens 1–9 com NBS onde indicado); art.129 § único II.\n\nMotivo: Fora do Anexo II. No art.127 I já é dúvida; aqui = excluído do 129 (Q4).\n\nRecomendação: não simular −60% do art.129 por este CNAE. Contador pode pedir override com prova de serviço Anexo II efetivo; mapa permanece.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8599-6/04 — Treinamento em Desenvolvimento Profissional e Gerencial pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "8599605",
+          "forma": "8599-6/05",
+          "nome_completo": "8599-6/05 — CURSOS PREPARATÓRIOS PARA CONCURSOS",
+          "concla": "CURSOS PREPARATÓRIOS PARA CONCURSOS",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.129 (nossa posição). EXCLUÍDO. Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II (rol taxativo itens 1–9 com NBS onde indicado); art.129 § único II.\n\nMotivo: Preparatório autônomo ≠ EJA (item 5) nem ensino regular — fora do Anexo II.\n\nRecomendação: não simular −60% do art.129 por este CNAE. Contador pode pedir override com prova de serviço Anexo II efetivo; mapa permanece.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8599-6/05 — Cursos Preparatórios Para Concursos pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "8599699",
+          "forma": "8599-6/99",
+          "nome_completo": "8599-6/99 — OUTRAS ATIVIDADES DE ENSINO NÃO ESPECIFICADAS ANTERIORMENTE",
+          "concla": "OUTRAS ATIVIDADES DE ENSINO NÃO ESPECIFICADAS ANTERIORMENTE",
+          "vira_flag": false,
+          "porque": "FORA DO MAPA art.129 (nossa posição). EXCLUÍDO. Tese completa.\n\nLeis: LC 214/2025 art.129 + Anexo II (rol taxativo itens 1–9 com NBS onde indicado); art.129 § único II.\n\nMotivo: Residual 08.02 / NBS 1.2205.19 — largo; não prova redutor (Q4).\n\nRecomendação: não simular −60% do art.129 por este CNAE. Contador pode pedir override com prova de serviço Anexo II efetivo; mapa permanece.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −60% do art.129. O contador (cliente), com o serviço efetivo da nota (NBS Anexo II), a natureza da operação e o art.129 § único (só contraprestação do serviço listado; não cantina/material/uniforme/locação), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 8599-6/99 — Outras Atividades de Ensino Não Especificadas Anteriormente pode entrar no redutor de −60% de serviços de educação (art. 129 + Anexo II).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nO Anexo II lista serviços de educação (NBS). A ponte item LC 116 + prefeitura amarra neste CNAE.\n\nO QUE NÃO É\nNão confundir com saúde (art. 130) nem com treinamento genérico fora do Anexo II.\n\nCONTADOR CONFIRMA\n1) A NFS-e traz NBS/item do Anexo II correspondente?\n2) O serviço é educação listada (não outro serviço da escola)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        }
+      ]
+    },
+    "sem_veredito": [],
+    "regra_selecao": "O motor usa somente classificacoes. A ponte documental e a lista sem_veredito não concedem redutor automaticamente.",
+    "bloco_calculo": [
+      {
+        "id": "educacao_art129",
+        "tipo": "servico_com_anexo_nbs",
+        "artigos": [
+          "129"
+        ],
+        "redutor": "reducao_60",
+        "fator": 0.4,
+        "rotulo": "−60%",
+        "titulo_pdf": "Condições para usar o redutor (−60% · art. 129)",
+        "o_que_e": "Serviços de educação do Anexo II (NBS).",
+        "condicoes": [
+          {
+            "id": "anexo",
+            "texto": "Confirmar o serviço no Anexo II da LC 214 (NBS).",
+            "auto_flag_sugerido": "anexo"
+          }
+        ],
+        "mapa_item": "nbs_redutor (Anexo II)",
+        "nota": "CNAE de escola propõe; o item NBS confirma.",
+        "exemplos_cliente": {
+          "uso": "PDF / orientação ao cliente — exemplos didáticos alinhados à lei (não ampliam nem restringem além do texto legal).",
+          "itens": [
+            {
+              "pode": true,
+              "titulo": "Creche / educação infantil",
+              "exemplo": "Serviço de creche (NBS 1.2201.11.00) — CNAE 8511-2/00. Está no Anexo II item 1.",
+              "base_legal": "art.129 + Anexo II item 1"
+            },
+            {
+              "pode": true,
+              "titulo": "Ensino fundamental / médio / superior",
+              "exemplo": "Escola ou faculdade com serviço da etapa do Anexo II (itens 2–6) — CNAEs 8513, 8520, 8531 etc.",
+              "base_legal": "art.129 + Anexo II"
+            },
+            {
+              "pode": false,
+              "titulo": "Curso de idiomas estrangeiros (só isso)",
+              "exemplo": "CNAE 8593-7/00 ensino de idiomas: Anexo II itens 7–8 só Libras/línguas nativas — língua estrangeira genérica = dúvida/flag, não cravar −60%.",
+              "base_legal": "Anexo II itens 7–8"
+            },
+            {
+              "pode": false,
+              "titulo": "Apoio administrativo escolar / cantina",
+              "exemplo": "CNAE 8550 (caixa escolar/apoio) ou venda de material/uniforme — art.129 § único II: só a contraprestação do serviço listado no anexo.",
+              "base_legal": "art.129 parágrafo único II"
+            },
+            {
+              "pode": false,
+              "titulo": "Curso de música, dança, autoescola",
+              "exemplo": "CNAEs 8591/8592/8599 — fora do Anexo II (lista taxativa).",
+              "base_legal": "Anexo II taxativo"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "teses": {
+    "preservadas": true,
+    "alteradas_nesta_migracao": false,
+    "teses_novas_ponte_ampla": 8,
+    "armazenamento": "Em cada item de mapa_operacional.classificacoes, nos campos tesev2 e porque.",
+    "preferencia_pdf": [
+      "tesev2",
+      "porque"
+    ],
+    "item_sem_cnae": "A dúvida estrutural do item 9 permanece na classificação duvida com cnae nulo."
+  },
+  "pdf": {
+    "leitura": {
+      "entra": "Simular −60% se serviço = etapa Anexo II (NBS + 200028). EJA: ver nota em 8513/8520.",
+      "duvida": "8593 idiomas: simular com e sem; só Libras/nativas. Item 9: tese estrutural sem CNAE.",
+      "excluido": "Fora da simulação 129; PDF cita porque (Q4 lei taxativa).",
+      "exemplos_cliente": "Usar sessoes[n].exemplos_cliente (pode true/false) na Folha de condições / PDF."
+    },
+    "exemplos_cliente": {
+      "uso": "PDF / orientação ao cliente — exemplos didáticos alinhados à lei (não ampliam nem restringem além do texto legal).",
+      "itens": [
+        {
+          "pode": true,
+          "titulo": "Creche / educação infantil",
+          "exemplo": "Serviço de creche (NBS 1.2201.11.00) — CNAE 8511-2/00. Está no Anexo II item 1.",
+          "base_legal": "art.129 + Anexo II item 1"
+        },
+        {
+          "pode": true,
+          "titulo": "Ensino fundamental / médio / superior",
+          "exemplo": "Escola ou faculdade com serviço da etapa do Anexo II (itens 2–6) — CNAEs 8513, 8520, 8531 etc.",
+          "base_legal": "art.129 + Anexo II"
+        },
+        {
+          "pode": false,
+          "titulo": "Curso de idiomas estrangeiros (só isso)",
+          "exemplo": "CNAE 8593-7/00 ensino de idiomas: Anexo II itens 7–8 só Libras/línguas nativas — língua estrangeira genérica = dúvida/flag, não cravar −60%.",
+          "base_legal": "Anexo II itens 7–8"
+        },
+        {
+          "pode": false,
+          "titulo": "Apoio administrativo escolar / cantina",
+          "exemplo": "CNAE 8550 (caixa escolar/apoio) ou venda de material/uniforme — art.129 § único II: só a contraprestação do serviço listado no anexo.",
+          "base_legal": "art.129 parágrafo único II"
+        },
+        {
+          "pode": false,
+          "titulo": "Curso de música, dança, autoescola",
+          "exemplo": "CNAEs 8591/8592/8599 — fora do Anexo II (lista taxativa).",
+          "base_legal": "Anexo II taxativo"
+        }
+      ]
+    }
+  },
+  "auditoria": {
+    "status": "auditado",
+    "certeza": {
+      "nbs_anexo": "100_lei",
+      "cnae": "100_ponte_nbs_x_mais_v2",
+      "nota": "CNAE não está no texto da LC; vem só da ponte oficial NBS→item→v2. Sem mapa paralelo de catálogo."
+    },
+    "totais_base_auditada": {
+      "itens": 9,
+      "nbs": 13,
+      "cnaes_unicos": 30,
+      "itens_sem_nbs": 1
+    },
+    "cnaes_ponte_sem_veredito": 0,
+    "metodo_e_decisoes_preservados": {
+      "ideia": {
+        "o_que": "Serviços de educação do Anexo II (NBS) — redução 60% IBS/CBS",
+        "rotulo": "−60%",
+        "camada": "SERVIÇO / ATIVIDADE — B_NBS (não NCM de produto)",
+        "regra_unica": "Só lei + ponte oficial. Anexo II → NBS → nbs_x → item LC 116 → cnae_v2 → CNAE. Não há mapa entra/dúvida/excluído do catálogo neste arquivo.",
+        "cClassTrib": "200028"
+      },
+      "pendencias_originais": [
+        "Ainda NÃO plugado no motor/PDF (plugado_no_motor: false).",
+        "Anexo II item 9: lei não trouxe NBS — sem ponte mecânica."
+      ],
+      "resumo": {
+        "entra": 9,
+        "duvida": 2,
+        "excluido": 13
+      },
+      "veredito": {
+        "data": "2026-08-09",
+        "decisao": "fecha_proposta_com_duvidas",
+        "fontes_analise": [
+          "programador",
+          "revisor_humano"
+        ],
+        "reforco": "revisor: na dúvida, suba para CNAE em dúvida — 9 entra · 2 dúvida (8593 + item 9) · 13 excluído"
+      },
+      "decisao_revisor": {
+        "data": "2026-08-09",
+        "texto": "na duvida, suba para cnae em duvida",
+        "Q1": "8593-7/00 → dúvida + flag (não excluir)",
+        "Q2": "EJA sem CNAE próprio → flag/nota no porque de 8513-9/00 e 8520-1/00 (permanecem entra)",
+        "Q3": "item 9 → dúvida item_only (bucket explícito)",
+        "Q4": "NBS 1.2205.11/19/20 fora Anexo II → excluído (lei)",
+        "Q5": "8542-2/00 permanece entra item 6",
+        "Q6": "gravar agora com dúvidas incluídas"
+      },
+      "juri": {
+        "eixo": "NBS Anexo II × cClassTrib 200028 × item LC 116 × cnae_x_codigo_servico_v2 × CONCLA",
+        "item_principal": "08.01 — Ensino regular pré-escolar, fundamental e médio.",
+        "item_auxiliar": "08.02 — Instrução/treinamento… (largo — NÃO prova redutor sozinho)",
+        "regra": "Entra só com evidência limpa NBS Anexo II + CNAE da etapa. Ponte 08.02/200028 sozinha ≠ entra. Tabela NFS-e listar 200028 em NBS fora dos itens 1–8 ≠ amplia o Anexo II (Q4)."
+      },
+      "rito": "Anexo II + júri NBS/200028/v2/CONCLA + §0-M tese + voto revisor Q1–Q6",
+      "lista_veio_de": "Anexo II LC 214/2025 (itens 1–9) × nbs_redutor × nbs_x_codigo_servico × cnae_x_codigo_servico_v2 (08.01/08.02) × CONCLA divisão 85. Proposta: fontes_sessao_129_educacao/PROPOSTA.json. revisor 2026-08-09: «na dúvida, suba para CNAE em dúvida» — fecha Q1–Q6.",
+      "fontes": "backend/data/auditoria_fiscal/fontes_sessao_129_educacao/",
+      "colisoes": {
+        "art_127_X": "Educação física 127-X = mapa vazio; desporto = art.141 — não misturar com 129.",
+        "art_141": "NBS 1.2205.12 + 200041 → educação desportiva (−60% art.141), não 129.",
+        "art_127_I_8599604": "8599-6/04 dúvida no 127 I; excluído no 129."
+      }
+    },
+    "totais_mapa_operacional": {
+      "entra": 9,
+      "duvida": 10,
+      "excluido": 13
+    },
+    "decisao_ponte_ampla": {
+      "data": "2026-08-13",
+      "decisao": "Os 8 CNAEs alcançados pela ponte ampla da NBS 1.2201.11.00 ficam em dúvida com flag; CNAE sozinho não comprova educação infantil.",
+      "quantidade": 8,
+      "cnaes": [
+        "8711502",
+        "8730101",
+        "8730199",
+        "8720499",
+        "8730102",
+        "8711503",
+        "8711505",
+        "8711501"
+      ]
+    },
+    "limites_legais_documentados": [
+      {
+        "id": "anexo_II_item_9_sem_nbs",
+        "status": "tratado_como_duvida_estrutural",
+        "descricao": "A lei inclui educação especial no item 9, mas não informa NBS. Agregada, acompanha a etapa; isolada, permanece análise caso a caso sem inventar código."
+      }
+    ]
+  },
+  "pendencias": [
+    {
+      "id": "integracao_motor",
+      "status": "pendente_tecnica",
+      "descricao": "Ainda não plugado; o catálogo v2 continua sendo consumido pelo motor e pelo PDF."
+    }
+  ]
+}

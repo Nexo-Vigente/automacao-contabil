@@ -1,0 +1,32 @@
+{
+  "cenario": "GERARDAS12",
+  "metodo": "Emitir",
+  "httpStatus": 403,
+  "body": {
+    "contratante": {
+      "numero": "00000000000191",
+      "tipo": 2
+    },
+    "autorPedidoDados": {
+      "numero": "00000000000191",
+      "tipo": 2
+    },
+    "contribuinte": {
+      "numero": "00000000000000",
+      "tipo": 2
+    },
+    "pedidoDados": {
+      "idSistema": "PGDASD",
+      "idServico": "GERARDAS12",
+      "versaoSistema": "1.0",
+      "dados": "{\"periodoApuracao\":\"202501\",\"dataConsolidacao\":\"20250708\"}"
+    }
+  },
+  "response": {
+    "code": "900908",
+    "message": "Resource forbidden ",
+    "description": "User is NOT authorized to access the Resource. API Subscription validation failed."
+  },
+  "gravadoEm": "2026-07-09T00:30:21.161Z",
+  "gateway": "https://gateway.apiserpro.serpro.gov.br/integra-contador-trial/v1"
+}

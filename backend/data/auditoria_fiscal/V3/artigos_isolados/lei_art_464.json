@@ -1,0 +1,129 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "464",
+  "metadata": {
+    "bloco_normativo": "areas_livre_comercio",
+    "tema": "Áreas de Livre Comércio",
+    "papel": "complementar_gate",
+    "camada": "territorial",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "incidencia_entrada_estado_alc",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "IBS na entrada no estado da ALC de bem beneficiado pelo art. 463, a 70% da alíquota sem o zero, salvo uso por indústria incentivada na ALC."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "464",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 464.\nO IBS incidirá sobre a entrada, no estado em que localizada a área\nde livre comércio, de bens materiais que tenham sido contemplados com a\nredução a zero de alíquotas nos termos do art. 463 desta Lei\nComplementar, exceto se destinados a indústria incentivada para\nutilização nas Áreas de Livre Comércio.\n§ 1º Na\nhipótese de que trata o caput:\nI - o\ncontribuinte do IBS será o destinatário da operação de que trata o\ncaput do art. 463 desta Lei Complementar;\nII - a base\nde cálculo do imposto será o valor da operação de que trata o caput\ndo art. 463 desta Lei Complementar;\nIII - o IBS\nserá cobrado mediante aplicação de alíquota correspondente a 70%\n(setenta por cento) da alíquota que incidiria na respectiva operação\ncaso não houvesse a redução a zero estabelecida pelo art. 463 desta Lei\nComplementar.\n§ 2º O valor\ndo IBS pago na forma do inciso III do § 1º permitirá ao contribuinte a\napropriação e a utilização do crédito do imposto, na forma dos arts. 47\na 56 desta Lei Complementar.\n§ 3º O valor\ndo IBS pago na forma do § 4º do art. 463 desta Lei Complementar\npermitirá ao contribuinte a apropriação e utilização do crédito do\nimposto na forma dos arts. 47 a 57 desta Lei Complementar, exceto em\nrelação aos acréscimos legais."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "artigo": "463",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "47",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra os requisitos materiais, territoriais e documentais do art. 464."
+    ],
+    "duvida": [
+      "Operação sem prova territorial/documental suficiente ou dependente de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo ou que descumpra gate expresso do art. 464."
+    ],
+    "gates": [
+      "Identificar benefício, entrada e destino; exceção exige indústria incentivada e uso na ALC."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "IBS na entrada no estado da ALC de bem beneficiado pelo art. 463, a 70% da alíquota sem o zero, salvo uso por indústria incentivada na ALC.",
+    "explicacao_cliente": "IBS na entrada no estado da ALC de bem beneficiado pelo art. 463, a 70% da alíquota sem o zero, salvo uso por indústria incentivada na ALC. A aplicação exige confirmar operação, território, habilitação e documentos.",
+    "documentos_para_confirmar": [
+      "Documento art. 463",
+      "Entrada e destino",
+      "Habilitação"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e recaptura"
+    ],
+    "decisoes": [
+      "IBS na entrada no estado da ALC de bem beneficiado pelo art. 463, a 70% da alíquota sem o zero, salvo uso por indústria incentivada na ALC.",
+      "Identificar benefício, entrada e destino; exceção exige indústria incentivada e uso na ALC.",
+      "IBS e recaptura pagos geram crédito, exceto acréscimos.",
+      "CNAE, NCM, descrição ou localização isolada não substituem enquadramento material e documental."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar documentação, habilitação, território e atos regulamentares no caso concreto.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "IBS na entrada no estado da ALC de bem beneficiado pelo art. 463, a 70% da alíquota sem o zero, salvo uso por indústria incentivada na ALC.",
+    "papel_no_bloco": "regra territorial específica",
+    "condicoes_e_gates": [
+      "Identificar benefício, entrada e destino; exceção exige indústria incentivada e uso na ALC."
+    ],
+    "remissoes_expressas": [
+      "463",
+      "47–57"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": true,
+      "trechos": [
+        "IBS e recaptura pagos geram crédito, exceto acréscimos."
+      ],
+      "nota": "IBS e recaptura pagos geram crédito, exceto acréscimos."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Validar a data operacional no bloco de vigência da norma."
+    }
+  }
+}

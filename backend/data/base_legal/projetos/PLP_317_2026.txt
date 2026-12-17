@@ -1,0 +1,242 @@
+PLP nº 317/2026 — ISS e IBS de data centers, colocation e nuvem (subitem 1.03 da LC 116)
+Fonte: inteiro teor oficial
+URL: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3203586
+Página oficial: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659011
+Data: 2026-11-23
+
+Apresentação: 23/11/2026 19:53:13.713 - Mesa
+PLP n.317/2026
+PROJETO DE LEI COMPLEMENTAR N.º , DE 2026
+(Da Sra. Dani Cunha)
+Altera a Lei Complementar n.º 116, de 31 de
+julho de 2003, e a Lei Complementar n.º 214,
+de 16 de janeiro de 2025, para explicitar o
+alcance do subitem 1.03 da Lista de Serviços
+anexa à Lei Complementar nº 116, de 2003,
+e dispor sobre o critério espacial e o local da
+operação relativos aos serviços de Data
+Centers, colocation e computação em nuvem
+no âmbito do Imposto Sobre Serviços de
+Qualquer Natureza – ISS e do Imposto sobre
+Bens e Serviços – IBS.
+O CONGRESSO NACIONAL decreta:
+Art. 1.º Esta Lei Complementar altera a Lei
+Complementar n.º 116, de 31 de julho de 2003, e a Lei
+Complementar n.º 214, de 16 de janeiro de 2025, para explicitar o
+alcance do subitem 1.03 da Lista de Serviços anexa à Lei
+Complementar n.º 116, de 2003, e dispor sobre o critério espacial e
+o local da operação relativos aos serviços de Data Centers,
+colocation e computação em nuvem no âmbito do Imposto Sobre
+Serviços de Qualquer Natureza – ISS e do Imposto sobre Bens e
+Serviços – IBS.
+Art. 2.º O subitem 1.03 do item 1 da lista de serviços
+anexa à Lei Complementar n.º 116, de 31 de julho de 2003, passa a
+vigorar acrescida dos seguintes subitens:
+"LISTA DE SERVIÇOS ANEXA À LEI COMPLEMENTAR N.º 116,
+DE 31 DE JULHO DE 2003
+1
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD269496989300
+Assinado eletronicamente pelo(a) Dep. Dani Cunha
+Apresentação: 23/11/2026 19:53:13.713 - Mesa
+PLP n.317/2026
+..........................................................
+1.03 – Processamento, armazenamento ou hospedagem de
+dados, textos, imagens, vídeos, páginas eletrônicas, aplicativos e
+sistemas de informação, entre outros formatos, e congêneres,
+compreendendo colocation, a disponibilização e operação
+integrada e continuada de infraestrutura tecnológica especializada
+em centros de processamento de dados (Data Centers), inclusive
+gerenciamento de energia elétrica, climatização, conectividade,
+segurança física, monitoramento, manutenção e suporte técnico.
+..................................................." (NR)
+Art. 3.º O art. 11 da Lei Complementar n.º 214, de 16 de
+janeiro de 2025, passa a vigorar com as seguintes alterações:
+“Art. 11. ...............................................
+..........................................................................................................
+.........
+XI – na operação de disponibilização e operação de infraestrutura
+tecnológica especializada em centros de processamento de dados
+(Data Centers), colocation, processamento, armazenamento e
+hospedagem de dados e computação em nuvem (cloud
+computing), o local do Município onde estiver situada a
+infraestrutura tecnológica ou computacional diretamente utilizada
+na execução da operação.
+..........................................................................................................
+.........
+§ 12. Para fins do inciso XI do caput deste artigo, considera-se
+local de operação o território do Município onde a infraestrutura
+tecnológica é fisicamente operada e disponibilizada para o
+processamento, armazenamento ou tráfego de dados,
+independentemente da localização da sede administrativa do
+fornecedor, do estabelecimento faturador ou do domicílio do
+adquirente.
+§ 13. Quando a operação prevista no inciso XI do caput deste
+artigo envolver infraestrutura tecnológica distribuída em mais de
+um Município, o valor da operação será atribuído
+proporcionalmente aos Municípios onde estiverem localizados os
+respectivos centros de processamento efetivamente utilizados,
+vedada a dupla tributação integral da mesma operação.
+2
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD269496989300
+Assinado eletronicamente pelo(a) Dep. Dani Cunha
+Apresentação: 23/11/2026 19:53:13.713 - Mesa
+PLP n.317/2026
+§ 14. O disposto no inciso XI e nos § 12 e 13 deste artigo aplica-
+se exclusivamente às prestações integradas e continuadas de
+infraestrutura tecnológica e serviços digitais correlatos, não
+alcançando a mera locação autônoma e desacompanhada de
+prestação de serviços de bens móveis ou imóveis.” (NR)
+Art. 4º Esta Lei Complementar entra em vigor na data de
+sua publicação, possuindo caráter expressamente interpretativo
+quanto ao enquadramento das atividades descritas no subitem 1.03
+da Lista de Serviços anexa à Lei Complementar nº 116, de 31 de
+julho de 2003, nos termos do art. 106, inciso I, da Lei n.º 5.172, de
+25 de outubro de 1966 (Código Tributário Nacional), observadas as
+regras constitucionais de anterioridade exclusivamente quanto às
+alterações de critério espacial e às disposições relativas ao Imposto
+sobre Bens e Serviços – IBS.
+Parágrafo único. O disposto no caput quanto ao caráter
+interpretativo não se aplica para fins de cobrança retroativa de
+tributo, multa ou juros relativos a fatos geradores ocorridos antes da
+publicação desta Lei Complementar que tenham sido objeto de
+decisão administrativa ou judicial definitiva favorável ao contribuinte.
+JUSTIFICAÇÃO
+I. Introdução e objetivo da proposição
+O presente Projeto de Lei Complementar tem por objetivo
+conferir segurança jurídica, clareza normativa e estabilidade
+federativa à tributação das atividades de centros de processamento
+3
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD269496989300
+Assinado eletronicamente pelo(a) Dep. Dani Cunha
+Apresentação: 23/11/2026 19:53:13.713 - Mesa
+PLP n.317/2026
+de dados (Data Centers), colocation e computação em nuvem
+(cloud computing), tanto no regime vigente do Imposto Sobre
+Serviços de Qualquer Natureza (ISS), disciplinado pela Lei
+Complementar nº 116, de 31 de julho de 2003, quanto no novo
+modelo de tributação sobre o consumo instituído pela Emenda
+Constitucional nº 132, de 2023, e regulamentado pela Lei
+Complementar nº 214, de 16 de janeiro de 2025, relativamente ao
+Imposto sobre Bens e Serviços (IBS).
+II. Caráter meramente interpretativo do Subitem 1.03 e
+prevenção de litígios
+Desde a edição da Lei Complementar nº 157, de 2016, o
+subitem 1.03 da Lista de Serviços anexa à Lei Complementar n.º
+116, de 2003, já contempla expressamente o processamento, o
+armazenamento ou a hospedagem de dados, textos, imagens,
+vídeos, páginas eletrônicas, aplicativos e sistemas de informação,
+bem como seus congêneres.
+Ocorre que, em razão da evolução terminológica do setor de
+tecnologia da informação e da adoção de modelos contratuais
+complexos (como colocation e cloud computing), diversos
+prestadores passaram a sustentar a não incidência do ISS sobre
+tais atividades. Para tanto, tentam desmembrar artificialmente
+prestações unitárias em supostas locações de espaço físico, racks
+ou equipamentos, ou alegam ausência de previsão nominal na lista
+de serviços.
+Há que se considerar, como inúmeros precedentes já têm
+afirmado, que a prestação de serviços digitais não se desenvolve
+exclusivamente em ambiente virtual: sua execução depende de
+4
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD269496989300
+Assinado eletronicamente pelo(a) Dep. Dani Cunha
+Apresentação: 23/11/2026 19:53:13.713 - Mesa
+PLP n.317/2026
+instalações físicas cuja localização possui relevância econômica,
+operacional e territorial, na medida em que envolve impacto
+significativo sobre o volume de energia elétrica que o município
+precisa disponibilizar e eleva de forma expressiva o consumo de
+água para resfriamento, ampliando a demanda por infraestrutura
+urbana. Tudo isso gera significativa pressão sobre o meio ambiente.
+A alteração proposta no subitem 1.03 não cria nova hipótese
+de incidência tributária, não institui tributo novo e não amplia o
+campo de incidência constitucional do ISS. Trata-se de norma
+de caráter estritamente interpretativo e esclarecedor, nos termos
+do art. 106, inciso I, do Código Tributário Nacional (CTN), destinada
+apenas a explicitar que os serviços de Data Centers, colocation e
+computação em nuvem já se subsumem perfeitamente à
+materialidade vigente do subitem 1.03. Dessa forma, impede-se que
+contribuintes invoquem princípios de anterioridade ou aleguem
+inovação legislativa para se eximir do recolhimento do imposto
+devido.
+III. Enquadramento constitucional da materialidade e
+jurisprudência do STF
+Sob a ótica constitucional, as atividades de Data Center,
+colocation e computação em nuvem constituem obrigações de fazer
+complexas e indissociáveis. O contratante não busca a posse
+isolada de um imóvel ou equipamento, mas a disponibilidade
+contínua e garantida de capacidade computacional, redundância
+energética, climatização de precisão, conectividade de alta
+disponibilidade, segurança física e lógica, monitoramento
+permanente e suporte técnico especializado.
+5
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD269496989300
+Assinado eletronicamente pelo(a) Dep. Dani Cunha
+Apresentação: 23/11/2026 19:53:13.713 - Mesa
+PLP n.317/2026
+A redação proposta alinha-se integralmente à jurisprudência
+consolidada do Supremo Tribunal Federal, especialmente ao
+julgamento do Recurso Extraordinário n.º 651.703/PR (Tema 581 da
+Repercussão Geral), que definiu o conceito constitucional de
+serviço tributável pelo ISS como o oferecimento de uma utilidade
+para outrem a partir de um conjunto de atividades materiais ou
+imateriais prestadas com habitualidade e intuito de lucro, ainda que
+envolvam o fornecimento de bens ou infraestruturas.
+Simultaneamente, resguarda-se a aplicação da Súmula Vinculante
+n.º 31, deixando explícito que a mera locação autônoma de bens
+móveis, sem prestação de serviços integrados, permanece fora do
+campo de incidência.
+IV. Compatibilidade com a Reforma Tributária (LC n.º 214/2025)
+e o princípio do destino
+No tocante ao Imposto sobre Bens e Serviços (IBS), a
+proposta harmoniza a legislação complementar com o art. 156-A, §
+5.º, inciso IV, da Constituição Federal, segundo o qual cabe à lei
+complementar definir o critério de destino da operação.
+Nas operações digitais baseadas em infraestrutura física
+altamente concentrada, o uso exclusivo do domicílio financeiro do
+adquirente como critério de destino dissociaria completamente a
+arrecadação do local onde o serviço é materialmente executado e
+onde se concentram os custos públicos associados à atividade. Ao
+estabelecer que, para essas operações específicas, o local da
+operação corresponde ao Município onde a infraestrutura
+tecnológica é efetivamente operada e disponibilizada — com
+previsão de rateio proporcional no caso de infraestruturas
+6
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD269496989300
+Assinado eletronicamente pelo(a) Dep. Dani Cunha
+Apresentação: 23/11/2026 19:53:13.713 - Mesa
+PLP n.317/2026
+distribuídas (§ 13) e vedação expressa à bitributação —, o projeto
+preserva a neutralidade tributária, evita litígios federativos e não cria
+qualquer benefício fiscal ou regime diferenciado vedado pela
+Constituição.
+V. Conclusão
+Como se nota, a aprovação deste Projeto de Lei
+Complementar representa medida indispensável para encerrar
+contenciosos tributários artificiais, reafirmar a plena incidência do
+ISS sobre os serviços de Data Centers por meio do subitem 1.03 e
+assegurar uma transição segura, transparente e equilibrada para o
+novo Sistema Tributário Nacional.
+Por fim, o projeto assegura a coerência sistemática com o
+novo modelo de tributação sobre o consumo instituído pela Emenda
+Constitucional n.º 132, de 2023, e regulamentado pela Lei
+Complementar n.º 214, de 2025. Durante o período de transição
+federativa e na consolidação do Imposto sobre Bens e Serviços
+(IBS), a definição clara da materialidade do serviço e de seu vínculo
+territorial evita conflitos de competência e garante segurança
+jurídica tanto para os entes federativos quanto para os investidores
+do setor de tecnologia.
+Diante da grande relevância da matéria, submetemos o
+presente Projeto de Lei Complementar à apreciação dos nobres
+Pares, confiantes de sua aprovação.
+Sala das Sessões, em de novembro de 2026.
+Deputada Dani Cunha
+7
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD269496989300
+Assinado eletronicamente pelo(a) Dep. Dani Cunha
+Apresentação: 23/11/2026 19:53:13.713 - Mesa
+PLP n.317/2026
+PL/RJ
+8
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD269496989300
+Assinado eletronicamente pelo(a) Dep. Dani Cunha

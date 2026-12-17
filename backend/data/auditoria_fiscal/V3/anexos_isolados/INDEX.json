@@ -1,0 +1,269 @@
+{
+  "schema": "reforma_anexos_index_v1",
+  "versao": "1.0.0",
+  "gerado_em": "2026-08-19",
+  "status_auditoria": "auditado_com_duvidas_deliberadas",
+  "plugado_no_motor": false,
+  "itens": [
+    {
+      "anexo": "I",
+      "artigo": "125",
+      "arquivo": "anexo_I_art_125.json",
+      "tipo": "aliquota_zero",
+      "status_auditoria": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "contagens": {
+        "ncm": 94,
+        "nbs": 0,
+        "capitulos_ncm": 0
+      }
+    },
+    {
+      "anexo": "II",
+      "artigo": "129",
+      "arquivo": "anexo_II_art_129.json",
+      "tipo": "reducao",
+      "status_auditoria": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "contagens": {
+        "ncm": 0,
+        "nbs": 7,
+        "capitulos_ncm": 0
+      }
+    },
+    {
+      "anexo": "III",
+      "artigo": "130",
+      "arquivo": "anexo_III_art_130.json",
+      "tipo": "reducao",
+      "status_auditoria": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "contagens": {
+        "ncm": 0,
+        "nbs": 21,
+        "capitulos_ncm": 0
+      }
+    },
+    {
+      "anexo": "IV",
+      "artigo": "131",
+      "arquivo": "anexo_IV_art_131.json",
+      "tipo": "reducao",
+      "status_auditoria": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "contagens": {
+        "ncm": 76,
+        "nbs": 0,
+        "capitulos_ncm": 0
+      }
+    },
+    {
+      "anexo": "IV",
+      "artigo": "144",
+      "arquivo": "anexo_IV_art_144.json",
+      "tipo": "aliquota_zero_condicionada",
+      "status_auditoria": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "contagens": {
+        "ncm": 76,
+        "nbs": 0,
+        "capitulos_ncm": 0
+      }
+    },
+    {
+      "anexo": "V",
+      "artigo": "132",
+      "arquivo": "anexo_V_art_132.json",
+      "tipo": "reducao",
+      "status_auditoria": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "contagens": {
+        "ncm": 21,
+        "nbs": 0,
+        "capitulos_ncm": 0
+      }
+    },
+    {
+      "anexo": "V",
+      "artigo": "145",
+      "arquivo": "anexo_V_art_145.json",
+      "tipo": "aliquota_zero_condicionada",
+      "status_auditoria": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "contagens": {
+        "ncm": 21,
+        "nbs": 0,
+        "capitulos_ncm": 0
+      }
+    },
+    {
+      "anexo": "VI",
+      "artigo": "133",
+      "arquivo": "anexo_VI_art_133.json",
+      "tipo": "reducao",
+      "status_auditoria": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "contagens": {
+        "ncm": 64,
+        "nbs": 0,
+        "capitulos_ncm": 0
+      }
+    },
+    {
+      "anexo": "VI",
+      "artigo": "146",
+      "arquivo": "anexo_VI_art_146.json",
+      "tipo": "aliquota_zero_condicionada",
+      "status_auditoria": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "contagens": {
+        "ncm": 64,
+        "nbs": 0,
+        "capitulos_ncm": 0
+      }
+    },
+    {
+      "anexo": "VII",
+      "artigo": "135",
+      "arquivo": "anexo_VII_art_135.json",
+      "tipo": "reducao",
+      "status_auditoria": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "contagens": {
+        "ncm": 49,
+        "nbs": 0,
+        "capitulos_ncm": 4
+      }
+    },
+    {
+      "anexo": "VIII",
+      "artigo": "136",
+      "arquivo": "anexo_VIII_art_136.json",
+      "tipo": "reducao",
+      "status_auditoria": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "contagens": {
+        "ncm": 7,
+        "nbs": 0,
+        "capitulos_ncm": 0
+      }
+    },
+    {
+      "anexo": "IX",
+      "artigo": "138",
+      "arquivo": "anexo_IX_art_138.json",
+      "tipo": "reducao",
+      "status_auditoria": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "contagens": {
+        "ncm": 82,
+        "nbs": 10,
+        "capitulos_ncm": 7
+      }
+    },
+    {
+      "anexo": "X",
+      "artigo": "139",
+      "arquivo": "anexo_X_art_139.json",
+      "tipo": "reducao",
+      "status_auditoria": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "contagens": {
+        "ncm": 4,
+        "nbs": 47,
+        "capitulos_ncm": 0
+      }
+    },
+    {
+      "anexo": "XI",
+      "artigo": "142",
+      "arquivo": "anexo_XI_art_142.json",
+      "tipo": "reducao",
+      "status_auditoria": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "contagens": {
+        "ncm": 27,
+        "nbs": 7,
+        "capitulos_ncm": 0
+      }
+    },
+    {
+      "anexo": "XII",
+      "artigo": "144",
+      "arquivo": "anexo_XII_art_144.json",
+      "tipo": "aliquota_zero",
+      "status_auditoria": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "contagens": {
+        "ncm": 29,
+        "nbs": 0,
+        "capitulos_ncm": 0
+      }
+    },
+    {
+      "anexo": "XIII",
+      "artigo": "145",
+      "arquivo": "anexo_XIII_art_145.json",
+      "tipo": "aliquota_zero",
+      "status_auditoria": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "contagens": {
+        "ncm": 7,
+        "nbs": 0,
+        "capitulos_ncm": 0
+      }
+    },
+    {
+      "anexo": "XIV",
+      "artigo": "146",
+      "arquivo": "anexo_XIV_art_146.json",
+      "tipo": "revogado",
+      "status_auditoria": "auditado_revogado_sem_uso_operacional",
+      "plugado_no_motor": false,
+      "contagens": {
+        "ncm": 78,
+        "nbs": 0,
+        "capitulos_ncm": 0
+      }
+    },
+    {
+      "anexo": "XV",
+      "artigo": "148",
+      "arquivo": "anexo_XV_art_148.json",
+      "tipo": "aliquota_zero",
+      "status_auditoria": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "contagens": {
+        "ncm": 24,
+        "nbs": 0,
+        "capitulos_ncm": 1
+      }
+    },
+    {
+      "anexo": "XVI",
+      "artigo": "371",
+      "arquivo": "anexo_XVI_art_371.json",
+      "tipo": "limite_transitorio",
+      "status_auditoria": "auditado",
+      "plugado_no_motor": false,
+      "contagens": {
+        "ncm": 0,
+        "nbs": 0,
+        "capitulos_ncm": 0
+      }
+    },
+    {
+      "anexo": "XVII",
+      "artigo": "409",
+      "arquivo": "anexo_XVII_art_409.json",
+      "tipo": "incidencia_imposto_seletivo",
+      "status_auditoria": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "contagens": {
+        "ncm": 24,
+        "nbs": 0,
+        "capitulos_ncm": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "255",
+  "metadata": {
+    "bloco_normativo": "imoveis",
+    "tema": "Operações com bens imóveis",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "base_calculo_imobiliaria",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Regra auditada contra a redação compilada da LC 214/2025, com alterações da LC 227/2026. Aplicação depende dos gates documentais e regulamentares expressos."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "255",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 255.\nA base de cálculo do IBS e da CBS é o valor:\nI - da\noperação de alienação do bem imóvel;\nII - da\nlocação, cessão onerosa ou arrendamento do bem imóvel;\nIII - da\ncessão ou do ato oneroso translativo ou constitutivo de direitos reais\nsobre bens imóveis;\nIV - da\noperação de administração ou intermediação;\nV - da\noperação nos serviços de construção civil.\n§ 1º O valor\nda operação de que trata o caput deste artigo inclui:\nI - o valor\ndos juros e das variações monetárias, em função da taxa de câmbio ou de\níndice ou coeficiente aplicáveis por disposição legal ou contratual;\nII - a\natualização monetária, nas vendas contratadas com cláusula de\natualização monetária do saldo credor do preço, que venham a integrar os\nvalores efetivamente recebidos pela alienação de bem imóvel;\nIII - os\nvalores a que se referem os incisos I a III e VI do § 1º do art. 12\ndesta Lei Complementar.\n§ 2º Não\nserão computados no valor da locação, cessão onerosa ou arrendamento de\nbem imóvel:\nI - o valor\ndos tributos e dos emolumentos incidentes sobre o bem imóvel; e\nII - as\ndespesas de condomínio.\n§ 3º Nos\nserviços de intermediação de bem imóvel, caso o ato ou negócio relativo\na bem imóvel se conclua com a intermediação de mais de um corretor,\npessoa física ou jurídica, será considerada como base de cálculo para\nincidência do IBS e da CBS a parte da remuneração ajustada com cada\ncorretor pela intermediação, excluídos:\nI - os\nvalores pagos diretamente pelos contratantes da intermediação; e\nII - os\nrepassados entre os corretores de imóveis.\n§ 4º Na\nhipótese de que trata o § 3º deste artigo, cada corretor é responsável\npelo IBS e pela CBS incidente sobre a respectiva parte da remuneração.\n§ 5º No caso\nde prestação de serviço de construção civil a não contribuinte do regime\nregular do IBS e da CBS em que haja fornecimento de materiais de\nconstrução, o prestador do serviço só poderá apropriar o crédito de IBS\ne CBS relativo à aquisição dos materiais de construção até o valor do\ndébito relativo à prestação do serviço de construção civil.\n§ 6º O\ndisposto no § 5º deste artigo não se aplica na prestação de serviço de\nconstrução civil para a administração pública direta, autarquias e\nfundações públicas."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "12",
+        "origem": "remissao_expressa_no_texto"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "Base é o valor da respectiva operação imobiliária.",
+      "Incluir juros, variações e atualizações monetárias efetivamente recebidas e itens remetidos ao art. 12.",
+      "Em locação/cessão/arrendamento, excluir tributos/emolumentos do imóvel e condomínio.",
+      "Intermediação com vários corretores: cada um tributa sua remuneração, excluídos pagamentos diretos e repasses entre corretores.",
+      "Construção a não contribuinte com materiais: crédito dos materiais limitado ao débito da prestação; exceção para administração pública direta, autarquias e fundações."
+    ],
+    "estado": "auditado_com_duvidas_deliberadas"
+  },
+  "pdf": {
+    "resumo_curto": "Define a base de cálculo das operações imobiliárias e os valores que a compõem.",
+    "explicacao_cliente": "Define a base de cálculo das operações imobiliárias e os valores que a compõem. A aplicação depende da leitura conjunta das condições e remissões expressas, com validação do contador responsável.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e memória de cálculo da operação",
+      "Contrato, matrícula e histórico de aquisição do imóvel"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "Texto compilado local preservado integralmente",
+      "Resumo, gates e remissões derivados do próprio artigo",
+      "LC 214/2025 compilada com alterações da LC 227/2026",
+      "Fontes oficiais do Planalto registradas na base normativa"
+    ],
+    "decisoes": [
+      "O limite de crédito do §5º é expresso e não pode ser tratado como vedação total.",
+      "A exceção do §6º remove esse limite na construção para os entes públicos enumerados."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Regulamentação e documentação da composição do valor da operação.",
+    "Integração ao motor bloqueada até deliberação."
+  ],
+  "leitura_operacional": {
+    "objeto": "Define a base de cálculo das operações imobiliárias e os valores que a compõem.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "Base é o valor da respectiva operação imobiliária.",
+      "Incluir juros, variações e atualizações monetárias efetivamente recebidas e itens remetidos ao art. 12.",
+      "Em locação/cessão/arrendamento, excluir tributos/emolumentos do imóvel e condomínio.",
+      "Intermediação com vários corretores: cada um tributa sua remuneração, excluídos pagamentos diretos e repasses entre corretores.",
+      "Construção a não contribuinte com materiais: crédito dos materiais limitado ao débito da prestação; exceção para administração pública direta, autarquias e fundações."
+    ],
+    "remissoes_expressas": [
+      "12"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": true,
+      "trechos": [
+        "§ 5º No caso de prestação de serviço de construção civil a não contribuinte do regime regular do IBS e da CBS em que haja fornecimento de materiais de construção, o prestador do serviço só poderá apropriar o crédito de IBS e CBS relativo à aquisição dos materiais de construção até o valor do débito relativo à prestação do serviço de construção civil."
+      ]
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

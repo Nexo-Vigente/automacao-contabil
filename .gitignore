@@ -1,0 +1,97 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next
+.next/
+out/
+build/
+
+# Env
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Data (manter estrutura, ignorar conteúdo sensível)
+/data/docs/*
+!/data/docs/.gitkeep
+/data/updates/*
+!/data/updates/.gitkeep
+
+# Agenda Receita (gerado pelo script fetch-agenda-oficial.js)
+backend/agendas/
+
+# Storage fiscal (recibos, guias, PDFs — dados sensíveis de clientes)
+backend/storage/*
+!backend/storage/.gitkeep
+
+# DCTFWeb folha (e-Social) — recibos/guias INSS reais de clientes
+backend/data/esocial/dctfweb/*
+!backend/data/esocial/dctfweb/.gitkeep
+# Lugar antigo do logo do escritório (hoje: backend/storage/marca-escritorio/)
+backend/data/marca-escritorio/
+
+# Storage de módulos (pasta legada/órfã de saída de runtime Serpro)
+backend/modulos/storage/*
+!backend/modulos/storage/.gitkeep
+
+# Debug do consultor PGDAS (trechos de NF-e do cliente) — só grava com *_DEBUG=1
+backend/modulos/logs/
+
+# Backups de dados
+backend/data/backups/*
+!backend/data/backups/.gitkeep
+/backups/
+*.dump
+
+# Uploads locais / bases one-off de auditoria (não versionar)
+backend/data/uploads/
+
+# Logs
+*.log
+npm-debug.log*
+backend/logs/*
+!backend/logs/.gitkeep
+backend/logs/consultor/*
+!backend/logs/consultor/.gitkeep
+
+# Caches e renderizações locais de ferramentas
+**/__pycache__/
+*.py[cod]
+tmp/pdfs/auditoria-interna/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# backups de env — nunca versionar
+*.bak*
+.env.bak*
+
+# PDFs gerados e QA visual — nunca versionar (dados de cliente)
+output/
+tmp/pdfs/
+
+# Artefatos de trabalho. Nao versionar.
+tmp/
+outputs/
+
+# Diario da limpeza. Guarda o que foi retirado. Nao versionar.
+/DIARIO.md
+
+# Roteiro de instalacao e registro antigo da limpeza. Ficam nesta maquina.
+/IMPLEMENTACAO.md
+/LIMPEZA.md
+/implementacao/
+
+# Relatorios parciais da leitura. Nao versionar.
+/.auditoria-partes/
+/AUDITORIA.md

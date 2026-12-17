@@ -1,0 +1,161 @@
+PL 6.022/2026 — comprovante eletrônico de quitação individual de faturas
+Fonte: inteiro teor oficial
+URL: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207200
+Página oficial: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660725
+Data: 2026-11-30
+
+Apresentação: 30/11/2026 15:08:09.090 - Mesa
+PL n.6022/2026
+CÂMARA DOS DEPUTADOS
+Gabinete do Deputado Cezinha de Madureira – PL/SP
+PROJETO DE LEI Nº ______, DE 2026
+(Do Sr. Cezinha de Madureira)
+Altera a Lei nº 12.007, de 29 de julho de 2009, para
+assegurar aos consumidores de serviços públicos ou
+privados, inclusive de abastecimento de água,
+esgotamento sanitário, distribuição de energia elétrica
+e serviços de valor adicionado, o acesso eletrônico a
+comprovantes individualizados de quitação de faturas.
+O Congresso Nacional decreta:
+Art. 1º Esta Lei altera a Lei nº 12.007, de 29 de julho de 2009, para
+assegurar aos consumidores de serviços públicos ou privados, inclusive dos serviços de
+abastecimento de água, esgotamento sanitário, distribuição de energia elétrica e serviços
+de valor adicionado, o direito de consultar e emitir, por meio eletrônico, comprovantes
+individualizados de quitação de suas faturas.
+Art. 2º A Lei nº 12.007, de 29 de julho de 2009, passa a vigorar acrescida
+do seguinte art. 4º-A:
+"Art. 4º-A. As pessoas jurídicas prestadoras de serviços
+públicos ou privados, inclusive as prestadoras dos serviços de
+abastecimento de água, esgotamento sanitário e distribuição de
+energia elétrica e os provedores de serviços de valor
+adicionado, definidos no art. 61 da Lei nº 9.472, de 16 de julho
+de 1997, deverão disponibilizar, em seus sítios eletrônicos ou
+aplicações digitais de atendimento, funcionalidade que permita
+ao consumidor consultar e emitir, gratuitamente, declaração ou
+documento equivalente que ateste a quitação individualizada de
+suas faturas.
+§ 1º A funcionalidade de que trata o caput deverá permitir a
+consulta e a emissão de documentos relativos a faturas quitadas
+Câmara dos Deputados | Anexo IV – Gabinete 533 | CEP 70160-900 – Brasília/DF
+Tel. (61) 3215-5533| dep.cezinhademadureira@camara.leg.br
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD268442236300
+Assinado eletronicamente pelo(a) Dep. Cezinha de Madureira
+Apresentação: 30/11/2026 15:08:09.090 - Mesa
+PL n.6022/2026
+CÂMARA DOS DEPUTADOS
+Gabinete do Deputado Cezinha de Madureira – PL/SP
+nos últimos dez anos, em formato eletrônico que possibilite seu
+armazenamento e reprodução pelo consumidor.
+§ 2º O direito previsto neste artigo independe do meio utilizado
+para o pagamento da fatura e será assegurado após a
+identificação da quitação pelo prestador do serviço.
+§ 3º O acesso à funcionalidade deverá ocorrer de forma
+simples, acessível e segura, observada a legislação de proteção
+de dados pessoais.
+§ 4º O disposto neste artigo não prejudica a emissão da
+declaração anual de quitação de débitos prevista nesta Lei."
+(NR)
+Art. 3º Esta Lei entra em vigor após decorridos cento e oitenta dias de sua
+publicação oficial.
+Câmara dos Deputados | Anexo IV – Gabinete 533 | CEP 70160-900 – Brasília/DF
+Tel. (61) 3215-5533| dep.cezinhademadureira@camara.leg.br
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD268442236300
+Assinado eletronicamente pelo(a) Dep. Cezinha de Madureira
+Apresentação: 30/11/2026 15:08:09.090 - Mesa
+PL n.6022/2026
+CÂMARA DOS DEPUTADOS
+Gabinete do Deputado Cezinha de Madureira – PL/SP
+JUSTIFICATIVA
+O presente projeto de lei tem por objetivo assegurar aos consumidores de serviços
+públicos ou privados, inclusive dos serviços de abastecimento de água, esgotamento sanitário,
+distribuição de energia elétrica e serviços de valor adicionado, o direito de consultar e emitir,
+gratuitamente e por meio eletrônico, comprovantes individualizados de quitação de suas faturas,
+inclusive de períodos anteriores.
+A iniciativa decorre de dificuldades enfrentadas por consumidores que, embora
+tenham efetuado regularmente o pagamento de suas contas, não encontram nos sítios eletrônicos
+ou aplicativos das empresas responsáveis pelos serviços uma funcionalidade que permita obter
+documento que confirme a efetiva quitação de determinada obrigação. Essa limitação dificulta a
+comprovação de pagamentos anteriores, a solução de divergências de cobrança e o exercício de
+direitos perante os próprios prestadores.
+A Lei nº 12.007, de 29 de julho de 2009, já assegura aos consumidores o direito ao
+recebimento de declaração anual de quitação de débitos, abrangendo os serviços públicos e
+privados. Essa garantia, contudo, não substitui a necessidade de acesso simples e
+individualizado a documentos relativos a faturas específicas, sobretudo quando o consumidor
+precisa comprovar o pagamento de determinada obrigação.
+A proposição acrescenta à referida Lei uma disciplina específica para assegurar a
+disponibilização eletrônica desses comprovantes, estendendo expressamente a obrigação aos
+prestadores de serviços públicos ou privados, inclusive aos provedores de serviços de valor
+adicionado, de modo a conferir maior uniformidade e efetividade à proteção dos consumidores,
+independentemente da natureza jurídica ou do setor de atuação da empresa contratada.
+A inclusão dos serviços de valor adicionado justifica-se pela crescente utilização de
+soluções digitais nas relações de consumo, especialmente aquelas relacionadas ao acesso,
+armazenamento, apresentação, movimentação ou recuperação de informações. Nos termos do
+art. 61 da Lei nº 9.472, de 16 de julho de 1997, tais atividades não se confundem com os
+serviços de telecomunicações que lhes dão suporte, circunstância que recomenda sua referência
+expressa na legislação, a fim de afastar dúvidas quanto à incidência da obrigação.
+Nesse contexto, a disponibilização de comprovantes individualizados de quitação
+assume especial relevância nas relações contratuais que envolvem pagamentos periódicos,
+Câmara dos Deputados | Anexo IV – Gabinete 533 | CEP 70160-900 – Brasília/DF
+Tel. (61) 3215-5533| dep.cezinhademadureira@camara.leg.br
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD268442236300
+Assinado eletronicamente pelo(a) Dep. Cezinha de Madureira
+Apresentação: 30/11/2026 15:08:09.090 - Mesa
+PL n.6022/2026
+CÂMARA DOS DEPUTADOS
+Gabinete do Deputado Cezinha de Madureira – PL/SP
+assinaturas e cobranças recorrentes. A ausência de mecanismos adequados para obtenção desses
+documentos pode comprometer a capacidade do consumidor de demonstrar o cumprimento de
+suas obrigações, sobretudo em situações de cobranças indevidas, divergências cadastrais ou
+encerramento contratual.
+A inclusão do esgotamento sanitário, ao lado do abastecimento de água, justifica-se
+pela estreita vinculação operacional e comercial entre esses serviços, frequentemente prestados
+pela mesma empresa e cobrados em uma única fatura. Busca-se, assim, evitar tratamentos
+distintos para obrigações que, na prática, integram a mesma relação de consumo.
+A medida encontra fundamento nos direitos à informação adequada, à
+transparência e à proteção dos interesses econômicos dos consumidores, assegurados pela Lei nº
+8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), bem como nas
+disposições da Lei nº 8.987, de 13 de fevereiro de 1995, relativas aos direitos dos usuários de
+serviços públicos concedidos.
+No setor elétrico, a regulamentação da Agência Nacional de Energia Elétrica –
+ANEEL já contempla mecanismos de acesso eletrônico a declarações de quitação de débitos. A
+proposta busca conferir tratamento legislativo expresso e uniforme à matéria, ampliando essa
+garantia aos demais prestadores de serviços públicos e privados, inclusive aos provedores de
+serviços de valor adicionado, respeitadas as particularidades dos respectivos regimes jurídicos e
+regulatórios.
+O projeto assegura o acesso a comprovantes relativos aos últimos dez anos,
+independentemente do meio utilizado para o pagamento, observada a efetiva identificação da
+quitação pelo prestador do serviço. Esse prazo encontra correspondência com o período de
+disponibilização de declarações de quitação previsto na regulamentação do setor elétrico e com
+o prazo prescricional geral estabelecido pelo Código Civil, contribuindo para a preservação de
+documentos relevantes à comprovação do cumprimento de obrigações contratuais.
+A par disso, nossa proposta estabelece requisitos de simplicidade, acessibilidade e
+segurança, em conformidade com a legislação de proteção de dados pessoais, e concede prazo
+de cento e oitenta dias para a adaptação dos sistemas necessários ao cumprimento da obrigação.
+Ressalta-se que a medida não pretende instituir procedimentos burocráticos
+excessivos, mas assegurar que os prestadores de serviços disponibilizem ao consumidor
+informações relativas às suas próprias obrigações financeiras. Embora a implementação possa
+Câmara dos Deputados | Anexo IV – Gabinete 533 | CEP 70160-900 – Brasília/DF
+Tel. (61) 3215-5533| dep.cezinhademadureira@camara.leg.br
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD268442236300
+Assinado eletronicamente pelo(a) Dep. Cezinha de Madureira
+Apresentação: 30/11/2026 15:08:09.090 - Mesa
+PL n.6022/2026
+CÂMARA DOS DEPUTADOS
+Gabinete do Deputado Cezinha de Madureira – PL/SP
+demandar adaptações tecnológicas, especialmente por empresas de menor porte, a previsão de
+prazo para adequação busca viabilizar o cumprimento da nova exigência, considerando a
+crescente utilização de plataformas digitais para faturamento e atendimento ao consumidor.
+Trata-se, portanto, de medida destinada a ampliar a transparência das relações de
+consumo, fortalecer a segurança jurídica, facilitar a comprovação de pagamentos e reduzir
+dificuldades burocráticas enfrentadas pelos usuários. Ao contemplar expressamente os serviços
+de valor adicionado e os demais serviços públicos ou privados, a proposição promove
+tratamento mais abrangente e uniforme, sem afastar as competências das entidades reguladoras.
+Diante do exposto, contamos com o apoio dos nobres Pares para a aprovação desta
+proposição.
+Gabinete Parlamentar, 30 de novembro de 2026.
+Deputado CEZINHA DE MADUREIRA
+(PL/SP)
+Câmara dos Deputados | Anexo IV – Gabinete 533 | CEP 70160-900 – Brasília/DF
+Tel. (61) 3215-5533| dep.cezinhademadureira@camara.leg.br
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD268442236300
+Assinado eletronicamente pelo(a) Dep. Cezinha de Madureira

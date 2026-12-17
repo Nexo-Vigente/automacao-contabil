@@ -1,0 +1,85 @@
+{
+  "tema": "Regime de bares e restaurantes",
+  "resumo": "Define quando bares, restaurantes e lanchonetes usam regime específico de IBS e CBS. Explica o que entra e o que fica fora desse regime.",
+  "pontos": [
+    {
+      "marcador": "Caput",
+      "texto": "As operações de fornecimento de alimentação por bares e restaurantes, inclusive lanchonetes, ficam sujeitas a regime específico de incidência (tratamento tributário próprio para calcular IBS e CBS) do IBS (imposto sobre bens e serviços) e da CBS (contribuição sobre bens e serviços), de acordo com o disposto nesta Seção."
+    },
+    {
+      "marcador": "§ 1º",
+      "texto": "O regime específico também se aplica ao fornecimento de bebidas não alcoólicas preparadas no estabelecimento (feitas no local)."
+    },
+    {
+      "marcador": "§ 2º",
+      "texto": "Ficam fora do regime específico desta Seção as hipóteses listadas nos incisos seguintes."
+    },
+    {
+      "marcador": "I",
+      "texto": "Alimentação para pessoa jurídica (empresa ou entidade), sob contrato, classificada nas posições 1.0301.31.00, 1.0301.32.00 e 1.0301.39.00 da NBS (Nomenclatura Brasileira de Serviços, tabela oficial de classificação de serviços) ou por empresa classificada na posição 5620-1/01 da CNAE (Classificação Nacional de Atividades Econômicas)."
+    },
+    {
+      "marcador": "II",
+      "texto": "Produtos alimentícios e bebidas não alcoólicas adquiridos de terceiros (comprados prontos de fornecedor), não submetidos a preparo no estabelecimento (sem manipulação, mistura ou cozimento no local)."
+    },
+    {
+      "marcador": "III",
+      "texto": "Bebidas alcoólicas, ainda que preparadas no estabelecimento (por exemplo, coquetéis preparados no bar)."
+    }
+  ],
+  "naPratica": "Separe as receitas por tipo de operação. Entre no regime específico só as refeições e as bebidas não alcoólicas preparadas no local. Ficam fora: contratos de alimentação para PJ enquadrados nos códigos NBS citados ou prestados por empresa com CNAE 5620-1/01, a revenda de produtos prontos (sem preparo) e todas as bebidas alcoólicas. Registre essa segregação em notas e na escrituração para calcular IBS e CBS corretamente.",
+  "exemplo": "O Restaurante Sabor Caseiro Ltda. apura a receita do mês: (a) 300 almoços preparados no local a R$ 40 = R$ 12.000 → entra no regime específico; (b) 100 sucos naturais feitos na hora a R$ 10 = R$ 1.000 → entra no regime específico; (c) 200 latas de refrigerante compradas prontas a R$ 6 = R$ 1.200 → não entra no regime específico (sem preparo); (d) 150 cervejas long neck a R$ 12 = R$ 1.800 → não entra no regime específico (bebida alcoólica); (e) contrato mensal de fornecimento de refeições para a empresa Metalúrgica Alfa Ltda., classificado na NBS 1.0301.31.00, de R$ 20.000 → não entra no regime específico (alimentação para PJ sob contrato). Na emissão e na escrituração, o contador separa: R$ 13.000 no regime específico e R$ 23.000 fora do regime específico.",
+  "palavras": [
+    {
+      "termo": "regime específico de incidência",
+      "definicao": "tratamento tributário com regras próprias para calcular e recolher IBS e CBS em certas operações"
+    },
+    {
+      "termo": "IBS",
+      "definicao": "imposto sobre bens e serviços"
+    },
+    {
+      "termo": "CBS",
+      "definicao": "contribuição social sobre bens e serviços"
+    },
+    {
+      "termo": "pessoa jurídica",
+      "definicao": "empresa ou entidade com CNPJ"
+    },
+    {
+      "termo": "NBS",
+      "definicao": "Nomenclatura Brasileira de Serviços, padrão oficial para classificar serviços"
+    },
+    {
+      "termo": "CNAE",
+      "definicao": "Classificação Nacional de Atividades Econômicas, código que identifica a atividade da empresa"
+    },
+    {
+      "termo": "preparadas no estabelecimento",
+      "definicao": "feitas, misturadas ou cozidas no local de venda"
+    },
+    {
+      "termo": "adquiridos de terceiros",
+      "definicao": "comprados prontos de um fornecedor, sem preparo no estabelecimento"
+    }
+  ],
+  "referencias": [
+    {
+      "norma": "NBS posições 1.0301.31.00, 1.0301.32.00 e 1.0301.39.00",
+      "explicacao": "códigos de serviços usados para identificar fornecimento de alimentação sob contrato; o artigo cita para definir o que fica fora do regime específico"
+    },
+    {
+      "norma": "CNAE 5620-1/01",
+      "explicacao": "código de atividade econômica mencionado para empresas de alimentação sob contrato; o artigo usa para excluir essas operações do regime específico"
+    }
+  ],
+  "artigo": "273",
+  "rotulo": "Art. 273",
+  "gerado": {
+    "em": "2026-08-12T18:48:58.596Z",
+    "modelo": "gpt-5",
+    "versao": 1,
+    "tokensEntrada": 963,
+    "tokensSaida": 4736
+  }
+}

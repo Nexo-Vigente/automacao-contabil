@@ -1,0 +1,92 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "160",
+  "metadata": {
+    "bloco_normativo": "reabilitacao_urbana",
+    "tema": "Reabilitação urbana",
+    "papel": "complementar_gate",
+    "camada": "beneficio_setorial",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "submissao_de_projeto",
+    "reducao_percentual": null,
+    "fator": null,
+    "objeto": "Apresentação municipal de projeto à Comissão Tripartite para concessão do art. 158.",
+    "efeito_credito": "nao_aplicavel_diretamente",
+    "producao_efeitos": "A partir de 1º de janeiro de 2026, conforme art. 544, VI.",
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "A apresentação pelo Município à Comissão Tripartite é requisito cumulativo para a concessão do benefício do art. 158."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "160",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 160.\nPara concessão do benefício de que trata o art. 158, os Municípios\ndevem apresentar à Comissão Tripartite de que trata o art. 161 desta Lei\nComplementar projetos de desenvolvimento econômico e social das\nrespectivas áreas de preservação, recuperação, reconversão e\nreabilitação urbana e das zonas históricas."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Projeto municipal de desenvolvimento econômico e social da área de preservação, recuperação, reconversão, reabilitação ou zona histórica."
+    ],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "Município deve apresentar o projeto à Comissão Tripartite."
+    ],
+    "estado": "auditado_com_gate_de_submissao"
+  },
+  "pdf": {
+    "resumo_curto": "Exige que o Município submeta o projeto de desenvolvimento da área à Comissão Tripartite.",
+    "explicacao_cliente": "Não basta a obra estar em área histórica: o Município deve apresentar o projeto de desenvolvimento econômico e social à Comissão Tripartite.",
+    "documentos_para_confirmar": [
+      "Protocolo de apresentação municipal",
+      "Projeto submetido à Comissão Tripartite"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada, art. 160",
+      "LC 227/2026, conferência das alterações"
+    ],
+    "decisoes": [
+      "Artigo complementar, sem percentual ou fator autônomo",
+      "Submissão municipal é gate cumulativo",
+      "Sem regra especial de crédito"
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar protocolo, competência e situação da submissão do projeto.",
+    "Integração ao motor bloqueada até autorização expressa."
+  ]
+}

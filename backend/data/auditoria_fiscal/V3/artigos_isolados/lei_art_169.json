@@ -1,0 +1,101 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "169",
+  "metadata": {
+    "bloco_normativo": "creditos_presumidos",
+    "tema": "Não contribuintes e créditos presumidos",
+    "papel": "ancora",
+    "camada": "credito_presumido",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "credito_presumido",
+    "reducao_percentual": null,
+    "fator": null,
+    "objeto": "Aquisição de transporte de carga de transportador autônomo pessoa física não contribuinte ou MEI.",
+    "efeito_credito": "deducao_de_IBS_e_CBS_e_ressarcimento_conforme_texto_legal_a_confirmar",
+    "producao_efeitos": "A partir de 1º de janeiro de 2027, conforme art. 544, III, na redação da LC 227/2026.",
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Crédito presumido do adquirente regular pelo frete de transportador autônomo PF não contribuinte ou MEI. Exige cobrança suportada diretamente; frete embutido no valor da compra fica fora.",
+    "formula": "credito = percentual anual aplicavel × valor liquido fiscal do art. 169, § 2º, III"
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "169",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 169.\nO contribuinte de IBS e de CBS sujeito ao regime regular poderá\napropriar créditos presumidos dos referidos tributos relativos às\naquisições de serviço de transporte de carga de transportador autônomo\npessoa física que não seja contribuinte dos referidos tributos ou que\nseja inscrito como MEI.  Produção\nde efeitos\n§ 1º Os\ncréditos presumidos de que trata o caput deste artigo:\nI - somente\nse aplicam ao contribuinte que adquire bens e serviços e suporta a\ncobrança do valor do serviço de transporte de carga;\nII - não se\naplicam ao contribuinte que adquire bens e serviços e suporta a cobrança\ndo valor do transporte como parte do valor da operação, ainda que\nespecificado em separado nos documentos relativos à aquisição.\n§ 2º O\ndocumento fiscal eletrônico relativo à aquisição deverá discriminar:\nI - o valor\nda operação, que corresponderá ao valor pago ao fornecedor;\nII - o valor\ndo crédito presumido; e\nIII - o valor\nlíquido para efeitos fiscais, que corresponderá à diferença entre os\nvalores discriminados nos incisos I e II deste parágrafo.\n§ 3º O valor\ndo crédito presumido de que trata o inciso II do § 2º deste artigo será\no resultado da aplicação dos percentuais de que trata o § 4º deste\nartigo sobre o valor da operação de que trata o inciso III do § 2º deste\nartigo.\n§ 4º Os\npercentuais serão definidos e divulgados anualmente até o mês de\nsetembro, por ato conjunto do Ministro de Estado da Fazenda e do Comitê\nGestor do IBS, e entrarão em vigor a partir de primeiro de janeiro do\nano subsequente.\n§ 5º A\ndefinição dos percentuais de que trata o § 4º:\nI - será\nrealizada, nos termos do regulamento, com base nas informações fiscais\ndisponíveis;\nII -\nresultará da proporção entre:\na) montante\ndo IBS e da CBS cobrados em relação ao valor total das aquisições\nrealizadas pelos transportadores referidos no caput deste\nartigo; e\nb) valor\ntotal a que se refere o inciso III do § 2º deste artigo em relação aos\nserviços fornecidos pelos transportadores de que trata o caput\ndeste artigo; e\nIII - tomará\npor base as operações realizadas no ano-calendário anterior ao do prazo\nda divulgação previsto no § 4º deste artigo.\n§ 6º Para\nefeito do disposto no § 5º deste artigo, não serão consideradas as\naquisições de bens e serviços para uso e consumo pessoal de que trata o\ninciso I do caput do art. 57 nem a aquisição de bens e serviços\ndestinados ao uso e consumo pessoal do transportador ou de pessoas a ele\nrelacionadas, nos termos do inciso II do caput do art. 57\ndesta Lei Complementar.\n§ 7º Os\ncréditos presumidos do IBS e da CBS de que trata o caput\ndeste artigo somente poderão ser utilizados para dedução,\nrespectivamente, do valor do IBS e da CBS devidos pelo contribuinte.\n§ 8º O\ndireito à apropriação e à utilização do crédito presumido de que trata\neste artigo aplica-se também à sociedade cooperativa em relação ao\nrecebimento de serviços de transporte de carga de seus associados\ntransportadores autônomos pessoa física que não sejam contribuintes do\nIBS e da CBS, inclusive no caso de opção pelo regime específico de que\ntrata o art. 271 desta Lei Complementar.\nCAPÍTULO IX\nDOS RESÍDUOS E DEMAIS MATERIAIS DESTINADOS À RECICLAGEM, REUTILIZAÇÃO OU\nLOGÍSTICA REVERSA ADQUIRIDOS DE PESSOA FÍSICA, COOPERATIVA OU OUTRA\nFORMA DE ORGANIZAÇÃO POPULAR"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Transporte de carga suportado diretamente pelo adquirente contribuinte regular e prestado por autônomo pessoa física não contribuinte ou MEI."
+    ],
+    "duvida": [
+      "Percentual depende do ato e da metodologia previstos no artigo; não há percentual fixo a registrar."
+    ],
+    "excluido": [
+      "Transporte cobrado como parte do valor da aquisição, ainda que destacado separadamente."
+    ],
+    "gates": [
+      "Confirmar quem suporta a cobrança do frete, condição do transportador e documento fiscal com discriminações legais.",
+      "Aplicar percentual vigente divulgado pelos órgãos competentes."
+    ],
+    "estado": "auditado_com_percentual_anual_pendente"
+  },
+  "pdf": {
+    "resumo_curto": "Autoriza crédito presumido do frete contratado de transportador autônomo não contribuinte ou MEI.",
+    "explicacao_cliente": "O crédito depende de contratação elegível, documento fiscal e percentual anual. Frete que integra o preço da mercadoria não entra, ainda que apareça destacado.",
+    "documentos_para_confirmar": [
+      "Documento fiscal com os três valores do § 2º",
+      "Prova da condição do transportador",
+      "Contrato ou cobrança direta do frete",
+      "Ato conjunto anual vigente"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada, art. 169",
+      "LC 227/2026, conferência das alterações"
+    ],
+    "decisoes": [
+      "Não inventar percentual: aplicar somente o ato conjunto anual",
+      "Excluído o transporte cobrado como parte do valor da aquisição",
+      "Crédito somente para dedução do IBS/CBS devidos; o artigo não autoriza ressarcimento",
+      "Cooperativa também pode apropriar em relação a associado elegível"
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Localizar e versionar o ato conjunto anual com o percentual vigente.",
+    "Integração ao motor bloqueada até autorização expressa."
+  ]
+}

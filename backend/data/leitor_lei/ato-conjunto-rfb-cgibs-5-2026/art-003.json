@@ -1,0 +1,121 @@
+{
+  "tema": "Comunicações fiscais ao contador",
+  "resumo": "Permite que RFB e CGIBS enviem ao contador indicado as comunicações sobre problemas em documentos fiscais, com autorização e sigilo. A manifestação técnica do contador pode influenciar o enquadramento no PNCT e ele pode representar o contribuinte.",
+  "pontos": [
+    {
+      "marcador": "Caput",
+      "texto": "A RFB (órgão da administração tributária federal) e o CGIBS (comitê gestor do Imposto sobre Bens e Serviços) podem compartilhar comunicações sobre omissões, inconsistências e divergências (faltas, erros ou diferenças identificadas) apuradas em documentos fiscais (notas e outros documentos que registram operações) com o profissional da contabilidade (contador) registrado no CRC (Conselho Regional de Contabilidade) e indicado pelo sujeito passivo (quem deve pagar o tributo) na forma do § 1º, desde que expressamente autorizado (consentimento formal), nos limites dos poderes outorgados (o que a procuração permite), com sigilo fiscal observado (proteção legal dos dados), para orientar e cumprir o que o art. 2º determina (remete ao art. 2º)."
+    },
+    {
+      "marcador": "§ 1º",
+      "texto": "O sujeito passivo (quem deve pagar o tributo) indicará o profissional da contabilidade (contador) responsável pela conformidade fiscal por meio de sistema eletrônico (portal oficial com login) que controla a habilitação legal (comprovação do direito de atuar) e o acesso dos representantes autorizados (pessoas com poderes válidos) aos serviços digitais exclusivos ou compartilhados (serviços do governo acessados pelo titular ou por representantes) que exigem autenticação (confirmação de identidade, como certificado digital), inclusive os que exibem e transacionam informações protegidas por sigilo fiscal (dados tributários confidenciais). As comunicações do caput serão enviadas a esse sistema."
+    },
+    {
+      "marcador": "§ 2º",
+      "texto": "A manifestação técnica (parecer e explicação fundamentada do contador, com documentos) sobre a inconsistência apontada (diferença identificada) pode ser considerada para fins de enquadramento do sujeito passivo (classificação do contribuinte) no PNCT (Programa Nacional de Conformidade Tributária)."
+    },
+    {
+      "marcador": "§ 3º",
+      "texto": "O profissional da contabilidade indicado conforme o § 1º pode representar (atuar em nome) o sujeito passivo perante a RFB e o CGIBS para requerer e acompanhar a autorregularização (corrigir voluntariamente antes de autuação), atender a intimações (chamados oficiais) e prestar esclarecimentos sobre a correta emissão de documentos fiscais (emitir notas com dados exigidos pelas regras)."
+    }
+  ],
+  "naPratica": "Indique e autorize o contador no sistema oficial. A partir daí, as comunicações de problemas em documentos fiscais chegam também ao contador. Ele pode responder tecnicamente, conduzir a autorregularização e atender intimações. Essa resposta pode influenciar o enquadramento da empresa no PNCT.",
+  "exemplo": "A Padaria Pão Quente Ltda. (CNPJ 12.345.678/0001-99) indica no sistema eletrônico seu contador João Almeida, CRC SP 123456/O. A RFB/CGIBS detecta divergência de R$ 10.000,00 entre notas emitidas em maio e o total informado em documentos fiscais e envia a comunicação pelo sistema. João envia manifestação técnica explicando que duas NF-e foram canceladas e anexa os comprovantes. Ele representa a padaria para pedir autorregularização e acompanhar o caso até o encerramento. A manifestação é considerada no enquadramento da empresa no PNCT.",
+  "palavras": [
+    {
+      "termo": "Sujeito passivo",
+      "definicao": "quem tem a obrigação tributária e paga o tributo"
+    },
+    {
+      "termo": "Profissional da contabilidade",
+      "definicao": "contador com registro ativo para atuar na área"
+    },
+    {
+      "termo": "CRC (Conselho Regional de Contabilidade)",
+      "definicao": "órgão que registra e fiscaliza o exercício do contador"
+    },
+    {
+      "termo": "RFB",
+      "definicao": "Secretaria Especial da Receita Federal do Brasil, fisco federal"
+    },
+    {
+      "termo": "CGIBS",
+      "definicao": "Comitê Gestor do Imposto sobre Bens e Serviços"
+    },
+    {
+      "termo": "Comunicações sobre omissões, inconsistências e divergências",
+      "definicao": "avisos de faltas, erros ou diferenças encontradas pelo fisco"
+    },
+    {
+      "termo": "Documentos fiscais",
+      "definicao": "notas fiscais e outros documentos que registram operações"
+    },
+    {
+      "termo": "Expressamente autorizado",
+      "definicao": "consentimento dado de forma clara e formal"
+    },
+    {
+      "termo": "Poderes outorgados",
+      "definicao": "autorizações dadas por procuração para agir em nome do contribuinte"
+    },
+    {
+      "termo": "Sigilo fiscal",
+      "definicao": "proteção legal que impede divulgar dados tributários"
+    },
+    {
+      "termo": "Sistema eletrônico",
+      "definicao": "portal oficial com controle de acesso e registro de poderes"
+    },
+    {
+      "termo": "Habilitação legal",
+      "definicao": "comprovação de que o usuário tem direito de acessar e representar"
+    },
+    {
+      "termo": "Representantes autorizados",
+      "definicao": "pessoas com procuração ou autorização válida para agir"
+    },
+    {
+      "termo": "Serviços digitais exclusivos ou compartilhados",
+      "definicao": "serviços acessados só pelo titular ou também por representantes"
+    },
+    {
+      "termo": "Autenticação",
+      "definicao": "verificação de identidade, como senha ou certificado digital"
+    },
+    {
+      "termo": "Manifestação técnica",
+      "definicao": "parecer do contador com fundamentos e documentos"
+    },
+    {
+      "termo": "Enquadramento no PNCT",
+      "definicao": "classificação do contribuinte dentro do programa de conformidade"
+    },
+    {
+      "termo": "Autorregularização",
+      "definicao": "correção voluntária antes de autuação"
+    },
+    {
+      "termo": "Intimação",
+      "definicao": "notificação oficial para prestar informações ou cumprir ato"
+    },
+    {
+      "termo": "Correta emissão de documentos fiscais",
+      "definicao": "emitir documentos com dados exigidos pela legislação"
+    }
+  ],
+  "referencias": [
+    {
+      "norma": "Art. 2º do Ato Conjunto RFB/CGIBS 5/2026",
+      "explicacao": "define obrigações citadas no caput; o art. 3º manda cumprir o que esse artigo estabelece"
+    }
+  ],
+  "artigo": "3",
+  "rotulo": "Art. 3º",
+  "gerado": {
+    "em": "2026-08-14T10:55:25.441Z",
+    "modelo": "gpt-5",
+    "versao": 1,
+    "tokensEntrada": 925,
+    "tokensSaida": 4678
+  }
+}

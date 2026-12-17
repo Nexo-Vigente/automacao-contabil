@@ -1,0 +1,3353 @@
+/* EmpresaCardDetail - Card menor, header fixo, seção esquerda rolável */
+
+/* Modal de confirmação excluir comentário */
+.empresa-card-detail__confirm-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10001;
+  animation: ecd-confirm-fadeIn 0.2s ease-out;
+}
+
+@keyframes ecd-confirm-fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.empresa-card-detail__confirm-modal {
+  background: var(--bg-card);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 380px;
+  width: 90%;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  animation: ecd-confirm-slideUp 0.2s ease-out;
+}
+
+@keyframes ecd-confirm-slideUp {
+  from { transform: translateY(10px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.empresa-card-detail__confirm-titulo {
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 12px 0;
+}
+
+.empresa-card-detail__confirm-texto {
+  font-size: var(--fs-lg);
+  color: var(--text-secondary);
+  margin: 0 0 20px 0;
+  line-height: 1.5;
+}
+
+.empresa-card-detail__confirm-botoes {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.empresa-card-detail__confirm-btn {
+  padding: 10px 20px;
+  font-size: var(--fs-md);
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  transition: opacity 0.15s, background 0.15s;
+}
+
+.empresa-card-detail__confirm-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.empresa-card-detail__confirm-btn--cancelar {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-secondary);
+}
+
+.empresa-card-detail__confirm-btn--cancelar:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--text-primary);
+}
+
+.empresa-card-detail__confirm-btn--excluir {
+  background: var(--error);
+  color: #fff;
+}
+
+.empresa-card-detail__confirm-btn--excluir:hover:not(:disabled) {
+  background: var(--error);
+}
+
+.empresa-card-detail-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+/* Modo embedded — renderizado inline numa aba (sem overlay/backdrop/fechar) */
+.empresa-card-detail-overlay--embedded {
+  position: relative;
+  inset: auto;
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  z-index: auto;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  padding: 0;
+}
+
+.empresa-card-detail-overlay--doc {
+  margin: -8px;
+  width: calc(100% + 16px);
+  flex: 1;
+  min-height: 0;
+}
+
+.empresa-card-detail.empresa-card-detail--embedded {
+  position: relative;
+  flex: 1;
+  height: auto;
+  min-height: 0;
+  min-width: 0;
+  max-width: none;
+  box-shadow: none;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Embedded: comentários ocupam todo o painel direito (sem abas de obrigações) */
+.empresa-card-detail--embedded .empresa-card-detail__comentarios {
+  flex: 1 1 auto;
+}
+
+.empresa-card-detail {
+  width: 100%;
+  max-width: 95vw;
+  height: 95vh;
+  min-width: 600px;
+  background: var(--bg-card);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Header — linha única: nome | botões | info | etiquetas */
+.empresa-card-detail__header {
+  flex-shrink: 0;
+  padding: var(--card-head-pad);
+  border-bottom: var(--card-head-border);
+  background: var(--bg-card);
+}
+
+.empresa-card-detail__header-row {
+  display: flex;
+  align-items: center;
+  gap: var(--card-head-gap);
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.empresa-card-detail__header-group {
+  display: flex;
+  align-items: center;
+  gap: var(--card-head-gap);
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.empresa-card-detail__header-group--nome {
+  flex-shrink: 0;
+  gap: var(--card-head-gap);
+  max-width: 200px;
+}
+
+.empresa-card-detail__header-group--btns {
+  flex-shrink: 0;
+}
+
+.empresa-card-detail__header-group--info {
+  flex: 0 1 auto;
+}
+
+.empresa-card-detail__header-group--etiquetas {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.empresa-card-detail__header-sep {
+  width: 1px;
+  height: 22px;
+  background: var(--border);
+  flex-shrink: 0;
+  align-self: center;
+}
+
+/* Faixa ③ — mesma gramática da Contabilidade (`.ctb-seg--nu button`):
+   transparente, sem borda, sem card. Aberto só ganha `--accent-soft`. */
+.eh-l3-strip:has(.cfg-hub-controles) {
+  position: relative;
+  z-index: 30;
+}
+
+.cfg-hub-controles,
+.cfg-hub-avisos {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--strip-gap);
+  min-width: 0;
+}
+
+.eh-l3-strip .cfg-hub-btn {
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  min-height: 32px;
+  margin: 0;
+  padding: 0 12px;
+  border: 1px solid #d6dfdc;
+  border-radius: 8px;
+  background: #fff;
+  color: #344054;
+  font: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  line-height: 1.2;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.eh-l3-strip .cfg-hub-btn:hover:not(:disabled) {
+  border-color: #08705f;
+  color: #08705f;
+}
+
+.eh-l3-strip .cfg-hub-btn--on {
+  border-color: #08705f;
+  background: #e5f6ec;
+  color: #08705f;
+}
+
+.eh-l3-strip .cfg-hub-btn--perigo {
+  color: var(--error);
+}
+
+.eh-l3-strip .cfg-hub-btn--perigo:hover:not(:disabled) {
+  border-color: var(--error);
+  color: var(--error);
+}
+
+.eh-l3-strip .cfg-hub-btn--warn {
+  color: var(--warning);
+}
+
+.eh-l3-strip .cfg-hub-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.cfg-hub-aviso {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  padding: var(--chip-pad);
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: var(--fs-strip);
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.cfg-hub-aviso--warn {
+  color: var(--warning);
+}
+
+.empresa-card-detail__titulo {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--accent-text);
+  margin: 0;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.empresa-card-detail__btn-warn {
+  color: var(--warning) !important;
+  border-color: var(--warning-border) !important;
+  background: var(--warning-soft) !important;
+}
+
+.empresa-card-detail__btn-active {
+  color: var(--accent-text) !important;
+  border-color: var(--accent-border) !important;
+  background: var(--accent-soft) !important;
+}
+
+.empresa-card-detail__btn-excluir-carteira {
+  color: var(--danger, #e57373) !important;
+  border-color: rgba(229, 115, 115, 0.45) !important;
+}
+
+.empresa-card-detail__btn-excluir-carteira:hover {
+  background: rgba(229, 115, 115, 0.12) !important;
+  border-color: rgba(229, 115, 115, 0.65) !important;
+}
+
+/* Badge unificado — status + etiquetas (pill) */
+.empresa-card-detail__badge {
+  font-size: var(--fs-2xs);
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: var(--radius-pill);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid transparent;
+  line-height: 1.3;
+}
+
+.empresa-card-detail__badge--ok,
+.empresa-card-detail__badge--verde {
+  color: var(--success);
+  background: var(--success-soft);
+  border-color: var(--success-border);
+}
+
+.empresa-card-detail__badge--info,
+.empresa-card-detail__badge--azul {
+  color: var(--info);
+  background: var(--info-soft);
+  border-color: var(--info-border);
+}
+
+.empresa-card-detail__badge--amarelo,
+.empresa-card-detail__badge--rosa {
+  color: var(--regime-lr);
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+}
+
+.empresa-card-detail__badge--roxo {
+  color: var(--regime-lp);
+  background: rgba(45, 212, 191, 0.15);
+  border-color: rgba(45, 212, 191, 0.3);
+}
+
+.empresa-card-detail__badge--vermelho {
+  color: var(--error);
+  background: var(--error-soft);
+  border-color: var(--error-border);
+}
+
+.empresa-card-detail__badge--cinza {
+  color: var(--text-secondary);
+  background: rgba(107, 114, 128, 0.2);
+  border-color: var(--border);
+}
+
+.empresa-card-detail__badge--cert {
+  color: var(--success);
+  background: var(--success-soft);
+  border-color: var(--success-border);
+}
+
+.empresa-card-detail__badge--cert-warn {
+  color: var(--warning);
+  background: var(--warning-soft);
+  border-color: var(--warning-border);
+}
+
+.empresa-card-detail__header-group--etiquetas .empresa-card-detail__dropdown-wrap {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.empresa-card-detail__dropdown-wrap {
+  position: relative;
+}
+
+.empresa-card-detail__btn-editar {
+  padding: 3px 7px;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-secondary);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.empresa-card-detail__btn-editar:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--text-primary);
+}
+
+.empresa-card-detail__dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 6px;
+  min-width: 220px;
+  background: var(--bg-card);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  padding: 8px 0;
+  z-index: 100;
+}
+
+.empresa-card-detail__dropdown-section {
+  padding: 0 4px;
+  margin-bottom: 6px;
+}
+
+.empresa-card-detail__dropdown-section:last-child {
+  margin-bottom: 0;
+}
+
+.empresa-card-detail__dropdown-label {
+  font-size: var(--fs-2xs);
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 4px 10px;
+  display: block;
+}
+
+.empresa-card-detail__dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  width: 100%;
+  padding: 4px 8px;
+  font-size: var(--fs-sm);
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  cursor: pointer;
+  border-radius: 4px;
+  text-align: left;
+}
+
+.empresa-card-detail__dropdown-item:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.empresa-card-detail__dropdown-item--ativa {
+  background: rgba(191, 161, 74, 0.15);
+}
+
+.empresa-card-detail__dropdown-item--etiqueta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0;
+  gap: 4px;
+}
+
+.empresa-card-detail__etiqueta-toggle {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  min-width: 0;
+}
+
+.empresa-card-detail__etiqueta-toggle:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.empresa-card-detail__trash-btn {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  color: var(--text-secondary);
+  font-size: var(--fs-lg);
+  margin-right: 6px;
+}
+
+.empresa-card-detail__trash-btn:hover {
+  color: var(--error);
+  background: rgba(248, 113, 113, 0.15);
+}
+
+.empresa-card-detail__chip-mini {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.empresa-card-detail__chip-mini--verde { background: var(--success); }
+.empresa-card-detail__chip-mini--amarelo { background: var(--accent); }
+.empresa-card-detail__chip-mini--roxo { background: var(--regime-lp); }
+.empresa-card-detail__chip-mini--vermelho { background: var(--error); }
+.empresa-card-detail__chip-mini--rosa { background: var(--regime-lr); }
+.empresa-card-detail__chip-mini--azul { background: var(--info); }
+.empresa-card-detail__chip-mini--cinza { background: var(--text-secondary); }
+
+.empresa-card-detail__check {
+  margin-left: auto;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.empresa-card-detail__dropdown-vazio {
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+  padding: 8px 10px;
+  margin: 0;
+}
+
+.empresa-card-detail__dropdown-criar {
+  padding: 10px;
+  margin: 6px 6px 10px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.empresa-card-detail__input-etiqueta {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: var(--fs-md);
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+}
+
+.empresa-card-detail__input-etiqueta:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.empresa-card-detail__cores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.empresa-card-detail__cor-btn {
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.empresa-card-detail__cor-btn--ativo {
+  border-color: #fff;
+  box-shadow: 0 0 0 1px rgba(255,255,255,0.3);
+}
+
+.empresa-card-detail__cor-btn--verde { background: var(--success); }
+.empresa-card-detail__cor-btn--amarelo { background: var(--accent); }
+.empresa-card-detail__cor-btn--roxo { background: var(--regime-lp); }
+.empresa-card-detail__cor-btn--vermelho { background: var(--error); }
+.empresa-card-detail__cor-btn--rosa { background: var(--regime-lr); }
+.empresa-card-detail__cor-btn--azul { background: var(--info); }
+.empresa-card-detail__cor-btn--cinza { background: var(--text-secondary); }
+
+.empresa-card-detail__dropdown-criar-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.empresa-card-detail__btn-cancelar {
+  padding: 6px 12px;
+  font-size: var(--fs-md);
+  background: transparent;
+  color: var(--text-secondary);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.empresa-card-detail__btn-cancelar:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-primary);
+}
+
+.empresa-card-detail__btn-salvar {
+  padding: 6px 14px;
+  font-size: var(--fs-md);
+  font-weight: 600;
+  background: var(--accent);
+  color: #1a1a1a;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.empresa-card-detail__btn-salvar:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+.empresa-card-detail__btn-salvar:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.empresa-card-detail__fechar {
+  width: 22px;
+  height: 22px;
+  border: none;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-secondary);
+  font-size: var(--fs-md);
+  cursor: pointer;
+  border-radius: 6px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.empresa-card-detail__fechar:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-primary);
+}
+
+.empresa-card-detail__body {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Seção esquerda (dados da empresa) - 60% */
+.empresa-card-detail__esquerda {
+  flex: 0 0 60%;
+  min-width: 0;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 8px 10px;
+  border-right: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.empresa-card-detail__body--comentarios-recolhidos .empresa-card-detail__esquerda {
+  flex: 1 1 auto;
+  max-width: none;
+}
+
+/* Seção direita (comentários) - 40% */
+.empresa-card-detail__direita {
+  flex: 0 0 40%;
+  min-width: 200px;
+  max-width: 40%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  overflow-x: hidden;
+  padding: 0;
+  background: transparent;
+  border-left: 1px solid var(--border-subtle);
+}
+
+/* Hub config: painel de comentários recolhido → faixa estreita */
+.empresa-card-detail__direita--recolhida {
+  flex: 0 0 44px;
+  min-width: 44px;
+  max-width: 44px;
+  width: 44px;
+}
+
+/* Abas: Obrigações acessórias | Declarações do mês */
+.empresa-card-detail__abas {
+  flex-shrink: 0;
+  display: flex;
+  gap: 0;
+  padding: 6px 10px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  background: transparent;
+}
+
+.empresa-card-detail__aba {
+  flex: 1;
+  padding: 5px 8px;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--text-secondary);
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s, background 0.2s;
+}
+
+.empresa-card-detail__aba:hover {
+  color: var(--text-primary);
+}
+
+.empresa-card-detail__aba--ativa {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.empresa-card-detail__conteudo-aba {
+  flex: 1 1 50%;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.empresa-card-detail__conteudo-aba .empresa-card-detail__obrigacoes,
+.empresa-card-detail__conteudo-aba .empresa-card-detail__declaracoes {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  border-bottom: none;
+}
+
+/* Obrigações acessórias — conteúdo da aba */
+.empresa-card-detail__obrigacoes {
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 8px 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.empresa-card-detail__obrigacoes-titulo {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 0 0 8px 0;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.empresa-card-detail__obrigacoes-loading,
+.empresa-card-detail__obrigacoes-vazio {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.empresa-card-detail__obrigacoes-grupo {
+  margin-bottom: 8px;
+  padding-left: 6px;
+  border-left: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.empresa-card-detail__obrigacoes-grupo:last-child {
+  margin-bottom: 0;
+}
+
+.empresa-card-detail__obrigacoes-grupo--federal {
+  border-left-color: rgba(59, 130, 246, 0.6);
+}
+
+.empresa-card-detail__obrigacoes-grupo--estadual {
+  border-left-color: rgba(34, 197, 94, 0.6);
+}
+
+.empresa-card-detail__obrigacoes-grupo--municipal {
+  border-left-color: rgba(45, 212, 191, 0.6);
+}
+
+.empresa-card-detail__obrigacoes-grupo--trabalhista {
+  border-left-color: rgba(249, 115, 22, 0.6);
+}
+
+.empresa-card-detail__obrigacoes-grupo-titulo {
+  font-size: var(--fs-2xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 0 0 4px 0;
+}
+
+.empresa-card-detail__obrigacoes-grupo--federal .empresa-card-detail__obrigacoes-grupo-titulo {
+  color: var(--info);
+}
+
+.empresa-card-detail__obrigacoes-grupo--estadual .empresa-card-detail__obrigacoes-grupo-titulo {
+  color: var(--success);
+}
+
+.empresa-card-detail__obrigacoes-grupo--municipal .empresa-card-detail__obrigacoes-grupo-titulo {
+  color: var(--regime-lp);
+}
+
+.empresa-card-detail__obrigacoes-grupo--trabalhista .empresa-card-detail__obrigacoes-grupo-titulo {
+  color: var(--warning);
+}
+
+.empresa-card-detail__obrigacoes-subgrupo {
+  margin-bottom: 6px;
+  padding: 5px 8px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.empresa-card-detail__obrigacoes-subgrupo:last-child {
+  margin-bottom: 0;
+}
+
+.empresa-card-detail__obrigacoes-subgrupo-titulo {
+  font-size: var(--fs-2xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0 0 8px 0;
+}
+
+.empresa-card-detail__obrigacoes-subgrupo-titulo--mensal {
+  color: var(--info);
+}
+
+.empresa-card-detail__obrigacoes-subgrupo-titulo--trimestral {
+  color: var(--warning);
+}
+
+.empresa-card-detail__obrigacoes-subgrupo-titulo--anual {
+  color: var(--regime-lp);
+}
+
+.empresa-card-detail__obrigacoes-subgrupo-titulo--outros {
+  color: var(--text-secondary);
+}
+
+.empresa-card-detail__obrigacoes-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.empresa-card-detail__obrigacao-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--fs-md);
+  color: var(--text-primary);
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.empresa-card-detail__obrigacao-item:hover {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.empresa-card-detail__obrigacao-nome {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.35;
+}
+
+.empresa-card-detail__obrigacao-chips {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.empresa-card-detail__obrigacao-badge {
+  flex-shrink: 0;
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 6px;
+  text-transform: capitalize;
+}
+
+.empresa-card-detail__obrigacao-badge--mensal {
+  background: rgba(59, 130, 246, 0.2);
+  color: var(--info);
+}
+
+.empresa-card-detail__obrigacao-badge--trimestral {
+  background: rgba(251, 191, 36, 0.2);
+  color: var(--warning);
+}
+
+.empresa-card-detail__obrigacao-badge--anual {
+  background: rgba(45, 212, 191, 0.2);
+  color: var(--regime-lp);
+}
+
+.empresa-card-detail__obrigacao-badge--outros {
+  background: rgba(156, 163, 175, 0.2);
+  color: var(--text-secondary);
+}
+
+/* Declarações do mês (agenda Receita — conteúdo da aba) */
+.empresa-card-detail__declaracoes {
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.empresa-card-detail__declaracoes-titulo {
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 0 0 6px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.empresa-card-detail__declaracoes-mes {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  margin: 0 0 10px 0;
+}
+
+.empresa-card-detail__declaracoes-loading,
+.empresa-card-detail__declaracoes-vazio {
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.empresa-card-detail__declaracoes-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.empresa-card-detail__declaracao-item {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 8px 10px;
+  font-size: var(--fs-sm);
+  color: var(--text-primary);
+  padding: 8px 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+  align-items: start;
+}
+
+.empresa-card-detail__declaracao-item:hover {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.empresa-card-detail__declaracao-prazo {
+  font-weight: 700;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.empresa-card-detail__declaracao-desc {
+  grid-column: 2;
+  min-width: 0;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.empresa-card-detail__declaracao-periodo {
+  grid-column: 2;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.empresa-card-detail__declaracao-regimes {
+  grid-column: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.empresa-card-detail__declaracao-badge {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-secondary);
+}
+
+.empresa-card-detail__declaracao-badge--simples {
+  background: rgba(34, 197, 94, 0.25);
+  color: var(--success);
+}
+
+.empresa-card-detail__declaracao-badge--seu {
+  background: rgba(191, 161, 74, 0.25);
+  color: var(--accent);
+}
+
+.empresa-card-detail__declaracao-item--aplica {
+  border-left: 3px solid var(--accent);
+}
+
+.empresa-card-detail__prazo-chip-wrap {
+  position: relative;
+}
+
+.empresa-card-detail__prazo-tooltip {
+  position: absolute;
+  right: 100%;
+  top: 50%;
+  transform: translateY(-50%);
+  margin-right: 8px;
+  padding: 8px 18px;
+  font-size: var(--fs-md);
+  line-height: 1.35;
+  color: var(--text-primary);
+  background: var(--bg-card);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+  min-width: 220px;
+  max-width: 380px;
+  white-space: normal;
+  z-index: 100;
+  pointer-events: none;
+}
+
+.empresa-card-detail__prazo-tooltip--mensal {
+  border-left: 3px solid var(--info);
+}
+
+.empresa-card-detail__prazo-tooltip--trimestral {
+  border-left: 3px solid var(--warning);
+}
+
+.empresa-card-detail__prazo-tooltip--anual {
+  border-left: 3px solid var(--regime-lp);
+}
+
+.empresa-card-detail__prazo-tooltip--outros {
+  border-left: 3px solid var(--text-secondary);
+}
+
+/* Comentários e atividade — metade inferior do painel direito */
+.empresa-card-detail__comentarios {
+  flex: 1 1 50%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  overflow-x: hidden;
+  padding: 8px 10px;
+  min-width: 0;
+}
+
+.empresa-card-detail__comentarios-titulo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--accent-text);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 0 0 6px 0;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--accent-border);
+}
+
+.empresa-card-detail__comentarios-titulo-txt {
+  min-width: 0;
+}
+
+.empresa-card-detail__comentarios-recolher {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 24px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm, 4px);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: var(--fs-lg, 1.1rem);
+  line-height: 1;
+  cursor: pointer;
+}
+
+.empresa-card-detail__comentarios-recolher:hover {
+  color: var(--accent-text);
+  border-color: var(--accent-border);
+  background: var(--bg-hover, rgba(255, 255, 255, 0.04));
+}
+
+.empresa-card-detail__comentarios--recolhido {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  padding: 6px 4px;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.empresa-card-detail__comentarios-expandir {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  width: 100%;
+  min-height: 0;
+  margin: 0;
+  padding: 8px 0;
+  border: none;
+  border-radius: var(--radius-sm, 4px);
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.empresa-card-detail__comentarios-expandir:hover {
+  color: var(--accent-text);
+  background: var(--bg-hover, rgba(255, 255, 255, 0.04));
+}
+
+.empresa-card-detail__comentarios-expandir-icon {
+  font-size: var(--fs-lg, 1.1rem);
+  line-height: 1;
+}
+
+.empresa-card-detail__comentarios-expandir-label {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+.empresa-card-detail__comentarios-icon {
+  font-size: var(--fs-sm);
+  opacity: 0.9;
+}
+
+/* Bloco novo comentário – sem card, layout flat (input + botão direto) */
+.empresa-card-detail__comentarios-novo {
+  margin-bottom: 8px;
+}
+
+.empresa-card-detail__comentarios-input {
+  width: 100%;
+  min-height: 40px;
+  max-height: 120px;
+  padding: 6px 8px;
+  font-size: var(--fs-sm);
+  color: var(--text-primary);
+  background: var(--bg-card);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-sm);
+  resize: none;
+  font-family: inherit;
+  display: block;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+  overflow-y: auto;
+}
+
+.empresa-card-detail__comentarios-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.empresa-card-detail__comentarios-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  background: var(--bg-card);
+}
+
+.empresa-card-detail__comentarios-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+}
+
+.empresa-card-detail__comentarios-btn {
+  padding: 4px 10px;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.empresa-card-detail__comentarios-btn:hover:not(:disabled) {
+  background: var(--btn-primary-hover-bg);
+  transform: translateY(-1px);
+}
+
+.empresa-card-detail__comentarios-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.empresa-card-detail__comentarios-lista {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.empresa-card-detail__comentarios-loading,
+.empresa-card-detail__comentarios-vazio {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* Item: header (nome+data) acima, card só no conteúdo – estilo Trello */
+.empresa-card-detail__comentario-item {
+  min-width: 0;
+}
+
+.empresa-card-detail__comentario-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.empresa-card-detail__comentario-actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.empresa-card-detail__comentario-action-btn {
+  background: none;
+  border: none;
+  color: var(--accent-text);
+  font-size: var(--fs-xs);
+  cursor: pointer;
+  padding: 2px 4px;
+  opacity: 0.85;
+}
+
+.empresa-card-detail__comentario-action-btn:hover:not(:disabled) {
+  color: var(--accent);
+  opacity: 1;
+}
+
+.empresa-card-detail__comentario-action-btn--danger:hover:not(:disabled) {
+  color: var(--error);
+}
+
+.empresa-card-detail__comentario-action-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.empresa-card-detail__comentario-action-sep {
+  color: var(--accent-text);
+  font-size: var(--fs-sm);
+  opacity: 0.6;
+}
+
+.empresa-card-detail__comentario-edit {
+  margin-left: 38px;
+  margin-top: 6px;
+}
+
+.empresa-card-detail__comentario-edit .empresa-card-detail__comentarios-input {
+  margin-bottom: 8px;
+}
+
+.empresa-card-detail__comentario-cancel-btn {
+  padding: 4px 8px;
+  font-size: var(--fs-sm);
+  background: transparent;
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.empresa-card-detail__comentario-cancel-btn:hover:not(:disabled) {
+  background: var(--bg-card-hover);
+  color: var(--text-primary);
+}
+
+.empresa-card-detail__comentario-conteudo {
+  padding: 6px 8px;
+  background: transparent;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--accent-border);
+  border-left: 3px solid var(--accent);
+  margin-left: 28px;
+}
+
+.empresa-card-detail__comentario-avatar {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.empresa-card-detail__comentario-meta {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: baseline;
+  gap: 8px;
+  overflow: hidden;
+}
+
+.empresa-card-detail__comentario-author,
+.empresa-card-detail__comentario-data {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.empresa-card-detail__comentario-author {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.empresa-card-detail__comentario-data {
+  font-size: var(--fs-2xs);
+  color: var(--accent-text);
+  opacity: 0.85;
+}
+
+.empresa-card-detail__comentario-conteudo {
+  font-size: var(--fs-xs);
+  color: var(--text-primary);
+  line-height: 1.45;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  max-width: 100%;
+}
+
+.empresa-card-detail__comentario-conteudo .empresa-card-detail__link {
+  color: var(--accent);
+  text-decoration: underline;
+  word-break: break-all;
+}
+
+.empresa-card-detail__comentario-conteudo .empresa-card-detail__link:hover {
+  opacity: 0.9;
+}
+
+/* Ajuste do cadastro-form dentro do card (evita padding duplo) */
+.empresa-card-detail__esquerda .cadastro-form--dados {
+  padding: 0;
+  box-shadow: none;
+}
+
+/* Fontes menores para distribuir melhor as seções - sem scroll lateral */
+.empresa-card-detail__esquerda .cadastro-section__title {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--accent-text);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 0 0 6px 0;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--accent-border);
+}
+
+.empresa-card-detail__esquerda .cadastro-section {
+  margin-bottom: 10px;
+}
+
+.empresa-card-detail__esquerda .cadastro-section__grid {
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 5px 12px;
+}
+
+.empresa-card-detail__esquerda .cadastro-field__label {
+  font-size: var(--fs-2xs);
+}
+
+.empresa-card-detail__esquerda .cadastro-field__value {
+  font-size: var(--fs-sm);
+  overflow-wrap: break-word;
+  word-break: break-word; /* fallback para URLs/números longos */
+}
+
+.empresa-card-detail__esquerda .cadastro-list {
+  font-size: var(--fs-sm);
+  padding-left: 16px;
+}
+
+.empresa-card-detail__esquerda .cadastro-qsa__table {
+  font-size: var(--fs-sm);
+  table-layout: auto;
+  width: 100%;
+  min-width: 520px; /* evita colunas espremidas; wrapper faz scroll horizontal */
+}
+
+.empresa-card-detail__esquerda .cadastro-qsa__table th,
+.empresa-card-detail__esquerda .cadastro-qsa__table td {
+  padding: 6px 10px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+}
+
+.empresa-card-detail__esquerda .cadastro-qsa {
+  overflow-x: auto;
+  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
+}
+
+.empresa-card-detail__esquerda .cadastro-field--block {
+  margin-top: 8px;
+}
+
+/* ——— APENAS MOBILE (EmpresaCardDetail usado no quadro Kanban) ——— */
+@media (max-width: 768px) {
+  .empresa-card-detail-overlay {
+    padding: 12px 10px calc(12px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .empresa-card-detail {
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+    height: 90vh;
+    max-height: 90vh;
+  }
+
+  .empresa-card-detail__header {
+    padding: var(--card-head-pad);
+  }
+
+  .empresa-card-detail__header-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--card-head-gap);
+  }
+
+  .empresa-card-detail__header-sep {
+    display: none;
+  }
+
+  .empresa-card-detail__header-group--nome {
+    max-width: none;
+    justify-content: space-between;
+  }
+
+  .empresa-card-detail__titulo {
+    font-size: var(--fs-lg);
+    white-space: normal;
+    line-height: 1.3;
+  }
+
+  .empresa-card-detail__header-group--btns .ui-btn-primary,
+  .empresa-card-detail__header-group--btns .ui-btn-ghost {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .empresa-card-detail__badge {
+    font-size: var(--fs-sm);
+    padding: 2px 8px;
+  }
+
+  .empresa-card-detail__fechar {
+    width: 28px;
+    height: 28px;
+  }
+
+  .empresa-card-detail__body {
+    flex-direction: column;
+  }
+
+  .empresa-card-detail__esquerda {
+    flex: 0 0 auto;
+    max-height: 45%;
+    overflow-y: auto;
+    padding: 12px 14px;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .empresa-card-detail__direita {
+    flex: 1;
+    min-width: 0;
+    max-width: none;
+    border-left: none;
+  }
+
+  .empresa-card-detail__direita--recolhida {
+    flex: 0 0 40px;
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+  }
+
+  .empresa-card-detail__body--comentarios-recolhidos .empresa-card-detail__esquerda {
+    max-height: none;
+    flex: 1 1 auto;
+  }
+
+  .empresa-card-detail__comentarios-expandir {
+    flex-direction: row;
+    justify-content: center;
+    gap: 8px;
+    padding: 6px 10px;
+  }
+
+  .empresa-card-detail__comentarios-expandir-label {
+    writing-mode: horizontal-tb;
+    transform: none;
+  }
+
+  .empresa-card-detail__comentarios {
+    padding: 12px;
+  }
+
+  .empresa-card-detail__comentarios-input {
+    min-height: 48px;
+    font-size: var(--fs-md);
+  }
+
+  .empresa-card-detail__comentarios-novo {
+    margin-bottom: 12px;
+  }
+
+  .empresa-card-detail__comentario-conteudo {
+    margin-left: 0;
+    margin-top: 4px;
+  }
+
+  .empresa-card-detail__comentario-header {
+    flex-wrap: wrap;
+  }
+
+  .empresa-card-detail__dropdown {
+    min-width: 180px;
+  }
+
+  .empresa-card-detail__confirm-modal {
+    width: 92%;
+    max-width: 340px;
+    padding: 18px;
+  }
+
+  .empresa-card-detail__confirm-botoes {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .empresa-card-detail__confirm-btn {
+    width: 100%;
+  }
+
+  /* Cadastro form dentro do card - mobile */
+  .empresa-card-detail__esquerda .cadastro-section__grid {
+    grid-template-columns: 1fr;
+    gap: 8px 0;
+  }
+
+  .empresa-card-detail__esquerda .cadastro-section {
+    margin-bottom: 14px;
+  }
+
+  /* Tabela QSA - scroll horizontal no mobile, colunas legíveis */
+  .empresa-card-detail__esquerda .cadastro-qsa__table {
+    min-width: 480px;
+    font-size: var(--fs-sm);
+  }
+
+  .empresa-card-detail__esquerda .cadastro-qsa__table th,
+  .empresa-card-detail__esquerda .cadastro-qsa__table td {
+    padding: 6px 8px;
+    min-width: 50px;
+  }
+
+  .empresa-card-detail__esquerda .cadastro-qsa__table th:nth-child(5),
+  .empresa-card-detail__esquerda .cadastro-qsa__table td:nth-child(5) {
+    min-width: 70px; /* Faixa etária */
+  }
+}
+
+.empresa-card-detail__btn-editar-dados {
+  padding: 6px 12px;
+  font-size: var(--fs-md);
+  font-weight: 600;
+  background: rgba(191, 161, 74, 0.15);
+  color: var(--accent);
+  border: 1px solid rgba(191, 161, 74, 0.35);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.empresa-card-detail__btn-editar-dados:hover,
+.empresa-card-detail__btn-editar-dados--ativo {
+  background: rgba(191, 161, 74, 0.28);
+}
+
+.empresa-dados-edit-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  background: rgba(191, 161, 74, 0.12);
+  border: 1px solid rgba(191, 161, 74, 0.3);
+  font-size: var(--fs-md);
+  font-weight: 600;
+}
+
+.empresa-dados-edit-bar__btns {
+  display: flex;
+  gap: 8px;
+}
+
+.cadastro-form--editando .cadastro-field__input {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(0, 0, 0, 0.2);
+  color: var(--text-primary);
+  font-size: var(--fs-md);
+  font-family: inherit;
+}
+
+.cadastro-field__input--table {
+  min-width: 120px;
+  font-size: var(--fs-md);
+}
+
+.cadastro-field__input--cpf {
+  min-width: 140px;
+  border-color: rgba(191, 161, 74, 0.45) !important;
+}
+
+.cadastro-qsa__cpf-pendente {
+  color: var(--warning);
+  font-style: italic;
+}
+
+.cadastro-section__title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.empresa-dados-qsa-add {
+  padding: 4px 10px;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  border-radius: 6px;
+  border: 1px dashed rgba(191, 161, 74, 0.5);
+  background: transparent;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.empresa-dados-qsa-hint {
+  font-size: var(--fs-md);
+  color: var(--warning);
+  margin: 0 0 10px;
+  line-height: 1.4;
+}
+
+.empresa-dados-qsa-rm {
+  background: transparent;
+  border: none;
+  color: var(--error);
+  font-size: var(--fs-xl);
+  cursor: pointer;
+  line-height: 1;
+}
+
+.cadastro-section--esocial {
+  margin-top: 8px;
+}
+
+.cadastro-section--parcelamento {
+  margin-top: 8px;
+}
+
+.cadastro-section__head-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--card-head-gap);
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.cadastro-section__head-row .cadastro-section__title {
+  margin: 0;
+}
+
+.empresa-parcelamento-cta {
+  margin: 12px 0 14px;
+}
+
+.empresa-parcelamento-cta .ui-btn-primary {
+  font-size: var(--fs-md);
+  padding: 8px 16px;
+}
+
+.empresa-parcelamento-empty {
+  opacity: 0.7;
+  margin: 0 0 4px;
+}
+
+.empresa-parcelamento-cta-hint {
+  margin-top: 0;
+}
+
+.empresa-parcelamento-btn-adicionar.ui-btn-ghost {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  padding: 6px 12px;
+  color: var(--accent-text);
+  border-color: rgba(191, 161, 74, 0.35);
+  flex-shrink: 0;
+}
+
+.empresa-parcelamento-btn-adicionar.ui-btn-ghost:hover:not(:disabled) {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-color: rgba(191, 161, 74, 0.55);
+}
+
+/* Inputs nos cards de configuracao (parcelamento fica fora do .cadastro-form--editando) */
+.empresa-config-card .cadastro-field--edit {
+  gap: 5px;
+}
+
+.empresa-config-card .cadastro-field--edit .cadastro-field__label {
+  font-size: var(--fs-2xs);
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.empresa-config-card .cadastro-field--edit .cadastro-field__input,
+.empresa-config-card select.cadastro-field__input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--accent-border);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-size: var(--fs-md);
+  font-family: inherit;
+  transition: border-color 0.15s;
+}
+
+.empresa-config-card .cadastro-field--edit .cadastro-field__input:hover,
+.empresa-config-card select.cadastro-field__input:hover {
+  border-color: var(--border-strong);
+}
+
+.empresa-config-card .cadastro-field--edit .cadastro-field__input:focus,
+.empresa-config-card select.cadastro-field__input:focus {
+  outline: none;
+  border-color: var(--accent);
+  background: var(--bg-card);
+}
+
+.empresa-config-card .cadastro-field--edit .cadastro-field__input::placeholder {
+  color: var(--text-tertiary);
+}
+
+.empresa-config-card input[type="date"].cadastro-field__input {
+  color-scheme: dark;
+}
+
+.empresa-config-card select.cadastro-field__input option {
+  background: var(--bg-card);
+  color: var(--text-primary);
+}
+
+/* Subcards dentro de EmpresaConfigCard (pró-labore, parcelamento) */
+.empresa-config-card .empresa-config-card__subcard {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 6px 8px;
+  background: transparent;
+}
+
+.empresa-config-card .empresa-config-card__subcard--ativo {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+}
+
+.empresa-config-card .empresa-config-card__subcard .empresa-socio-esocial-card__head {
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: var(--card-head-border);
+}
+
+.empresa-config-card .empresa-config-card__subcard .empresa-socio-esocial-card__nome {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.empresa-config-card .empresa-config-card__subcard .empresa-socio-esocial-card__badge {
+  color: var(--accent-text);
+  border-color: var(--accent-border);
+  background: transparent;
+}
+
+.empresa-config-card .empresa-config-card__subcard .empresa-socio-esocial-card__grid {
+  gap: 10px 14px;
+}
+
+.empresa-regime-card,
+.empresa-esocial-card,
+.empresa-qsa-card {
+  margin-bottom: 0;
+}
+
+/* Card interno de cada parcelamento (legado — preferir __subcard) */
+.empresa-config-card .empresa-parcelamento-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  background: transparent;
+}
+
+.empresa-config-card .empresa-parcelamento-card--ativo {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+}
+
+.empresa-config-card .empresa-parcelamento-card .empresa-socio-esocial-card__head {
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: var(--card-head-border);
+}
+
+.empresa-config-card .empresa-parcelamento-card .empresa-socio-esocial-card__nome {
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.empresa-config-card .empresa-parcelamento-card .empresa-socio-esocial-card__grid {
+  gap: 10px 14px;
+}
+
+.empresa-config-card .empresa-parcelamento-card .empresa-socio-esocial-check {
+  margin-bottom: 2px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.empresa-parcelamento-card__foot {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 6px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.empresa-parcelamento-btn-remover.ui-btn-ghost {
+  font-size: var(--fs-md);
+  padding: 6px 12px;
+  color: #f87171;
+  border-color: rgba(248, 113, 113, 0.35);
+}
+
+.empresa-parcelamento-btn-remover.ui-btn-ghost:hover:not(:disabled) {
+  background: rgba(248, 113, 113, 0.1);
+  color: #f87171;
+  border-color: rgba(248, 113, 113, 0.45);
+}
+
+.cadastro-section--anexos {
+  margin-top: 8px;
+}
+
+.empresa-anexos-btn-add {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  font-size: var(--fs-md);
+  padding: 8px 14px;
+}
+
+.empresa-anexos-btn-add.is-disabled {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.empresa-anexos-erro {
+  margin: 0 0 12px;
+}
+
+.empresa-anexos-empty {
+  margin: 0;
+  color: var(--text-tertiary);
+  font-size: var(--fs-md);
+}
+
+.empresa-anexos-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.empresa-anexos-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 8px;
+  background: var(--bg-well);
+}
+
+.empresa-anexos-item__info {
+  min-width: 0;
+  flex: 1;
+}
+
+.empresa-anexos-item__nome {
+  display: block;
+  font-size: var(--fs-lg);
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.empresa-anexos-item__meta {
+  display: block;
+  font-size: var(--fs-sm);
+  color: var(--text-tertiary);
+  margin-top: 2px;
+}
+
+.empresa-anexos-item__actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.empresa-anexos-btn.ui-btn-ghost {
+  font-size: var(--fs-md);
+  padding: 6px 10px;
+}
+
+.empresa-anexos-btn--danger.ui-btn-ghost:hover:not(:disabled) {
+  color: #f87171;
+  border-color: rgba(248, 113, 113, 0.45);
+}
+
+@media (max-width: 640px) {
+  .empresa-anexos-item {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .empresa-anexos-item__actions {
+    justify-content: flex-end;
+  }
+}
+
+.empresa-dados-esocial-hint {
+  font-size: var(--fs-md);
+  color: var(--text-tertiary);
+  margin: 0 0 14px;
+  line-height: 1.45;
+}
+
+.empresa-socio-esocial-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.empresa-socio-esocial-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  background: transparent;
+}
+
+.empresa-socio-esocial-card--ativo {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+}
+
+.empresa-socio-esocial-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--card-head-gap);
+  margin-bottom: 12px;
+}
+
+.empresa-socio-esocial-card__nome {
+  margin: 0;
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.empresa-socio-esocial-card__badge {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--accent-text);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-pill);
+  padding: 3px 8px;
+  background: transparent;
+}
+
+.empresa-socio-esocial-card__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 16px;
+}
+
+.empresa-socio-esocial-check {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.empresa-socio-esocial-check input {
+  accent-color: var(--accent);
+}
+
+.empresa-socio-esocial-card__view {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 16px;
+}
+
+@media (max-width: 720px) {
+  .empresa-socio-esocial-card__grid,
+  .empresa-socio-esocial-card__view {
+    grid-template-columns: 1fr;
+  }
+}
+
+.empresa-dados-cep-block {
+  margin-bottom: 14px;
+}
+
+.empresa-dados-cep-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  align-items: stretch;
+  margin-top: 6px;
+  max-width: 360px;
+}
+
+.empresa-dados-cep-btn {
+  padding: 8px 14px;
+  font-size: var(--fs-md);
+  font-weight: 600;
+  white-space: nowrap;
+  border-radius: 6px;
+  border: 1px solid var(--accent);
+  background: rgba(191, 161, 74, 0.12);
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.empresa-dados-cep-btn:hover:not(:disabled) {
+  background: rgba(191, 161, 74, 0.22);
+}
+
+.empresa-dados-cep-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.empresa-dados-cep-hint {
+  margin: 8px 0 0;
+  font-size: var(--fs-sm);
+  line-height: 1.4;
+  max-width: 520px;
+}
+
+.empresa-dados-cep-hint--muted {
+  color: var(--text-secondary, var(--text-secondary));
+}
+
+.empresa-dados-cep-hint--info {
+  color: var(--error);
+}
+
+.empresa-dados-cep-hint--ok {
+  color: #6ee7b7;
+}
+
+/* Stack de cards na aba Configuracao */
+.empresa-config-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cadastro-form--dados .empresa-qsa-card {
+  margin-top: 8px;
+}
+
+.cadastro-form--unificado {
+  display: flex;
+  flex-direction: column;
+  padding-top: 0;
+}
+
+.empresa-dados-divisor {
+  margin: 8px 0 4px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.empresa-dados-divisor__title {
+  margin: 0 0 4px;
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--accent-text);
+}
+
+.empresa-config-card--editando {
+  border-color: var(--accent-border);
+  box-shadow: 0 0 0 1px var(--accent-soft);
+}
+
+/* Abas internas — removidas; view unificada */
+.empresa-dados-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.empresa-dados-abas {
+  flex-shrink: 0;
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid var(--border-subtle);
+  background: transparent;
+}
+
+.empresa-dados-aba {
+  flex: 1;
+  padding: 10px 14px;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--text-secondary);
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.empresa-dados-aba:hover {
+  color: var(--text-primary);
+}
+
+.empresa-dados-aba--ativa {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.cadastro-form--receita {
+  padding-top: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.empresa-dados-cnae {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 4px;
+}
+
+.empresa-dados-cnae__bloco {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.empresa-dados-cnae__titulo {
+  margin: 0;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+
+.empresa-dados-cnae__separador {
+  height: 0;
+  margin: 2px 0;
+  border: none;
+  border-top: 1px solid var(--accent-border);
+}
+
+.empresa-dados-cnae__busca {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+}
+
+.empresa-dados-cnae__busca-label {
+  font-size: var(--fs-2xs);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+}
+
+.empresa-dados-cnae__busca .cnae-search-component__input {
+  background: var(--bg-well);
+  border: 1px solid var(--accent-border);
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  padding: 8px 10px;
+}
+
+.empresa-dados-cnae__busca .cnae-search-component__input:focus {
+  border-color: var(--accent);
+  outline: none;
+  box-shadow: 0 0 0 1px var(--accent-border);
+}
+
+.empresa-dados-cnae__busca .cnae-search-component__input::placeholder {
+  color: var(--text-tertiary);
+}
+
+.empresa-dados-cnae__busca .cnae-search-component__btn {
+  background: var(--btn-primary-bg, var(--accent));
+  color: var(--btn-primary-text, var(--text-on-accent, var(--bg-app)));
+  padding: 8px 12px;
+}
+
+.empresa-dados-cnae__busca .cnae-search-component__results {
+  border-color: var(--accent-border);
+  background: var(--bg-elevated, var(--bg-card));
+}
+
+.empresa-dados-cnae__busca .cnae-search-component__results-header {
+  border-bottom-color: var(--border-subtle);
+  background: var(--bg-well);
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+}
+
+.empresa-dados-cnae__selecionado {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+}
+
+.empresa-dados-cnae__selecionado-label {
+  font-size: var(--fs-2xs);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+}
+
+.empresa-dados-cnae-busca {
+  margin-bottom: 12px;
+}
+
+.empresa-dados-cnae-busca .cadastro-field__label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.empresa-dados-cnae-sec-list,
+.empresa-dados-regime-anos-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 0;
+}
+
+.empresa-dados-cnae__selecionado .empresa-dados-cnae-sec-list {
+  margin-top: 0;
+}
+
+.empresa-dados-cnae-sec-row,
+.empresa-dados-regime-ano-row {
+  display: grid;
+  grid-template-columns: 1fr 2fr auto;
+  gap: 10px;
+  align-items: end;
+  padding: 12px;
+}
+
+.empresa-dados-cnae-rm {
+  font-size: var(--fs-sm);
+  padding: 6px 10px;
+  white-space: nowrap;
+}
+
+.empresa-dados-cnae-sec-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.empresa-dados-cnae__link-row {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.empresa-cnae-contabilizei {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 auto;
+  border: 1px solid var(--accent-border, rgba(191, 161, 74, 0.45));
+  border-radius: 6px;
+  color: var(--accent-text, #e8c874);
+  text-decoration: none;
+  font-size: var(--fs-lg);
+  line-height: 1;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.empresa-cnae-contabilizei:hover {
+  border-color: var(--accent, #bfa14a);
+  background: var(--accent-soft, rgba(191, 161, 74, 0.12));
+  color: var(--accent-text, #e8c874);
+}
+
+.cadastro-field__value--com-acao,
+.cadastro-list__item--com-acao {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.empresa-dados-cnae__chips {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.empresa-dados-simples-checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 720px) {
+  .empresa-dados-cnae-sec-row,
+  .empresa-dados-regime-ano-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cadastro-form--config {
+  padding-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cadastro-form--config .cadastro-section {
+  margin-bottom: 0;
+}
+
+.cadastro-section__grid--single {
+  grid-template-columns: minmax(180px, 320px);
+}
+
+.empresa-regime-card {
+  margin-bottom: 16px;
+}
+
+.empresa-dados-qsa-hint--in-card {
+  margin: 0 0 12px;
+}
+
+.cadastro-form--editando .empresa-qsa-card .cadastro-field__input,
+.cadastro-form--editando .empresa-qsa-card select.cadastro-field__input {
+  background: var(--bg-card);
+  border: 1px solid var(--accent-border);
+  color: var(--text-primary);
+}
+
+.cadastro-form--editando .empresa-qsa-card .cadastro-field__input--table {
+  min-width: 100px;
+  font-size: var(--fs-md);
+}
+
+/* Bloco de cards na aba Configuracoes (parcelamento, anexos, PGDAS) */
+.empresa-painel-config--tab {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 8px;
+  padding-top: 0;
+  border-top: none;
+}
+
+/* Bloco legado abaixo dos dados cadastrais */
+.empresa-painel-config {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 8px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.cadastro-section--fim-cadastro {
+  margin-bottom: 0;
+  padding-bottom: 8px;
+}
+
+.cadastro-form--dados.cadastro-form--editando {
+  padding-bottom: 16px;
+  margin-bottom: 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.empresa-config-card {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+}
+
+.empresa-config-card.empresa-pgdas-perfil {
+  border-color: var(--accent-border);
+  background: var(--bg-card);
+}
+
+.empresa-config-card__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--card-head-gap);
+  margin-bottom: 8px;
+}
+
+.empresa-config-card__title {
+  margin: 0;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--accent-text);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.empresa-config-card__actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.empresa-config-card__btn.ui-btn-primary,
+.empresa-config-card__btn.ui-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: 28px;
+  min-width: 96px;
+  font-size: var(--fs-xs);
+  padding: 0 10px;
+  white-space: nowrap;
+}
+
+/* Mesmo tamanho para primário e secundário (#1560): o primário não tinha borda e ficava menor. */
+.empresa-config-card__btn.ui-btn-primary {
+  border: 1px solid transparent;
+}
+
+.empresa-card-detail__acoes-cliente {
+  position: relative;
+}
+
+.empresa-card-detail__acoes-cliente-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.empresa-card-detail__acoes-cliente-btn--aberto {
+  box-shadow: 0 0 0 2px rgba(8, 112, 95, 0.14);
+}
+
+.empresa-card-detail__acoes-cliente-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 80;
+  display: flex;
+  width: 224px;
+  padding: 6px;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-card);
+  box-shadow: 0 12px 30px rgba(16, 24, 40, 0.16);
+}
+
+.empresa-card-detail__acoes-cliente-menu button {
+  width: 100%;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+  font-size: var(--fs-sm);
+  text-align: left;
+  cursor: pointer;
+}
+
+.empresa-card-detail__acoes-cliente-menu button:hover:not(:disabled) {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.empresa-card-detail__acoes-cliente-menu button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.empresa-card-detail__acoes-cliente-sep {
+  height: 1px;
+  margin: 5px 4px;
+  background: var(--border-subtle);
+}
+
+.empresa-card-detail__acoes-cliente-menu .empresa-card-detail__acoes-cliente-excluir {
+  color: var(--danger, #c43232);
+}
+
+.empresa-card-detail__acoes-cliente-menu .empresa-card-detail__acoes-cliente-excluir:hover {
+  background: rgba(196, 50, 50, 0.08);
+  color: var(--danger, #c43232);
+}
+
+.empresa-config-card__hint {
+  margin: 0 0 6px;
+  font-size: var(--fs-xs);
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+.empresa-config-card__section {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.empresa-config-card__section:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+
+.empresa-config-card__section-title {
+  margin: 0 0 6px;
+  font-size: var(--fs-2xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--accent-text);
+}
+
+.empresa-config-card__empty {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--text-tertiary);
+}
+
+/* Anexos SN manual */
+.empresa-anexos-sn__sugestao {
+  margin: 0 0 10px;
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.empresa-anexos-sn__chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.empresa-anexos-sn__chip--sug {
+  background: var(--bg-well);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+}
+
+.empresa-anexos-sn__chip--ativo {
+  background: rgba(45, 212, 191, 0.15);
+  color: var(--regime-lp);
+  border: 1px solid rgba(45, 212, 191, 0.3);
+}
+
+.empresa-anexos-sn__lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.empresa-anexos-sn__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-card);
+}
+
+.empresa-anexos-sn__label {
+  font-size: var(--fs-md);
+  color: var(--text-primary);
+}
+
+.empresa-anexos-sn__tag {
+  margin-left: auto;
+  font-size: var(--fs-sm);
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  border: 1px solid var(--accent-border);
+  font-weight: 600;
+}
+
+.empresa-anexos-sn__opcoes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.empresa-anexos-sn__opcao {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.empresa-anexos-sn__opcao.is-on {
+  border-color: rgba(45, 212, 191, 0.45);
+  background: rgba(45, 212, 191, 0.08);
+}
+
+.empresa-anexos-sn__opcao input {
+  flex-shrink: 0;
+}
+
+.empresa-anexos-sn__opcao-badge {
+  min-width: 24px;
+  font-weight: 700;
+  font-size: var(--fs-md);
+  color: var(--regime-lp);
+}
+
+.empresa-anexos-sn__opcao-text {
+  font-size: var(--fs-md);
+  color: var(--text-primary);
+}
+
+/* Perfil PGDAS — conteudo dentro do EmpresaConfigCard */
+.empresa-pgdas-perfil__head {
+  display: flex;
+  align-items: center;
+  gap: var(--card-head-gap);
+  margin-bottom: 6px;
+}
+
+.empresa-pgdas-perfil__title {
+  margin: 0;
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: var(--accent, var(--accent-hover));
+}
+
+.empresa-pgdas-perfil__badge {
+  font-size: var(--fs-sm);
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: rgba(34, 197, 94, 0.2);
+  color: var(--success);
+  font-weight: 600;
+}
+
+.empresa-pgdas-perfil__hint {
+  margin: 0 0 12px;
+  font-size: var(--fs-md);
+  line-height: 1.45;
+  color: var(--text-secondary, var(--text-secondary));
+}
+
+.empresa-pgdas-perfil__loading,
+.empresa-pgdas-perfil__erro {
+  font-size: var(--fs-md);
+  margin: 8px 0;
+}
+
+.empresa-pgdas-perfil__erro {
+  color: var(--error);
+}
+
+.empresa-pgdas-perfil__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.empresa-pgdas-perfil__btn {
+  padding: 7px 14px;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  border-radius: 6px;
+  background: rgba(212, 175, 55, 0.1);
+  color: var(--accent, var(--accent-hover));
+  font-size: var(--fs-md);
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.empresa-pgdas-perfil__btn:hover:not(:disabled) {
+  background: rgba(212, 175, 55, 0.18);
+}
+
+.empresa-pgdas-perfil__btn--ok {
+  border-color: rgba(34, 197, 94, 0.5);
+  background: rgba(34, 197, 94, 0.15);
+  color: var(--success);
+}
+
+.empresa-pgdas-perfil__btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.empresa-pgdas-perfil__meta,
+.empresa-pgdas-perfil__resumo {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  margin: 0 0 10px;
+  line-height: 1.4;
+}
+
+.empresa-pgdas-perfil__estudo {
+  margin: 10px 0;
+  font-size: var(--fs-md);
+}
+
+.empresa-pgdas-perfil__estudo summary {
+  cursor: pointer;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.empresa-pgdas-perfil__estudo pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: var(--fs-sm);
+  line-height: 1.45;
+  color: var(--text-secondary);
+  max-height: 280px;
+  overflow-y: auto;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.empresa-pgdas-perfil__refino {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.empresa-pgdas-perfil__refino-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.empresa-pgdas-perfil__refino-input {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 72px;
+  max-height: 140px;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.35);
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  line-height: 1.45;
+  resize: vertical;
+  overflow-y: auto;
+}
+
+.empresa-pgdas-perfil__refino-input::placeholder {
+  color: var(--text-secondary);
+  opacity: 0.75;
+}
+
+.empresa-pgdas-perfil__refino-input:focus {
+  outline: none;
+  border-color: rgba(212, 175, 55, 0.45);
+}
+
+.empresa-pgdas-perfil__btn--refino {
+  font-size: var(--fs-sm);
+  padding: 6px 12px;
+}
+
+.empresa-pgdas-perfil__alertas {
+  margin: 8px 0 0;
+  padding-left: 1.1rem;
+  font-size: var(--fs-sm);
+  color: var(--warning);
+}
+
+.empresa-pgdas-perfil__linhas-title {
+  margin: 0 0 8px;
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: var(--success);
+}
+
+.empresa-pgdas-perfil__linhas ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.empresa-pgdas-perfil__linha {
+  padding: 10px 12px;
+  border: 1px solid var(--border-solid);
+  border-radius: 6px;
+  font-size: var(--fs-md);
+  line-height: 1.4;
+}
+
+.empresa-pgdas-perfil__linha strong {
+  color: var(--text-primary);
+}
+
+.empresa-pgdas-perfil__conf {
+  margin-left: 8px;
+  font-size: var(--fs-sm);
+  text-transform: uppercase;
+  color: var(--warning);
+}
+
+.empresa-pgdas-perfil__instrucao {
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.empresa-pgdas-perfil__codigos {
+  font-size: var(--fs-sm);
+  color: var(--accent);
+}
+
+
+/* Dimensão estável durante a gravação do status comercial. */
+.empresa-card-detail__status-cliente {
+  width: 30ch;
+  max-width: 100%;
+  height: var(--ctrl-h);
+  padding: var(--ctrl-pad);
+  font-size: var(--fs-sm);
+}
+
+/* Atualizar pela Receita (#1558) — compara o CNPJ consultado com o cadastro */
+.empresa-receita-sync {
+  margin-bottom: 16px;
+  border-color: var(--accent-border);
+}
+
+.empresa-receita-sync__fontes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.empresa-receita-sync__fonte {
+  appearance: none;
+  padding: 6px 12px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.empresa-receita-sync__fonte:hover:not(:disabled) {
+  border-color: var(--accent-border);
+  color: var(--text-primary);
+}
+
+.empresa-receita-sync__fonte.is-selected {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.empresa-receita-sync__fonte:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.empresa-receita-sync__nota,
+.empresa-receita-sync__ok,
+.empresa-receita-sync__erro {
+  margin: 8px 0 0;
+  font-size: var(--fs-sm);
+  line-height: 1.45;
+}
+
+.empresa-receita-sync__nota { color: var(--text-tertiary); }
+.empresa-receita-sync__ok { color: var(--success); }
+.empresa-receita-sync__erro { color: var(--error); }
+
+.empresa-receita-sync__lista {
+  display: grid;
+  gap: 6px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.empresa-receita-sync__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 9px 12px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  background: var(--bg-elevated);
+}
+
+.empresa-receita-sync__item.is-aviso {
+  border-color: var(--warning-border);
+  background: var(--warning-soft);
+}
+
+.empresa-receita-sync__item > input[type='checkbox'] {
+  margin-top: 3px;
+}
+
+.empresa-receita-sync__sem-check {
+  display: grid;
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+  place-items: center;
+  margin-top: 2px;
+  border-radius: 50%;
+  background: var(--warning);
+  color: var(--bg-card);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+}
+
+.empresa-receita-sync__conteudo {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 3px;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.empresa-receita-sync__conteudo strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.empresa-receita-sync__de-para {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.empresa-receita-sync__de-para .is-antes {
+  color: var(--text-tertiary);
+  text-decoration: line-through;
+}
+
+.empresa-receita-sync__de-para .is-depois,
+.empresa-receita-sync__mais {
+  color: var(--success);
+}
+
+.empresa-receita-sync__menos {
+  color: var(--error);
+}
+
+.empresa-receita-sync__aviso-texto {
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+}
+
+/* Anexos do Simples — Atualizar pelos CNAEs (#1561) */
+.empresa-anexos-sn__proposta {
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+}
+
+.empresa-anexos-sn__proposta-resumo {
+  margin: 0 0 8px;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.empresa-anexos-sn__proposta-resumo strong {
+  color: var(--text-primary);
+}
+
+.empresa-anexos-sn__proposta-lista {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.empresa-anexos-sn__proposta-lista li {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 8px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-card);
+  font-size: var(--fs-sm);
+}
+
+.empresa-anexos-sn__cnae {
+  color: var(--text-primary);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.empresa-anexos-sn__cnae-desc {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--text-secondary);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.empresa-anexos-sn__cnae-anexo {
+  color: var(--accent-text);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .empresa-anexos-sn__proposta-lista li {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Faixa da Configuração padronizada (#1563, corrigida em #1564). SEM medida própria:
+   - botões = HubStripChipButton (`.eh-chip-btn`), o mesmo das faixas dos outros módulos;
+   - chips de informação e etiquetas = badge padrão (`.empresa-card-detail__badge`, --fs-2xs);
+   - Status = `.eh-pill-field` padrão (já usa --ctrl-h), sem override;
+   - rolagem horizontal com a MESMA barra da linha de abas de cima (`.eh-tabs`): 2px, trilho
+     transparente. Nunca `scrollbar-width: thin` no Chromium/Edge (vira barra cinza ~10px).
+   Status/Etiquetas/Excluir ficam fora da rolagem (o menu de Etiquetas seria cortado). */
+.eh-l3-strip:has(.cfg-hub-controles) {
+  flex-wrap: nowrap;
+}
+
+.eh-l3-strip:has(.cfg-hub-controles) .eh-l3-leading {
+  flex: 1 1 0;
+  flex-wrap: nowrap;
+}
+
+.eh-l3-strip:has(.cfg-hub-controles) .eh-l3-leading,
+.cfg-hub-acoes {
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  /* A barra de 2px fica na borda de baixo da faixa, longe dos chips (#1566): a área rolável
+     ocupa o respiro vertical da faixa (padding) e devolve com margem negativa — altura igual. */
+  padding-block: var(--strip-pad-y);
+  margin-block: calc(-1 * var(--strip-pad-y));
+}
+
+.eh-l3-strip:has(.cfg-hub-controles) .eh-l3-leading::-webkit-scrollbar,
+.cfg-hub-acoes::-webkit-scrollbar {
+  height: 2px;
+}
+
+.eh-l3-strip:has(.cfg-hub-controles) .eh-l3-leading::-webkit-scrollbar-track,
+.cfg-hub-acoes::-webkit-scrollbar-track,
+.eh-l3-strip:has(.cfg-hub-controles) .eh-l3-leading::-webkit-scrollbar-corner,
+.cfg-hub-acoes::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+.eh-l3-strip:has(.cfg-hub-controles) .eh-l3-leading::-webkit-scrollbar-thumb,
+.cfg-hub-acoes::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border-radius: 99px;
+}
+
+@supports (-moz-appearance: none) {
+  .eh-l3-strip:has(.cfg-hub-controles) .eh-l3-leading,
+  .cfg-hub-acoes {
+    scrollbar-width: thin;
+    scrollbar-color: var(--scroll-thumb) transparent;
+  }
+}
+
+.eh-l3-strip:has(.cfg-hub-controles) .eh-l3-trailing {
+  flex: 0 1 auto;
+  flex-wrap: nowrap;
+  min-width: 0;
+  max-width: 60%;
+}
+
+.eh-l3-strip .cfg-hub-avisos,
+.eh-l3-strip .cfg-hub-controles {
+  flex-wrap: nowrap;
+}
+
+.eh-l3-strip .cfg-hub-controles {
+  min-width: 0;
+}
+
+.cfg-hub-acoes {
+  display: inline-flex;
+  flex: 0 1 auto;
+  align-items: center;
+  gap: var(--strip-gap);
+}
+
+.cfg-hub-acoes .eh-chip-btn,
+.cfg-hub-controles > .eh-chip-btn,
+.cfg-hub-controles .empresa-card-detail__dropdown-wrap > .eh-chip-btn {
+  flex: 0 0 auto;
+}
+
+/* Chips de informação e etiquetas: o badge PADRÃO (.empresa-card-detail__badge, --fs-2xs) sem
+   override de fonte/tamanho (#1565); aqui só impedimos que encolham ou quebrem dentro da rolagem. */
+.eh-l3-strip .cfg-hub-avisos .empresa-card-detail__badge,
+.eh-l3-strip .cfg-hub-controles .empresa-card-detail__badge {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  /* Alinhamento (#1567): mesma altura de controle da faixa (--ctrl-h) que os botões e o Status,
+     com a fonte do badge mantida — todos os itens ficam na mesma linha e na mesma altura. */
+  box-sizing: border-box;
+  height: var(--ctrl-h);
+  padding-block: 0;
+  padding-inline: 8px; /* horizontal do --ctrl-pad */
+}
+
+.eh-l3-strip:has(.cfg-hub-controles) .eh-l3-leading,
+.eh-l3-strip .cfg-hub-avisos,
+.eh-l3-strip .cfg-hub-controles,
+.cfg-hub-acoes {
+  align-items: center;
+}
+
+.eh-l3-strip .cfg-hub-controles .eh-chip-btn {
+  box-sizing: border-box;
+  height: var(--ctrl-h);
+  min-height: var(--ctrl-h);
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Excluir: o chip padrão, só com a cor de perigo. */
+.eh-chip-btn.cfg-hub-btn--perigo,
+.eh-chip-btn.cfg-hub-btn--perigo:hover:not(:disabled) {
+  border-color: var(--error-border);
+  color: var(--error);
+}

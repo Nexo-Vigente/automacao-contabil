@@ -1,0 +1,69 @@
+# Catálogo Integra Contador (Serpro) — referência local para o agente
+# Fonte: https://apicenter.estaleiro.serpro.gov.br/documentacao/api-integra-contador/pt/catalogo_de_servicos/
+# Atualizado: 2026-06-08
+
+## Métodos da API (base URL)
+POST https://gateway.apiserpro.serpro.gov.br/integra-contador/v1/Consultar
+POST https://gateway.apiserpro.serpro.gov.br/integra-contador/v1/Emitir
+POST https://gateway.apiserpro.serpro.gov.br/integra-contador/v1/Declarar
+POST https://gateway.apiserpro.serpro.gov.br/integra-contador/v1/Apoiar
+POST https://gateway.apiserpro.serpro.gov.br/integra-contador/v1/Monitorar
+
+## Integra-SN (Simples Nacional — PGDASD)
+TRANSDECLARACAO11 | Declarar | Entregar declaração mensal PGDAS-D
+GERARDAS12        | Emitir   | Gerar DAS ✅ implementado backend
+CONSDECLARACAO13  | Consultar| Declarações transmitidas
+CONSULTIMADECREC14| Consultar| Última declaração/recibo
+CONSDECREC15      | Consultar| Declaração/recibo específica
+CONSEXTRATO16     | Consultar| Extrato do DAS
+
+## Integra-SITFIS
+SOLICITARPROTOCOLO91 | Apoiar | Protocolo relatório situação fiscal ✅ Fase 1
+RELATORIOSITFIS92    | Emitir | Relatório situação fiscal ✅ Fase 1
+
+## Integra-DCTFWeb + MIT
+GERARGUIA31           | Emitir   | Gerar guia DCTFWeb
+CONSRECIBO32          | Consultar| Recibo declaração
+CONSDECCOMPLETA33     | Consultar| Declaração completa
+CONSXMLDECLARACAO38   | Consultar| XML declaração
+TRANSDECLARACAO310    | Declarar | Transmitir DCTFWeb
+ENCAPURACAO314        | Declarar | Encerrar apuração MIT
+SITUACAOENC315        | Apoiar   | Situação encerramento MIT
+CONSAPURACAO316       | Consultar| Consultar apuração MIT
+LISTAAPURACOES317     | Consultar| Listar apurações MIT
+
+## Integra-Procurações
+OBTERPROCURACAO41 | Consultar | Validar procuração e-CAC
+
+## Integra-Pagamento (PAGTOWEB)
+PAGAMENTOS71        | Consultar | Consulta pagamentos
+COMPARRECADACAO72   | Emitir    | Comprovante arrecadação
+
+## Integra-CaixaPostal
+MSGCONTRIBUINTE61 | Consultar | Mensagens contribuinte
+CONSULTASITUACAODTE111 | Consultar | Adesão caixa postal / e-CAC
+
+## Integra-MEI (PGMEI, CCMEI, DASNSIMEI)
+GERARDASPDF21, GERARDASCODBARRA22, DIVIDAATIVA24, EMITIRCCMEI121, etc.
+
+## Integra-SICALC (DARF)
+CONSOLIDARGERARDARF51 | Emitir | DARF PDF
+GERARDARFCODBARRA53   | Emitir | DARF código barras
+
+## Integra-DEFIS (Lucro Simples anual)
+TRANSDECLARACAO141 | Declarar | Transmitir DEFIS
+CONSDECLARACAO142  | Consultar| Lista declarações DEFIS
+
+## Autenticação
+POST https://autenticacao.sapi.serpro.gov.br/authenticate
+Headers: Authorization Basic (consumerKey:consumerSecret), Role-Type: TERCEIROS
+Body: grant_type=client_credentials
+Certificado: e-CNPJ do CONTRATANTE (.pfx)
+
+## Papéis no body JSON
+contratante / autorPedidoDados: CNPJ contratante (tipo 2)
+contribuinte: CNPJ consultado (tipo 2)
+pedidoDados: { idSistema, idServico, versaoSistema, dados }
+
+## Pré-requisito
+Procuração eletrônica e-CAC do contribuinte para o procurador/contratante.

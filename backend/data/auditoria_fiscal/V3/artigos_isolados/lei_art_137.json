@@ -1,0 +1,75 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "137",
+  "metadata": {
+    "bloco_normativo": "regimes_diferenciados",
+    "tema": "Regimes diferenciados e alíquota zero",
+    "papel": "ancora",
+    "camada": "beneficio_setorial",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "reducao",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "objeto": "Produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura.",
+    "efeito_credito": "Redução de alíquota com créditos submetidos às regras gerais; o artigo não cria vedação autônoma de crédito.",
+    "producao_efeitos": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Regra sem lista NCM fechada. O gate material é a natureza agropecuária, aquícola, pesqueira, florestal ou extrativista vegetal e a conservação da condição in natura segundo os §§ 1º e 2º. Serviços ambientais florestais entram apenas na extensão expressa do § 3º. Fator 0,4."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "137",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 137.\nFicam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da CBS\nincidentes sobre o fornecimento de produtos agropecuários, aquícolas,\npesqueiros, florestais e extrativistas vegetais\nin\nnatura.\n§ 1º\nConsidera-se\nin\nnatura\no\nproduto tal como se encontra na natureza, que não tenha sido submetido a\nnenhum processo de industrialização nem seja acondicionado em embalagem\nde apresentação, não perdendo essa condição o que apenas tiver sido\nsubmetido:\nI - a\nsecagem, limpeza, debulha de grãos ou descaroçamento; e\nII - a\ncongelamento, resfriamento ou simples acondicionamento, quando esses\nprocedimentos se destinem apenas ao transporte, ao armazenamento ou à\nexposição para venda.\n§ 2º O\nregulamento disporá sobre os produtos que não perderão a qualidade de\nin\nnatura\nquando necessitarem de acondicionamento em embalagem de preservação, com\nadição de concentração ou conservantes para manter a integridade e\ncaracterísticas do produto.\n§ 3º Para\nfins do disposto no caput deste artigo, considera-se\nfornecimento de produto florestal inclusive o fornecimento dos serviços\nambientais de conservação ou recuperação da vegetação nativa, mesmo que\nfornecidos sob a forma de manejo sustentável de sistemas agrícolas,\nagroflorestais e agrossilvopastoris, em conformidade com as definições e\nrequisitos da legislação específica.\nSeção X\nDos Insumos Agropecuários e Aquícolas"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Produto tal como encontrado na natureza, sem industrialização nem embalagem de apresentação.", "Produto submetido apenas aos procedimentos e finalidades preservados pelo § 1º.", "Serviço ambiental de conservação ou recuperação da vegetação nativa qualificado pelo § 3º e conforme legislação específica."],
+    "duvida": ["Acondicionamento em embalagem de preservação com concentração ou conservantes depende do regulamento do § 2º.", "Beneficiamento além dos procedimentos literais exige análise antes de preservar o estado in natura."],
+    "excluido": ["Produto industrializado.", "Produto em embalagem de apresentação, salvo enquadramento regulamentar do § 2º.", "Serviço ambiental sem conservação ou recuperação de vegetação nativa ou sem conformidade legal.", "Hipótese específica de alíquota zero dos arts. 125, 147 ou 148, enquanto prevalecer esse enquadramento."],
+    "gates": ["Confirmar natureza do produto ou serviço florestal.", "Confirmar ausência de industrialização.", "Validar procedimento e finalidade admitidos no § 1º.", "Para embalagem de preservação, exigir suporte regulamentar do § 2º.", "Para serviços ambientais, exigir conformidade com legislação específica.", "Confrontar com os arts. 125, 147 e 148."],
+    "estado": "auditado_com_duvidas_deliberadas"
+  },
+  "pdf": {
+    "resumo_curto": "Reduz em 60% IBS e CBS de produtos primários in natura, preservando apenas os tratamentos simples admitidos.",
+    "explicacao_cliente": "Aplica 40% da alíquota padrão a produtos primários que permaneçam in natura. Processos simples só são aceitos nas condições legais; o § 3º também alcança serviços ambientais florestais qualificados.",
+    "documentos_para_confirmar": ["descrição e documentação do produto", "fluxo de beneficiamento e embalagem", "finalidade do acondicionamento", "documentação ambiental quando aplicável"],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material assistida"],
+    "evidencias": ["LC 214/2025 compilada local, art. 137", "LC 227/2026, redação incorporada à compilação local"],
+    "decisoes": ["Fator confirmado em 0,4.", "Não inventar NCM: o artigo usa condição material.", "Serviços ambientais do § 3º não autorizam benefício genérico para qualquer serviço ambiental."],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Incorporar e auditar o regulamento previsto no § 2º quando identificado.",
+    "Definir evidências mínimas de finalidade do acondicionamento e conformidade ambiental antes da integração."
+  ]
+}

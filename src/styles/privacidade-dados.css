@@ -1,0 +1,411 @@
+/* =============================================================================
+   Modo privacidade — ocultar dados sensíveis (header: ícone olho)
+   html[data-ocultar-dados="1"] + html[data-mascara-dados="blur|asteriscos|disc"]
+   Padrão: blur (opaco). Ver documentacao-sistema/DESIGN.md §9
+   ============================================================================= */
+
+/* Lista única de alvos sensíveis — adicionar aqui novos módulos/campos */
+html[data-ocultar-dados="1"] :is(
+  /* genérico */
+  .ci-dado-sensivel,
+  [class$="__field-value"],
+  [class$="__cnpj-val"],
+  [class$="__subtitulo"],
+  [class$="__card-nome"],
+  [class$="__valor"],
+  [class$="__username"],
+  [class$="__nome"]:not(.eh-pipeline__col-nome):not(.fis-sectiontitle):not(.sn-panel__title):not(.fis-title):not(.legal-title):not(.ctb-panel__title):not(.agenda-tabela-titulo),
+  [class$="__titulo"]:not(.fis-title):not(.legal-title):not(.sn-panel__title):not(.fis-sectiontitle):not(.eh-pipeline__titulo):not(.eh-pipeline__comp-label):not(.fat-modal__title):not(.nfse-section__title),
+  /* header */
+  .app-header__username,
+  .app-header__serpro-label,
+  /* empresas — hub, quadro, pipeline, rail */
+  .eq-card__titulo,
+  .eq-card__subtitulo,
+  .eh-railcard__nome,
+  .eh-emp__cnpj-val,
+  .eh-pipeline__card-nome,
+  .ctr-card__nome,
+  .ctr-work__nome,
+  .ctr-work__meta,
+  /* financeiro */
+  .fin-empresa__nome,
+  .fin-empresa__cnpj,
+  .fin-kpi__value,
+  .fin-kpi__hint,
+  .fin-breakdown__valor,
+  .fin-breakdown__rotulo,
+  .fin-valor,
+  /* cadastro / config empresa */
+  .cadastro-field__value,
+  .empresa-card-detail__esquerda .cadastro-field__value,
+  .empresa-card-detail__declaracao-periodo,
+  .empresa-socio-esocial-card__nome,
+  .cps-m-socio-chip__nome,
+  .empresa-anexos-item__nome,
+  .empresa-card-detail__comentario-conteudo,
+  .empresa-card-detail__comentario-author,
+  /* simples nacional / PGDAS */
+  .pla-toast__meta,
+  .pla-toast__field-value,
+  .sn-comp__valor,
+  /* lucro presumido / apuração / MIT / DCTFWeb / EFD */
+  .apu-tabela td,
+  .apu-kpi strong,
+  .apu-kpi small,
+  .apu-preview-head__meta,
+  .apu-preview-head__sub,
+  .apu-preview-head__data,
+  .apu-preview-bar__meta,
+  .apu-trim-mes strong,
+  .apu-responsavel-linha strong,
+  .apu-mit-pre,
+  .apu-mit-debitos li,
+  .apu-transmit-detalhes span,
+  .apu-transmit-detalhes li,
+  .apu-mit-tabela td,
+  /* faturamento */
+  .fat-preview-grupo__valor,
+  .fat-trib-nota__desc,
+  .fat-preview-table-wrap td,
+  /* contabilidade */
+  .ctb-lanc-table td,
+  .ctb-lanc-conta__nome,
+  .ctb-lanc-conta__cod,
+  .ctb-lanc-valor,
+  /* e-social */
+  .eso-table td,
+  .eso-table__empresa,
+  .eso-table__meta,
+  .eso-calc-panel__grid span,
+  /* nfse / emissão */
+  .nfse-prestador-grid dd,
+  .nfse-field-readonly,
+  /* dashboard / agenda */
+  .dash-entregas__empresa,
+  .dash-proximo__emp-link,
+  .agenda-tabela td:not(.agenda-tabela__cell-dia):not(.agenda-tabela__cell-num),
+  .agenda-tabela__cell-desc,
+  /* consultor */
+  .cons-menu__nome,
+  .cons-menu__atual,
+  /* tabelas fiscais genéricas */
+  .fis-table td
+) {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* ---- BLUR (padrão — opaco) ---- */
+html[data-ocultar-dados="1"][data-mascara-dados="blur"] :is(
+  .ci-dado-sensivel,
+  [class$="__field-value"],
+  [class$="__cnpj-val"],
+  [class$="__subtitulo"],
+  [class$="__card-nome"],
+  [class$="__valor"],
+  [class$="__username"],
+  [class$="__nome"]:not(.eh-pipeline__col-nome):not(.fis-sectiontitle):not(.sn-panel__title):not(.fis-title):not(.legal-title):not(.ctb-panel__title):not(.agenda-tabela-titulo),
+  [class$="__titulo"]:not(.fis-title):not(.legal-title):not(.sn-panel__title):not(.fis-sectiontitle):not(.eh-pipeline__titulo):not(.eh-pipeline__comp-label):not(.fat-modal__title):not(.nfse-section__title),
+  .app-header__username,
+  .app-header__serpro-label,
+  .eq-card__titulo,
+  .eq-card__subtitulo,
+  .eh-railcard__nome,
+  .eh-emp__cnpj-val,
+  .eh-pipeline__card-nome,
+  .ctr-card__nome,
+  .ctr-work__nome,
+  .ctr-work__meta,
+  .fin-empresa__nome,
+  .fin-empresa__cnpj,
+  .fin-kpi__value,
+  .fin-kpi__hint,
+  .fin-breakdown__valor,
+  .fin-breakdown__rotulo,
+  .fin-valor,
+  .cadastro-field__value,
+  .empresa-card-detail__esquerda .cadastro-field__value,
+  .empresa-card-detail__declaracao-periodo,
+  .empresa-socio-esocial-card__nome,
+  .cps-m-socio-chip__nome,
+  .empresa-anexos-item__nome,
+  .empresa-card-detail__comentario-conteudo,
+  .empresa-card-detail__comentario-author,
+  .pla-toast__meta,
+  .pla-toast__field-value,
+  .sn-comp__valor,
+  .apu-tabela td,
+  .apu-kpi strong,
+  .apu-kpi small,
+  .apu-preview-head__meta,
+  .apu-preview-head__sub,
+  .apu-preview-head__data,
+  .apu-preview-bar__meta,
+  .apu-trim-mes strong,
+  .apu-responsavel-linha strong,
+  .apu-mit-pre,
+  .apu-mit-debitos li,
+  .apu-transmit-detalhes span,
+  .apu-transmit-detalhes li,
+  .apu-mit-tabela td,
+  .fat-preview-grupo__valor,
+  .fat-trib-nota__desc,
+  .fat-preview-table-wrap td,
+  .ctb-lanc-table td,
+  .ctb-lanc-conta__nome,
+  .ctb-lanc-conta__cod,
+  .ctb-lanc-valor,
+  .eso-table td,
+  .eso-table__empresa,
+  .eso-table__meta,
+  .eso-calc-panel__grid span,
+  .nfse-prestador-grid dd,
+  .nfse-field-readonly,
+  .dash-entregas__empresa,
+  .dash-proximo__emp-link,
+  .agenda-tabela td:not(.agenda-tabela__cell-dia):not(.agenda-tabela__cell-num),
+  .agenda-tabela__cell-desc,
+  .cons-menu__nome,
+  .cons-menu__atual,
+  .fis-table td
+) {
+  filter: blur(6px);
+  pointer-events: none;
+}
+
+/* ---- DISC (pontos) ---- */
+html[data-ocultar-dados="1"][data-mascara-dados="disc"] :is(
+  .ci-dado-sensivel,
+  [class$="__field-value"],
+  [class$="__cnpj-val"],
+  [class$="__subtitulo"],
+  [class$="__card-nome"],
+  [class$="__valor"],
+  [class$="__username"],
+  [class$="__nome"]:not(.eh-pipeline__col-nome):not(.fis-sectiontitle):not(.sn-panel__title):not(.fis-title):not(.legal-title):not(.ctb-panel__title):not(.agenda-tabela-titulo),
+  [class$="__titulo"]:not(.fis-title):not(.legal-title):not(.sn-panel__title):not(.fis-sectiontitle):not(.eh-pipeline__titulo):not(.eh-pipeline__comp-label):not(.fat-modal__title):not(.nfse-section__title),
+  .app-header__username,
+  .app-header__serpro-label,
+  .eq-card__titulo,
+  .eq-card__subtitulo,
+  .eh-railcard__nome,
+  .eh-emp__cnpj-val,
+  .eh-pipeline__card-nome,
+  .ctr-card__nome,
+  .ctr-work__nome,
+  .ctr-work__meta,
+  .fin-empresa__nome,
+  .fin-empresa__cnpj,
+  .fin-kpi__value,
+  .fin-kpi__hint,
+  .fin-breakdown__valor,
+  .fin-breakdown__rotulo,
+  .fin-valor,
+  .cadastro-field__value,
+  .empresa-card-detail__esquerda .cadastro-field__value,
+  .empresa-card-detail__declaracao-periodo,
+  .empresa-socio-esocial-card__nome,
+  .cps-m-socio-chip__nome,
+  .empresa-anexos-item__nome,
+  .empresa-card-detail__comentario-conteudo,
+  .empresa-card-detail__comentario-author,
+  .pla-toast__meta,
+  .pla-toast__field-value,
+  .sn-comp__valor,
+  .apu-tabela td,
+  .apu-kpi strong,
+  .apu-kpi small,
+  .apu-preview-head__meta,
+  .apu-preview-head__sub,
+  .apu-preview-head__data,
+  .apu-preview-bar__meta,
+  .apu-trim-mes strong,
+  .apu-responsavel-linha strong,
+  .apu-mit-pre,
+  .apu-mit-debitos li,
+  .apu-transmit-detalhes span,
+  .apu-transmit-detalhes li,
+  .apu-mit-tabela td,
+  .fat-preview-grupo__valor,
+  .fat-trib-nota__desc,
+  .fat-preview-table-wrap td,
+  .ctb-lanc-table td,
+  .ctb-lanc-conta__nome,
+  .ctb-lanc-conta__cod,
+  .ctb-lanc-valor,
+  .eso-table td,
+  .eso-table__empresa,
+  .eso-table__meta,
+  .eso-calc-panel__grid span,
+  .nfse-prestador-grid dd,
+  .nfse-field-readonly,
+  .dash-entregas__empresa,
+  .dash-proximo__emp-link,
+  .agenda-tabela td:not(.agenda-tabela__cell-dia):not(.agenda-tabela__cell-num),
+  .agenda-tabela__cell-desc,
+  .cons-menu__nome,
+  .cons-menu__atual,
+  .fis-table td
+) {
+  -webkit-text-security: disc;
+  text-security: disc;
+  pointer-events: none;
+}
+
+/* ---- ASTERISCOS (********) ---- */
+html[data-ocultar-dados="1"][data-mascara-dados="asteriscos"] :is(
+  .ci-dado-sensivel,
+  [class$="__field-value"],
+  [class$="__cnpj-val"],
+  [class$="__subtitulo"],
+  [class$="__card-nome"],
+  [class$="__valor"],
+  [class$="__username"],
+  [class$="__nome"]:not(.eh-pipeline__col-nome):not(.fis-sectiontitle):not(.sn-panel__title):not(.fis-title):not(.legal-title):not(.ctb-panel__title):not(.agenda-tabela-titulo),
+  [class$="__titulo"]:not(.fis-title):not(.legal-title):not(.sn-panel__title):not(.fis-sectiontitle):not(.eh-pipeline__titulo):not(.eh-pipeline__comp-label):not(.fat-modal__title):not(.nfse-section__title),
+  .app-header__username,
+  .app-header__serpro-label,
+  .eq-card__titulo,
+  .eq-card__subtitulo,
+  .eh-railcard__nome,
+  .eh-emp__cnpj-val,
+  .eh-pipeline__card-nome,
+  .ctr-card__nome,
+  .ctr-work__nome,
+  .ctr-work__meta,
+  .fin-empresa__nome,
+  .fin-empresa__cnpj,
+  .fin-kpi__value,
+  .fin-kpi__hint,
+  .fin-breakdown__valor,
+  .fin-breakdown__rotulo,
+  .fin-valor,
+  .cadastro-field__value,
+  .empresa-card-detail__esquerda .cadastro-field__value,
+  .empresa-card-detail__declaracao-periodo,
+  .empresa-socio-esocial-card__nome,
+  .cps-m-socio-chip__nome,
+  .empresa-anexos-item__nome,
+  .empresa-card-detail__comentario-conteudo,
+  .empresa-card-detail__comentario-author,
+  .pla-toast__meta,
+  .pla-toast__field-value,
+  .sn-comp__valor,
+  .apu-kpi strong,
+  .apu-kpi small,
+  .apu-preview-head__meta,
+  .apu-preview-head__sub,
+  .apu-preview-head__data,
+  .apu-preview-bar__meta,
+  .apu-trim-mes strong,
+  .apu-responsavel-linha strong,
+  .apu-mit-debitos li,
+  .apu-transmit-detalhes span,
+  .apu-transmit-detalhes li,
+  .fat-preview-grupo__valor,
+  .fat-trib-nota__desc,
+  .eso-table__empresa,
+  .eso-table__meta,
+  .eso-calc-panel__grid span,
+  .nfse-prestador-grid dd,
+  .nfse-field-readonly,
+  .dash-entregas__empresa,
+  .dash-proximo__emp-link,
+  .agenda-tabela__cell-desc,
+  .cons-menu__nome,
+  .cons-menu__atual
+) {
+  color: transparent !important;
+  text-shadow: none !important;
+  filter: none !important;
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  vertical-align: bottom;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+html[data-ocultar-dados="1"][data-mascara-dados="asteriscos"] :is(
+  .ci-dado-sensivel,
+  [class$="__field-value"],
+  [class$="__cnpj-val"],
+  [class$="__subtitulo"],
+  [class$="__card-nome"],
+  [class$="__valor"],
+  [class$="__username"],
+  [class$="__nome"]:not(.eh-pipeline__col-nome),
+  [class$="__titulo"]:not(.fis-title):not(.legal-title):not(.sn-panel__title):not(.fis-sectiontitle):not(.eh-pipeline__titulo):not(.eh-pipeline__comp-label),
+  .app-header__username,
+  .eq-card__titulo,
+  .eq-card__subtitulo,
+  .eh-railcard__nome,
+  .eh-emp__cnpj-val,
+  .eh-pipeline__card-nome,
+  .ctr-card__nome,
+  .ctr-work__nome,
+  .ctr-work__meta,
+  .fin-empresa__nome,
+  .fin-empresa__cnpj,
+  .fin-kpi__value,
+  .pla-toast__meta,
+  .pla-toast__field-value,
+  .dash-proximo__emp-link,
+  .cons-menu__nome,
+  .cons-menu__atual
+)::after {
+  content: '********';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-secondary);
+  font-size: inherit;
+  line-height: 1;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+html[data-ocultar-dados="1"][data-mascara-dados="asteriscos"] :is(
+  .apu-tabela td,
+  .apu-mit-tabela td,
+  .apu-mit-pre,
+  .fis-table td,
+  .fat-preview-table-wrap td,
+  .eso-table td,
+  .ctb-lanc-table td,
+  .agenda-tabela td:not(.agenda-tabela__cell-dia):not(.agenda-tabela__cell-num)
+) {
+  position: relative;
+  color: transparent !important;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+html[data-ocultar-dados="1"][data-mascara-dados="asteriscos"] :is(
+  .apu-tabela td,
+  .apu-mit-tabela td,
+  .apu-mit-pre,
+  .fis-table td,
+  .fat-preview-table-wrap td,
+  .eso-table td,
+  .ctb-lanc-table td,
+  .agenda-tabela td:not(.agenda-tabela__cell-dia):not(.agenda-tabela__cell-num)
+)::after {
+  content: '********';
+  position: absolute;
+  left: 5px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+/* Select de empresa — blur em qualquer modo */
+html[data-ocultar-dados="1"] .eh-emp__select {
+  filter: blur(6px);
+  pointer-events: none;
+}

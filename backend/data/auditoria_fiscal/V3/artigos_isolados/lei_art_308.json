@@ -1,0 +1,115 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "308",
+  "metadata": {
+    "bloco_normativo": "prouni",
+    "tema": "Prouni",
+    "papel": "ancora",
+    "camada": "beneficio_setorial",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "aliquota_zero_cbs_prouni",
+    "reducao_percentual": 100,
+    "fator": 0,
+    "tributos": [
+      "CBS"
+    ],
+    "observacao": "Reduz a zero a CBS sobre receitas qualificadas de ensino superior durante adesão ao Prouni e na proporção da ocupação efetiva das bolsas."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "308",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 308.\nFica reduzida a zero a alíquota da CBS incidente sobre o fornecimento de\nserviços de educação de ensino superior por instituição privada de\nensino, com ou sem fins lucrativos, durante o período de adesão e\nvinculação ao Programa Universidade para Todos - Prouni, instituído pela\nLei nº 11.096, de 13 de janeiro de 2005.\n§ 1º A\nredução de alíquotas de que trata o caput será aplicada:\nI - sobre a\nreceita decorrente da realização de atividades de ensino superior,\nproveniente de cursos de graduação ou cursos sequenciais de formação\nespecífica; e\nII - na\nproporção da ocupação efetiva das bolsas devidas no âmbito do Prouni,\nnos termos definidos em ato do Poder Executivo da União.\n§ 2º Caso a\ninstituição seja desvinculada do Prouni, a CBS será exigida a partir do\ntermo inicial estabelecido para a exigência dos demais tributos federais\ncontemplados pelo Prouni.\nCAPÍTULO II\nDO REGIME AUTOMOTIVO"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra cumulativamente os requisitos materiais do art. 308."
+    ],
+    "duvida": [
+      "Operação sem prova documental suficiente, conflito entre regimes ou dependência de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo material ou que descumpra gate expresso do art. 308."
+    ],
+    "gates": [
+      "Instituição privada de ensino, com ou sem fins lucrativos, deve estar aderida e vinculada ao Prouni.",
+      "Receita deve decorrer de graduação ou curso sequencial de formação específica.",
+      "Aplicar somente na proporção da ocupação efetiva das bolsas devidas, conforme ato do Executivo.",
+      "Na desvinculação, exigir CBS desde o termo inicial aplicável aos demais tributos federais do Prouni."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Reduz a zero a CBS sobre receitas qualificadas de ensino superior durante adesão ao Prouni e na proporção da ocupação efetiva das bolsas.",
+    "explicacao_cliente": "Reduz a zero a CBS sobre receitas qualificadas de ensino superior durante adesão ao Prouni e na proporção da ocupação efetiva das bolsas. A aplicação exige validar os requisitos e documentos do caso concreto.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e memória de cálculo da operação"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e sanções"
+    ],
+    "decisoes": [
+      "Alíquota zero é apenas da CBS; o artigo não reduz IBS.",
+      "Não se aplica a toda receita da instituição nem automaticamente a pós-graduação, cursos livres ou atividades auxiliares.",
+      "Desvinculação pode gerar exigência retroativa conforme o termo legal do Prouni."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar ato do Executivo sobre proporção e prova da ocupação efetiva das bolsas.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Reduz a zero a CBS sobre ensino superior prestado por instituição vinculada ao Prouni, nos limites legais.",
+    "papel_no_bloco": "abre e delimita o tratamento do bloco",
+    "condicoes_e_gates": [
+      "Instituição privada de ensino, com ou sem fins lucrativos, deve estar aderida e vinculada ao Prouni.",
+      "Receita deve decorrer de graduação ou curso sequencial de formação específica.",
+      "Aplicar somente na proporção da ocupação efetiva das bolsas devidas, conforme ato do Executivo.",
+      "Na desvinculação, exigir CBS desde o termo inicial aplicável aos demais tributos federais do Prouni."
+    ],
+    "remissoes_expressas": [],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

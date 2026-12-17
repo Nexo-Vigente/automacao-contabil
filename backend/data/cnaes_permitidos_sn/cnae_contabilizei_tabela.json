@@ -1,0 +1,5316 @@
+{
+  "gerado_em": "2026-07-28T20:08:00.248Z",
+  "fonte": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+  "fonte_tipo": "contabilizei_tabela",
+  "aviso": "Prática de mercado Contabilizei — não é tabela oficial CGSN. Página individual pode ter Anexo III+V quando fator_r=true; a tabela costuma trazer só um anexo.",
+  "total": 389,
+  "por_anexo": {
+    "II": 1,
+    "V": 79,
+    "III": 217,
+    "IV": 10,
+    "I": 82
+  },
+  "fator_r_sim": 107,
+  "itens": [
+    {
+      "codigo": "1099604",
+      "codigo_formatado": "1099-6/04",
+      "descricao": "Fabricação de gelo comum",
+      "anexos": [
+        "II"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3250706",
+      "codigo_formatado": "3250-7/06",
+      "descricao": "Serviços de prótese dentária",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "3250709",
+      "codigo_formatado": "3250-7/09",
+      "descricao": "Serviço de laboratório óptico",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "3312102",
+      "codigo_formatado": "3312-1/02",
+      "descricao": "Manutenção e reparação de aparelhos e instrumentos de medida, teste e controle",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3312103",
+      "codigo_formatado": "3312-1/03",
+      "descricao": "Manutenção e reparação de aparelhos eletromédicos e eletroterapêuticos e equipamentos de irradiação",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3312104",
+      "codigo_formatado": "3312-1/04",
+      "descricao": "Manutenção e reparação de equipamentos e instrumentos ópticos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3313901",
+      "codigo_formatado": "3313-9/01",
+      "descricao": "Manutenção e reparação de geradores, transformadores e motores elétricos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3313902",
+      "codigo_formatado": "3313-9/02",
+      "descricao": "Manutenção e reparação de baterias e acumuladores elétricos, exceto para veículos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3313999",
+      "codigo_formatado": "3313-9/99",
+      "descricao": "Manutenção e reparação de máquinas, aparelhos e materiais elétricos não especificados anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314701",
+      "codigo_formatado": "3314-7/01",
+      "descricao": "Manutenção e reparação de máquinas motrizes não-elétricas",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314702",
+      "codigo_formatado": "3314-7/02",
+      "descricao": "Manutenção e reparação de equipamentos hidráulicos e pneumáticos, exceto válvulas",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314703",
+      "codigo_formatado": "3314-7/03",
+      "descricao": "Manutenção e reparação de válvulas industriais",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314704",
+      "codigo_formatado": "3314-7/04",
+      "descricao": "Manutenção e reparação de compressores",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314705",
+      "codigo_formatado": "3314-7/05",
+      "descricao": "Manutenção e reparação de equipamentos de transmissão para fins industriais",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314706",
+      "codigo_formatado": "3314-7/06",
+      "descricao": "Manutenção e reparação de máquinas, aparelhos e equipamentos para instalações térmicas",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314707",
+      "codigo_formatado": "3314-7/07",
+      "descricao": "Manutenção e reparação de máquinas e aparelhos de refrigeração e ventilação para uso industrial e comercial",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314708",
+      "codigo_formatado": "3314-7/08",
+      "descricao": "Manutenção e reparação de máquinas, equipamentos e aparelhos para transporte e elevação de cargas",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314709",
+      "codigo_formatado": "3314-7/09",
+      "descricao": "Manutenção e reparação de máquinas de escrever, calcular e de outros equipamentos não-eletrônicos para escritório",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314710",
+      "codigo_formatado": "3314-7/10",
+      "descricao": "Manutenção e reparação de máquinas e equipamentos para uso geral não especificados anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314711",
+      "codigo_formatado": "3314-7/11",
+      "descricao": "Manutenção e reparação de máquinas e equipamentos para agricultura e pecuária",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314712",
+      "codigo_formatado": "3314-7/12",
+      "descricao": "Manutenção e reparação de tratores agrícolas",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314713",
+      "codigo_formatado": "3314-7/13",
+      "descricao": "Manutenção e reparação de máquinas-ferramenta",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314714",
+      "codigo_formatado": "3314-7/14",
+      "descricao": "Manutenção e reparação de máquinas e equipamentos para a prospecção e extração de petróleo",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314715",
+      "codigo_formatado": "3314-7/15",
+      "descricao": "Manutenção e reparação de máquinas e equipamentos para uso na extração mineral, exceto na extração de petróleo",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314716",
+      "codigo_formatado": "3314-7/16",
+      "descricao": "Manutenção e reparação de tratores, exceto agrícolas",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314717",
+      "codigo_formatado": "3314-7/17",
+      "descricao": "Manutenção e reparação de máquinas e equipamentos de terraplenagem, pavimentação e construção, exceto tratores",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314718",
+      "codigo_formatado": "3314-7/18",
+      "descricao": "Manutenção e reparação de máquinas para a indústria metalúrgica, exceto máquinas-ferramenta",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314719",
+      "codigo_formatado": "3314-7/19",
+      "descricao": "Manutenção e reparação de máquinas e equipamentos para as indústrias de alimentos, bebidas e fumo",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314720",
+      "codigo_formatado": "3314-7/20",
+      "descricao": "Manutenção e reparação de máquinas e equipamentos para a indústria têxtil, do vestuário, do couro e calçados",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314721",
+      "codigo_formatado": "3314-7/21",
+      "descricao": "Manutenção e reparação de máquinas e aparelhos para a indústria de celulose, papel e papelão e artefatos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314722",
+      "codigo_formatado": "3314-7/22",
+      "descricao": "Manutenção e reparação de máquinas e aparelhos para a indústria do plástico",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3314799",
+      "codigo_formatado": "3314-7/99",
+      "descricao": "Manutenção e reparação de outras máquinas e equipamentos para usos industriais não especificados anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3315500",
+      "codigo_formatado": "3315-5/00",
+      "descricao": "Manutenção e reparação de veículos ferroviários",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3316301",
+      "codigo_formatado": "3316-3/01",
+      "descricao": "Manutenção e reparação de aeronaves, exceto a manutenção na pista",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3316302",
+      "codigo_formatado": "3316-3/02",
+      "descricao": "Manutenção de aeronaves na pista",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3317101",
+      "codigo_formatado": "3317-1/01",
+      "descricao": "Manutenção e reparação de embarcações e estruturas flutuantes",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3317102",
+      "codigo_formatado": "3317-1/02",
+      "descricao": "Manutenção e reparação de embarcações para esporte e lazer",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3319800",
+      "codigo_formatado": "3319-8/00",
+      "descricao": "Manutenção e reparação de equipamentos e produtos não especificados anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "3321000",
+      "codigo_formatado": "3321-0/00",
+      "descricao": "Instalação de máquinas e equipamentos industriais",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4120400",
+      "codigo_formatado": "4120-4/00",
+      "descricao": "Construção de edifícios",
+      "anexos": [
+        "IV"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4.5",
+      "atende_contabilizei": false,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4211102",
+      "codigo_formatado": "4211-1/02",
+      "descricao": "Pintura para sinalização em pistas rodoviárias e aeroportos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4221903",
+      "codigo_formatado": "4221-9/03",
+      "descricao": "Manutenção de redes de distribuição de energia elétrica",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4221905",
+      "codigo_formatado": "4221-9/05",
+      "descricao": "Manutenção de estações e redes de telecomunicações",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4313400",
+      "codigo_formatado": "4313-4/00",
+      "descricao": "Obras de terraplenagem",
+      "anexos": [
+        "IV"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4321500",
+      "codigo_formatado": "4321-5/00",
+      "descricao": "Instalação e manutenção elétrica",
+      "anexos": [
+        "IV"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4322301",
+      "codigo_formatado": "4322-3/01",
+      "descricao": "Instalações hidráulicas, sanitárias e de gás",
+      "anexos": [
+        "IV"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4322302",
+      "codigo_formatado": "4322-3/02",
+      "descricao": "Instalação e manutenção de sistemas centrais de ar condicionado, de ventilação e refrigeração",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4322303",
+      "codigo_formatado": "4322-3/03",
+      "descricao": "Instalações de sistema de prevenção contra incêndio",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4329101",
+      "codigo_formatado": "4329-1/01",
+      "descricao": "Instalação de painéis publicitários",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4329102",
+      "codigo_formatado": "4329-1/02",
+      "descricao": "Instalação de equipamentos para orientação à navegação marítima, fluvial e lacustre",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4329103",
+      "codigo_formatado": "4329-1/03",
+      "descricao": "Instalação, manutenção e reparação de elevadores, escadas e esteiras rolantes",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4329104",
+      "codigo_formatado": "4329-1/04",
+      "descricao": "Montagem e instalação de sistemas e equipamentos de iluminação e sinalização em vias públicas, portos e aeroportos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4329105",
+      "codigo_formatado": "4329-1/05",
+      "descricao": "Tratamentos térmicos, acústicos ou de vibração",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4399101",
+      "codigo_formatado": "4399-1/01",
+      "descricao": "Administração de obras",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4399102",
+      "codigo_formatado": "4399-1/02",
+      "descricao": "Montagem e desmontagem de andaimes e outras estruturas temporárias",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4511101",
+      "codigo_formatado": "4511-1/01",
+      "descricao": "Comércio a varejo de automóveis, camionetas e utilitários novos",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4512901",
+      "codigo_formatado": "4512-9/01",
+      "descricao": "Representantes comerciais e agentes do comércio de veículos automotores",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "4520001",
+      "codigo_formatado": "4520-0/01",
+      "descricao": "Serviços de manutenção e reparação mecânica de veículos automotores",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4520002",
+      "codigo_formatado": "4520-0/02",
+      "descricao": "Serviços de lanternagem ou funilaria e pintura de veículos automotores",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4520003",
+      "codigo_formatado": "4520-0/03",
+      "descricao": "Serviços de manutenção e reparação elétrica de veículos automotores",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4520004",
+      "codigo_formatado": "4520-0/04",
+      "descricao": "Serviços de alinhamento e balanceamento de veículos automotores",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4520005",
+      "codigo_formatado": "4520-0/05",
+      "descricao": "Serviços de lavagem, lubrificação e polimento de veículos automotores",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4520006",
+      "codigo_formatado": "4520-0/06",
+      "descricao": "Serviços de borracharia para veículos automotores",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4520007",
+      "codigo_formatado": "4520-0/07",
+      "descricao": "Serviços de instalação, manutenção e reparação de acessórios para veículos automotores",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4520008",
+      "codigo_formatado": "4520-0/08",
+      "descricao": "Serviços de capotaria",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4530701",
+      "codigo_formatado": "4530-7/01",
+      "descricao": "Comércio por atacado de peças e acessórios novos para veículos automotores",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4530702",
+      "codigo_formatado": "4530-7/02",
+      "descricao": "Comércio por atacado de pneumáticos e câmaras-de-ar",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4530703",
+      "codigo_formatado": "4530-7/03",
+      "descricao": "Comércio a varejo de peças e acessórios novos para veículos automotores",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4530704",
+      "codigo_formatado": "4530-7/04",
+      "descricao": "Comércio a varejo de peças e acessórios usados para veículos automotores",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4530705",
+      "codigo_formatado": "4530-7/05",
+      "descricao": "Comércio a varejo de pneumáticos e câmaras-de-ar",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4530706",
+      "codigo_formatado": "4530-7/06",
+      "descricao": "Representantes comerciais e agentes do comércio de peças e acessórios novos e usados para veículos automotores",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "4541202",
+      "codigo_formatado": "4541-2/02",
+      "descricao": "Comércio por atacado de peças e acessórios para motocicletas e motonetas",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4541203",
+      "codigo_formatado": "4541-2/03",
+      "descricao": "Comércio a varejo de motocicletas e motonetas novas",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4541204",
+      "codigo_formatado": "4541-2/04",
+      "descricao": "Comércio a varejo de motocicletas e motonetas usadas",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4541206",
+      "codigo_formatado": "4541-2/06",
+      "descricao": "Comércio a varejo de peças e acessórios novos para motocicletas e motonetas",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4541207",
+      "codigo_formatado": "4541-2/07",
+      "descricao": "Comércio a varejo de peças e acessórios usados para motocicletas e motonetas",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4542101",
+      "codigo_formatado": "4542-1/01",
+      "descricao": "Representantes comerciais e agentes do comércio de motocicletas e motonetas, peças e acessórios",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "4543900",
+      "codigo_formatado": "4543-9/00",
+      "descricao": "Manutenção e reparação de motocicletas e motonetas",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4611700",
+      "codigo_formatado": "4611-7/00",
+      "descricao": "Representantes comerciais e agentes do comércio de matérias-primas agrícolas e animais vivos",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "4612500",
+      "codigo_formatado": "4612-5/00",
+      "descricao": "Representantes comerciais e agentes do comércio de combustíveis, minerais, produtos siderúrgicos e químicos",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "4613300",
+      "codigo_formatado": "4613-3/00",
+      "descricao": "Representantes comerciais e agentes do comércio de madeira, material de construção e ferragens",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "4614100",
+      "codigo_formatado": "4614-1/00",
+      "descricao": "Representantes comerciais e agentes do comércio de máquinas, equipamentos, embarcações e aeronaves",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "4615000",
+      "codigo_formatado": "4615-0/00",
+      "descricao": "Representantes comerciais e agentes do comércio de eletrodomésticos, móveis e artigos de uso doméstico",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "4616800",
+      "codigo_formatado": "4616-8/00",
+      "descricao": "Representantes comerciais e agentes do comércio de têxteis, vestuário, calçados e artigos de viagem",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "4617600",
+      "codigo_formatado": "4617-6/00",
+      "descricao": "Representantes comerciais e agentes do comércio de produtos alimentícios, bebidas e fumo",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "4618401",
+      "codigo_formatado": "4618-4/01",
+      "descricao": "Representantes comerciais e agentes do comércio de medicamentos, cosméticos e produtos de perfumaria",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "4618402",
+      "codigo_formatado": "4618-4/02",
+      "descricao": "Representantes comerciais e agentes do comércio de instrumentos e materiais odonto-médico-hospitalares",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "4618403",
+      "codigo_formatado": "4618-4/03",
+      "descricao": "Representantes comerciais e agentes do comércio de jornais, revistas e outras publicações",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "4618499",
+      "codigo_formatado": "4618-4/99",
+      "descricao": "Outros representantes comerciais e agentes do comércio especializado em produtos não especificados anteriormente",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "4619200",
+      "codigo_formatado": "4619-2/00",
+      "descricao": "Representantes comerciais e agentes do comércio de mercadorias em geral não especializado",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "4711301",
+      "codigo_formatado": "4711-3/01",
+      "descricao": "Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios – hipermercados",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4711302",
+      "codigo_formatado": "4711-3/02",
+      "descricao": "Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios – supermercados",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4712100",
+      "codigo_formatado": "4712-1/00",
+      "descricao": "Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios – minimercados, mercearias e armazéns",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4713002",
+      "codigo_formatado": "4713-0/02",
+      "descricao": "Lojas de variedades, exceto lojas de departamentos ou magazines",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4713004",
+      "codigo_formatado": "4713-0/04",
+      "descricao": "Lojas de departamentos ou magazines, exceto lojas francas (Duty free)",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4721102",
+      "codigo_formatado": "4721-1/02",
+      "descricao": "Padaria e confeitaria com predominância de revenda",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4721103",
+      "codigo_formatado": "4721-1/03",
+      "descricao": "Comércio varejista de laticínios e frios",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4721104",
+      "codigo_formatado": "4721-1/04",
+      "descricao": "Comércio varejista de doces, balas, bombons e semelhantes",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4722902",
+      "codigo_formatado": "4722-9/02",
+      "descricao": "Peixaria",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4723700",
+      "codigo_formatado": "4723-7/00",
+      "descricao": "Comércio varejista de bebidas",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4724500",
+      "codigo_formatado": "4724-5/00",
+      "descricao": "Comércio varejista de hortifrutigranjeiros",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4729601",
+      "codigo_formatado": "4729-6/01",
+      "descricao": "Tabacaria",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4729602",
+      "codigo_formatado": "4729-6/02",
+      "descricao": "Comércio varejista de mercadorias em lojas de conveniência",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4729699",
+      "codigo_formatado": "4729-6/99",
+      "descricao": "Comércio varejista de produtos alimentícios em geral ou especializado em produtos alimentícios não especificados anteriormente",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4741500",
+      "codigo_formatado": "4741-5/00",
+      "descricao": "Comércio varejista de tintas e materiais para pintura",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4742300",
+      "codigo_formatado": "4742-3/00",
+      "descricao": "Comércio varejista de material elétrico",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4743100",
+      "codigo_formatado": "4743-1/00",
+      "descricao": "Comércio varejista de vidros",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4744001",
+      "codigo_formatado": "4744-0/01",
+      "descricao": "Comércio varejista de ferragens e ferramentas",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4744002",
+      "codigo_formatado": "4744-0/02",
+      "descricao": "Comércio varejista de madeira e artefatos",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4744003",
+      "codigo_formatado": "4744-0/03",
+      "descricao": "Comércio varejista de materiais hidráulicos",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4744004",
+      "codigo_formatado": "4744-0/04",
+      "descricao": "Comércio varejista de cal, areia, pedra britada, tijolos e telhas",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4744005",
+      "codigo_formatado": "4744-0/05",
+      "descricao": "Comércio varejista de materiais de construção não especificados anteriormente",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4744006",
+      "codigo_formatado": "4744-0/06",
+      "descricao": "Comércio varejista de pedras para revestimento",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4744099",
+      "codigo_formatado": "4744-0/99",
+      "descricao": "Comércio varejista de materiais de construção em geral",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4751201",
+      "codigo_formatado": "4751-2/01",
+      "descricao": "Comércio varejista especializado de equipamentos e suprimentos de informática",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4751202",
+      "codigo_formatado": "4751-2/02",
+      "descricao": "Recarga de cartuchos para equipamentos de informática",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4752100",
+      "codigo_formatado": "4752-1/00",
+      "descricao": "Comércio varejista especializado de equipamentos de telefonia e comunicação",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4753900",
+      "codigo_formatado": "4753-9/00",
+      "descricao": "Comércio varejista especializado de eletrodomésticos e equipamentos de áudio e vídeo",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4754701",
+      "codigo_formatado": "4754-7/01",
+      "descricao": "Comércio varejista de móveis",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4754702",
+      "codigo_formatado": "4754-7/02",
+      "descricao": "Comércio varejista de artigos de colchoaria",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4754703",
+      "codigo_formatado": "4754-7/03",
+      "descricao": "Comércio varejista de artigos de iluminação",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4755501",
+      "codigo_formatado": "4755-5/01",
+      "descricao": "Comércio varejista de tecidos",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4755502",
+      "codigo_formatado": "4755-5/02",
+      "descricao": "Comércio varejista de artigos de armarinho",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4755503",
+      "codigo_formatado": "4755-5/03",
+      "descricao": "Comércio varejista de artigos de cama, mesa e banho",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4756300",
+      "codigo_formatado": "4756-3/00",
+      "descricao": "Comércio varejista especializado de instrumentos musicais e acessórios",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4757100",
+      "codigo_formatado": "4757-1/00",
+      "descricao": "Comércio varejista especializado de peças e acessórios para aparelhos eletroeletrônicos para uso doméstico, exceto informática e comunicação",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4759801",
+      "codigo_formatado": "4759-8/01",
+      "descricao": "Comércio varejista de artigos de tapeçaria, cortinas e persianas",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4759899",
+      "codigo_formatado": "4759-8/99",
+      "descricao": "Comércio varejista de outros artigos de uso doméstico não especificados anteriormente",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4761001",
+      "codigo_formatado": "4761-0/01",
+      "descricao": "Comércio varejista de livros",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4761002",
+      "codigo_formatado": "4761-0/02",
+      "descricao": "Comércio varejista de jornais e revistas",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4761003",
+      "codigo_formatado": "4761-0/03",
+      "descricao": "Comércio varejista de artigos de papelaria",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4762800",
+      "codigo_formatado": "4762-8/00",
+      "descricao": "Comércio varejista de discos, CDs, DVDs e fitas",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4763601",
+      "codigo_formatado": "4763-6/01",
+      "descricao": "Comércio varejista de brinquedos e artigos recreativos",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4763602",
+      "codigo_formatado": "4763-6/02",
+      "descricao": "Comércio varejista de artigos esportivos",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4763603",
+      "codigo_formatado": "4763-6/03",
+      "descricao": "Comércio varejista de bicicletas e triciclos peças e acessórios",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4763604",
+      "codigo_formatado": "4763-6/04",
+      "descricao": "Comércio varejista de artigos de caça, pesca e camping",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4763605",
+      "codigo_formatado": "4763-6/05",
+      "descricao": "Comércio varejista de embarcações e outros veículos recreativos peças e acessórios",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4771704",
+      "codigo_formatado": "4771-7/04",
+      "descricao": "Comércio varejista de medicamentos veterinários",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4772500",
+      "codigo_formatado": "4772-5/00",
+      "descricao": "Comércio varejista de cosméticos, produtos de perfumaria e de higiene pessoal",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4773300",
+      "codigo_formatado": "4773-3/00",
+      "descricao": "Comércio varejista de artigos médicos e ortopédicos",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4774100",
+      "codigo_formatado": "4774-1/00",
+      "descricao": "Comércio varejista de artigos de óptica",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4781400",
+      "codigo_formatado": "4781-4/00",
+      "descricao": "Comércio varejista de artigos do vestuário e acessórios",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4782201",
+      "codigo_formatado": "4782-2/01",
+      "descricao": "Comércio varejista de calçados",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4782202",
+      "codigo_formatado": "4782-2/02",
+      "descricao": "Comércio varejista de artigos de viagem",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4783102",
+      "codigo_formatado": "4783-1/02",
+      "descricao": "Comércio varejista de artigos de relojoaria",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4785701",
+      "codigo_formatado": "4785-7/01",
+      "descricao": "Comércio varejista de antigüidades",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4785799",
+      "codigo_formatado": "4785-7/99",
+      "descricao": "Comércio varejista de outros artigos usados",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4789001",
+      "codigo_formatado": "4789-0/01",
+      "descricao": "Comércio varejista de suvenires, bijuterias e artesanatos",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4789002",
+      "codigo_formatado": "4789-0/02",
+      "descricao": "Comércio varejista de plantas e flores naturais",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4789003",
+      "codigo_formatado": "4789-0/03",
+      "descricao": "Comércio varejista de objetos de arte",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4789005",
+      "codigo_formatado": "4789-0/05",
+      "descricao": "Comércio varejista de produtos saneantes domissanitários",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4789006",
+      "codigo_formatado": "4789-0/06",
+      "descricao": "Comércio varejista de fogos de artifício e artigos pirotécnicos",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4789007",
+      "codigo_formatado": "4789-0/07",
+      "descricao": "Comércio varejista de equipamentos para escritório",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4789008",
+      "codigo_formatado": "4789-0/08",
+      "descricao": "Comércio varejista de artigos fotográficos e para filmagem",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4789009",
+      "codigo_formatado": "4789-0/09",
+      "descricao": "Comércio varejista de armas e munições",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "4789099",
+      "codigo_formatado": "4789-0/99",
+      "descricao": "Comércio varejista de outros produtos não especificados anteriormente",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5211702",
+      "codigo_formatado": "5211-7/02",
+      "descricao": "Guarda-móveis",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5320201",
+      "codigo_formatado": "5320-2/01",
+      "descricao": "Serviços de malote não realizados pelo Correio Nacional",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5320202",
+      "codigo_formatado": "5320-2/02",
+      "descricao": "Serviços de entrega rápida",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5510801",
+      "codigo_formatado": "5510-8/01",
+      "descricao": "Hotéis",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5510802",
+      "codigo_formatado": "5510-8/02",
+      "descricao": "Apart-hotéis",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5510803",
+      "codigo_formatado": "5510-8/03",
+      "descricao": "Motéis",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5590601",
+      "codigo_formatado": "5590-6/01",
+      "descricao": "Albergues, exceto assistenciais",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5590602",
+      "codigo_formatado": "5590-6/02",
+      "descricao": "Campings",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5590603",
+      "codigo_formatado": "5590-6/03",
+      "descricao": "Pensões (alojamento)",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5590699",
+      "codigo_formatado": "5590-6/99",
+      "descricao": "Outros alojamentos não especificados anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5611201",
+      "codigo_formatado": "5611-2/01",
+      "descricao": "Restaurantes e similares",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5611203",
+      "codigo_formatado": "5611-2/03",
+      "descricao": "Lanchonetes, casas de chá, de sucos e similares",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5611204",
+      "codigo_formatado": "5611-2/04",
+      "descricao": "Bares e outros estabelecimentos especializados em servir bebidas, sem entretenimento",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5620101",
+      "codigo_formatado": "5620-1/01",
+      "descricao": "Fornecimento de alimentos preparados preponderantemente para empresas",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5620102",
+      "codigo_formatado": "5620-1/02",
+      "descricao": "Serviços de alimentação para eventos e recepções – bufê",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5620103",
+      "codigo_formatado": "5620-1/03",
+      "descricao": "Cantinas – serviços de alimentação privativos",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5620104",
+      "codigo_formatado": "5620-1/04",
+      "descricao": "Fornecimento de alimentos preparados preponderantemente para consumo domiciliar",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5811500",
+      "codigo_formatado": "5811-5/00",
+      "descricao": "Edição de livros",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5812301",
+      "codigo_formatado": "5812-3/01",
+      "descricao": "Edição de jornais diários",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5812302",
+      "codigo_formatado": "5812-3/02",
+      "descricao": "Edição de jornais não diários",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5813100",
+      "codigo_formatado": "5813-1/00",
+      "descricao": "Edição de revistas",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5819100",
+      "codigo_formatado": "5819-1/00",
+      "descricao": "Edição de cadastros, listas e outros produtos gráficos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5911101",
+      "codigo_formatado": "5911-1/01",
+      "descricao": "Estúdios cinematográficos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5911102",
+      "codigo_formatado": "5911-1/02",
+      "descricao": "Produção de filmes para publicidade",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5911199",
+      "codigo_formatado": "5911-1/99",
+      "descricao": "Atividades de produção cinematográfica, de vídeos e de programas de televisão não especificadas anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5912001",
+      "codigo_formatado": "5912-0/01",
+      "descricao": "Serviços de dublagem",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5912002",
+      "codigo_formatado": "5912-0/02",
+      "descricao": "Serviços de mixagem sonora em produção audiovisual",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5912099",
+      "codigo_formatado": "5912-0/99",
+      "descricao": "Atividades de pós-produção cinematográfica, de vídeos e de programas de televisão não especificadas anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5913800",
+      "codigo_formatado": "5913-8/00",
+      "descricao": "Distribuição cinematográfica, de vídeo e de programas de televisão",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5914600",
+      "codigo_formatado": "5914-6/00",
+      "descricao": "Atividades de exibição cinematográfica",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "5920100",
+      "codigo_formatado": "5920-1/00",
+      "descricao": "Atividades de gravação de som e de edição de música",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "6201501",
+      "codigo_formatado": "6201-5/01",
+      "descricao": "Desenvolvimento de programas de computador sob encomenda",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "6201502",
+      "codigo_formatado": "6201-5/02",
+      "descricao": "Web design",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "6202300",
+      "codigo_formatado": "6202-3/00",
+      "descricao": "Desenvolvimento e licenciamento de programas de computador customizáveis",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "6203100",
+      "codigo_formatado": "6203-1/00",
+      "descricao": "Desenvolvimento e licenciamento de programas de computador não-customizáveis",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "6204000",
+      "codigo_formatado": "6204-0/00",
+      "descricao": "Consultoria em tecnologia da informação",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "6209100",
+      "codigo_formatado": "6209-1/00",
+      "descricao": "Suporte técnico, manutenção e outros serviços em tecnologia da informação",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "6311900",
+      "codigo_formatado": "6311-9/00",
+      "descricao": "Tratamento de dados, provedores de serviços de aplicação e serviços de hospedagem na internet",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "6319400",
+      "codigo_formatado": "6319-4/00",
+      "descricao": "Portais, provedores de conteúdo e outros serviços de informação na internet",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "6391700",
+      "codigo_formatado": "6391-7/00",
+      "descricao": "Agências de notícias",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "6399200",
+      "codigo_formatado": "6399-2/00",
+      "descricao": "Outras atividades de prestação de serviços de informação não especificadas anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "6612605",
+      "codigo_formatado": "6612-6/05",
+      "descricao": "Agentes de investimentos em aplicações financeiras",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "6619302",
+      "codigo_formatado": "6619-3/02",
+      "descricao": "Correspondentes de instituições financeiras",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "6621501",
+      "codigo_formatado": "6621-5/01",
+      "descricao": "Peritos e avaliadores de seguros",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "6621502",
+      "codigo_formatado": "6621-5/02",
+      "descricao": "Auditoria e consultoria atuarial",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "6622300",
+      "codigo_formatado": "6622-3/00",
+      "descricao": "Corretores e agentes de seguros, de planos de previdência complementar e de saúde",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "6629100",
+      "codigo_formatado": "6629-1/00",
+      "descricao": "Atividades auxiliares dos seguros, da previdência complementar e dos planos de saúde não especificadas anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "6810201",
+      "anexos": [
+        "I"
+      ],
+      "fator_r": false,
+      "fonte": "cosit_39_2017_lc123_§4_I",
+      "anexos_nota": "Compra/venda de imóveis próprios = Anexo I (SC Cosit 39/2017). Sem Fator R."
+    },
+    {
+      "codigo": "6810202",
+      "codigo_formatado": "6810-2/02",
+      "descricao": "Aluguel de imóveis próprios",
+      "anexos": [],
+      "fator_r": false,
+      "permitido_simples": false,
+      "atende_contabilizei": false,
+      "fonte": "cgsn140_anexoVI_impeditivo",
+      "nota": "Impeditivo. Página Contabilizei: fora do SN / sem FR. Removido force III+V."
+    },
+    {
+      "codigo": "6821801",
+      "codigo_formatado": "6821-8/01",
+      "descricao": "Corretagem na compra e venda e avaliação de imóveis",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "lc123_art18_§4_III",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Corretagem = Anexo III sem Fator R (LC 123 art.18 §4º III). Avaliação isolada pode segregar (§5º-I VIII)."
+    },
+    {
+      "codigo": "6821802",
+      "codigo_formatado": "6821-8/02",
+      "descricao": "Corretagem no aluguel de imóveis",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "lc123_art18_§4_III",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Corretagem no aluguel = Anexo III sem Fator R (LC 123 art.18 §4º III; consenso Contabilizei/Senhor/DP Objetivo)."
+    },
+    {
+      "codigo": "6822600",
+      "codigo_formatado": "6822-6/00",
+      "descricao": "Gestão e administração da propriedade imobiliária",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "lc123_art18_§5D_§5M",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Administração de imóveis de terceiros = Fator R (§5º-D + §5º-M)."
+    },
+    {
+      "codigo": "6911701",
+      "codigo_formatado": "6911-7/01",
+      "descricao": "Serviços advocatícios",
+      "anexos": [
+        "IV"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "6911702",
+      "codigo_formatado": "6911-7/02",
+      "descricao": "Atividades auxiliares da justiça",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "6911703",
+      "codigo_formatado": "6911-7/03",
+      "descricao": "Agente de propriedade industrial",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "6920601",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "fonte": "forcado_pagina_contabilizei"
+    },
+    {
+      "codigo": "7020400",
+      "codigo_formatado": "7020-4/00",
+      "descricao": "Atividades de consultoria em gestão empresarial, exceto consultoria técnica específica",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7111100",
+      "codigo_formatado": "7111-1/00",
+      "descricao": "Serviços de arquitetura",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7112000",
+      "codigo_formatado": "7112-0/00",
+      "descricao": "Serviços de engenharia",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7119701",
+      "codigo_formatado": "7119-7/01",
+      "descricao": "Serviços de cartografia, topografia e geodésia",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7119702",
+      "codigo_formatado": "7119-7/02",
+      "descricao": "Atividades de estudos geológicos",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7119703",
+      "codigo_formatado": "7119-7/03",
+      "descricao": "Serviços de desenho técnico relacionados à arquitetura e engenharia",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7119704",
+      "codigo_formatado": "7119-7/04",
+      "descricao": "Serviços de perícia técnica relacionados à segurança do trabalho",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7119799",
+      "codigo_formatado": "7119-7/99",
+      "descricao": "Atividades técnicas relacionadas à engenharia e arquitetura não especificadas anteriormente",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7120100",
+      "codigo_formatado": "7120-1/00",
+      "descricao": "Testes e análises técnicas",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7210000",
+      "codigo_formatado": "7210-0/00",
+      "descricao": "Pesquisa e desenvolvimento experimental em ciências físicas e naturais",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7220700",
+      "codigo_formatado": "7220-7/00",
+      "descricao": "Pesquisa e desenvolvimento experimental em ciências sociais e humanas",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7311400",
+      "codigo_formatado": "7311-4/00",
+      "descricao": "Agências de publicidade",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7312200",
+      "codigo_formatado": "7312-2/00",
+      "descricao": "Agenciamento de espaços para publicidade exceto em veículos de comunicação",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7319001",
+      "codigo_formatado": "7319-0/01",
+      "descricao": "Criação de estandes para feiras e exposições",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7319002",
+      "codigo_formatado": "7319-0/02",
+      "descricao": "Promoção de vendas",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7319003",
+      "codigo_formatado": "7319-0/03",
+      "descricao": "Marketing direto",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7319004",
+      "codigo_formatado": "7319-0/04",
+      "descricao": "Consultoria em publicidade",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7319099",
+      "codigo_formatado": "7319-0/99",
+      "descricao": "Outras atividades de publicidade não especificadas anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7320300",
+      "codigo_formatado": "7320-3/00",
+      "descricao": "Pesquisas de mercado e de opinião pública",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7410202",
+      "codigo_formatado": "7410-2/02",
+      "descricao": "Design de interiores",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7410203",
+      "codigo_formatado": "7410-2/03",
+      "descricao": "Design de produto",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7410299",
+      "codigo_formatado": "7410-2/99",
+      "descricao": "Atividades de design não especificadas anteriormente",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7420001",
+      "codigo_formatado": "7420-0/01",
+      "descricao": "Atividades de produção de fotografias, exceto aérea e submarina",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7420002",
+      "codigo_formatado": "7420-0/02",
+      "descricao": "Atividades de produção de fotografias aéreas e submarinas",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7420003",
+      "codigo_formatado": "7420-0/03",
+      "descricao": "Laboratórios fotográficos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7420004",
+      "codigo_formatado": "7420-0/04",
+      "descricao": "Filmagem de festas e eventos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7420005",
+      "codigo_formatado": "7420-0/05",
+      "descricao": "Serviços de microfilmagem",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7490101",
+      "codigo_formatado": "7490-1/01",
+      "descricao": "Serviços de tradução, interpretação e similares",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7490102",
+      "codigo_formatado": "7490-1/02",
+      "descricao": "Escafandria e mergulho",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7490103",
+      "codigo_formatado": "7490-1/03",
+      "descricao": "Serviços de agronomia e de consultoria às atividades agrícolas e pecuárias",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7490104",
+      "codigo_formatado": "7490-1/04",
+      "descricao": "Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7490105",
+      "codigo_formatado": "7490-1/05",
+      "descricao": "Agenciamento de profissionais para atividades esportivas, culturais e artísticas",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7490199",
+      "codigo_formatado": "7490-1/99",
+      "descricao": "Outras atividades profissionais, científicas e técnicas não especificadas anteriormente",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7500100",
+      "codigo_formatado": "7500-1/00",
+      "descricao": "Atividades veterinárias",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7711000",
+      "codigo_formatado": "7711-0/00",
+      "descricao": "Locação de automóveis sem condutor",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7721700",
+      "codigo_formatado": "7721-7/00",
+      "descricao": "Aluguel de equipamentos recreativos e esportivos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7722500",
+      "codigo_formatado": "7722-5/00",
+      "descricao": "Aluguel de fitas de vídeo, DVDs e similares",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7723300",
+      "codigo_formatado": "7723-3/00",
+      "descricao": "Aluguel de objetos do vestuário, jóias e acessórios",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7729201",
+      "codigo_formatado": "7729-2/01",
+      "descricao": "Aluguel de aparelhos de jogos eletrônicos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7729202",
+      "codigo_formatado": "7729-2/02",
+      "descricao": "Aluguel de móveis, utensílios e aparelhos de uso doméstico e pessoal; instrumentos musicais",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7729203",
+      "codigo_formatado": "7729-2/03",
+      "descricao": "Aluguel de material médico",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7729299",
+      "codigo_formatado": "7729-2/99",
+      "descricao": "Aluguel de outros objetos pessoais e domésticos não especificados anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7731400",
+      "codigo_formatado": "7731-4/00",
+      "descricao": "Aluguel de máquinas e equipamentos agrícolas sem operador",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7732201",
+      "codigo_formatado": "7732-2/01",
+      "descricao": "Aluguel de máquinas e equipamentos para construção sem operador, exceto andaimes",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7732202",
+      "codigo_formatado": "7732-2/02",
+      "descricao": "Aluguel de andaimes",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7733100",
+      "codigo_formatado": "7733-1/00",
+      "descricao": "Aluguel de máquinas e equipamentos para escritório",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7739001",
+      "codigo_formatado": "7739-0/01",
+      "descricao": "Aluguel de máquinas e equipamentos para extração de minérios e petróleo, sem operador",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7739002",
+      "codigo_formatado": "7739-0/02",
+      "descricao": "Aluguel de equipamentos científicos, médicos e hospitalares, sem operador",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7739003",
+      "codigo_formatado": "7739-0/03",
+      "descricao": "Aluguel de palcos, coberturas e outras estruturas de uso temporário, exceto andaimes",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7739099",
+      "codigo_formatado": "7739-0/99",
+      "descricao": "Aluguel de outras máquinas e equipamentos comerciais e industriais não especificados anteriormente, sem operador",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7740300",
+      "codigo_formatado": "7740-3/00",
+      "descricao": "Gestão de ativos intangíveis não-financeiros",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "7911200",
+      "codigo_formatado": "7911-2/00",
+      "descricao": "Agências de viagens",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7912100",
+      "codigo_formatado": "7912-1/00",
+      "descricao": "Operadores turísticos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "7990200",
+      "codigo_formatado": "7990-2/00",
+      "descricao": "Serviços de reservas e outros serviços de turismo não especificados anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8011102",
+      "codigo_formatado": "8011-1/02",
+      "descricao": "Serviços de adestramento de cães de guarda",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8020001",
+      "codigo_formatado": "8020-0/01",
+      "descricao": "Atividades de monitoramento de sistemas de segurança eletrônico",
+      "anexos": [
+        "IV"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8030700",
+      "codigo_formatado": "8030-7/00",
+      "descricao": "Atividades de investigação particular",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8121400",
+      "codigo_formatado": "8121-4/00",
+      "descricao": "Limpeza em prédios e em domicílios",
+      "anexos": [
+        "IV"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8122200",
+      "codigo_formatado": "8122-2/00",
+      "descricao": "Imunização e controle de pragas urbanas",
+      "anexos": [
+        "IV"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8129000",
+      "codigo_formatado": "8129-0/00",
+      "descricao": "Atividades de limpeza não especificadas anteriormente",
+      "anexos": [
+        "IV"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8130300",
+      "codigo_formatado": "8130-3/00",
+      "descricao": "Atividades paisagísticas",
+      "anexos": [
+        "IV"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "4.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8211300",
+      "codigo_formatado": "8211-3/00",
+      "descricao": "Serviços combinados de escritório e apoio administrativo",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8219901",
+      "codigo_formatado": "8219-9/01",
+      "descricao": "Fotocópias",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8219999",
+      "codigo_formatado": "8219-9/99",
+      "descricao": "Preparação de documentos e serviços especializados de apoio administrativo não especificados anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8220200",
+      "codigo_formatado": "8220-2/00",
+      "descricao": "Atividades de teleatendimento",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8230001",
+      "codigo_formatado": "8230-0/01",
+      "descricao": "Serviços de organização de feiras, congressos, exposições e festas",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8230002",
+      "codigo_formatado": "8230-0/02",
+      "descricao": "Casas de festas e eventos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8291100",
+      "codigo_formatado": "8291-1/00",
+      "descricao": "Atividades de cobrança e informações cadastrais",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8299701",
+      "codigo_formatado": "8299-7/01",
+      "descricao": "Medição de consumo de energia elétrica, gás e água",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8299703",
+      "codigo_formatado": "8299-7/03",
+      "descricao": "Serviços de gravação de carimbos, exceto confecção",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8299707",
+      "codigo_formatado": "8299-7/07",
+      "descricao": "Salas de acesso à internet",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8299799",
+      "codigo_formatado": "8299-7/99",
+      "descricao": "Outras atividades de serviços prestados principalmente às empresas não especificadas anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8511200",
+      "codigo_formatado": "8511-2/00",
+      "descricao": "Educação infantil – creche",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8512100",
+      "codigo_formatado": "8512-1/00",
+      "descricao": "Educação infantil – pré-escola",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8513900",
+      "codigo_formatado": "8513-9/00",
+      "descricao": "Ensino fundamental",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8520100",
+      "codigo_formatado": "8520-1/00",
+      "descricao": "Ensino médio",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8531700",
+      "codigo_formatado": "8531-7/00",
+      "descricao": "Educação superior – graduação",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8532500",
+      "codigo_formatado": "8532-5/00",
+      "descricao": "Educação superior – graduação e pós-graduação",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8533300",
+      "codigo_formatado": "8533-3/00",
+      "descricao": "Educação superior – pós-graduação e extensão",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8541400",
+      "codigo_formatado": "8541-4/00",
+      "descricao": "Educação profissional de nível técnico",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8542200",
+      "codigo_formatado": "8542-2/00",
+      "descricao": "Educação profissional de nível tecnológico",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8550302",
+      "codigo_formatado": "8550-3/02",
+      "descricao": "Atividades de apoio à educação, exceto caixas escolares",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8591100",
+      "codigo_formatado": "8591-1/00",
+      "descricao": "Ensino de esportes",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8592901",
+      "codigo_formatado": "8592-9/01",
+      "descricao": "Ensino de dança",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8592902",
+      "codigo_formatado": "8592-9/02",
+      "descricao": "Ensino de artes cênicas, exceto dança",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8592903",
+      "codigo_formatado": "8592-9/03",
+      "descricao": "Ensino de música",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8592999",
+      "codigo_formatado": "8592-9/99",
+      "descricao": "Ensino de arte e cultura não especificado anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8593700",
+      "codigo_formatado": "8593-7/00",
+      "descricao": "Ensino de idiomas",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8599601",
+      "codigo_formatado": "8599-6/01",
+      "descricao": "Formação de condutores",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8599602",
+      "codigo_formatado": "8599-6/02",
+      "descricao": "Cursos de pilotagem",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8599603",
+      "codigo_formatado": "8599-6/03",
+      "descricao": "Treinamento em informática",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8599604",
+      "codigo_formatado": "8599-6/04",
+      "descricao": "Treinamento em desenvolvimento profissional e gerencial",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8599605",
+      "codigo_formatado": "8599-6/05",
+      "descricao": "Cursos preparatórios para concursos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8599699",
+      "codigo_formatado": "8599-6/99",
+      "descricao": "Outras atividades de ensino não especificadas anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8610101",
+      "codigo_formatado": "8610-1/01",
+      "descricao": "Atividades de atendimento hospitalar, exceto pronto-socorro e unidades para atendimento a urgências",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8610102",
+      "codigo_formatado": "8610-1/02",
+      "descricao": "Atividades de atendimento em pronto-socorro e unidades hospitalares para atendimento a urgências",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8621601",
+      "codigo_formatado": "8621-6/01",
+      "descricao": "UTI móvel",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8621602",
+      "codigo_formatado": "8621-6/02",
+      "descricao": "Serviços móveis de atendimento a urgências, exceto por UTI móvel",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8622400",
+      "codigo_formatado": "8622-4/00",
+      "descricao": "Serviços de remoção de pacientes, exceto os serviços móveis de atendimento a urgências",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8630501",
+      "codigo_formatado": "8630-5/01",
+      "descricao": "Atividade médica ambulatorial com recursos para realização de procedimentos cirúrgicos",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8630502",
+      "codigo_formatado": "8630-5/02",
+      "descricao": "Atividade médica ambulatorial com recursos para realização de exames complementares",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8630503",
+      "codigo_formatado": "8630-5/03",
+      "descricao": "Atividade médica ambulatorial restrita a consultas",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8630504",
+      "codigo_formatado": "8630-5/04",
+      "descricao": "Atividade odontológica",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8630506",
+      "codigo_formatado": "8630-5/06",
+      "descricao": "Serviços de vacinação e imunização humana",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8630507",
+      "codigo_formatado": "8630-5/07",
+      "descricao": "Atividades de reprodução humana assistida",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8630599",
+      "codigo_formatado": "8630-5/99",
+      "descricao": "Atividades de atenção ambulatorial não especificadas anteriormente",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8640201",
+      "codigo_formatado": "8640-2/01",
+      "descricao": "Laboratórios de anatomia patológica e citológica",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8640202",
+      "codigo_formatado": "8640-2/02",
+      "descricao": "Laboratórios clínicos",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8640203",
+      "codigo_formatado": "8640-2/03",
+      "descricao": "Serviços de diálise e nefrologia",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8640204",
+      "codigo_formatado": "8640-2/04",
+      "descricao": "Serviços de tomografia",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8640205",
+      "codigo_formatado": "8640-2/05",
+      "descricao": "Serviços de diagnóstico por imagem com uso de radiação ionizante, exceto tomografia",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8640206",
+      "codigo_formatado": "8640-2/06",
+      "descricao": "Serviços de ressonância magnética",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8640207",
+      "codigo_formatado": "8640-2/07",
+      "descricao": "Serviços de diagnóstico por imagem sem uso de radiação ionizante, exceto ressonância magnética",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8640208",
+      "codigo_formatado": "8640-2/08",
+      "descricao": "Serviços de diagnóstico por registro gráfico – ECG, EEG e outros exames análogos",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8640209",
+      "codigo_formatado": "8640-2/09",
+      "descricao": "Serviços de diagnóstico por métodos ópticos – endoscopia e outros exames análogos",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8640210",
+      "codigo_formatado": "8640-2/10",
+      "descricao": "Serviços de quimioterapia",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8640211",
+      "codigo_formatado": "8640-2/11",
+      "descricao": "Serviços de radioterapia",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8640212",
+      "codigo_formatado": "8640-2/12",
+      "descricao": "Serviços de hemoterapia",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8640213",
+      "codigo_formatado": "8640-2/13",
+      "descricao": "Serviços de litotripsia",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8640214",
+      "codigo_formatado": "8640-2/14",
+      "descricao": "Serviços de bancos de células e tecidos humanos",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8640299",
+      "codigo_formatado": "8640-2/99",
+      "descricao": "Atividades de serviços de complementação diagnóstica e terapêutica não especificadas anteriormente",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8650001",
+      "codigo_formatado": "8650-0/01",
+      "descricao": "Atividades de enfermagem",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8650002",
+      "codigo_formatado": "8650-0/02",
+      "descricao": "Atividades de profissionais da nutrição",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8650003",
+      "codigo_formatado": "8650-0/03",
+      "descricao": "Atividades de psicologia e psicanálise",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8650004",
+      "codigo_formatado": "8650-0/04",
+      "descricao": "Atividades de fisioterapia",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8650005",
+      "codigo_formatado": "8650-0/05",
+      "descricao": "Atividades de terapia ocupacional",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8650006",
+      "codigo_formatado": "8650-0/06",
+      "descricao": "Atividades de fonoaudiologia",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8650007",
+      "codigo_formatado": "8650-0/07",
+      "descricao": "Atividades de terapia de nutrição enteral e parenteral",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8650099",
+      "codigo_formatado": "8650-0/99",
+      "descricao": "Atividades de profissionais da área de saúde não especificadas anteriormente",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8660700",
+      "codigo_formatado": "8660-7/00",
+      "descricao": "Atividades de apoio à gestão de saúde",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8690901",
+      "codigo_formatado": "8690-9/01",
+      "descricao": "Atividades de práticas integrativas e complementares em saúde humana",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8690902",
+      "codigo_formatado": "8690-9/02",
+      "descricao": "Atividades de banco de leite humano",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8690903",
+      "codigo_formatado": "8690-9/03",
+      "descricao": "Atividades de acupuntura",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8690904",
+      "codigo_formatado": "8690-9/04",
+      "descricao": "Atividades de podologia",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8690999",
+      "codigo_formatado": "8690-9/99",
+      "descricao": "Outras atividades de atenção à saúde humana não especificadas anteriormente",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8711501",
+      "codigo_formatado": "8711-5/01",
+      "descricao": "Clínicas e residências geriátricas",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "8711502",
+      "codigo_formatado": "8711-5/02",
+      "descricao": "Instituições de longa permanência para idosos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "8712300",
+      "codigo_formatado": "8712-3/00",
+      "descricao": "Atividades de fornecimento de infra-estrutura de apoio e assistência a paciente no domicílio",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9001901",
+      "codigo_formatado": "9001-9/01",
+      "descricao": "Produção teatral",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9001902",
+      "codigo_formatado": "9001-9/02",
+      "descricao": "Produção musical",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9001903",
+      "codigo_formatado": "9001-9/03",
+      "descricao": "Produção de espetáculos de dança",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9001904",
+      "codigo_formatado": "9001-9/04",
+      "descricao": "Produção de espetáculos circenses, de marionetes e similares",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9001905",
+      "codigo_formatado": "9001-9/05",
+      "descricao": "Produção de espetáculos de rodeios, vaquejadas e similares",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9001906",
+      "codigo_formatado": "9001-9/06",
+      "descricao": "Atividades de sonorização e de iluminação",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9001999",
+      "codigo_formatado": "9001-9/99",
+      "descricao": "Artes cênicas, espetáculos e atividades complementares não especificadas anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9002701",
+      "codigo_formatado": "9002-7/01",
+      "descricao": "Atividades de artistas plásticos, jornalistas independentes e escritores",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "9002702",
+      "codigo_formatado": "9002-7/02",
+      "descricao": "Restauração de obras de arte",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9003500",
+      "codigo_formatado": "9003-5/00",
+      "descricao": "Gestão de espaços para artes cênicas, espetáculos e outras atividades artísticas",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9101500",
+      "codigo_formatado": "9101-5/00",
+      "descricao": "Atividades de bibliotecas e arquivos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9102301",
+      "codigo_formatado": "9102-3/01",
+      "descricao": "Atividades de museus e de exploração de lugares e prédios históricos e atrações similares",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9102302",
+      "codigo_formatado": "9102-3/02",
+      "descricao": "Restauração e conservação de lugares e prédios históricos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9311500",
+      "codigo_formatado": "9311-5/00",
+      "descricao": "Gestão de instalações de esportes",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9313100",
+      "codigo_formatado": "9313-1/00",
+      "descricao": "Atividades de condicionamento físico",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "fator_r": true,
+      "aliquota_ref": "15.5",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/",
+      "anexos_nota": "Fator R → Anexo III e V (página Contabilizei)"
+    },
+    {
+      "codigo": "9319101",
+      "codigo_formatado": "9319-1/01",
+      "descricao": "Produção e promoção de eventos esportivos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9319199",
+      "codigo_formatado": "9319-1/99",
+      "descricao": "Outras atividades esportivas não especificadas anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9329802",
+      "codigo_formatado": "9329-8/02",
+      "descricao": "Exploração de boliches",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9329803",
+      "codigo_formatado": "9329-8/03",
+      "descricao": "Exploração de jogos de sinuca, bilhar e similares",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9329804",
+      "codigo_formatado": "9329-8/04",
+      "descricao": "Exploração de jogos eletrônicos recreativos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9329899",
+      "codigo_formatado": "9329-8/99",
+      "descricao": "Outras atividades de recreação e lazer não especificadas anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9511800",
+      "codigo_formatado": "9511-8/00",
+      "descricao": "Reparação e manutenção de computadores e de equipamentos periféricos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9512600",
+      "codigo_formatado": "9512-6/00",
+      "descricao": "Reparação e manutenção de equipamentos de comunicação",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9521500",
+      "codigo_formatado": "9521-5/00",
+      "descricao": "Reparação e manutenção de equipamentos eletroeletrônicos de uso pessoal e doméstico",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9529101",
+      "codigo_formatado": "9529-1/01",
+      "descricao": "Reparação de calçados, bolsas e artigos de viagem",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9529102",
+      "codigo_formatado": "9529-1/02",
+      "descricao": "Chaveiros",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9529103",
+      "codigo_formatado": "9529-1/03",
+      "descricao": "Reparação de relógios",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9529104",
+      "codigo_formatado": "9529-1/04",
+      "descricao": "Reparação de bicicletas, triciclos e outros veículos não-motorizados",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": false,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9529105",
+      "codigo_formatado": "9529-1/05",
+      "descricao": "Reparação de artigos do mobiliário",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9529106",
+      "codigo_formatado": "9529-1/06",
+      "descricao": "Reparação de jóias",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9529199",
+      "codigo_formatado": "9529-1/99",
+      "descricao": "Reparação e manutenção de outros objetos e equipamentos pessoais e domésticos não especificados anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9601701",
+      "codigo_formatado": "9601-7/01",
+      "descricao": "Lavanderias",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9601702",
+      "codigo_formatado": "9601-7/02",
+      "descricao": "Tinturarias",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9601703",
+      "codigo_formatado": "9601-7/03",
+      "descricao": "Toalheiros",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9602501",
+      "codigo_formatado": "9602-5/01",
+      "descricao": "Cabeleireiros, manicure e pedicure",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9602502",
+      "codigo_formatado": "9602-5/02",
+      "descricao": "Atividades de Estética e outros serviços de cuidados com a beleza",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9609202",
+      "codigo_formatado": "9609-2/02",
+      "descricao": "Agências matrimoniais",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9609205",
+      "codigo_formatado": "9609-2/05",
+      "descricao": "Atividades de sauna e banhos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9609206",
+      "codigo_formatado": "9609-2/06",
+      "descricao": "Serviços de tatuagem e colocação de piercing",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9609207",
+      "codigo_formatado": "9609-2/07",
+      "descricao": "Alojamento de animais domésticos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9609208",
+      "codigo_formatado": "9609-2/08",
+      "descricao": "Higiene e embelezamento de animais domésticos",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    },
+    {
+      "codigo": "9609299",
+      "codigo_formatado": "9609-2/99",
+      "descricao": "Outras atividades de serviços pessoais não especificadas anteriormente",
+      "anexos": [
+        "III"
+      ],
+      "fator_r": false,
+      "aliquota_ref": "6",
+      "atende_contabilizei": true,
+      "fonte": "contabilizei_tabela",
+      "url_tabela": "https://www.contabilizei.com.br/contabilidade-online/cnae/"
+    }
+  ],
+  "atualizado_fator_r_em": "2026-07-28T20:41:16.285Z",
+  "aviso_fator_r": "fator_r=true → anexos III+V (página Contabilizei; tabela às vezes omite V ou marca Fator R=Não)."
+}

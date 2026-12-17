@@ -1,0 +1,89 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "203",
+  "metadata": {
+    "bloco_normativo": "servicos_financeiros",
+    "tema": "Regime específico de serviços financeiros",
+    "papel": "direito_credito",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "direito_credito",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Crédito do arrendatário no regime regular, fora do específico, acompanha pagamento efetivo das contraprestações e residual, pela mesma alíquota do serviço. Contrato, natureza operacional/financeira, pagamentos e tributo devido são gates."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "203",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 203.\nO contratante de arrendamento mercantil que seja contribuinte do IBS\ne da CBS sujeito ao regime regular e não esteja sujeito ao regime\nespecífico desta Seção poderá aproveitar créditos desses tributos com\nbase no valor das parcelas das contraprestações do arrendamento\nmercantil e do valor residual do bem, na medida do efetivo pagamento,\npelo regime de caixa, pela mesma alíquota devida sobre esses serviços.\nSeção V\nDa Administração de Consórcio"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "O contratante de arrendamento mercantil que seja contribuinte do IBS e da CBS sujeito ao regime regular e não esteja sujeito ao regime específico desta Seção poderá aproveitar créditos desses tributos com base no valor das parcelas das contraprestações do arrendamento mercantil e do valor residual…"
+    ],
+    "duvida": [
+      "Comprovar pagamento e alíquota devida."
+    ],
+    "excluido": [],
+    "gates": [
+      "Comprovar pagamento e alíquota devida."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Crédito do arrendatário no regime regular, fora do específico, acompanha pagamento efetivo das contraprestações e residual, pela mesma alíquota do serviço.",
+    "explicacao_cliente": "Art. 203: Crédito do arrendatário no regime regular, fora do específico, acompanha pagamento efetivo das contraprestações e residual, pela mesma alíquota do serviço. Contrato, natureza operacional/financeira, pagamentos e tributo devido são gates. A aplicação depende da confirmação dos documentos e gates indicados.",
+    "documentos_para_confirmar": [
+      "Comprovar pagamento e alíquota devida."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada localmente, confrontada com alterações da LC 227/2026.",
+      "Fontes oficiais do Planalto em base_normativa, consultadas em 2026-08-19."
+    ],
+    "decisoes": [
+      "Crédito do arrendatário no regime regular, fora do específico, acompanha pagamento efetivo das contraprestações e residual, pela mesma alíquota do serviço.",
+      "Contrato, natureza operacional/financeira, pagamentos e tributo devido são gates."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Comprovar pagamento e alíquota devida.",
+    "Manter fora do motor até revisão humana e autorização expressa."
+  ]
+}

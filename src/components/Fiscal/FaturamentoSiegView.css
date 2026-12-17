@@ -1,0 +1,674 @@
+/**
+ * chip "API SIEG" embutido no Faturamento.
+ * Lote|Esta empresa = chips no stripLeading do painel (depois do Logs, com `|`).
+ * Pedido = .fatsieg-chrome--pedido (ritmo .eh-l3-strip · DESIGN §0.5).
+ * Body flush: .fat-hub-body--flush.
+ * .fatsieg-chrome--nav ainda usado por XML / API NFS-e (não pelo SIEG).
+ */
+
+.fatsieg-view {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  min-height: 0;
+  flex: 1;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  overflow: hidden;
+}
+
+/* Espelho de .ui-strip — mesma régua de faixa (globals.css · DESIGN §0.5) */
+.fatsieg-chrome {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--strip-gap-row);
+  padding: var(--strip-pad);
+  flex-shrink: 0;
+  width: 100%;
+  box-sizing: border-box;
+  border-bottom: var(--strip-border);
+  background: var(--strip-bg-view);
+  margin: 0;
+}
+
+.fatsieg-chrome--pedido {
+  background: var(--strip-bg-pedido);
+  min-height: 0;
+}
+
+.fatsieg-chrome--nav {
+  background: var(--strip-bg-nav);
+  flex-shrink: 0;
+  min-height: var(--strip-min-h);
+}
+
+.fatsieg-sub {
+  width: 100%;
+}
+
+.fatsieg-sub__spacer {
+  flex: 1;
+  min-width: 8px;
+}
+
+.fatsieg-view__body {
+  min-height: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: var(--body-pad);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.fatsieg-view__body--lote {
+  padding: var(--body-pad);
+  min-height: 0;
+}
+
+.fatsieg-lote__th-check,
+.fatsieg-lote__td-check {
+  width: 2rem;
+  text-align: center;
+  vertical-align: middle;
+  padding-left: 8px;
+  padding-right: 4px;
+}
+
+/* Checkbox do lote — marcado = verde (mesmo tom ✓ dos chips NF-e / Emitidas) */
+.fatsieg-lote__check {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  vertical-align: middle;
+  cursor: pointer;
+  border: 1.5px solid var(--border-strong, var(--border));
+  border-radius: 3px;
+  background: transparent;
+  box-shadow: none;
+  accent-color: transparent;
+  position: relative;
+}
+
+.fatsieg-lote__check:hover:not(:disabled) {
+  border-color: var(--success);
+}
+
+.fatsieg-lote__check:checked {
+  border-color: var(--success);
+  background: var(--success-soft);
+}
+
+.fatsieg-lote__check:checked::after {
+  content: '✓';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -52%);
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--success);
+}
+
+.fatsieg-lote__check:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.fatsieg-lote__check:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--success) 55%, transparent);
+  outline-offset: 2px;
+}
+
+.fatsieg-lote__th-num,
+.fatsieg-lote__td-num {
+  width: 3.2rem;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.fatsieg-lote__th-rbt,
+.fatsieg-lote__td-rbt {
+  width: 4.2rem;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  cursor: default;
+}
+
+.fatsieg-lote__td-rbt {
+  font-weight: 700;
+  font-size: var(--fs-xs, var(--fs-sm));
+}
+
+.fatsieg-lote__td-rbt--ok {
+  color: var(--success);
+}
+
+.fatsieg-lote__td-rbt--parcial {
+  color: var(--warning);
+}
+
+.fatsieg-lote__td-rbt--vazio {
+  color: var(--text-tertiary);
+  font-weight: 600;
+}
+
+.fatsieg-lote__enfileirar {
+  flex-shrink: 0;
+}
+
+/* —— Esta empresa —— */
+
+.fatsieg-unit {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  min-height: 0;
+  flex: 1;
+  max-height: 100%;
+}
+
+.fatsieg-unit__head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--card-head-gap);
+  flex-shrink: 0;
+  padding-bottom: 8px;
+}
+
+.fatsieg-unit__body {
+  min-height: 0;
+  flex: 1 1 auto;
+  max-height: none;
+  overflow-y: auto;
+  padding-right: 4px;
+  padding-bottom: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Importando/fim: body não rola — só o log dentro da caixa fixa */
+.fatsieg-unit__body:has(.sieg-rodando) {
+  overflow: hidden;
+  padding-bottom: 0;
+}
+
+.fatsieg-unit__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  margin-top: 0;
+  padding: 10px 0 4px;
+  border-top: 1px solid var(--border);
+  background: var(--bg-card);
+  position: relative;
+  z-index: 2;
+}
+
+.fatsieg-unit__footer .sieg-link {
+  margin-left: auto;
+}
+
+/* —— Lote —— */
+
+.fatsieg-lote {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  min-height: 0;
+  flex: 1;
+  overflow: hidden;
+}
+
+.fatsieg-lote__row {
+  width: 100%;
+}
+
+/* Check verde no chip ativo do pedido — o que está escolhido */
+.fatsieg-chrome--pedido .eh-chip-btn--on {
+  position: relative;
+  padding-left: 18px;
+}
+
+.fatsieg-chrome--pedido .eh-chip-btn--on::before {
+  content: '✓';
+  position: absolute;
+  left: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: var(--fs-xs);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--success);
+}
+
+.fatsieg-lote__chips-spacer {
+  flex: 1;
+  min-width: 8px;
+}
+
+.fatsieg-lote__date {
+  width: auto;
+  min-width: 118px;
+  padding: var(--ctrl-pad);
+  border-radius: var(--chip-radius);
+}
+
+.fatsieg-lote__ate {
+  font-size: var(--fs-strip);
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.fatsieg-lote__aviso {
+  margin: 0 0 8px;
+}
+
+.fatsieg-lote__aviso-link {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent, #c9a227);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.fatsieg-lote__aviso-link:hover {
+  color: var(--text-primary);
+}
+
+.fatsieg-lote__arquivo-wrap {
+  position: relative;
+  display: inline-flex;
+}
+
+.fatsieg-lote__arquivo-menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  z-index: 40;
+  min-width: 260px;
+  max-width: min(420px, 90vw);
+  margin: 0;
+  padding: 4px 0;
+  list-style: none;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md, 8px);
+  background: var(--bg-elevated, var(--bg-card));
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+.fatsieg-lote__arquivo-item {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+}
+
+.fatsieg-lote__arquivo-item--nova {
+  border-bottom: 1px solid var(--border);
+}
+
+.fatsieg-lote__arquivo-nova {
+  flex: 1 1 auto;
+  margin: 0;
+  padding: 8px 10px;
+  border: 0;
+  background: transparent;
+  color: var(--accent, #c9a227);
+  font: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  line-height: 1.3;
+}
+
+.fatsieg-lote__arquivo-nova:hover:not(:disabled) {
+  background: var(--bg-hover, rgba(255, 255, 255, 0.06));
+}
+
+.fatsieg-lote__arquivo-nova:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.fatsieg-lote__arquivo-vazio {
+  margin: 0;
+  padding: 8px 10px;
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+  line-height: 1.3;
+}
+
+.fatsieg-lote__arquivo-retomar {
+  flex: 1 1 auto;
+  margin: 0;
+  padding: 8px 10px;
+  border: 0;
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+  font-size: var(--fs-sm);
+  text-align: left;
+  cursor: pointer;
+  line-height: 1.3;
+}
+
+.fatsieg-lote__arquivo-retomar:hover {
+  background: var(--bg-hover, rgba(255, 255, 255, 0.06));
+}
+
+.fatsieg-lote__arquivo-excluir {
+  flex: none;
+  width: 32px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.fatsieg-lote__arquivo-excluir:hover {
+  color: var(--text-primary);
+  background: var(--bg-hover, rgba(255, 255, 255, 0.06));
+}
+
+.fatsieg-lote__conflito {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin: 0 0 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md, 8px);
+  background: var(--bg-elevated, var(--bg-card));
+}
+
+.fatsieg-lote__conflito-txt {
+  margin: 0;
+  flex: 1 1 200px;
+  font-size: var(--fs-sm);
+  color: var(--text-primary);
+  line-height: 1.35;
+}
+
+.fatsieg-lote__conflito-acoes {
+  flex: none;
+}
+
+.fatsieg-lote__painel {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  min-height: 0;
+  flex: 1;
+  margin-top: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md, 8px);
+  background: var(--bg-card);
+  overflow: hidden;
+}
+
+.fatsieg-lote__barra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  padding: var(--strip-pad);
+  border-bottom: var(--strip-border);
+  flex-shrink: 0;
+}
+
+.fatsieg-lote__barra--prog {
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.fatsieg-lote__acoes {
+  flex: none;
+}
+
+.fatsieg-lote__prog {
+  flex: 1 1 160px;
+  min-width: 140px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.fatsieg-lote__prog-label {
+  margin: 0;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  color: var(--accent-text, var(--accent));
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fatsieg-lote__prog-track {
+  height: 3px;
+  width: 100%;
+  border-radius: 999px;
+  background: var(--border-solid, var(--border));
+  overflow: hidden;
+}
+
+.fatsieg-lote__prog-fill {
+  height: 100%;
+  width: 0;
+  border-radius: inherit;
+  background: var(--accent);
+  transition: width 0.25s ease;
+}
+
+.fatsieg-lote__prog-fill--pulse {
+  width: 28% !important;
+  animation: fatsieg-lote-prog-pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes fatsieg-lote-prog-pulse {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(280%); }
+}
+
+.fatsieg-lote__barra-titulo {
+  font-size: var(--fs-strip-label);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+  color: var(--text-tertiary);
+}
+
+.fatsieg-lote__tabela-wrap {
+  min-height: 0;
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: auto;
+}
+
+.fatsieg-lote__tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-sm);
+  color: var(--text-primary);
+}
+
+.fatsieg-lote__tabela th {
+  text-align: left;
+  font-size: var(--fs-2xs, var(--fs-xs));
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-tertiary);
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-elevated, var(--bg-card));
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.fatsieg-lote__tabela td {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border-subtle, var(--border));
+  vertical-align: middle;
+  font-variant-numeric: tabular-nums;
+}
+
+.fatsieg-lote__tabela tbody tr:hover td {
+  background: var(--bg-card-hover, var(--bg-elevated));
+}
+
+.fatsieg-lote__num {
+  font-weight: 700;
+  color: var(--accent-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.fatsieg-lote__vazio {
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  padding: 28px 16px !important;
+}
+
+.fatsieg-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: var(--fs-2xs, var(--fs-xs));
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+
+.fatsieg-pill--ok {
+  background: var(--success-soft);
+  border-color: var(--success-border);
+  color: var(--success);
+}
+
+.fatsieg-pill--aviso {
+  background: var(--warning-soft);
+  border-color: var(--warning-border);
+  color: var(--warning);
+}
+
+.fatsieg-pill--erro {
+  background: var(--error-soft);
+  border-color: var(--error-border);
+  color: var(--error);
+}
+
+.fatsieg-pill--neutro {
+  background: var(--bg-well);
+  border-color: var(--border);
+  color: var(--text-secondary);
+}
+
+.fatsieg-pill--ativo {
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  border-color: var(--accent-border, var(--accent));
+  color: var(--accent-text, var(--accent));
+}
+
+.fatsieg-lote__tr--ativa td {
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+}
+
+.fatsieg-lote__tr--clicavel {
+  cursor: pointer;
+}
+
+.fatsieg-lote__tr--clicavel:focus-visible td {
+  outline: 1px solid var(--accent);
+  outline-offset: -1px;
+}
+
+.fatsieg-lote__tr--aberta td {
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+
+.fatsieg-lote__tr-log > td {
+  padding: 0 12px 10px;
+  border-bottom: 1px solid var(--border-subtle, var(--border));
+  background: transparent;
+  vertical-align: top;
+}
+
+.fatsieg-lote__tr-log:hover > td {
+  background: transparent;
+}
+
+.fatsieg-lote__sublog {
+  max-height: min(52vh, 420px);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 4px 0 0;
+  gap: 8px;
+}
+
+.fatsieg-lote__sublog .sieg-log {
+  flex: 1;
+  min-height: 0;
+  max-height: min(36vh, 280px);
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.fatsieg-lote__sublog-vazio {
+  margin: 0;
+  padding: 6px 0 2px;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.fatsieg-lote__sublog-acoes {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 0 4px;
+}
+
+.fatsieg-lote__sublog-acoes .sieg-erros--divergencia {
+  max-height: 120px;
+}
+
+.fatsieg-lote__btn-reimportar {
+  align-self: flex-start;
+}
+
+.fatsieg-lote .eh-l3-chips__sep {
+  width: 1px;
+  height: 18px;
+  background: var(--border);
+  opacity: 0.9;
+  margin: 0 4px;
+}

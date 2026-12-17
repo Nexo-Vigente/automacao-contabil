@@ -1,0 +1,152 @@
+{
+  "tema": "reforma_tributaria",
+  "nome": "Reforma Tributária – Visão Geral",
+  "atualizado_em": "2026-08-07",
+  "resumo": "Reforma do consumo instituída pela EC 132/2023 e regulada pela LC 214/2025 + LC 227/2026: IVA dual (IBS + CBS), Imposto Seletivo (IS), transição 2026–2033. A LC 227 institui o CGIBS, o processo administrativo do IBS e normas gerais de ITCMD, além de alterar a LC 214. Em 2026 vigora destaque obrigatório de CBS e IBS em documentos fiscais com período educativo/testes (Ato Conjunto RFB/CGIBS nº 1/2025).",
+  "pilares": [
+    {
+      "sigla": "IBS",
+      "nome": "Imposto sobre Bens e Serviços",
+      "competencia": "Estados, DF e Municípios (Comitê Gestor do IBS - CGIBS)",
+      "substitui": "ICMS e ISS (de forma faseada até 2033)",
+      "objetivo": "Unificar tributação sobre consumo em nível subnacional"
+    },
+    {
+      "sigla": "CBS",
+      "nome": "Contribuição sobre Bens e Serviços",
+      "competencia": "União (Receita Federal)",
+      "substitui": "PIS, COFINS e parte do IPI (faseadamente até 2033)",
+      "objetivo": "Simplificar tributação federal sobre consumo"
+    },
+    {
+      "sigla": "IS",
+      "nome": "Imposto Seletivo",
+      "competencia": "União",
+      "substitui": "Parte do papel extrafiscal do IPI",
+      "objetivo": "Desincentivar consumo de produtos nocivos (saúde/meio ambiente)"
+    }
+  ],
+  "cronograma_resumido": [
+    {
+      "ano": "2026",
+      "fase": "Início operacional e testes",
+      "detalhes": "Destaque obrigatório de CBS (0,9%) e IBS (0,1%) em NF-e, NFC-e, CT-e, NFS-e e demais documentos fiscais eletrônicos; período educativo sem penalidades até 4º mês após publicação dos regulamentos; apuração meramente informativa"
+    },
+    {
+      "ano": "2027",
+      "fase": "Entrada em vigor da CBS",
+      "detalhes": "CBS passa a substituir PIS/COFINS; aumento gradual das alíquotas de CBS e IBS"
+    },
+    {
+      "ano": "2029",
+      "fase": "Início da redução do ICMS/ISS",
+      "detalhes": "Primeira redução de 10% nas bases de ICMS e ISS"
+    },
+    {
+      "ano": "2030",
+      "fase": "Continuação da transição",
+      "detalhes": "Segunda redução de 10% nas bases de ICMS e ISS"
+    },
+    {
+      "ano": "2033",
+      "fase": "Conclusão da transição",
+      "detalhes": "Extinção completa de PIS, COFINS, ICMS e ISS; IBS e CBS em regime pleno"
+    }
+  ],
+  "novidades_2026": [
+    "Ato Conjunto RFB/CGIBS nº 1 de 22/12/2025: período educativo em 2026 sem aplicação de penalidades",
+    "Apuração assistida: fisco consolida débitos/créditos automaticamente a partir dos documentos eletrônicos",
+    "Pessoas físicas sujeitas a CBS/IBS deverão inscrever-se no CNPJ a partir de julho/2026",
+    "Ajuste obrigatório de ERPs e sistemas para emissão de documentos fiscais com campos de IBS/CBS",
+    "Ambiente de homologação disponível para testes"
+  ],
+  "leis_principais": [
+    {
+      "norma": "EC 132/2023",
+      "tipo": "Emenda Constitucional",
+      "descricao": "Institui a reforma do consumo: IBS, CBS e IS; cronograma de transição 2026-2033",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm"
+    },
+    {
+      "norma": "LC 214/2025",
+      "tipo": "Lei Complementar",
+      "data": "16/01/2025",
+      "descricao": "Normas gerais do IBS, CBS e IS; definições, regras de transição, alíquotas iniciais e apuração",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp214.htm"
+    },
+    {
+      "norma": "LC 227/2026",
+      "tipo": "Lei Complementar",
+      "data": "13/01/2026",
+      "descricao": "Institui o CGIBS; processo administrativo e distribuição do IBS; normas gerais de ITCMD; altera a LC 214/2025 (origem: PLP 108/2024)",
+      "arquivo_local": "backend/data/base_legal/federal/LC_227_2026.txt",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    },
+    {
+      "norma": "Lei 14.789/2023",
+      "tipo": "Lei Federal",
+      "descricao": "Disposições sobre o IVA dual e regime de transição da reforma tributária",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14789.htm"
+    },
+    {
+      "norma": "Ato Conjunto RFB/CGIBS nº 1/2025",
+      "tipo": "Ato Normativo",
+      "data": "22/12/2025",
+      "descricao": "Obrigações acessórias para 2026; período educativo sem penalidades até 4º mês após publicação dos regulamentos",
+      "arquivo_local": "backend/data/base_legal/infralegais/ATO_CONJUNTO_RFB_CGIBS_1_2025.txt",
+      "fonte_url": "https://www.in.gov.br/en/web/dou/-/ato-conjunto-rfb/cgibs-n-1-de-22-de-dezembro-de-2025-677624586"
+    },
+    {
+      "norma": "Decreto nº 12.955/2026",
+      "tipo": "Decreto",
+      "data": "29/04/2026",
+      "descricao": "Regulamento da CBS",
+      "arquivo_local": "backend/data/base_legal/infralegais/DECRETO_12955_2026.txt",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm"
+    },
+    {
+      "norma": "Resolução CGIBS nº 6/2026",
+      "tipo": "Resolução",
+      "data": "30/04/2026",
+      "descricao": "Regulamento do IBS",
+      "arquivo_local": "backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_6_2026.txt",
+      "fonte_url": "https://cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf"
+    },
+    {
+      "norma": "Portaria Conjunta MF/CGIBS nº 7/2026",
+      "tipo": "Portaria Conjunta",
+      "data": "30/04/2026",
+      "descricao": "Reconhece disposições comuns CBS+IBS nos regulamentos",
+      "arquivo_local": "backend/data/base_legal/infralegais/PORTARIA_CONJUNTA_MF_CGIBS_7_2026.txt",
+      "fonte_url": "https://www.cgibs.gov.br/upload/arquivos/202604/30094136-sei-mgi-60959979-portaria-conjunta.pdf"
+    },
+    {
+      "norma": "Decreto nº 13.075/2026",
+      "tipo": "Decreto",
+      "data": "21/07/2026",
+      "descricao": "Altera o Decreto 12.955 (CNPJ/DF-e de PF e produtor rural a partir de 2027)",
+      "arquivo_local": "backend/data/base_legal/infralegais/DECRETO_13075_2026.txt",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13075.htm"
+    }
+  ],
+  "links_oficiais": [
+    {
+      "titulo": "Portal Reforma do Consumo - Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-consumo"
+    },
+    {
+      "titulo": "Orientações para 2026 - Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-consumo/orientacoes-2026"
+    },
+    {
+      "titulo": "Comitê Gestor do IBS (CGIBS)",
+      "url": "https://cgibs.gov.br/"
+    },
+    {
+      "titulo": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.fazenda.gov.br/"
+    }
+  ],
+  "fonte": "EC 132/2023 | LC 214/2025 | LC 227/2026 | Decreto 12.955/2026 | Resolução CGIBS 6/2026 | Ato Conjunto RFB/CGIBS 1/2025 | Receita Federal | CGIBS",
+  "fonte_url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-consumo"
+}

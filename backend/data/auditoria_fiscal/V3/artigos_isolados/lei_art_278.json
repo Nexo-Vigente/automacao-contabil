@@ -1,0 +1,101 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "278",
+  "metadata": {
+    "bloco_normativo": "hotelaria_parques",
+    "tema": "Hotelaria e parques",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "definicao_hotelaria",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Hotelaria compreende alojamento temporário e serviços incluídos na hospedagem, inclusive imóvel residencial mobiliado. Unidades autônomas não afastam o regime se a destinação funcional for exclusivamente hospedagem."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "278",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 278.\nPara efeitos do disposto nesta Lei Complementar, considera-se\nserviço de hotelaria o fornecimento de alojamento temporário, bem como\nde outros serviços incluídos no valor cobrado pela hospedagem, em:\nI - unidades\nde uso exclusivo dos hóspedes, por estabelecimento destinado a essa\nfinalidade; ou\nII - imóvel\nresidencial mobiliado, ainda que de uso não exclusivo dos hóspedes.\nParágrafo\núnico. Não descaracteriza o fornecimento de serviços de hotelaria a\ndivisão do empreendimento em unidades hoteleiras, assim entendida a\natribuição de natureza jurídica autônoma às unidades habitacionais que o\ncompõem, sob titularidade de diversas pessoas, desde que sua destinação\nfuncional seja exclusivamente a de hospedagem."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "Não descaracteriza o fornecimento de serviços de hotelaria a divisão do empreendimento em unidades hoteleiras, assim entendida a atribuição de natureza jurídica autônoma às unidades habitacionais que o compõem, sob titularidade de diversas pessoas, desde que sua destinação funcional seja exclusivamente a de hospedagem."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Define os serviços e unidades considerados hotelaria.",
+    "explicacao_cliente": "Define os serviços e unidades considerados hotelaria. A aplicação depende da leitura conjunta das condições e remissões expressas, com validação do contador responsável.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e memória de cálculo da operação"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex - reauditoria material"
+    ],
+    "evidencias": [
+      "Texto compilado local preservado integralmente",
+      "Resumo, gates e remissões derivados do próprio artigo"
+    ],
+    "decisoes": [
+      "Hospedagem deve ser temporária; imóvel residencial mobiliado pode entrar.",
+      "Condomínio/unidade autônoma só entra com destinação funcional exclusivamente hoteleira."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar contrato, período e destinação funcional exclusiva da hospedagem.",
+    "Integração técnica futura."
+  ],
+  "leitura_operacional": {
+    "objeto": "Define os serviços e unidades considerados hotelaria.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "Não descaracteriza o fornecimento de serviços de hotelaria a divisão do empreendimento em unidades hoteleiras, assim entendida a atribuição de natureza jurídica autônoma às unidades habitacionais que o compõem, sob titularidade de diversas pessoas, desde que sua destinação funcional seja exclusivamente a de hospedagem."
+    ],
+    "remissoes_expressas": [],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

@@ -1,0 +1,897 @@
+.cadastro-page {
+  width: 100%;
+}
+
+/* Com preview aberto: app-main não rola — scroll só na tabela */
+.app-main:has(.cadastro-page--lote) {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main:has(.cadastro-page--lote) .cadastro-page--lote {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.cadastro-page__title {
+  font-size: var(--fs-2xl);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 8px 0;
+  flex-shrink: 0;
+}
+
+.cadastro-page__subtitle {
+  font-size: var(--fs-lg);
+  color: var(--text-secondary);
+  margin: 0 0 24px 0;
+  flex-shrink: 0;
+}
+
+.cadastro-page__info {
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+  margin: 0 0 20px 0;
+  padding: 12px 16px;
+  background: rgba(191, 161, 74, 0.08);
+  border-radius: var(--radius);
+  border-left: 3px solid var(--accent);
+}
+
+/* Busca CNPJ */
+.cadastro-form--busca {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin-bottom: 8px;
+  max-width: 920px;
+  flex-shrink: 0;
+}
+
+.cadastro-form--cpf { margin-top: 12px; }
+.cadastro-form--cpf .cadastro-form__row {
+  display: grid;
+  grid-template-columns: 220px minmax(280px, 1fr) auto;
+  align-items: end;
+}
+.cadastro-cpf__head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.cadastro-cpf__head > div { display: flex; flex-direction: column; gap: 2px; }
+.cadastro-cpf__head strong { color: var(--text-primary); font-size: var(--fs-lg); }
+.cadastro-cpf__head span { color: var(--text-secondary); font-size: var(--fs-sm); }
+.cadastro-cpf__campo { display: flex; min-width: 0; flex-direction: column; gap: 6px; color: var(--text-secondary); font-size: var(--fs-sm); }
+.cadastro-form--cpf .cadastro-form__input { width: 100%; min-width: 0; flex: 0 0 auto; }
+.cadastro-cpf__nota { margin: 10px 0 0; color: var(--text-secondary); font-size: var(--fs-xs); }
+
+.cadastro-form__label {
+  display: block;
+  font-size: var(--fs-md);
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.cadastro-form__row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.cadastro-form__input {
+  flex: 1 1 220px;
+  min-width: 180px;
+  padding: 10px 14px;
+  font-size: var(--fs-lg);
+  color: var(--text-primary);
+  background: var(--bg-main);
+  border: 1px solid var(--bg-sidebar);
+  border-radius: var(--radius);
+  outline: none;
+}
+
+.cadastro-form__input:focus {
+  border-color: var(--accent);
+}
+
+.cadastro-form__input::placeholder {
+  color: var(--text-secondary);
+  opacity: 0.8;
+}
+
+.cadastro-form__btn {
+  padding: 10px 20px;
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  color: var(--bg-main);
+  background: var(--accent);
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.cadastro-form__btn:hover:not(:disabled) {
+  filter: brightness(1.1);
+}
+
+.cadastro-form__btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.cadastro-redirect {
+  position: fixed;
+  z-index: 1200;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: var(--space-4);
+  background: color-mix(in srgb, var(--bg-main) 72%, transparent);
+  backdrop-filter: blur(3px);
+}
+
+.cadastro-redirect__box {
+  display: flex;
+  min-width: min(360px, calc(100vw - (2 * var(--space-4))));
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  box-shadow: var(--shadow-card);
+  color: var(--text-primary);
+}
+
+.cadastro-redirect__box > div {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.cadastro-redirect__box strong { font-size: var(--fs-lg); }
+
+.cadastro-redirect__box span:not(.cadastro-redirect__spinner) {
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.cadastro-redirect__spinner {
+  width: 28px;
+  height: 28px;
+  flex: 0 0 auto;
+  border: 3px solid var(--accent-soft);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: cadastro-redirect-spin .7s linear infinite;
+}
+
+@keyframes cadastro-redirect-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cadastro-redirect__spinner { animation-duration: 1.4s; }
+}
+
+.cadastro-form__btn--pdf {
+  color: var(--text-primary);
+  background: var(--bg-main);
+  border: 1px solid var(--border-solid, var(--bg-sidebar));
+  cursor: pointer;
+}
+
+.cadastro-form__btn--pdf:hover:not(.is-disabled) { border-color: var(--accent-border, var(--accent)); color: var(--text-primary); }
+.cadastro-form__btn--pdf.is-disabled { opacity: 0.6; pointer-events: none; }
+
+.cadastro-pdf__hint {
+  margin: 0 0 16px;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  max-width: 920px;
+  flex-shrink: 0;
+}
+
+.cadastro-anexos-pendentes {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 640px;
+}
+
+.cadastro-anexos-pendentes__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 10px;
+  border: 1px solid var(--border-subtle, rgba(255,255,255,0.08));
+  border-radius: 8px;
+  font-size: var(--fs-md);
+}
+
+.cadastro-anexos-pendentes__item span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cadastro-anexos-pendentes__remove {
+  flex-shrink: 0;
+  background: transparent;
+  border: 1px solid var(--border-subtle, rgba(255,255,255,0.12));
+  color: var(--text-secondary);
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: var(--fs-sm);
+  cursor: pointer;
+}
+
+.cadastro-anexos-pendentes__remove:hover:not(:disabled) {
+  color: var(--error);
+  border-color: rgba(248, 113, 113, 0.45);
+}
+
+.cadastro-form__msg-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.cadastro-form__error {
+  margin: 0;
+  font-size: var(--fs-md);
+  color: var(--error);
+  display: inline;
+}
+
+.cadastro-form__cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: var(--accent, var(--accent));
+  color: #1a1a1a;
+  font-size: var(--fs-md);
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 10px;
+  white-space: nowrap;
+  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.cadastro-form__cta-btn:hover {
+  background: var(--accent-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(191, 161, 74, 0.3);
+}
+
+/* Bloco de dados preenchidos */
+.cadastro-form--dados {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.cadastro-section {
+  margin-bottom: 28px;
+}
+
+.cadastro-section:last-child {
+  margin-bottom: 0;
+}
+
+.cadastro-section__title {
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 0 0 16px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(191, 161, 74, 0.3);
+}
+
+.cadastro-section__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px 24px;
+}
+
+.cadastro-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cadastro-field--block {
+  margin-top: 12px;
+}
+
+.cadastro-field__label {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.cadastro-field__value {
+  font-size: var(--fs-lg);
+  color: var(--text-primary);
+}
+
+.cadastro-field__value--accent {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.cadastro-field__value--com-acao,
+.cadastro-list__item--com-acao {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.cadastro-list__item--com-acao {
+  list-style: disc;
+}
+
+.cadastro-section__hint {
+  margin: 0 0 12px;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.empresa-cnae-contabilizei {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 auto;
+  border: 1px solid var(--accent-border, rgba(191, 161, 74, 0.45));
+  border-radius: 6px;
+  color: var(--accent-text, #e8c874);
+  text-decoration: none;
+  font-size: var(--fs-lg);
+  line-height: 1;
+}
+
+.empresa-cnae-contabilizei:hover {
+  border-color: var(--accent, #bfa14a);
+  background: var(--accent-soft, rgba(191, 161, 74, 0.12));
+}
+
+.cadastro-list {
+  margin: 0;
+  padding-left: 20px;
+  font-size: var(--fs-md);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+.cadastro-list li {
+  margin-bottom: 4px;
+}
+
+/* QSA */
+.cadastro-qsa {
+  overflow-x: auto;
+  margin-top: 12px;
+}
+
+.cadastro-qsa__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-md);
+}
+
+.cadastro-qsa__table th,
+.cadastro-qsa__table td {
+  padding: 10px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--bg-sidebar);
+}
+
+.cadastro-qsa__table th {
+  font-weight: 600;
+  color: var(--accent);
+  background: rgba(191, 161, 74, 0.08);
+}
+
+.cadastro-qsa__table td {
+  color: var(--text-primary);
+}
+
+.cadastro-qsa__table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+/* ——— APENAS MOBILE ——— */
+@media (max-width: 768px) {
+  .cadastro-form--cpf .cadastro-form__row {
+    grid-template-columns: 1fr;
+    align-items: stretch;
+  }
+
+  .cadastro-page__title {
+    font-size: var(--fs-xl);
+  }
+
+  .cadastro-page__subtitle {
+    font-size: var(--fs-md);
+    margin-bottom: 18px;
+  }
+
+  .cadastro-page__info {
+    font-size: var(--fs-sm);
+    padding: 10px 14px;
+    margin-bottom: 16px;
+  }
+
+  .cadastro-form--busca {
+    padding: 16px 18px;
+    margin-bottom: 18px;
+    max-width: 100%;
+  }
+
+  .cadastro-form__label {
+    font-size: var(--fs-sm);
+    margin-bottom: 6px;
+  }
+
+  .cadastro-form__row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .cadastro-form__input {
+    min-width: 0;
+    padding: 10px 12px;
+    font-size: var(--fs-md);
+  }
+
+  .cadastro-form__btn {
+    width: 100%;
+    padding: 10px 16px;
+    font-size: var(--fs-md);
+  }
+
+  .cadastro-form__error {
+    font-size: var(--fs-md);
+  }
+
+  .cadastro-form__cta-btn {
+    font-size: var(--fs-sm);
+    padding: 6px 10px;
+  }
+
+  .cadastro-form--dados {
+    padding: 18px 16px;
+  }
+
+  .cadastro-section {
+    margin-bottom: 20px;
+  }
+
+  .cadastro-section__title {
+    font-size: var(--fs-md);
+    margin-bottom: 12px;
+  }
+
+  .cadastro-section__grid {
+    grid-template-columns: 1fr;
+    gap: 12px 0;
+  }
+
+  .cadastro-field__value {
+    font-size: var(--fs-md);
+  }
+
+  .cadastro-qsa {
+    margin: 0 -4px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .cadastro-qsa__table {
+    font-size: var(--fs-md);
+  }
+
+  .cadastro-qsa__table th,
+  .cadastro-qsa__table td {
+    padding: 8px 10px;
+  }
+}
+
+/* Cadastro em lote — relação de empresas */
+.cadastro-lote {
+  margin: 16px 0 0;
+  max-width: 1040px;
+  padding: 16px 20px;
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  border: 1px solid var(--accent-border);
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+}
+
+.cadastro-lote--preview {
+  flex: 1;
+  max-width: none;
+  width: 100%;
+  margin-bottom: 0;
+}
+
+.cadastro-lote__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--card-head-gap);
+  margin-bottom: 12px;
+  flex-shrink: 0;
+}
+
+.cadastro-lote__title {
+  margin: 0;
+  font-size: var(--fs-xl);
+  font-weight: 600;
+  color: var(--accent-text);
+}
+
+.cadastro-lote__sub {
+  margin: 0;
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.cadastro-lote__box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  min-height: 0;
+  flex: 1;
+}
+
+.cadastro-lote__box--resultado {
+  flex: 0 0 auto;
+}
+
+.cadastro-lote__resultado {
+  margin-top: 8px;
+  padding: 4px 0 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cadastro-lote__resumo {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.cadastro-lote__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0 8px;
+  border-top: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.cadastro-lote__actions .ui-btn-primary:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.cadastro-lote__erros {
+  margin: 0;
+  padding: 12px 14px 12px 30px;
+  list-style: disc;
+  color: var(--error);
+  font-size: var(--fs-sm);
+  line-height: 1.45;
+  border: 1px solid var(--error-border);
+  border-radius: var(--radius);
+  background: var(--error-soft);
+}
+
+.cadastro-lote__erros li + li {
+  margin-top: 8px;
+}
+
+
+.cadastro-lote__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Badges do DESIGN.md — tokens de status (ainda não estavam no globals) */
+.cadastro-lote .ui-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-2xs);
+  font-weight: 600;
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  text-transform: none;
+  letter-spacing: 0.02em;
+  line-height: 1.3;
+}
+
+.cadastro-lote .ui-badge--ok {
+  color: var(--success);
+  background: var(--success-soft);
+  border-color: var(--success-border);
+}
+
+.cadastro-lote .ui-badge--warn {
+  color: var(--warning);
+  background: var(--warning-soft);
+  border-color: var(--warning-border);
+}
+
+.cadastro-lote .ui-badge--err {
+  color: var(--error);
+  background: var(--error-soft);
+  border-color: var(--error-border);
+}
+
+.cadastro-lote__ok {
+  color: var(--success);
+  font-weight: 600;
+}
+
+.cadastro-lote__table-wrap {
+  flex: 1;
+  min-height: 0;
+  max-height: none;
+  overflow: auto;
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+}
+
+.cadastro-lote__table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: var(--fs-sm);
+}
+
+.cadastro-lote__table th,
+.cadastro-lote__table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.cadastro-lote__table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: color-mix(in srgb, var(--bg-card) 92%, var(--accent-soft));
+  color: var(--accent-text);
+  font-weight: 600;
+  font-size: var(--fs-2xs);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid var(--accent-border);
+}
+
+.cadastro-lote__col-num {
+  width: 4.5rem;
+  white-space: nowrap;
+}
+
+.cadastro-lote__col-doc {
+  width: 11.5rem;
+  white-space: nowrap;
+}
+
+.cadastro-lote__col-status {
+  width: 8.5rem;
+  white-space: nowrap;
+}
+
+.cadastro-lote__col-acao {
+  width: 7rem;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.cadastro-lote__btn-uma {
+  padding: 5px 10px;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  color: var(--btn-primary-text, var(--bg-main));
+  background: var(--btn-primary-bg, var(--accent));
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.cadastro-lote__btn-uma:hover:not(:disabled) {
+  background: var(--btn-primary-hover-bg, var(--accent-hover));
+}
+
+.cadastro-lote__btn-uma:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.cadastro-lote__acao-ok {
+  color: var(--success);
+  font-weight: 700;
+}
+
+.cadastro-lote__acao-err {
+  color: var(--error);
+  font-weight: 700;
+}
+
+.cadastro-lote__acao-busy {
+  color: var(--warning);
+  font-weight: 700;
+}
+
+.cadastro-lote__acao-vazia {
+  color: var(--text-secondary);
+  opacity: 0.5;
+}
+
+.cadastro-lote__erro-linha {
+  display: block;
+  margin-top: 2px;
+  font-size: var(--fs-2xs);
+  color: var(--error);
+  line-height: 1.3;
+}
+
+.cadastro-lote__num {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  font-size: var(--fs-xs);
+  color: var(--accent-text);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+}
+
+.cadastro-lote__nome {
+  display: block;
+  color: var(--text-primary);
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.cadastro-lote__fantasia {
+  display: block;
+  margin-top: 2px;
+  font-size: var(--fs-2xs);
+  color: var(--text-secondary);
+  line-height: 1.3;
+}
+
+.cadastro-lote__cnpj {
+  font-variant-numeric: tabular-nums;
+  font-size: var(--fs-xs);
+  color: var(--text-secondary);
+  letter-spacing: 0.01em;
+}
+
+.cadastro-lote__row:nth-child(even) td {
+  background: color-mix(in srgb, var(--text-primary) 3%, transparent);
+}
+
+.cadastro-lote__row--novo td {
+  background: var(--success-soft);
+  border-bottom-color: var(--success-border);
+}
+
+.cadastro-lote__row--novo:nth-child(even) td {
+  background: color-mix(in srgb, var(--success-soft) 85%, var(--bg-card));
+}
+
+.cadastro-lote__row--criada td {
+  background: color-mix(in srgb, var(--success-soft) 55%, transparent);
+}
+
+.cadastro-lote__row--cadastrando td {
+  background: var(--warning-soft);
+  border-bottom-color: var(--warning-border);
+}
+
+.cadastro-lote__row--erro td {
+  background: var(--error-soft);
+  border-bottom-color: var(--error-border);
+}
+
+.cadastro-lote__row--ignorado_cpf td,
+.cadastro-lote__row--invalido td {
+  opacity: 0.78;
+}
+
+/* Badges de fonte CNPJ (abaixo da tabela, antes de cadastrar) */
+.cadastro-lote__fonte {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  margin: 12px 0 4px;
+}
+
+.cadastro-lote__fonte-label {
+  font-size: var(--fs-md, 0.9rem);
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.cadastro-lote__fonte-badge {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: var(--fs-sm, 0.85rem);
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, color 0.15s;
+}
+
+.cadastro-lote__fonte-badge:hover:not(:disabled) {
+  border-color: var(--accent, #c9a227);
+  color: var(--text-primary);
+}
+
+.cadastro-lote__fonte-badge.is-selected {
+  border-color: var(--accent, #c9a227);
+  background: color-mix(in srgb, var(--accent, #c9a227) 22%, transparent);
+  color: var(--text-primary);
+}
+
+.cadastro-lote__fonte-badge:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.cadastro-lote__fonte-hint {
+  font-size: var(--fs-sm, 0.8rem);
+  color: var(--text-secondary);
+}
+
+.cadastro-busca__fonte {
+  margin: 10px 0 0;
+}
+

@@ -1,0 +1,78 @@
+{
+  "schema": "serv_art_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "134",
+  "metadata": {
+    "tipo": "GOVERNANCA_DE_ANEXO",
+    "tema": "Revisão periódica do Anexo VI",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "revisao_de_anexo",
+    "rotulo": "governança do Anexo VI",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": ["IBS", "CBS"],
+    "efeito_credito": "Não aplicável diretamente: o artigo não concede benefício nem disciplina crédito.",
+    "condicoes": [
+      "A inclusão depende de ato conjunto publicado pelo Ministro da Fazenda e pelo Comitê Gestor do IBS, ouvido o Ministério da Saúde.",
+      "A composição deve ser inexistente na revisão anterior e servir às mesmas finalidades das já contempladas no Anexo VI.",
+      "Deve ser observado o limite agregado do art. 126, § 3º."
+    ],
+    "excecoes": [
+      "Não autoriza exclusão, substituição, analogia ou inclusão retroativa de item.",
+      "Não permite inferir NCM antes da publicação do ato conjunto."
+    ],
+    "regra_operacional": "Regra de manutenção do catálogo, sem fator próprio. Uma nova composição somente passa a integrar o Anexo VI após ato conjunto válido e vigente."
+  },
+  "base_normativa": {
+    "principal": [{
+      "norma": "LC 214/2025, compilada com alterações posteriores",
+      "artigo": "134",
+      "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ]
+    }],
+    "correlacionada": [
+      {"norma": "LC 214/2025", "artigo": "126, § 3º", "funcao": "limite agregado da revisão"},
+      {"norma": "LC 214/2025", "artigo": "133, § 1º", "funcao": "objeto material das composições"}
+    ],
+    "anexos": ["VI"]
+  },
+  "mapa_operacional": {
+    "modelo": "ato_oficial_primeiro",
+    "entra": ["Composição formalmente incluída no Anexo VI por ato conjunto válido e vigente."],
+    "duvida": ["Composição tecnicamente semelhante ou anunciada, mas sem ato conjunto vigente."],
+    "excluido": ["Item incluído apenas por analogia, anúncio, parecer privado ou efeito retroativo."],
+    "gates": [
+      "Confirmar ato conjunto e data de vigência.",
+      "Comparar a versão anterior e a versão vigente do Anexo VI.",
+      "Confirmar mesma finalidade e limite do art. 126, § 3º."
+    ],
+    "prioridade": "Ato conjunto vigente prevalece; não há enquadramento autônomo pelo art. 134."
+  },
+  "codigos_expressos": {"nbs": [], "cnae": [], "ncm": []},
+  "pdf": {
+    "resumo_curto": "Revisão do Anexo VI a cada 120 dias, apenas para incluir composições novas de mesma finalidade por ato conjunto.",
+    "explicacao_cliente": "O art. 134 não cria desconto novo. Ele define como o Anexo VI pode receber novas composições, sempre por ato conjunto oficial e vigente.",
+    "documentos_para_confirmar": ["ato conjunto publicado", "data de vigência", "versões anterior e atual do Anexo VI", "NCM e finalidade da composição"],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à legislação vigente."
+  },
+  "teses": [],
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material documental"],
+    "evidencias": ["LC 214/2025 compilada, arts. 126, § 3º; 133, § 1º; e 134"],
+    "decisoes": ["Sem percentual ou fator próprio; sem NCM inferido; somente inclusão formal vigente."],
+    "pendencias": ["Monitorar atos conjuntos posteriores e suas datas de vigência."],
+    "auditado_em": "2026-08-19"
+  },
+  "pendencias": [
+    "Monitorar atos conjuntos posteriores e suas datas de vigência."
+  ],
+  "plugado_no_motor": false
+}

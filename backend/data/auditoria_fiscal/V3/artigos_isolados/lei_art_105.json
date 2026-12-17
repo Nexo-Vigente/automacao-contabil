@@ -1,0 +1,117 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "105",
+  "metadata": {
+    "bloco_normativo": "aduaneiro_capital",
+    "tema": "Exportação, regimes aduaneiros e bens de capital",
+    "papel": "complementar_gate",
+    "camada": "excepcional",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "suspensao_reporto",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "O Reporto suspende IBS/CBS de bens do imobilizado usados exclusivamente nas atividades portuárias e ferroviárias legais; converte em zero após 5 anos.",
+    "producao_efeitos": "Observar o cronograma constitucional e legal do IBS/CBS e os marcos específicos expressos no artigo; não há data autônoma inferida neste arquivo.",
+    "efeito_credito": "Enquanto suspensa, a operação não permite crédito ao adquirente (art. 49); se o débito suspenso for exigido, o crédito do principal somente é admitido com sua extinção (art. 50)."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "105",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 105.\nObservada a disciplina estabelecida na legislação específica, serão\nefetuadas com suspensão do pagamento do IBS e da CBS as importações e as\naquisições no mercado interno de máquinas, equipamentos, peças de\nreposição e outros bens realizadas diretamente pelos beneficiários do\nRegime Tributário para Incentivo à Modernização e à Ampliação da\nEstrutura Portuária (Reporto) e destinadas ao seu ativo imobilizado para\nutilização exclusiva na execução de serviços de:\nI - carga,\ndescarga, armazenagem e movimentação de mercadorias e produtos,\ninclusive quando realizadas em recinto alfandegado de zona secundária;\nII - sistemas\nsuplementares de apoio operacional;\nIII -\nproteção ambiental;\nIV - sistemas\nde segurança e de monitoramento de fluxo de pessoas, mercadorias,\nprodutos, veículos e embarcações;\nV -\ndragagens; e\nVI -\ntreinamento e formação de trabalhadores, inclusive na implantação de\nCentros de Treinamento Profissional.\n§ 1º O\ndisposto no caput deste artigo aplica-se também aos bens\nutilizados na execução de serviços de transporte de mercadorias em\nferrovias, classificados nas posições 86.01, 86.02 e 86.06 da\nNomenclatura Comum do Mercosul baseada no Sistema Harmonizado (NCM/SH),\ne aos trilhos e demais elementos de vias férreas, classificados na\nposição 73.02 da NCM/SH.\n§ 2º A\nsuspensão do pagamento do IBS e da CBS prevista no caput\ndeste artigo converte-se em alíquota zero após decorridos 5 (cinco) anos\ncontados da data de ocorrência dos respectivos fatos geradores.\n§ 3º A\ntransferência, a qualquer título, de propriedade dos bens importados ou\nadquiridos no mercado interno ao amparo do Reporto, no prazo de 5\n(cinco) anos, contado da data da ocorrência dos respectivos fatos\ngeradores, deverá ser precedida de autorização do Comitê Gestor do IBS e\nda RFB e do recolhimento do IBS e da CBS com pagamento suspenso,\nacrescidos de multa e juros de mora nos termos do § 2º do art. 29 desta\nLei Complementar.\n§ 4º A\ntransferência a que se refere o § 3º deste artigo, previamente\nautorizada pelo Comitê Gestor do IBS e pela RFB, para outro beneficiário\ndo Reporto será efetivada com suspensão do pagamento do IBS e da CBS\ndesde que o adquirente assuma a responsabilidade, desde o momento de\nocorrência dos respectivos fatos geradores, pelo IBS e pela CBS com\npagamento suspenso.\n§ 5º Os bens\nbeneficiados pela suspensão referida no caput e no § 1º\ndeste artigo serão relacionados no regulamento.\n§ 6º As peças\nde reposição referidas no caput deverão ter seu valor\nigual ou superior a 20% (vinte por cento) do valor da máquina ou\nequipamento ao qual se destinam, de acordo com a respectiva declaração\nde importação ou nota fiscal.\n§ 7º Os\nbeneficiários do Reporto poderão efetuar importações e aquisições no\nmercado interno amparadas pelo regime até 31 de dezembro de 2028.\n§ 8º As\npessoas jurídicas optantes pelo Simples Nacional não poderão aderir ao\nReporto.\nSeção II\nDo Regime Especial de Incentivos para o Desenvolvimento da\nInfraestrutura (Reidi)"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "artigo": "29",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [
+      "86.01",
+      "86.02",
+      "86.06",
+      "73.02"
+    ],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Exigir beneficiário, uso exclusivo, imobilização e bem relacionado no regulamento.",
+      "Aplicar às posições NCM 86.01, 86.02, 86.06 e 73.02 apenas no alcance ferroviário expresso.",
+      "Bloquear optante do Simples e aquisição após 31/12/2028."
+    ],
+    "duvida": [
+      "Confirmar habilitação Reporto, relação regulamentar, NCM quando aplicável e uso exclusivo.",
+      "Controlar transferência, prazo de 5 anos e piso de 20% para peça de reposição."
+    ],
+    "excluido": [
+      "Aplicação automática por CNAE, NCM, NBS, descrição genérica ou analogia sem confirmação da operação e dos requisitos legais."
+    ],
+    "gates": [
+      "Confirmar habilitação Reporto, relação regulamentar, NCM quando aplicável e uso exclusivo.",
+      "Controlar transferência, prazo de 5 anos e piso de 20% para peça de reposição."
+    ],
+    "estado": "auditado_com_duvidas_deliberadas"
+  },
+  "pdf": {
+    "resumo_curto": "O Reporto suspende IBS/CBS de bens do imobilizado usados exclusivamente nas atividades portuárias e ferroviárias legais; converte em zero após 5 anos.",
+    "explicacao_cliente": "O Reporto suspende IBS/CBS de bens do imobilizado usados exclusivamente nas atividades portuárias e ferroviárias legais; converte em zero após 5 anos. A aplicação depende da operação real, dos documentos e dos requisitos expressos na lei.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e descrição completa da operação.",
+      "Confirmar habilitação Reporto, relação regulamentar, NCM quando aplicável e uso exclusivo.",
+      "Controlar transferência, prazo de 5 anos e piso de 20% para peça de reposição."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada localmente.",
+      "LC 227/2026 e fontes oficiais indicadas no arquivo."
+    ],
+    "decisoes": [
+      "Exigir beneficiário, uso exclusivo, imobilização e bem relacionado no regulamento.",
+      "Aplicar às posições NCM 86.01, 86.02, 86.06 e 73.02 apenas no alcance ferroviário expresso.",
+      "Bloquear optante do Simples e aquisição após 31/12/2028."
+    ],
+    "ultima_revisao": "2026-08-19",
+    "status": "auditado_com_duvidas_deliberadas",
+    "certeza": {
+      "texto_normativo": "conferido",
+      "aplicacao_automatica": "bloqueada",
+      "aplicacao_empresa": "depende_da_operacao_documentos_competencia_e_regulamentacao"
+    }
+  },
+  "pendencias": [
+    "Confirmar atos, listas, habilitações e documentação vigentes na competência quando exigidos.",
+    "Integração ao motor bloqueada; nenhum código, alíquota ou enquadramento foi inferido."
+  ]
+}

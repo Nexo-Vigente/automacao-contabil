@@ -1,0 +1,94 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "213",
+  "metadata": {
+    "bloco_normativo": "servicos_financeiros",
+    "tema": "Regime específico de serviços financeiros",
+    "papel": "nao_incidencia",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "nao_incidencia",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Não incidência abrange fundos garantidores/executores de políticas públicas previstos em lei, inclusive administração e operacionalização. O fundo não é contribuinte; enquadramento exige presença na lista de ato conjunto CGIBS/RFB, inclusive para fundos futuros."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "213",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 213.\nNão ficam sujeitas à incidência do IBS e da CBS as operações\nrelacionadas aos demais fundos garantidores e executores de políticas\npúblicas, inclusive de habitação e de desenvolvimento regional,\nprevistos em lei.\n§ 1º As\noperações relacionadas aos fundos garantidores e executores de que trata\no caput deste artigo incluem os serviços de\nadministração e operacionalização prestados ao fundo.\n§ 2º Os\nfundos de que trata o caput deste artigo não são\ncontribuintes do IBS e da CBS.\n§ 3º\nAplica-se também o disposto neste artigo aos fundos de que trata o\ncaput que vierem a ser constituídos após a data de publicação\ndesta Lei Complementar.\n§ 4º Caberá a\nato conjunto do Comitê Gestor do IBS e da RFB listar os fundos\ngarantidores e executores de políticas públicas previstos em lei na data\nda publicação desta Lei Complementar e atualizar a lista com os fundos\nda mesma natureza que vierem a ser constituídos posteriormente.\nSeção VIII\nDos Arranjos de Pagamento"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": [
+      "§ 4º Caberá a ato conjunto do Comitê Gestor do IBS e da RFB listar os fundos garantidores e executores de políticas públicas previstos em lei na data da publicação desta Lei Complementar e atualizar a lista com os fundos da mesma natureza que vierem a ser constituídos posteriormente."
+    ]
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Não ficam sujeitas à incidência do IBS e da CBS as operações relacionadas aos demais fundos garantidores e executores de políticas públicas, inclusive de habitação e de desenvolvimento regional, previstos em lei."
+    ],
+    "duvida": [
+      "Publicação da lista conjunta CGIBS/RFB."
+    ],
+    "excluido": [
+      "Não ficam sujeitas à incidência do IBS e da CBS as operações relacionadas aos demais fundos garantidores e executores de políticas públicas, inclusive de habitação e de desenvolvimento regional, previstos em lei.",
+      "§ 2º Os fundos de que trata o caput deste artigo não são contribuintes do IBS e da CBS."
+    ],
+    "gates": [
+      "Publicação da lista conjunta CGIBS/RFB."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Não incidência abrange fundos garantidores/executores de políticas públicas previstos em lei, inclusive administração e operacionalização.",
+    "explicacao_cliente": "Art. 213: Não incidência abrange fundos garantidores/executores de políticas públicas previstos em lei, inclusive administração e operacionalização. O fundo não é contribuinte; enquadramento exige presença na lista de ato conjunto CGIBS/RFB, inclusive para fundos futuros. A aplicação depende da confirmação dos documentos e gates indicados.",
+    "documentos_para_confirmar": [
+      "Publicação da lista conjunta CGIBS/RFB."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada localmente, confrontada com alterações da LC 227/2026.",
+      "Fontes oficiais do Planalto em base_normativa, consultadas em 2026-08-19."
+    ],
+    "decisoes": [
+      "Não incidência abrange fundos garantidores/executores de políticas públicas previstos em lei, inclusive administração e operacionalização.",
+      "O fundo não é contribuinte; enquadramento exige presença na lista de ato conjunto CGIBS/RFB, inclusive para fundos futuros."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Publicação da lista conjunta CGIBS/RFB.",
+    "Manter fora do motor até revisão humana e autorização expressa."
+  ]
+}

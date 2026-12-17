@@ -1,0 +1,225 @@
+# Painel Simples Nacional — espelho e-CAC PGDAS-D 2018
+# Referência visual: e-CAC → PGDAS-D 2018 (menu lateral + Consultar Declarações)
+# Integração: Serpro Integra Contador (NÃO scraping e-CAC)
+# Atualizado: 2026-06-11 (fluxo DAS completo — ver documentacao-sistema/simples-nacional/SISTEMA_DAS_SIMPLES_NACIONAL.md)
+
+## Objetivo do módulo no Nexo Automação Contábil
+
+Substituir "Emissão de Guia DAS" por um painel operacional igual ao portal da Receita,
+para trabalho manual e semi-automático (apuração Simples futura alimenta TRANSDECLARACAO11).
+
+Rota frontend: /geracao-das (label: Painel Simples Nacional)
+Procuração e-CAC: código 00146 (PGDAS-D) + 00004 (pagamentos PAGTOWEB)
+
+---
+
+## Menu lateral (e-CAC → nosso painel)
+
+| Item e-CAC | Tela Nexo Automação Contábil (view id) | Serpro | Fase |
+|------------|-------------------|--------|------|
+| Declarar/Retificar | declarar | PGDASD · TRANSDECLARACAO11 (Declarar) | 2 |
+| Gerar DAS | gerar-das | PGDASD · GERARDAS12 (Emitir) | 1 ✅ |
+| Consultar Declarações | consultar | PGDASD · CONSDECLARACAO13 + docs | 1 ✅ |
+| Débitos | debitos | GERARDASCOBRANCA17/18/19 | 3 |
+| DEFIS | defis | DEFIS · CONSDECLARACAO142 / TRANSDECLARACAO141 | 3 |
+| Regime de Apuração | regime | REGIMEAPURACAO · 101-104 | 3 |
+| Receitas Anteriores à Opção | receitas-opcao | (só no PGDAS web — via TRANSDECLARACAO11 receitasBrutasAnteriores) | 2 |
+
+---
+
+## Tela: Consultar Declarações (Fase 1 — implementada)
+
+Colunas espelhando e-CAC:
+
+| Coluna e-CAC | Campo API (CONSDECLARACAO13) | Ação Nexo Automação Contábil |
+|--------------|------------------------------|---------|
+| PA | periodoApuracao | MM/AAAA |
+| Operação | operacoes[].tipoOperacao (Declaração) | texto |
+| Nº Declaração | operacoes[].indiceDeclaracao.numeroDeclaracao | texto |
+| Data/hora transmissão | indiceDeclaracao.dataHoraTransmissao (AAAAMMDDHHmmSS) | formatada |
+| Recibo | CONSULTIMADECREC14 / CONSDECREC15 | botão PDF |
+| Declaração | idem | botão PDF |
+| Malha / MAED | CONSDECREC15 → maed | fase 2 |
+| Nº DAS | operacoes[].indiceDas.numeroDas | texto |
+| Data emissão DAS | indiceDas.dataHoraEmissaoDas | formatada |
+| Extrato | CONSEXTRATO16 (numeroDas) | botão PDF |
+| Pago | dasPagoAlgum + PAGTOWEB + vencimento | badge (ver abaixo) |
+
+Regra: valor DAS e status só após gerar DAS ou pagar — igual e-CAC.
+
+### Badges de pagamento (UI — sem "Pago: Não" genérico)
+
+| Badge | Significado |
+|-------|-------------|
+| Pago: Sim (verde) | Qualquer guia do PA consta paga no índice Serpro OU PAGTOWEB |
+| Em aberto (no prazo) | DAS emitido, vencimento ainda não passou |
+| Vencido · 2ª via: portal (vermelho) | Débito real vencido — clicável → aba Débitos |
+| Conferir pagamento (amarelo) | Retificadora + guia paga + possível complemento |
+| Sem DAS (azul) | Declaração sem imposto devido |
+
+### Regras backend (integra-contador.service.js — desde 10/06/2026)
+
+1. **dasPagoAlgum**: PA quitado se QUALQUER operação `indiceDas.dasPago === true`.
+2. **pickIndiceDas**: quando quitado e sem retificadora, exibir a guia **PAGA** (extrato
+   mostra comprovante), não a órfã "em aberto".
+3. **Retificadora + guia paga + guia aberta** → status `conferir` (pode haver complemento).
+4. **PAGTOWEB**: janela de arrecadação vai até **hoje** (não só 31/12 do ano-calendário).
+   Obs.: a procuração sem o código 00004 devolve PAGTOWEB vazio;
+   o painel **não pode depender só** do PAGTOWEB.
+
+### Caso — guia duplicada
+
+Duas guias do mesmo PA, geradas no mesmo minuto. O cliente pagou a primeira.
+A segunda ficou órfã "em aberto" no índice.
+O código antigo priorizava a órfã e mostrava falso "Pago: Não".
+O mesmo acontece quando a via original fica em aberto e a segunda via é que foi paga.
+
+**Regra de ouro:** antes de mandar pagar, extrato (CONSEXTRATO16) de **todas** as guias do PA.
+
+Detalhes: backend/data/serpro/PGDASD_SERVICOS.txt (seção CASO REAL RESOLVIDO).
+
+---
+
+## Wizard: Declarar/Retificar (Fase 2 — espelho passo a passo PGDAS web)
+
+Passos da UI (mapeados para TRANSDECLARACAO11):
+
+### Passo 1 — Período e tipo
+- Selecionar PA (AAAAMM)
+- tipoDeclaracao: 1=Original, 2=Retificadora (conforme já transmitido)
+- indicadorTransmissao: false na prévia, true na transmissão final
+- indicadorComparacao: true quando for transmitir com conferência de valores
+
+### Passo 2 — Exercício de atividade
+- Pergunta: "Exerceu atividade no período?" → se não, receitas zeradas + atividades vazias
+- receitaPaCompetenciaInterno / Externo (regime competência)
+- receitaPaCaixaInterno / Externo (se regime caixa — consultar REGIMEAPURACAO103)
+
+### Passo 3 — Receita bruta anterior (RBT12)
+- receitasBrutasAnteriores[]: 12 meses { pa, valorInterno, valorExterno }
+- Obrigatório na 1ª declaração / após decadência (regra Serpro item d)
+
+### Passo 4 — Folha de salários / Fator R
+- folhasSalario[]: 12 meses { pa, valor } — pró-labore + encargos para Fator R (Anexo V)
+- Sistema calcula Fator R no Serpro; UI só coleta folha
+
+### Passo 5 — Estabelecimentos e atividades
+- estabelecimentos[]: { cnpjCompleto, atividades[] }
+- atividades[]: { idAtividade, valorAtividade, receitasAtividade[] }
+- idAtividade = código PGDAS (não é CNAE direto — tabela do manual PGDASD)
+- receitasAtividade: valor, outro município/UF, isenções, reduções, qualificações tributárias
+
+### Passo 6 — Valores fixos (se aplicável)
+- valorFixoIcms, valorFixoIss
+
+### Passo 7 — Prévia (indicadorTransmissao=false)
+- Serpro devolve valoresDevidos[] por codigoTributo
+- Exibir memória de cálculo; comparar com faturamento interno Nexo Automação Contábil
+
+### Passo 8 — Transmitir (indicadorTransmissao=true)
+- Enviar valoresParaComparacao[] se indicadorComparacao=true
+- Retorno: PDF declaração + recibo Base64, idDeclaracao, dataHoraTransmissao
+
+Fonte oficial entrada: 
+https://apicenter.estaleiro.serpro.gov.br/documentacao/api-integra-contador/pt/solucoes/integra-sn/pgdasd/servicos/entregar_declaracao_mensal_entrada/
+
+---
+
+## Tela: Gerar DAS (Fase 1 — atualizado 11/06/2026)
+
+Doc operacional: documentacao-sistema/simples-nacional/SISTEMA_DAS_SIMPLES_NACIONAL.md (com e sem movimento)
+
+### Com movimento (imposto devido)
+
+1. Transmitir (aba Declarar) → backend chama GERARDAS12 1× (semRetry) → salva guia-das-*.pdf
+2. Baixar guia DAS (Declarar ou esta aba) → lê PDF do disco se salvo
+3. Se PDF perdido: Baixar guia chama GERARDAS12 → guia NOVA no Serpro (pagar só uma)
+
+### Sem movimento
+
+- Transmitir → recibo + declaração; GERARDAS12 não é chamado; badge Sem DAS
+
+### Botões na UI (view gerar-das)
+
+| Botão | Função |
+|-------|--------|
+| Baixar guia DAS | Baixa PDF salvo; ou recupera via nova emissão se ausente |
+| Gerar DAS (amarelo) | Só PA com badge Sem DAS — 1ª guia quando não houve na transmissão |
+
+### API Serpro
+
+- GERARDAS12: { periodoApuracao, dataConsolidacao? }
+- Retorno oficial: dados = array [{ pdf, cnpjCompleto, detalhamentoDas: { numeroDocumento, ... } }]
+- TRANSDECLARACAO11 NÃO devolve guia DAS
+- CONSEXTRATO16 = extrato (não boleto)
+- Cada GERARDAS12 bem-sucedido = novo número DAS (não é reimpressão)
+- Alternativas: GERARDASCOBRANCA17/18 (débitos vencidos), GERARDASAVULSO19 (tributos manuais — não 2ª via)
+
+### APIs Nexo Automação Contábil
+
+- GET /api/fiscal/pgdas-guia/:empresaId?periodo=AAAAMM — baixar guia
+- GET /api/fiscal/das/:empresaId?periodo=AAAAMM — gerar DAS manual
+
+---
+
+## DEFIS (Fase 3)
+
+| Serviço | Uso |
+|---------|-----|
+| CONSDECLARACAO142 | Listar DEFIS por ano |
+| CONSULTIMADECREC143 | Última DEFIS do ano |
+| TRANSDECLARACAO141 | Transmitir DEFIS |
+
+---
+
+## Regime de Apuração (Fase 3)
+
+| Serviço | Uso |
+|---------|-----|
+| CONSULTAROPCAOREGIME103 | Opção vigente (competência vs caixa) |
+| CONSULTARANOSCALENDARIOS102 | Anos disponíveis |
+| EFETUAROPCAOREGIME101 | Alterar opção |
+| CONSULTARRESOLUCAO104 | Resolução regime caixa |
+
+Procuração: código 00060
+
+---
+
+## Débitos / Cobrança (Fase 3)
+
+GERARDASCOBRANCA17, GERARDASPROCESSO18 — DAS de períodos em cobrança
+
+---
+
+## Pagamentos
+
+PAGTOWEB · PAGAMENTOS71 — codigoTipoDocumentoLista: [2] = DAS
+COMPARRECADACAO72 — comprovante PDF
+
+---
+
+## Ordem de implementação
+
+- [x] Fase 1a — Spec este arquivo + menu lateral + Consultar Declarações (tabela e-CAC)
+- [x] Fase 1b — Extrato DAS (CONSEXTRATO16) + Gerar DAS na tabela
+- [x] Fase 2a — Backend transmitirPgdas (prévia + transmissão TRANSDECLARACAO11)
+- [x] Fase 2b — Wizard Declarar/Retificar (PA→Resumo) + memória RBT12 + rascunho localStorage
+- [x] Fase 2c — Sync faturamento PGDAS-D (receita Serpro → ledger origem=pgdas)
+- [x] Fase 2d — Validar transmissão PGDAS + guia DAS em cliente real
+  - Transmissão sem movimento conferida no portal
+  - Prévia com movimento conferida no portal
+  - Auditoria migration 030 + storage/pgdas/ + pgdas-transmissao.service.js
+- [ ] Fase 2e — UX lista empresas à esquerda + 12 bolinhas entrega/ano
+- [ ] Fase 3 — DEFIS, Regime, Débitos (shell parcial)
+
+---
+
+## Arquivos do projeto
+
+| Arquivo | Papel |
+|---------|-------|
+| backend/data/serpro/PAINEL_SIMPLES_NACIONAL.txt | Este blueprint |
+| backend/data/serpro/PGDASD_SERVICOS.txt | Parâmetros API |
+| backend/services/fiscal/integra-contador.service.js | Chamadas Serpro |
+| src/app/geracao-das/page.js | UI Painel Simples |
+| src/app/geracao-das/geracao-das.css | Estilos painel |

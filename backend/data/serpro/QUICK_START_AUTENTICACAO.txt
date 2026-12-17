@@ -1,0 +1,531 @@
+# Fonte: https://apicenter.estaleiro.serpro.gov.br/documentacao/api-integra-contador/pt/quick_start/
+# Baixado: 2026-06-08T12:44:11.557Z
+# HTTP 200
+
+Como autenticar na API - Integra Contador Ir para o conteúdo
+ Integra Contador
+ Como autenticar na API
+ Integra Contador Introdução
+ Como contratar
+ Guias rápidos Guias rápidos Como autenticar na API Como autenticar na API Índice Como autenticar na API 1. Primeiro passo - Obtenha Consumer Key e Consumer Secret
+ 2. Segundo passo - Solicite o Bearer Token e JWT Token Como solicitar os Tokens de Acesso Bearer e JWT token
+ 3. Terceiro passo - Receba o Token Access token e JWT token
+ Renovação do access token e JWT token
+ 4. Quarto passo - Fazendo uma requisição
+ Como usar a demonstração da API
+ Cenários de demonstração Cenários de demonstração AUTENTICAPROCURADOR
+ CAIXAPOSTAL
+ CCMEI
+ DCTFWEB
+ DEFIS
+ DTE
+ E-PROCESSO
+ EVENTOSATUALIZACAO
+ MIT
+ PAGTOWEB
+ PARCMEI-ESP
+ PARCMEI
+ PARCSN-ESP
+ PARCSN
+ PERTMEI
+ PERTSN
+ PGDASD
+ PGMEI
+ PNRCONTADOR
+ PROCURACOES
+ REGIMEAPURACAO
+ RELPMEI
+ RELPSN
+ SICALC
+ SITFIS
+ Modelos de autenticação Modelos de autenticação Dotnet
+ Python
+ Demonstração
+ Api Reference
+ Documentação Documentação Integra Contador
+ Catálogo de Serviços
+ Serviços x Procurações
+ Códigos de retorno
+ Mensagens do Gerenciador
+ Identificador opcional de Requisições
+ Soluções Soluções Visão geral
+ Integra-SN Integra-SN Contexto
+ DEFIS DEFIS Introdução
+ Serviços Serviços Transmitir declaração Transmitir declaração Entrada
+ Saida
+ Consultar declarações
+ Consultar última declaração e recibo
+ Consultar declaração e recibo
+ Exemplos Exemplos Retorno Transmitir declaração
+ Retorno Consultar declarações
+ Retorno Consultar última declaração e recibo
+ Retorno Consultar declaração e recibo
+ Regra da Informação Opcional
+ Mensagens
+ Dados de domínio
+ Changelog
+ PGDAS-D PGDAS-D Introdução
+ Serviços Serviços Entregar declaração mensal Entregar declaração mensal Entrada
+ Saída
+ Gerar DAS
+ Consultar declaração por ano
+ Consultar última declaração recibo
+ Consultar declaração recibo
+ Consultar extrato do DAS
+ Gerar DAS cobrança
+ Gerar DAS de processo
+ Gerar DAS avulso
+ Exemplos Exemplos Retorno Entregar declaração mensal
+ Retorno Gerar DAS
+ Retorno Consultar declaração por ano
+ Retorno Consultar última declaração recibo
+ Retorno Consultar declaração recibo
+ Retorno Consultar extrato do DAS
+ Retorno Gerar DAS Cobrança
+ Retorno Gerar DAS de Processo
+ Retorno Gerar DAS Avulso
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ REGIMEAPURACAO REGIMEAPURACAO Introdução
+ Serviços Serviços Efetuar opção regime
+ Consultar opção regime
+ Consultar anos-calendários
+ Consultar resolução
+ Exemplos Exemplos Retorno Efetuar opção regime
+ Retorno Consultar opção regime
+ Retorno Consultar anos-calendários
+ Retorno Consultar resolução
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-MEI Integra-MEI Contexto
+ PGMEI PGMEI Introdução
+ Serviços Serviços Gerar DAS
+ Gerar DAS código de barras
+ Atualizar benefício
+ Consultar dívida ativa
+ Exemplos Exemplos Retorno Gerar DAS
+ Retorno Gerar DAS código de barras
+ Retorno Atualizar benefício
+ Retorno Consultar dívida ativa
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ CCMEI CCMEI Introdução
+ Serviços Serviços Emitir CCMEI
+ Consultar dados CCMEI
+ Consultar situação cadastral CCMEI
+ Exemplos Exemplos Retorno Emitir CCMEI
+ Retorno Consultar dados CCMEI
+ Retorno Consultar situação cadastral CCMEI
+ Mensagens
+ Glossário
+ Changelog
+ DASN-SIMEI DASN-SIMEI Introdução
+ Serviços Serviços Entregar Declaração
+ Consultar Declaração
+ Emitir DAS de Excesso
+ Exemplos Exemplos Retorno Entregar Declaração
+ Retorno Consultar Declaração
+ Retorno Emitir DAS de Excesso
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-DCTFWeb Integra-DCTFWeb Contexto
+ DCTFWEB DCTFWEB Introdução
+ Serviços Serviços Gerar Documento de Arrecadação
+ Consultar Recibo Transmissão
+ Consultar Relatório Declaração Completa
+ Consultar o XML da Declaração
+ Transmitir Declaração
+ Gerar Documento de Arrecadação para Declaração em Andamento
+ Mensagens
+ Erros comuns ao usar o serviço
+ Dados de domínio
+ Glossário
+ Changelog
+ MIT MIT Introdução
+ Serviços Serviços Encerrar Apuração
+ Consultar Situação Encerramento
+ Consultar apuração
+ Consultar apuração por ano ou mês
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-Parcelamento Integra-Parcelamento Contexto
+ PARCSN PARCSN Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ PARCSN ESPECIAL PARCSN ESPECIAL Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ PERTSN PERTSN Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ RELPSN RELPSN Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ PARCMEI PARCMEI Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ PARCMEI ESPECIAL PARCMEI ESPECIAL Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ PERTMEI PERTMEI Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ RELPMEI RELPMEI Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ Integra-Procurações Integra-Procurações Contexto
+ PROCURACOES PROCURACOES Introdução
+ Serviços Serviços Obter procuração
+ Exemplos Exemplos Retorno obter Procuração - entrada
+ Retorno obter Procuração - saída
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-Sicalc Integra-Sicalc Contexto
+ SICALC SICALC Introdução
+ Serviços Serviços Consolidar Emitir um DARF
+ Apoio de consulta receitas do SICALC
+ Consolidar Emitir o código de barras de um DARF calculado
+ Exemplos Exemplos Apoio de consulta receitas do SICALC
+ Consolidar Emitir o código de barras de um DARF calculado
+ Consolidar emitir um DARF de pessoa física
+ Consolidar emitir um DARF de pessoa jurídica
+ Consolidar emitir um DARF de pessoa jurídica com QRCode
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-CaixaPostal Integra-CaixaPostal Contexto
+ CAIXAPOSTAL CAIXAPOSTAL Introdução
+ Serviços Serviços Obter Lista de Mensagens por Contribuintes
+ Obter Detalhes de uma Mensagem Específica
+ Obter Indicador de Novas Mensagens
+ Exemplos Exemplos Retorno Obter Lista de Mensagens por Contribuintes
+ Retorno Obter Detalhes de uma Mensagem Específica
+ Retorno Obter Indicador de Novas Mensagens
+ Mensagens
+ Glossário
+ Changelog
+ DTE DTE Introdução
+ Serviços Serviços Obter indicador DTE
+ Mensagens
+ Exemplo Exemplo Retorno Obter indicador DTE
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-Pagamento Integra-Pagamento Contexto
+ PGTOWEB PGTOWEB Introdução
+ Serviços Serviços Consulta Pagamentos
+ Conta Consulta Pagamentos
+ Emite Comprovante Pagamento
+ Exemplos Exemplos Retorno Consulta Pagamentos
+ Retorno Conta Consulta Pagamentos
+ Retorno Emite Comprovante Pagamento
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-Sitfis Integra-Sitfis Contexto
+ SITFIS SITFIS Introdução
+ Serviços Serviços Solicitar relatório de situação fiscal
+ Emitir relatório de situação fiscal
+ Exemplos Exemplos Retorno Solicitar relatório de situação fiscal
+ Retorno Emitir relatório de situação fiscal
+ Mensagens
+ Tempo de espera
+ Cache
+ Glossário
+ Changelog
+ Integra-Redesim Integra-Redesim Contexto
+ PNRCONTADOR PNRCONTADOR Introdução
+ Serviços Serviços Consultar Vínculos
+ Emitir Comprovante
+ Consultar Renúncias
+ Solicitar Renúncia
+ Situação Solicitar Renúncia
+ Exemplos Exemplos Retorno Consultar Vínculos
+ Retorno Emitir Comprovante
+ Retorno Consultar Renúncias
+ Retorno Solicitar Renúncia
+ Retorno Situação Solicitar Renúncia
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-eProcesso Integra-eProcesso Contexto
+ E-PROCESSO E-PROCESSO Introdução
+ Serviços Serviços Consultar Processos
+ Exemplos Exemplos Retorno Consultar Processos
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-Contador-Gerenciador Integra-Contador-Gerenciador Contexto
+ AUTENTICAPROCURADOR AUTENTICAPROCURADOR Introdução
+ Termo de Autorização Termo de Autorização Cache
+ Padrões Técnicos
+ Modelo de Assinador Digital Modelo de Assinador Digital Dotnet
+ PHP
+ Serviço Serviço Envio de Termo de Autorização com assinatura digital
+ Exemplo Exemplo Retorno envio XML assinado
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ EVENTOSATUALIZACAO EVENTOSATUALIZACAO Introdução
+ Mapa de eventos
+ Serviços Serviços Solicitar eventos de PF
+ Obter eventos de PF
+ Solicitar eventos de PJ
+ Obter eventos de PJ
+ Exemplos Exemplos Retorno Solicitar eventos de PF
+ Retorno Obter eventos de PF
+ Retorno Solicitar eventos de PJ
+ Retorno Obter eventos de PJ
+ Mensagens
+ Limites
+ Dados de domínio
+ Glossário
+ Changelog
+ Suporte Suporte Como pedir ajuda
+ Dúvidas/FAQ
+ Índice Como autenticar na API 1. Primeiro passo - Obtenha Consumer Key e Consumer Secret
+ 2. Segundo passo - Solicite o Bearer Token e JWT Token Como solicitar os Tokens de Acesso Bearer e JWT token
+ 3. Terceiro passo - Receba o Token Access token e JWT token
+ Renovação do access token e JWT token
+ 4. Quarto passo - Fazendo uma requisição
+ Guias rápidos
+ Como autenticar na API
+ As APIs disponibilizadas pela plataforma API SERPRO utilizam o protocolo OAuth2 para realizar a autenticação e autorização de acesso das APIs contratadas. Siga os passos abaixo para se autenticar e consumir a API.
+ 1. Primeiro passo - Obtenha Consumer Key e Consumer Secret
+ Para consumir as APIs, você deverá utilizar os dois códigos (Consumer Key e Consumer Secret) disponibilizados na Área do Cliente. Esses códigos servem para identificar o contrato. As credenciais de acesso devem ser obtidas a partir da área do cliente Serpro em https://cliente.serpro.gov.br .
+ Exemplos de códigos:
+ Consumer Key: djaR21PGoYp1iyK2n2ACOH9REdUb
+ Consumer Secret: ObRsAJWOL4fv2Tp27D1vd8fB3Ote
+ Aviso importante
+ O Consumer Key e Consumer Secret identificam seu usuário e seu contrato com o SERPRO. Mantenha essas informações protegidas.
+ 2. Segundo passo - Solicite o Bearer Token e JWT Token
+ Para consultar as APIs, é necessário obter um token de acesso temporário (Bearer) e um JWT token. O token de acesso possui um tempo de validade e sempre que expirado, este passo de requisição de um novo token de acesso deve ser repetido.
+ API protegida com Certificado Digital SSL
+ Todo Bearer Token gerado solicitará o certificado digital (e-CNPJ nos padrões ICP Brasil). Esse certificado digital deve ser o mesmo utilizado na contratação do produto. Para utilizar o Integra Contador o Contratante deve utilizar o seu certificado junto com as credenciais da API Serpro que são disponibilizadas após contratação. A obrigatoriedade da utilização do certificado digital e-CNPJ obedece o padrão de acesso aos sistemas da Receita Federal do Brasil (RFB).
+ Como solicitar os Tokens de Acesso Bearer e JWT token
+ Para solicitar os tokens temporários, é necessário realizar uma requisição HTTP POST para o endpoint authenticate https://autenticacao.sapi.serpro.gov.br/authenticate , com as seguintes características:
+ a) Certificado Digital e-CNPJ padrão ICP-Brasil válido;
+b) HTTP Header:
+- "Authorization": "Basic (base64(consumerKey:consumerSecret))"
+- "role-type": "TERCEIROS"
+- "content-type": "application/x-www-form-urlencoded"
+ Para utilização no parâmetro Authorization , é necessário concatenar os códigos Consumer Key e Consumer Secret , separados pelo caracter : , e converter o resultado em BASE64 . No exemplo a seguir, é retornada a string ZGphUjIx[...]IzT3RlCg :
+ echo -n "djaR21PGoYp1iyK2n2ACOH9REdUb:ObRsAJWOL4fv2Tp27D1vd8fB3Ote" | base64
+ Resultado:
+ ZGphUjIxUEdvWXAxaXlLMm4yQUNPSDlSRWRVYjpPYlJzQUpXT0w0ZnYyVHAyN0QxdmQ4ZkIzT3RlCg
+ Abaixo segue um exemplo de chamada via cUrl :
+ curl -i -X POST \
+ -H "Authorization:BasiZGphUjIxUEdvWXAxaXlLMm4yQUNPSDlSRWRVYjpPYlJzQUpXT0w0ZnYyVHAyN0QxdmQ4ZkIzT3RlCg" \
+ -H "Role-Type:TERCEIROS" \
+ -H "Content-Type:application/x-www-form-urlencoded" \
+ -d 'grant_type=client_credentials' \
+ --cert-type P12 \
+ --cert arquivo_certificado.p12:senha_certificado \
+ 'https://autenticacao.sapi.serpro.gov.br/authenticate'
+ API protegida com Certificado Digital SSL
+ Toda requisição de autenticação na loja do Serpro deverá ser informado o arquivo do certificado digital do tipo .p12 ou .pfx acompanhado da senha do certificado. Para executar esse script via curl , é necessário mudar para a pasta do arquivo do certificado.
+ Content-type
+ Caso experiencie erros de 415 Unsupported Media Type na chamada de solicitação do Token, utilize o campo do Header Content-Type com o valor application/x-www-form-urlencoded
+ [ HEADER ] Content-type: "application/x-www-form-urlencoded"
+ 3. Terceiro passo - Receba o Token
+ Access token e JWT token
+ O retorno da autenticação será o "payload" demonstrado abaixo, com os dois tokens temporários (access_token e jwt_token) para serem utilizados no consumo dos serviços até a expiração (expires_in):
+ Exemplos do Json de retorno:
+ {
+ "expires_in" : 2008 ,
+ "scope" : "default" ,
+ "token_type" : "Bearer" ,
+ "access_token" : "af012866-daae-3aef-8b40-bd14e8cfac99" ,
+ "jwt_token" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
+ }
+ ou
+ {
+ "expires_in" : 2008 ,
+ "scope" : "default" ,
+ "token_type" : "Bearer" ,
+ "access_token" : "eyJ4NXQiOiJOamMyWkRabU5XWXlZVFF4T1ROaE4yVTFNell6TWpobVpEbGlaREU0WWpkaU1tVTNZV1kxTUEiLCJraWQiOiJORFUwTXpBMU1XWTJNVGxrT1RKaU1UWTFNemczT1dJeVpETXhaV1UxWlRnME0yTTBORFF4T1dWaFlUTTJOamhpWlRZd01XRTJaR0U0TnpnelpqYzRPUV9SUzI1NiIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiJ1c2VydGVzdCIsImF1dCI6IkFQUExJQ0FUSU9OIiwiYXVkIjoiWEkxYVBmWXllcmVURmhLTFRuMTRXRmhOdmhJYSIsIm5iZiI6MTY3Nzg1MjAyMSwiYXpwIjoiWEkxYVBmWXllcmVURmhLTFRuMTRXRmhOdmhJYSIsInNjb3BlIjoiZGVmYXVsdCIsImlzcyI6Imh0dHBzOlwvXC9wdWJsaXNoZXIuYXBpc2VycHJvLnNlcnByby5nb3YuYnI6NDQzXC9vYXV0aDJcL3Rva2VuIiwicmVhbG0iOnsic2lnbmluZ190ZW5hbnQiOiJjYXJib24uc3VwZXIifSwiZXhwIjoxNjc3ODU1NjIxLCJpYXQiOjE2Nzc4NTIwMjEsImp0aSI6ImM0OWM1NWVjLWU4YjEtNGFiNi05YThiLTdhZDEzMTFkNjA0NSJ9.U11tZXy6XoT64AMMCUdMd5Yv8j9q5fzNKwnRT89R_expGIY_PPh3vRyckaqcW6NHWklMHMIgDbDJ-wKeoLWrBHW4F4Z_f8v-zXAlLduoqtJv55x7sjr2cevP4_hHqRTARX-lbK7Mx3MmChLWkNZN_DQ-DJjaXbczxIv6u7YgNdlVJ6jHm7TYPv8iRl4qV7x8KNFTP4H6JfWQQQaSO15AGJsLJ83X8PNQHnjmcFDecd_05IYEpTrTXb9eAQbFNu90ZziWpx0rmDB3wtd_OutnpDgQO8JTtbmhREzjB1wbrqHzqa4O1Qo-3DnQKkZhE5bvzM-lJHTbxnX6NRYsJ8ehrQ" ,
+ "jwt_token" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"
+ }
+ Renovação do access token e JWT token
+ Atentar que sempre que o token de acesso temporário expirar, o gateway vai retornar um HTTP CODE 401 após realizar uma requisição para uma API. Neste caso, deve ser repetido o Segundo Passo Solicite o Bearer Token e JWT Token) para uma nova autenticação.
+ 4. Quarto passo - Fazendo uma requisição
+ De posse dos access_token e jwt_token , faça a requisição a API.
+ curl -i -X POST \
+ -H "Authorization:Bearer af012866-daae-3aef-8b40-bd14e8cfac99" \
+ -H "Content-Type:application/json" \
+ -H "jwt_token:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJeyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfSflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c" \
+ -d \
+ '{
+ "contratante": {
+ "numero": "00000000000000",
+ "tipo": 2
+ },
+ "autorPedidoDados": {
+ "numero": "00000000000000",
+ "tipo": 2
+ },
+ "contribuinte": {
+ "numero": "00000000000000",
+ "tipo": 2
+ },
+ "pedidoDados": {
+ "idSistema": "PGDASD",
+ "idServico": "CONSEXTRATO16",
+ "versaoSistema": "1.0",
+ "dados": "{ \"numeroDas\": \"99999999999999999\" }"
+ }
+ }' \
+ 'https://gateway.apiserpro.serpro.gov.br/integra-contador/v1/Consultar'
+ No exemplo acima foram utilizados os seguintes parâmetros:
+ [HEADER] Accept: application/json Informamos o tipo de dados que estamos requerendo, nesse caso JSON
+ [HEADER] Authorization: Bearer f4fb70c9-83d8-3996-9e7c-e481d8200527 Informamos o token de acesso recebido
+ [HEADER] jwt_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiO... Informamos um jwt token válido retornado na autenticação via SAPI.
+ [POST] https://gateway.apiserpro.serpro.gov.br/integra-contador/v1/Consultar Chamamos a url da API e o método desejado. No caso, a url base é "https://gateway.apiserpro.serpro.gov.br/integra-contador/v1/", e o método é "Consultar/.
+ [BODY]: Neste exemplo a requisição está ocorrendo no sistema PGDASD no serviço Consulta Extrato do DAS. Vide a sessão Documentação/Integra Contador para mais detalhes de cada solução disponível para consumo.
+ Exemplo do body para envio no post:
+ {
+ "contratante" : {
+ "numero" : "00000000000000" ,
+ "tipo" : 2
+ },
+ "autorPedidoDados" : {
+ "numero" : "00000000000000" ,
+ "tipo" : 2
+ },
+ "contribuinte" : {
+ "numero" : "00000000000000" ,
+ "tipo" : 2
+ },
+ "pedidoDados" : {
+ "idSistema" : "PGDASD" ,
+ "idServico" : "CONSEXTRATO16" ,
+ "versaoSistema" : "1.0" ,
+ "dados" : "{ \"numeroDas\": \"99999999999999999\" }"
+ }
+ }
+ Exemplo de resposta esperada:
+ {
+ "contratante" : {
+ "numero" : "string" ,
+ "tipo" : nu mber
+ },
+ "autorPedidoDados" : {
+ "numero" : "string" ,
+ "tipo" : nu mber
+ },
+ "contribuinte" : {
+ "numero" : "string" ,
+ "tipo" : nu mber
+ },
+ "pedidoDados" : {
+ "idSistema" : "string" ,
+ "idServico" : "string" ,
+ "versaoSistema" : "string" ,
+ "dados" : "string"
+ },
+ "status" : nu mber ,
+ "dados" : "string" ,
+ "mensagens" : [{
+ "codigo" : "string" ,
+ "texto" : "string"
+ }]
+ }
+ 10 de abril de 2026
+ Made with Material for MkDocs

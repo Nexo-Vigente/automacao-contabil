@@ -1,0 +1,61 @@
+eSocial NT S-1.3 08/2026 — novos códigos de jornada e atualização dos vínculos
+Fonte: inteiro teor oficial
+URL: https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/nota-tecnica-s-1-3-08-2026.pdf
+Página oficial: https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/nota-tecnica-s-1-3-08-2026.pdf
+
+Formato: texto corrido oficial
+
+NOTA TÉCNICA S-1.3 Nº 08/2026
+Ajustes dos Leiautes Versão S-1.3
+24/11/2026
+Nota Técnica S-1.3 nº 08/2026
+1. Objetivo e considerações iniciais
+Esta Nota Técnica tem como objetivo apresentar os ajustes dos leiautes do eSocial que se fazem
+necessários.
+2. Leiautes, Tabelas, Regras de validação e esquemas XSD
+Juntamente com esta Nota Técnica são publicados os seguintes documentos:
+• Leiautes do eSocial v. S-1.3 (cons. até NT 08.2026)
+• Leiautes do eSocial v. S-1.3 - Anexo I - Tabelas (cons. até NT 08.2026)
+• Leiautes do eSocial v. S-1.3 - Anexo II - Regras (cons. até NT 08.2026)
+• Esquemas XSD v. S-1.3 (NT 08.2026)
+3. Alterações introduzidas nesta Nota Técnica e previsão de implantação
+3.1 Alterações já implantadas nos ambientes de produção restrita e produção:
+• Esquemas XSD: não há
+LEIAUTE DESCRIÇÃO DA ALTERAÇÃO MOTIVO
+Ajuste de redação, para contemplar demais
+TABELAS Tabela 19 – alterada descrição do código [16].
+situações de nulidade de contrato.
+3.2 Alterações previstas para serem implantadas nas seguintes datas:
+• Ambiente de produção restrita: 26/11/2026
+• Ambiente de produção: 01/12/2026
+• Esquemas XSD: link "Esquemas XSD eSocial - Leiautes v. S-1.3 (até NT 08/2026) - produção em
+01/12/2026"
+LEIAUTE DESCRIÇÃO DA ALTERAÇÃO MOTIVO
+Ajuste de redação, conforme a Portaria
+Grupo {horContratual} – alterada descrição.
+Consolidada MTE nº 1/2025.
+S-2200 e S-2206
+Campo {tpJornada} – incluídos valores [13, 14, 15, Criação de valores para atender o disposto
+16, 17, 18, 19] e validação, e alterado tamanho. na Emenda Constitucional nº 141/2026.
+Página 2 de 3
+Nota Técnica S-1.3 nº 08/2026
+3.3 Alterações previstas para serem implantadas nas seguintes datas:
+• Ambiente de produção restrita: 07/12/2026
+• Ambiente de produção: 14/12/2026
+• Esquemas XSD: link "Esquemas XSD eSocial - Leiautes v. S-1.3 (até NT 08/2026) - produção em
+14/12/2026"
+LEIAUTE DESCRIÇÃO DA ALTERAÇÃO MOTIVO
+Campo {infoBaseCS/ind13} – alterada descrição do
+Inclusão de {codIncCP} em S-1010 = [24, 28].
+valor [1].
+Inclusão de {codIncCP} em S-1010 = [23, 24]
+Campo {valor} – alterada validação.
+no {tpValor} = [19].
+S-5001
+Campo {detInfoPerRef/ind13} – alterada descrição
+Inclusão de {codIncCP} em S-1010 = [24, 28].
+do valor [1].
+Inclusão de {codIncCP} em S-1010 = [23, 24]
+Campo {vrPerRef} – alterada validação.
+no {tpVrPerRef} = [19].
+Página 3 de 3

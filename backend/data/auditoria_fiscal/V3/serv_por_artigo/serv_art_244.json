@@ -1,0 +1,135 @@
+{
+  "schema": "serv_art_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "244",
+  "metadata": {
+    "tipo": "REGIME_PROPRIO",
+    "tema": "Concursos de prognósticos, loterias, apostas e fantasy sport",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "escopo_pre_auditado": "Arts. 244–250: escopo, base GGR, alíquotas, crédito, obrigação, importação e exportação.",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "metodo": "serv_art_v1 — regra legal, cadeia normativa, gates, operação real, mapa entra/duvida/excluido e tratamento no PDF",
+    "aviso": "Arquivo documental. Não consumido pelo motor; CNAE/NBS/cClassTrib são ponte de evidência e não concedem tratamento sem a operação e os requisitos legais."
+  },
+  "regra_tributaria": {
+    "tipo": "regime_especifico_concursos_prognosticos",
+    "rotulo": "Regime próprio",
+    "fator": null,
+    "reducao_percentual": null,
+    "objeto": "Concursos de prognósticos físicos ou virtuais, modalidades lotéricas, apostas de quota fixa, sweepstakes, turfe, demais apostas e fantasy sport.",
+    "base_calculo": "Receita própria da entidade: arrecadação menos premiações e demais destinações obrigatórias previstas no art. 245.",
+    "aliquota": "Soma nacionalmente uniforme das alíquotas de referência, conforme art. 246; não há redutor percentual próprio no artigo.",
+    "credito_adquirente": "Vedado aos apostadores pelo art. 247.",
+    "gates_cumulativos": [
+      "Operação é modalidade abrangida pelo art. 244.",
+      "Explorador/operador juridicamente identificado.",
+      "Base apurada pelo art. 245.",
+      "Local e obrigação acessória tratados pelo art. 248.",
+      "Importação/exportação analisada pelos arts. 249–250 quando aplicável."
+    ]
+  },
+  "base_normativa": {
+    "principal": [
+      {
+        "ato": "LC 214/2025, compilada",
+        "dispositivo": "arts. 244–250",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm",
+        "arquivo_local": "backend/data/auditoria_fiscal/fontes_sessao_regimes_244_234_181/LC214_art244_vizinhos_244_250.txt",
+        "nota": "Regime completo de prognósticos e apostas."
+      }
+    ],
+    "alteracoes": [
+      {
+        "ato": "LC 227/2026",
+        "dispositivo": "alterações da LC 214/2025",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
+        "arquivo_local": "backend/data/base_legal/federal/LC_227_2026.txt",
+        "nota": "Conferência da redação compilada vigente."
+      }
+    ],
+    "regulamentacao": [
+      {
+        "ato": "Decreto 12.955/2026",
+        "dispositivo": "arts. 347–358",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm",
+        "arquivo_local": "backend/data/base_legal/infralegais/DECRETO_12955_2026.txt",
+        "nota": "Regulamentação da CBS e definições."
+      },
+      {
+        "ato": "Resolução CGIBS 6/2026",
+        "dispositivo": "arts. 347 e seguintes",
+        "url": "https://www.in.gov.br/en/web/dou/-/resolucao-cgibs-n-6-de-2026",
+        "arquivo_local": "backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_6_2026.txt",
+        "nota": "Regulamentação do IBS."
+      }
+    ],
+    "codigos_evidencia": {
+      "observacao": "CNAE e autorização da atividade são evidências. O regime depende da operação de aposta/concurso e da receita própria apurada."
+    }
+  },
+  "mapa_operacional": {
+    "modelo": "operacao_licenciada_sem_mapa_cnae_automatico",
+    "status": "auditado_nao_plugado",
+    "regra": "Não aplicar fator por CNAE. Identificar modalidade, operador, base GGR/destinações e território.",
+    "classificacoes": {
+      "entra": [],
+      "duvida": [],
+      "excluido": []
+    },
+    "gates_de_duvida": [
+      "Jogo promocional que pode não ser concurso de prognóstico.",
+      "Plataforma que apenas fornece tecnologia ao operador.",
+      "Fantasy sport que não cumpre definição regulamentar.",
+      "Receita acessória fora da exploração da aposta."
+    ]
+  },
+  "teses": {
+    "geral_artigo": "O art. 244 cria regime próprio sobre a receita da exploração, não benefício redutor para empresas de software, publicidade ou eventos.",
+    "leitura_contador": "Confirmar modalidade, licença/posição do operador, arrecadação, premiações, destinações e local da aposta.",
+    "armazenamento": "Guardar autorização, regulamento da modalidade e memória da base."
+  },
+  "pdf": {
+    "resumo_cliente": "Apostas e concursos de prognósticos têm regime próprio calculado sobre a receita líquida legal da exploração.",
+    "mostrar": [
+      "Modalidade",
+      "Papel do contribuinte",
+      "Base do art. 245",
+      "Alíquota do art. 246",
+      "Vedação de crédito"
+    ],
+    "alerta": "Fornecedor de tecnologia ou publicidade não entra automaticamente no regime do operador."
+  },
+  "auditoria": {
+    "status": "auditado_materialmente",
+    "verificado_em": "2026-08-19",
+    "fontes_primarias": true,
+    "certeza": {
+      "texto_normativo": "conferido_em_fonte_oficial_compilada_e_base_local",
+      "mapa_operacional": "herdado_do_estudo_preexistente_quando_indicado; CNAE permanece proxy",
+      "aplicacao_empresa": "depende_de_documentos_e_operacao_real"
+    },
+    "limites": [
+      "Não existe fator redutor único.",
+      "A base depende de premiações e destinações legais.",
+      "CNAE não distingue operador de fornecedor tecnológico."
+    ],
+    "verificacoes_pendentes": [
+      "Confirmar modalidade, autorização e papel jurídico do operador.",
+      "Obter dados da base GGR, alíquotas de referência e leiaute regulamentar.",
+      "Manter fora do motor até autorização."
+    ]
+  },
+  "pendencias": [
+    {
+      "id": "modalidades",
+      "status": "duvida_deliberada",
+      "descricao": "Detalhar subtipos somente quando houver casos reais."
+    },
+    {
+      "id": "integracao_motor",
+      "status": "bloqueada",
+      "descricao": "Não plugar."
+    }
+  ]
+}

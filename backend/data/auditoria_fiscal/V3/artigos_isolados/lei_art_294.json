@@ -1,0 +1,121 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "294",
+  "metadata": {
+    "bloco_normativo": "saf",
+    "tema": "Sociedades anônimas do futebol",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "transicao_tef_2027_2032",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Estabelece as alíquotas transitórias do TEF entre 2027 e 2032 e a integralidade a partir de 2033."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "294",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 294. De\n1º de janeiro de 2027 a 31 de dezembro de 2032, as alíquotas dos\ntributos que compõem o TEF serão:\nI - quanto\naos tributos federais de que tratam os incisos I a III do § 1º do art.\n293 a alíquota definida no inciso I do § 4º do art. 293 desta Lei\nComplementar;\nII - quanto à\nCBS, a alíquota definida no inciso II do § 4º do art. 293 desta Lei\nComplementar, a qual será reduzida em 0,1% (um décimo por cento) para os\nanos-calendário de 2027 e 2028; e\nIII - quanto\nao IBS:\na) 0,1% (um\ndécimo por cento) em 2027 e 2028;\nb) 0,3% (três\ndécimos por cento) em 2029;\nc) 0,6% (seis\ndécimos por cento) em 2030;\nd) 0,9% (nove\ndécimos por cento) em 2031;\ne) 1,2% (um\ninteiro e dois décimos por cento) em 2032; e\nf) o\npercentual integral da alíquota, de 2033 em diante.\nParágrafo\núnico. Aplica-se o disposto nas alíneas a e b do inciso III do § 4º\ne no § 7º do art. 293 desta Lei Complementar para a repartição da\nreceita tributária dos tributos referidos no caput deste artigo\ndurante o período de transição."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "293",
+        "origem": "remissao_expressa_no_texto"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra cumulativamente os requisitos materiais do art. 294."
+    ],
+    "duvida": [
+      "Operação sem prova documental suficiente, conflito entre regimes ou dependência de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo material ou que descumpra gate expresso do art. 294."
+    ],
+    "gates": [
+      "Para 2027 e 2028, reduzir em 0,1 ponto percentual a alíquota vigente da CBS definida no art. 293.",
+      "Aplicar IBS de 0,1% em 2027–2028; 0,3% em 2029; 0,6% em 2030; 0,9% em 2031; 1,2% em 2032; integral a partir de 2033.",
+      "Preservar a repartição prevista no art. 293 durante a transição."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Estabelece as alíquotas transitórias do TEF entre 2027 e 2032 e a integralidade a partir de 2033.",
+    "explicacao_cliente": "Estabelece as alíquotas transitórias do TEF entre 2027 e 2032 e a integralidade a partir de 2033. A aplicação exige validar os requisitos e documentos do caso concreto.",
+    "documentos_para_confirmar": [
+      "Ato societário e memória do regime específico da SAF"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e sanções"
+    ],
+    "decisoes": [
+      "A regra é calendário/transição, não benefício classificável por CNAE, NBS ou NCM.",
+      "A referência à alíquota integral deve acompanhar a redação vigente do art. 293."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Validar o ano-calendário da operação antes de aplicar a tabela transitória.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Define as alíquotas dos tributos do TEF no período de 2027 a 2032.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "Para 2027 e 2028, reduzir em 0,1 ponto percentual a alíquota vigente da CBS definida no art. 293.",
+      "Aplicar IBS de 0,1% em 2027–2028; 0,3% em 2029; 0,6% em 2030; 0,9% em 2031; 1,2% em 2032; integral a partir de 2033.",
+      "Preservar a repartição prevista no art. 293 durante a transição."
+    ],
+    "remissoes_expressas": [
+      "293"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": true,
+      "nota": "Transição expressa de 1º/01/2027 a 31/12/2032, com integralidade a partir de 2033."
+    }
+  }
+}

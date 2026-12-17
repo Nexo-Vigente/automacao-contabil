@@ -1,0 +1,121 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "257",
+  "metadata": {
+    "bloco_normativo": "imoveis",
+    "tema": "Operações com bens imóveis",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "redutor_ajuste_vinculado_imovel",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Regra auditada contra a redação compilada da LC 214/2025, com alterações da LC 227/2026. Aplicação depende dos gates documentais e regulamentares expressos."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "257",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 257.\nA partir de 1º de janeiro de 2027, será vinculado a cada\nimóvel de propriedade de contribuinte sujeito ao regime regular do IBS e\nda CBS valor correspondente ao respectivo redutor de ajuste, nos termos\ndo regulamento.\n§ 1º O\nredutor de ajuste de que trata este artigo será utilizado exclusivamente\npara reduzir a base de cálculo das operações de alienação do bem imóvel\nrealizadas por contribuinte do regime regular do IBS e da CBS.\n§ 2º O valor\ndo redutor de ajuste é composto:\nI - por seu\nvalor inicial, nos termos do caput do art. 258; e\nII - pelos\nvalores dispostos no § 6º do art. 258.\n§ 3º Os\nvalores de que tratam os incisos I e II do § 2º deste artigo serão\ncorrigidos pelo IPCA ou por outro índice que vier a substituí-lo da data\nde sua constituição até a data em que são devidos o IBS e a CBS\nincidentes na alienação do bem imóvel.\n§ 4º Na\nalienação do bem imóvel, o redutor de ajuste:\nI - será\nmantido com o mesmo valor e o mesmo critério de correção, no caso de o\nimóvel ser adquirido por contribuinte sujeito ao regime regular do IBS e\nda CBS;\nII - será\nextinto nos demais casos.\n§ 5º Na\nfusão, remembramento ou unificação de bens imóveis, o valor do redutor\nde ajuste do imóvel resultante da fusão, remembramento ou unificação\ncorresponderá à soma do valor do redutor de ajuste dos imóveis fundidos\nou unificados.\n§ 6º Na\ndivisão de bens imóveis, inclusive mediante subdivisão, desmembramento e\nparcelamento, o valor do redutor de ajuste dos imóveis resultantes da\ndivisão deverá ser igual ao valor do redutor de ajuste do imóvel\ndividido, observados os seguintes critérios:\nI - o valor\ndo redutor de ajuste será alocado a cada imóvel resultante da divisão na\nproporção de seu valor de mercado; ou\nII - caso não\nseja possível a identificação do valor de mercado de cada imóvel\nresultante da divisão, ou em outras hipóteses previstas em regulamento,\no valor do redutor de ajuste será alocado a cada imóvel resultante da\ndivisão na proporção de sua área.\n§ 7º Na\natividade de loteamento realizada por meio de contrato de parceria, o\nredutor de ajuste será aplicado proporcionalmente à operação de cada\nparceiro, tomando-se por base os percentuais definidos no contrato de\nparceria.\n§ 8º A\nausência de regulamentação da forma de utilização do redutor de ajuste\nde que trata este artigo não impede sua utilização nos termos desta Lei\nComplementar."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "258",
+        "origem": "remissao_expressa_no_texto"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "A partir de 1º/01/2027, vincular redutor a cada imóvel de contribuinte regular.",
+      "Usar exclusivamente para reduzir base de alienação.",
+      "Corrigir por IPCA até o fato gerador.",
+      "Manter na aquisição por contribuinte regular; extinguir nos demais casos.",
+      "Fusão soma; divisão aloca por valor de mercado ou, subsidiariamente, área; parceria aloca pelo contrato."
+    ],
+    "estado": "auditado_com_duvidas_deliberadas"
+  },
+  "pdf": {
+    "resumo_curto": "Vincula, a partir de 2027, um redutor de ajuste a cada imóvel do contribuinte e limita seu uso à alienação.",
+    "explicacao_cliente": "Vincula, a partir de 2027, um redutor de ajuste a cada imóvel do contribuinte e limita seu uso à alienação. A aplicação depende da leitura conjunta das condições e remissões expressas, com validação do contador responsável.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e memória de cálculo da operação",
+      "Contrato, matrícula e histórico de aquisição do imóvel"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "Texto compilado local preservado integralmente",
+      "Resumo, gates e remissões derivados do próprio artigo",
+      "LC 214/2025 compilada com alterações da LC 227/2026",
+      "Fontes oficiais do Planalto registradas na base normativa"
+    ],
+    "decisoes": [
+      "Ausência de regulamento não impede o uso do redutor nos termos da lei.",
+      "O redutor acompanha o imóvel apenas nas hipóteses expressas e nunca reduz base de locação ou serviço."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Regulamento de vinculação, fusão/divisão e rastreamento cadastral.",
+    "Integração ao motor bloqueada até deliberação."
+  ],
+  "leitura_operacional": {
+    "objeto": "Vincula, a partir de 2027, um redutor de ajuste a cada imóvel do contribuinte e limita seu uso à alienação.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "A partir de 1º/01/2027, vincular redutor a cada imóvel de contribuinte regular.",
+      "Usar exclusivamente para reduzir base de alienação.",
+      "Corrigir por IPCA até o fato gerador.",
+      "Manter na aquisição por contribuinte regular; extinguir nos demais casos.",
+      "Fusão soma; divisão aloca por valor de mercado ou, subsidiariamente, área; parceria aloca pelo contrato."
+    ],
+    "remissoes_expressas": [
+      "258"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": true,
+      "nota": "O caput vincula o redutor de ajuste a cada imóvel a partir de 1º de janeiro de 2027; confirmar alcance e regulamentação na auditoria."
+    }
+  }
+}

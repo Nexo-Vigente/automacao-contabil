@@ -1,0 +1,89 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "218",
+  "metadata": {
+    "bloco_normativo": "servicos_financeiros",
+    "tema": "Regime específico de serviços financeiros",
+    "papel": "direito_credito",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "direito_credito",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Credenciado ou outro destinatário no regime regular pode creditar pelos mesmos valores de IBS/CBS pagos pelos participantes sobre a remuneração bruta devida. Crédito exige identificação do beneficiário e comprovação da extinção; operacionalização deve observar o art. 218-A incluído pela LC 227/2026."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "218",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 218.\nO credenciado ou outro destinatário de arranjo que for contribuinte\ndo IBS e da CBS sujeito ao regime regular poderá apropriar créditos do\nIBS e da CBS calculados com base nos valores brutos de remuneração\ndevidos à credenciadora ou a outro participante do arranjo, pelos mesmos\nvalores do IBS e da CBS pagos pelos participantes do arranjo de\npagamentos incidentes sobre as operações."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "O credenciado ou outro destinatário de arranjo que for contribuinte do IBS e da CBS sujeito ao regime regular poderá apropriar créditos do IBS e da CBS calculados com base nos valores brutos de remuneração devidos à credenciadora ou a outro participante do arranjo, pelos mesmos valores do IBS e da…"
+    ],
+    "duvida": [
+      "Regulamento do art. 218-A e tributo pago/extinto."
+    ],
+    "excluido": [],
+    "gates": [
+      "Regulamento do art. 218-A e tributo pago/extinto."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Credenciado ou outro destinatário no regime regular pode creditar pelos mesmos valores de IBS/CBS pagos pelos participantes sobre a remuneração bruta devida.",
+    "explicacao_cliente": "Art. 218: Credenciado ou outro destinatário no regime regular pode creditar pelos mesmos valores de IBS/CBS pagos pelos participantes sobre a remuneração bruta devida. Crédito exige identificação do beneficiário e comprovação da extinção; operacionalização deve observar o art. 218-A incluído pela LC 227/2026. A aplicação depende da confirmação dos documentos e gates indicados.",
+    "documentos_para_confirmar": [
+      "Regulamento do art. 218-A e tributo pago/extinto."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada localmente, confrontada com alterações da LC 227/2026.",
+      "Fontes oficiais do Planalto em base_normativa, consultadas em 2026-08-19."
+    ],
+    "decisoes": [
+      "Credenciado ou outro destinatário no regime regular pode creditar pelos mesmos valores de IBS/CBS pagos pelos participantes sobre a remuneração bruta devida.",
+      "Crédito exige identificação do beneficiário e comprovação da extinção; operacionalização deve observar o art. 218-A incluído pela LC 227/2026."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Regulamento do art. 218-A e tributo pago/extinto.",
+    "Manter fora do motor até revisão humana e autorização expressa."
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "453",
+  "metadata": {
+    "bloco_normativo": "zona_franca_manaus",
+    "tema": "Zona Franca de Manaus",
+    "papel": "complementar_gate",
+    "camada": "territorial",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "regra_residual_zfm",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Operações na ZFM, destinadas à ZFM ou importadas não cobertas pelos arts. 443, 445, 446 e 448 seguem as regras gerais."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "453",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 453.\nAs operações com bens e serviços ocorridas dentro da Zona Franca de\nManaus ou destinadas à referida área, inclusive importações, que não\nestejam contempladas pelo disposto nos arts. 443, 445, 446 e 448 desta\nLei Complementar sujeitam-se à incidência do IBS e da CBS com base nas\ndemais regras previstas nesta Lei Complementar."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "artigo": "443",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra os requisitos materiais, territoriais e documentais do art. 453."
+    ],
+    "duvida": [
+      "Operação sem prova territorial/documental suficiente ou dependente de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo ou que descumpra gate expresso do art. 453."
+    ],
+    "gates": [
+      "Testar primeiro os tratamentos territoriais expressos; sem cobertura, aplicar regime geral."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Operações na ZFM, destinadas à ZFM ou importadas não cobertas pelos arts. 443, 445, 446 e 448 seguem as regras gerais.",
+    "explicacao_cliente": "Operações na ZFM, destinadas à ZFM ou importadas não cobertas pelos arts. 443, 445, 446 e 448 seguem as regras gerais. A aplicação exige confirmar operação, território, habilitação e documentos.",
+    "documentos_para_confirmar": [
+      "Documento e fluxo",
+      "Teste dos artigos especiais"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e recaptura"
+    ],
+    "decisoes": [
+      "Operações na ZFM, destinadas à ZFM ou importadas não cobertas pelos arts. 443, 445, 446 e 448 seguem as regras gerais.",
+      "Testar primeiro os tratamentos territoriais expressos; sem cobertura, aplicar regime geral.",
+      "Não cria benefício ou crédito autônomo.",
+      "CNAE, NCM, descrição ou localização isolada não substituem enquadramento material e documental."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar documentação, habilitação, território e atos regulamentares no caso concreto.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Operações na ZFM, destinadas à ZFM ou importadas não cobertas pelos arts. 443, 445, 446 e 448 seguem as regras gerais.",
+    "papel_no_bloco": "regra residual",
+    "condicoes_e_gates": [
+      "Testar primeiro os tratamentos territoriais expressos; sem cobertura, aplicar regime geral."
+    ],
+    "remissoes_expressas": [
+      "443",
+      "445",
+      "446",
+      "448"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [
+        "Não cria benefício ou crédito autônomo."
+      ],
+      "nota": "Não cria benefício ou crédito autônomo."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Validar a data operacional no bloco de vigência da norma."
+    }
+  }
+}

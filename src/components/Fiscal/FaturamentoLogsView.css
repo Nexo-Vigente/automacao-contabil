@@ -1,0 +1,286 @@
+/**
+ * T-FAT-LOG1 — chip "Logs" do Faturamento (vista EMBUTIDA no painel).
+ * Só tokens (var(--...)) e classes globais (.ui-input, .ui-btn-*, .fis-*, .ui-scroll-y).
+ * Zero cor hardcoded — conferir nos 3 temas (Premium, Escuro, Claro).
+ */
+
+.fatlog-view {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 0;
+  flex: 1;
+}
+
+.fatlog-view__head-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--card-head-gap);
+  flex-wrap: wrap;
+}
+
+.fatlog-view__subtitulo {
+  margin: 4px 0 0;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.fatlog-view__body {
+  min-height: 0;
+  max-height: min(70vh, 720px);
+  padding-bottom: 8px;
+}
+
+.fatlog-filtros {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+
+.fatlog-filtro {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.fatlog-filtro__label {
+  font-size: var(--fs-2xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-tertiary);
+}
+
+.fatlog-filtros .ui-input {
+  min-width: 140px;
+  max-width: 200px;
+}
+
+.fatlog-grupo-mes {
+  margin-bottom: 18px;
+}
+
+.fatlog-grupo-mes__titulo {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-tertiary);
+  margin: 0 0 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--border);
+}
+
+.fatlog-sessao-row {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: left;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  color: var(--text-primary);
+  font: inherit;
+}
+
+.fatlog-sessao-row:hover {
+  border-color: var(--accent-border);
+  background: var(--bg-card-hover);
+}
+
+.fatlog-sessao-row__principal {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  font-size: var(--fs-sm);
+}
+
+.fatlog-sessao-row__data {
+  font-weight: 700;
+}
+
+.fatlog-sessao-row__origem {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font-size: var(--fs-2xs);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.fatlog-sessao-row__rotulo {
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 260px;
+}
+
+.fatlog-sessao-row__usuario {
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+}
+
+.fatlog-sessao-row__contadores {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  font-size: var(--fs-xs);
+  color: var(--text-secondary);
+}
+
+.fatlog-contador--erro {
+  color: var(--error);
+  font-weight: 700;
+}
+
+.fatlog-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: var(--fs-2xs);
+  font-weight: 700;
+  border: 1px solid transparent;
+}
+
+.fatlog-badge--ok {
+  background: var(--success-soft);
+  border-color: var(--success-border);
+  color: var(--success);
+}
+
+.fatlog-badge--erro {
+  background: var(--error-soft);
+  border-color: var(--error-border);
+  color: var(--error);
+}
+
+.fatlog-badge--aviso {
+  background: var(--warning-soft);
+  border-color: var(--warning-border);
+  color: var(--warning);
+}
+
+.fatlog-badge--neutro {
+  background: var(--bg-well);
+  border-color: var(--border);
+  color: var(--text-secondary);
+}
+
+.fatlog-voltar {
+  margin-bottom: 12px;
+  display: inline-block;
+}
+
+.fatlog-sessao-resumo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-elevated);
+  margin-bottom: 12px;
+  font-size: var(--fs-sm);
+}
+
+.fatlog-chips-resultado {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.fatlog-chip-resultado {
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fatlog-chip-resultado:hover {
+  border-color: var(--accent-border);
+}
+
+.fatlog-chip-resultado--ativo {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--accent-text);
+}
+
+.fatlog-arquivo-row {
+  border: 1px solid var(--border);
+  border-left-width: 3px;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background: var(--bg-elevated);
+}
+
+.fatlog-arquivo-row.fatlog-badge--ok,
+.fatlog-arquivo-row.fatlog-badge--erro,
+.fatlog-arquivo-row.fatlog-badge--aviso,
+.fatlog-arquivo-row.fatlog-badge--neutro {
+  background: var(--bg-elevated);
+  color: inherit;
+  padding: 10px 12px;
+}
+
+.fatlog-arquivo-row.fatlog-badge--ok { border-left-color: var(--success); }
+.fatlog-arquivo-row.fatlog-badge--erro { border-left-color: var(--error); }
+.fatlog-arquivo-row.fatlog-badge--aviso { border-left-color: var(--warning); }
+.fatlog-arquivo-row.fatlog-badge--neutro { border-left-color: var(--border-solid); }
+
+.fatlog-arquivo-row__topo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.fatlog-arquivo-row__nome {
+  font-weight: 700;
+  font-size: var(--fs-sm);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 320px;
+}
+
+.fatlog-arquivo-row__detalhe {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-size: var(--fs-xs);
+  color: var(--text-secondary);
+}
+
+.fatlog-arquivo-row__motivo {
+  margin-top: 6px;
+  font-size: var(--fs-xs);
+  color: var(--text-tertiary);
+  font-style: italic;
+}
+
+.fatlog-btn-baixar {
+  margin-top: 8px;
+}

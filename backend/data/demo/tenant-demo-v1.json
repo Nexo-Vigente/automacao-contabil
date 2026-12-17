@@ -1,0 +1,616 @@
+{
+  "version": "demo-v2",
+  "ano": 2026,
+  "empresas": [
+    {
+      "numero": "D001",
+      "nome": "Ponte Imóveis Demonstração",
+      "razao": "Ponte Imóveis Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 6821802,
+      "cnaeDescricao": "Corretagem no aluguel de imóveis",
+      "anexos": [
+        "III"
+      ],
+      "receitaBase": 42000,
+      "compraPct": 0.08,
+      "codigoServico": "1005",
+      "descricao": "Comissão de intermediação imobiliária",
+      "itens": []
+    },
+    {
+      "numero": "D002",
+      "nome": "VetVida Demonstração",
+      "razao": "VetVida Clínica Veterinária Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 7500100,
+      "cnaeDescricao": "Atividades veterinárias",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "receitaBase": 56000,
+      "compraPct": 0.24,
+      "codigoServico": "0501",
+      "descricao": "Consulta e procedimento veterinário",
+      "itens": []
+    },
+    {
+      "numero": "D003",
+      "nome": "Nuvem Código Demonstração",
+      "razao": "Nuvem Código Software Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 6201501,
+      "cnaeDescricao": "Desenvolvimento de programas sob encomenda",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "receitaBase": 78000,
+      "compraPct": 0.12,
+      "codigoServico": "0101",
+      "descricao": "Desenvolvimento e licenciamento de software",
+      "itens": []
+    },
+    {
+      "numero": "D004",
+      "nome": "Horizonte Contábil Demonstração",
+      "razao": "Horizonte Contábil Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 6920601,
+      "cnaeDescricao": "Atividades de contabilidade",
+      "anexos": [
+        "III"
+      ],
+      "receitaBase": 64000,
+      "compraPct": 0.06,
+      "codigoServico": "1719",
+      "descricao": "Serviços contábeis mensais",
+      "itens": []
+    },
+    {
+      "numero": "D005",
+      "nome": "Esquina Dez Bar Demonstração",
+      "razao": "Esquina Dez Bar Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 5611204,
+      "cnaeDescricao": "Bares e outros estabelecimentos especializados em servir bebidas",
+      "anexos": [
+        "I"
+      ],
+      "receitaBase": 93000,
+      "compraPct": 0.43,
+      "descricao": "Venda de bebidas e refeições",
+      "itens": [
+        {
+          "ncm": "22030000",
+          "cfop": "5102",
+          "produto": "Cerveja"
+        },
+        {
+          "ncm": "22021000",
+          "cfop": "5405",
+          "produto": "Refrigerante"
+        }
+      ]
+    },
+    {
+      "numero": "D006",
+      "nome": "Sabor de Casa Demonstração",
+      "razao": "Sabor de Casa Restaurante Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 5611201,
+      "cnaeDescricao": "Restaurantes e similares",
+      "anexos": [
+        "I"
+      ],
+      "receitaBase": 118000,
+      "compraPct": 0.38,
+      "descricao": "Refeições e bebidas",
+      "itens": [
+        {
+          "ncm": "21069090",
+          "cfop": "5102",
+          "produto": "Refeição preparada"
+        },
+        {
+          "ncm": "22021000",
+          "cfop": "5405",
+          "produto": "Bebida"
+        }
+      ]
+    },
+    {
+      "numero": "D007",
+      "nome": "Papel & Cor Demonstração",
+      "razao": "Papel e Cor Varejo Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 4761003,
+      "cnaeDescricao": "Comércio varejista de artigos de papelaria",
+      "anexos": [
+        "I"
+      ],
+      "receitaBase": 86000,
+      "compraPct": 0.52,
+      "descricao": "Livros, cadernos e artigos de papelaria",
+      "itens": [
+        {
+          "ncm": "49019900",
+          "cfop": "5102",
+          "produto": "Livro impresso"
+        },
+        {
+          "ncm": "48201000",
+          "cfop": "5102",
+          "produto": "Caderno"
+        }
+      ]
+    },
+    {
+      "numero": "D008",
+      "nome": "Solução Limpa MEI Demonstração",
+      "razao": "Solução Limpa MEI Demonstração",
+      "regime": "mei",
+      "cnae": 8121400,
+      "cnaeDescricao": "Limpeza em prédios e domicílios",
+      "anexos": [],
+      "receitaBase": 5500,
+      "compraPct": 0.18,
+      "codigoServico": "07010",
+      "descricao": "Serviços de limpeza residencial",
+      "itens": []
+    },
+    {
+      "numero": "D009",
+      "nome": "Clínica Bem-Estar Demonstração",
+      "razao": "Clínica Bem-Estar Demonstração Ltda.",
+      "regime": "lucro_presumido",
+      "cnae": 8630503,
+      "cnaeDescricao": "Atividade médica ambulatorial restrita a consultas",
+      "anexos": [],
+      "receitaBase": 165000,
+      "compraPct": 0.16,
+      "codigoServico": "0401",
+      "descricao": "Consultas médicas ambulatoriais",
+      "itens": []
+    },
+    {
+      "numero": "D010",
+      "nome": "Metal Forte Demonstração",
+      "razao": "Metal Forte Pequena Indústria Demonstração Ltda.",
+      "regime": "lucro_presumido",
+      "cnae": 2599301,
+      "cnaeDescricao": "Serviços de confecção de armações metálicas",
+      "anexos": [],
+      "receitaBase": 238000,
+      "compraPct": 0.48,
+      "descricao": "Estruturas e peças metálicas",
+      "itens": [
+        {
+          "ncm": "73089090",
+          "cfop": "5101",
+          "produto": "Estrutura metálica"
+        },
+        {
+          "ncm": "76109000",
+          "cfop": "5101",
+          "produto": "Esquadria de alumínio"
+        }
+      ]
+    },
+    {
+      "numero": "D011",
+      "nome": "Farol Locações Demonstração",
+      "razao": "Farol Locações Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 6821802,
+      "cnaeDescricao": "Corretagem no aluguel de imóveis",
+      "anexos": [
+        "III"
+      ],
+      "receitaBase": 31000,
+      "compraPct": 0.06,
+      "codigoServico": "1005",
+      "descricao": "Comissão de intermediação imobiliária",
+      "itens": [],
+      "honorario": 450
+    },
+    {
+      "numero": "D012",
+      "nome": "Amigo Pet Demonstração",
+      "razao": "Amigo Pet Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 7500100,
+      "cnaeDescricao": "Atividades veterinárias",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "receitaBase": 47000,
+      "compraPct": 0.24,
+      "codigoServico": "0501",
+      "descricao": "Consulta e procedimento veterinário",
+      "itens": [],
+      "honorario": 525
+    },
+    {
+      "numero": "D013",
+      "nome": "Aurora Sistemas Demonstração",
+      "razao": "Aurora Sistemas Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 6201501,
+      "cnaeDescricao": "Desenvolvimento de programas sob encomenda",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "receitaBase": 125000,
+      "compraPct": 0.14,
+      "codigoServico": "0101",
+      "descricao": "Desenvolvimento e licenciamento de software",
+      "itens": [],
+      "honorario": 600
+    },
+    {
+      "numero": "D014",
+      "nome": "Prisma Contábil Demonstração",
+      "razao": "Prisma Contábil Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 6920601,
+      "cnaeDescricao": "Atividades de contabilidade",
+      "anexos": [
+        "III"
+      ],
+      "receitaBase": 82000,
+      "compraPct": 0.04,
+      "codigoServico": "1719",
+      "descricao": "Serviços contábeis mensais",
+      "itens": [],
+      "honorario": 675,
+      "cpsVariant": "cps_co"
+    },
+    {
+      "numero": "D015",
+      "nome": "Varanda Bar Demonstração",
+      "razao": "Varanda Bar Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 5611204,
+      "cnaeDescricao": "Bares e outros estabelecimentos especializados em servir bebidas",
+      "anexos": [
+        "I"
+      ],
+      "receitaBase": 71000,
+      "compraPct": 0.43,
+      "descricao": "Venda de bebidas e refeições",
+      "itens": [
+        {
+          "ncm": "22030000",
+          "cfop": "5102",
+          "produto": "Cerveja"
+        },
+        {
+          "ncm": "22021000",
+          "cfop": "5405",
+          "produto": "Refrigerante"
+        }
+      ],
+      "honorario": 750
+    },
+    {
+      "numero": "D016",
+      "nome": "Tempero da Vila Demonstração",
+      "razao": "Tempero da Vila Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 5611201,
+      "cnaeDescricao": "Restaurantes e similares",
+      "anexos": [
+        "I"
+      ],
+      "receitaBase": 143000,
+      "compraPct": 0.4,
+      "descricao": "Refeições e bebidas",
+      "itens": [
+        {
+          "ncm": "21069090",
+          "cfop": "5102",
+          "produto": "Refeição preparada"
+        },
+        {
+          "ncm": "22021000",
+          "cfop": "5405",
+          "produto": "Bebida"
+        }
+      ],
+      "honorario": 825
+    },
+    {
+      "numero": "D017",
+      "nome": "Traço Papelaria Demonstração",
+      "razao": "Traço Papelaria Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 4761003,
+      "cnaeDescricao": "Comércio varejista de artigos de papelaria",
+      "anexos": [
+        "I"
+      ],
+      "receitaBase": 59000,
+      "compraPct": 0.5,
+      "descricao": "Livros, cadernos e artigos de papelaria",
+      "itens": [
+        {
+          "ncm": "49019900",
+          "cfop": "5102",
+          "produto": "Livro impresso"
+        },
+        {
+          "ncm": "48201000",
+          "cfop": "5102",
+          "produto": "Caderno"
+        }
+      ],
+      "honorario": 900
+    },
+    {
+      "numero": "D018",
+      "nome": "Brilho Fácil MEI Demonstração",
+      "razao": "Brilho Fácil MEI Demonstração Ltda.",
+      "regime": "mei",
+      "cnae": 8121400,
+      "cnaeDescricao": "Limpeza em prédios e domicílios",
+      "anexos": [],
+      "receitaBase": 4200,
+      "compraPct": 0.18,
+      "codigoServico": "07010",
+      "descricao": "Serviços de limpeza residencial",
+      "itens": [],
+      "honorario": 180
+    },
+    {
+      "numero": "D019",
+      "nome": "Clínica Vida Nova Demonstração",
+      "razao": "Clínica Vida Nova Demonstração Ltda.",
+      "regime": "lucro_presumido",
+      "cnae": 8630503,
+      "cnaeDescricao": "Atividade médica ambulatorial restrita a consultas",
+      "anexos": [],
+      "receitaBase": 210000,
+      "compraPct": 0.18,
+      "codigoServico": "0401",
+      "descricao": "Consultas médicas ambulatoriais",
+      "itens": [],
+      "honorario": 1050
+    },
+    {
+      "numero": "D020",
+      "nome": "Oficina Aço Sul Demonstração",
+      "razao": "Oficina Aço Sul Demonstração Ltda.",
+      "regime": "lucro_presumido",
+      "cnae": 2599301,
+      "cnaeDescricao": "Serviços de confecção de armações metálicas",
+      "anexos": [],
+      "receitaBase": 320000,
+      "compraPct": 0.46,
+      "descricao": "Estruturas e peças metálicas",
+      "itens": [
+        {
+          "ncm": "73089090",
+          "cfop": "5101",
+          "produto": "Estrutura metálica"
+        },
+        {
+          "ncm": "76109000",
+          "cfop": "5101",
+          "produto": "Esquadria de alumínio"
+        }
+      ],
+      "honorario": 1125
+    },
+    {
+      "numero": "D021",
+      "nome": "Costa Azul Imóveis Demonstração",
+      "razao": "Costa Azul Imóveis Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 6821802,
+      "cnaeDescricao": "Corretagem no aluguel de imóveis",
+      "anexos": [
+        "III"
+      ],
+      "receitaBase": 68000,
+      "compraPct": 0.08,
+      "codigoServico": "1005",
+      "descricao": "Comissão de intermediação imobiliária",
+      "itens": [],
+      "honorario": 1200
+    },
+    {
+      "numero": "D022",
+      "nome": "Patas e Cuidados Demonstração",
+      "razao": "Patas e Cuidados Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 7500100,
+      "cnaeDescricao": "Atividades veterinárias",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "receitaBase": 88000,
+      "compraPct": 0.26,
+      "codigoServico": "0501",
+      "descricao": "Consulta e procedimento veterinário",
+      "itens": [],
+      "honorario": 1275
+    },
+    {
+      "numero": "D023",
+      "nome": "Órbita Tecnologia Demonstração",
+      "razao": "Órbita Tecnologia Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 6201501,
+      "cnaeDescricao": "Desenvolvimento de programas sob encomenda",
+      "anexos": [
+        "III",
+        "V"
+      ],
+      "receitaBase": 185000,
+      "compraPct": 0.1,
+      "codigoServico": "0101",
+      "descricao": "Desenvolvimento e licenciamento de software",
+      "itens": [],
+      "honorario": 1350
+    },
+    {
+      "numero": "D024",
+      "nome": "Atlas Contabilidade Demonstração",
+      "razao": "Atlas Contabilidade Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 6920601,
+      "cnaeDescricao": "Atividades de contabilidade",
+      "anexos": [
+        "III"
+      ],
+      "receitaBase": 96000,
+      "compraPct": 0.06,
+      "codigoServico": "1719",
+      "descricao": "Serviços contábeis mensais",
+      "itens": [],
+      "honorario": 1425,
+      "cpsVariant": "cps_co"
+    },
+    {
+      "numero": "D025",
+      "nome": "Estação Chopp Demonstração",
+      "razao": "Estação Chopp Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 5611204,
+      "cnaeDescricao": "Bares e outros estabelecimentos especializados em servir bebidas",
+      "anexos": [
+        "I"
+      ],
+      "receitaBase": 109000,
+      "compraPct": 0.45,
+      "descricao": "Venda de bebidas e refeições",
+      "itens": [
+        {
+          "ncm": "22030000",
+          "cfop": "5102",
+          "produto": "Cerveja"
+        },
+        {
+          "ncm": "22021000",
+          "cfop": "5405",
+          "produto": "Refrigerante"
+        }
+      ],
+      "honorario": 1500
+    },
+    {
+      "numero": "D026",
+      "nome": "Mesa do Campo Demonstração",
+      "razao": "Mesa do Campo Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 5611201,
+      "cnaeDescricao": "Restaurantes e similares",
+      "anexos": [
+        "I"
+      ],
+      "receitaBase": 172000,
+      "compraPct": 0.36,
+      "descricao": "Refeições e bebidas",
+      "itens": [
+        {
+          "ncm": "21069090",
+          "cfop": "5102",
+          "produto": "Refeição preparada"
+        },
+        {
+          "ncm": "22021000",
+          "cfop": "5405",
+          "produto": "Bebida"
+        }
+      ],
+      "honorario": 1575
+    },
+    {
+      "numero": "D027",
+      "nome": "Caderno Aberto Demonstração",
+      "razao": "Caderno Aberto Demonstração Ltda.",
+      "regime": "simples_nacional",
+      "cnae": 4761003,
+      "cnaeDescricao": "Comércio varejista de artigos de papelaria",
+      "anexos": [
+        "I"
+      ],
+      "receitaBase": 102000,
+      "compraPct": 0.52,
+      "descricao": "Livros, cadernos e artigos de papelaria",
+      "itens": [
+        {
+          "ncm": "49019900",
+          "cfop": "5102",
+          "produto": "Livro impresso"
+        },
+        {
+          "ncm": "48201000",
+          "cfop": "5102",
+          "produto": "Caderno"
+        }
+      ],
+      "honorario": 1650
+    },
+    {
+      "numero": "D028",
+      "nome": "Casa em Ordem MEI Demonstração",
+      "razao": "Casa em Ordem MEI Demonstração Ltda.",
+      "regime": "mei",
+      "cnae": 8121400,
+      "cnaeDescricao": "Limpeza em prédios e domicílios",
+      "anexos": [],
+      "receitaBase": 4900,
+      "compraPct": 0.2,
+      "codigoServico": "07010",
+      "descricao": "Serviços de limpeza residencial",
+      "itens": [],
+      "honorario": 180
+    },
+    {
+      "numero": "D029",
+      "nome": "Clínica Alameda Demonstração",
+      "razao": "Clínica Alameda Demonstração Ltda.",
+      "regime": "lucro_presumido",
+      "cnae": 8630503,
+      "cnaeDescricao": "Atividade médica ambulatorial restrita a consultas",
+      "anexos": [],
+      "receitaBase": 275000,
+      "compraPct": 0.14,
+      "codigoServico": "0401",
+      "descricao": "Consultas médicas ambulatoriais",
+      "itens": [],
+      "honorario": 1800
+    },
+    {
+      "numero": "D030",
+      "nome": "Estruturas Horizonte Demonstração",
+      "razao": "Estruturas Horizonte Demonstração Ltda.",
+      "regime": "lucro_presumido",
+      "cnae": 2599301,
+      "cnaeDescricao": "Serviços de confecção de armações metálicas",
+      "anexos": [],
+      "receitaBase": 410000,
+      "compraPct": 0.48,
+      "descricao": "Estruturas e peças metálicas",
+      "itens": [
+        {
+          "ncm": "73089090",
+          "cfop": "5101",
+          "produto": "Estrutura metálica"
+        },
+        {
+          "ncm": "76109000",
+          "cfop": "5101",
+          "produto": "Esquadria de alumínio"
+        }
+      ],
+      "honorario": 1875
+    }
+  ]
+}

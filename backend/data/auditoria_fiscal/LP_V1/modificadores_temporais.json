@@ -1,0 +1,73 @@
+{
+  "schema": "lucro_presumido_modificadores_temporais_v1",
+  "versao": "1.0.0",
+  "politica": {
+    "ordem": "aplicar após a categoria e antes do cálculo monetário",
+    "objeto": "percentual de presunção; não altera alíquota do tributo",
+    "base_afetada": "somente a parcela de receita acima do limite",
+    "rateio": "proporcional às receitas de cada atividade",
+    "ajuste": "permitido nos períodos seguintes do mesmo ano"
+  },
+  "modificadores": [
+    {
+      "id": "lc224_irpj_2026",
+      "tributo": "IRPJ",
+      "inicio_efeitos": "2026-01-01",
+      "fim_efeitos": null,
+      "multiplicador_percentual_presuncao": { "numerador": 110, "denominador": 100 },
+      "limite_anual_receita_centavos": 500000000,
+      "limite_trimestral_referencia_centavos": 125000000,
+      "limite_2026_centavos": 500000000,
+      "percentuais_resultantes_bp": {
+        "160": 176,
+        "800": 880,
+        "1600": 1760,
+        "3200": 3520,
+        "3840": 4224
+      },
+      "fundamentos": [
+        { "fonte": "LC_224_2025", "dispositivo": "art. 4º, §4º, VII, §5º e art. 14" },
+        { "fonte": "IN_RFB_2305_2025_2306_2026", "dispositivo": "art. 15, §§1º e 2º" }
+      ]
+    },
+    {
+      "id": "lc224_csll_2026",
+      "tributo": "CSLL",
+      "inicio_efeitos": "2026-04-01",
+      "fim_efeitos": null,
+      "multiplicador_percentual_presuncao": { "numerador": 110, "denominador": 100 },
+      "limite_anual_receita_centavos": 500000000,
+      "limite_trimestral_referencia_centavos": 125000000,
+      "limite_2026_centavos": 375000000,
+      "percentuais_resultantes_bp": {
+        "1200": 1320,
+        "3200": 3520,
+        "3840": 4224
+      },
+      "fundamentos": [
+        { "fonte": "LC_224_2025", "dispositivo": "art. 4º, §4º, VII, §5º e art. 14" },
+        { "fonte": "IN_RFB_2305_2025_2306_2026", "dispositivo": "art. 15, §§1º, 2º e 9º" }
+      ]
+    }
+  ],
+  "exclusoes_lc224_paragrafo_8": {
+    "aplicacao_automatica": false,
+    "descricao": "A futura calculadora deverá testar a incidência das exclusões do §8º sobre o benefício efetivamente utilizado; a base não presume a exclusão pela simples atividade.",
+    "hipoteses": [
+      "imunidades constitucionais",
+      "Zona Franca de Manaus e áreas de livre comércio",
+      "itens expressamente protegidos da Cesta Básica Nacional e do Anexo XV da LC 214/2025",
+      "benefício por prazo determinado com condição onerosa qualificada",
+      "benefícios de pessoas jurídicas sem fins lucrativos enumerados",
+      "tratamento fundado no art. 146 da Constituição indicado pela LC",
+      "benefício com teto quantitativo global e habilitação prévia",
+      "Minha Casa Minha Vida",
+      "Prouni",
+      "alíquotas ad rem",
+      "compensações eleitorais",
+      "CPRB",
+      "política industrial de tecnologia da informação, comunicação e semicondutores"
+    ],
+    "fundamento": { "fonte": "LC_224_2025", "dispositivo": "art. 4º, §8º" }
+  }
+}

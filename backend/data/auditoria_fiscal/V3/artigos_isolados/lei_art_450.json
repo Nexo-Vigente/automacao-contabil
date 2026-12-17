@@ -1,0 +1,165 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "450",
+  "metadata": {
+    "bloco_normativo": "zona_franca_manaus",
+    "tema": "Zona Franca de Manaus",
+    "papel": "complementar_gate",
+    "camada": "territorial",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "creditos_presumidos_producao_zfm",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Créditos presumidos de IBS e CBS por saída nacional de bem próprio produzido na ZFM segundo projeto aprovado, com bases e percentuais legais específicos."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "450",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 450.\nFicam concedidos à indústria incentivada na Zona Franca de Manaus\ncréditos presumidos de IBS e de CBS relativos à operação que destine ao\nterritório nacional, inclusive para a própria Zona Franca de Manaus, bem\nmaterial produzido pela própria indústria incentivada na referida área\nnos termos do projeto econômico aprovado, exceto em relação às operações\nprevistas no art. 447 desta Lei Complementar.\nProdução de efeitos",
+      "Art. 450. São concedidos à indústria incentivada na Zona Franca de\nManaus créditos presumidos de IBS e de CBS relativos à operação que\ndestine ao território nacional, inclusive para a própria Zona Franca\nde Manaus, bem material produzido pela própria indústria incentivada\nna referida área nos termos do projeto econômico aprovado, exceto em\nrelação às operações previstas no art. 448 desta Lei Complementar.\n(Redação dada pela Lei Complementar nº\n227, de 2026)\n§ 1º O\ncrédito presumido de IBS de que trata o caput será\ncalculado mediante a aplicação dos seguintes percentuais sobre o saldo\ndevedor do IBS no período de apuração:\nProdução de efeitos\nI - 55%\n(cinquenta e cinco por cento) para bens de consumo final;\nII - 75%\n(setenta e cinco por cento) para bens de capital;\nIII - 90,25%\n(noventa inteiros e vinte e cinco centésimos por cento) para bens\nintermediários; e\nIV - 100%\n(cem por cento) para bens de informática e para os produtos que a\nlegislação do Estado do Amazonas, até 31 de dezembro de 2023,\nestabeleceu crédito estímulo de ICMS neste percentual.\n§ 2º O\ncrédito presumido de CBS de que trata o caput será\ncalculado mediante aplicação dos seguintes percentuais sobre o valor da\noperação registrado em documento fiscal idôneo:\nProdução\nde efeitos\nI - 6% (seis\npor cento) na venda de produtos, nos termos do art. 454 desta Lei\nComplementar; ou\nII - 2% (dois\npor cento) nos demais casos.\n§ 3º O\ndisposto no caput não se aplica a operações:\nProdução\nde efeitos\nI - não\nsujeitas à incidência ou contempladas por hipóteses de isenção, alíquota\nzero, suspensão ou diferimento do IBS e da CBS; e\nII - com bens\nnão contemplados pelo regime favorecido da Zona Franca de Manaus,\nprevistos no art. 441 desta Lei Complementar.\n§ 4º Aos\nadquirentes dos bens de que trata o caput sujeitos ao\nregime regular do IBS e da CBS, é garantida a apropriação e a utilização\nintegral dos créditos relativos ao IBS e à CBS pelo valor dos referidos\ntributos incidentes sobre a operação registrados em documento fiscal\nidôneo, observadas as regras previstas nos arts. 47 a 56 desta Lei\nComplementar.     Produção\nde efeitos\n§\n5º No caso de vendas para a União em que as alíquotas do IBS estejam\nsujeitas à redução de que trata a alínea a do inciso I do § 1º do art.\n473, poderá ser apropriado o crédito presumido de IBS de que trata o §\n1º deste artigo, considerando-se, exclusivamente para fins do cálculo do\nreferido crédito presumido, a apuração de saldo devedor de IBS com base\nnas alíquotas que seriam aplicáveis à operação caso não houvesse a\nredução a zero.\nProdução de efeitos\n§ 6º A aplicação do crédito presumido de IBS de que trata o § 1º\ndeste artigo observará o seguinte:\n(Incluído pela Lei Complementar nº 227,\nde 2026)\nI - considera-se saldo devedor do IBS, para cada percentual de\nincentivo, o saldo apurado na forma do caput e do § 1º do\nart. 45 desta Lei Complementar, excluindo-se o crédito presumido de\nque trata o § 1º deste artigo;\n(Incluído pela Lei Complementar nº 227,\nde 2026)\nII - os percentuais de incentivo serão aplicados a cada débito de\nIBS para reduzir os valores a serem recolhidos ou pagos nas\nmodalidades de extinção previstas nos incisos III a V do caput\ndo art. 27 desta Lei Complementar, assegurada a apropriação do\ncrédito;\n(Incluído pela Lei Complementar nº 227,\nde 2026)\nIII - após a apuração do saldo devedor de IBS de que trata o inciso\nI deste parágrafo, será deduzido o crédito presumido de que trata o\n§ 1º deste artigo e, em seguida, as deduções de que trata o § 3º do\nart. 45 desta Lei Complementar; e\n(Incluído pela Lei Complementar nº 227,\nde 2026)\nIV - sem prejuízo das demais transferências previstas nesta Lei\nComplementar, na hipótese em que houver saldo a recuperar, apurado\nnos termos do § 3º do art. 45, os valores dos débitos extintos pelas\nmodalidades previstas nos incisos III a V do caput do art. 27\nno período de apuração serão transferidos à indústria incentivada,\naté limite do referido saldo a recuperar, em até 3 (três) dias úteis\ncontados da data da conclusão da apuração.\n(Incluído pela Lei Complementar nº 227,\nde 2026)"
+    ],
+    "alerta_consolidacao": "Há mais de uma ocorrência no texto compilado local (redação anterior e nova). A auditoria deve consolidar a redação vigente.",
+    "correlacionada": [
+      {
+        "artigo": "447",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "448",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "454",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "441",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "47",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "473",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "45",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "27",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra os requisitos materiais, territoriais e documentais do art. 450."
+    ],
+    "duvida": [
+      "Operação sem prova territorial/documental suficiente ou dependente de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo ou que descumpra gate expresso do art. 450."
+    ],
+    "gates": [
+      "Exigir indústria incentivada, produção própria conforme projeto e operação tributada; observar exclusões e documento idôneo."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Créditos presumidos de IBS e CBS por saída nacional de bem próprio produzido na ZFM segundo projeto aprovado, com bases e percentuais legais específicos.",
+    "explicacao_cliente": "Créditos presumidos de IBS e CBS por saída nacional de bem próprio produzido na ZFM segundo projeto aprovado, com bases e percentuais legais específicos. A aplicação exige confirmar operação, território, habilitação e documentos.",
+    "documentos_para_confirmar": [
+      "Projeto",
+      "Documento e classe do bem",
+      "Memória de apuração"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e recaptura"
+    ],
+    "decisoes": [
+      "Créditos presumidos de IBS e CBS por saída nacional de bem próprio produzido na ZFM segundo projeto aprovado, com bases e percentuais legais específicos.",
+      "Exigir indústria incentivada, produção própria conforme projeto e operação tributada; observar exclusões e documento idôneo.",
+      "IBS: 55%, 75%, 90,25% ou 100% conforme classe; CBS: 6% no art. 454 ou 2% nos demais casos; adquirente regular mantém crédito integral.",
+      "CNAE, NCM, descrição ou localização isolada não substituem enquadramento material e documental."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar documentação, habilitação, território e atos regulamentares no caso concreto.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Créditos presumidos de IBS e CBS por saída nacional de bem próprio produzido na ZFM segundo projeto aprovado, com bases e percentuais legais específicos.",
+    "papel_no_bloco": "regra territorial específica",
+    "condicoes_e_gates": [
+      "Exigir indústria incentivada, produção própria conforme projeto e operação tributada; observar exclusões e documento idôneo."
+    ],
+    "remissoes_expressas": [
+      "448",
+      "454",
+      "441",
+      "47–56",
+      "473 §1º I a",
+      "45",
+      "27"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": true,
+      "trechos": [
+        "IBS: 55%, 75%, 90,25% ou 100% conforme classe; CBS: 6% no art. 454 ou 2% nos demais casos; adquirente regular mantém crédito integral."
+      ],
+      "nota": "IBS: 55%, 75%, 90,25% ou 100% conforme classe; CBS: 6% no art. 454 ou 2% nos demais casos; adquirente regular mantém crédito integral."
+    },
+    "producao_de_efeitos": {
+      "expressa": true,
+      "nota": "Validar a data operacional no bloco de vigência da norma."
+    }
+  }
+}

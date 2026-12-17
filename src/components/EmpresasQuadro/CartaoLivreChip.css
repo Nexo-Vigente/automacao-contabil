@@ -1,0 +1,65 @@
+/* Chip minimizado — cartão livre flutuante */
+
+.clm-chip {
+  position: fixed;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 8px 0 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border-solid);
+  background: var(--bg-card);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.4);
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+.clm-chip--dragging {
+  cursor: grabbing;
+  opacity: 0.92;
+}
+
+.clm-chip__icon {
+  flex-shrink: 0;
+  display: flex;
+  color: var(--accent);
+}
+
+.clm-chip__titulo {
+  flex: 1;
+  min-width: 0;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.clm-chip__fechar {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: var(--fs-xl);
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+}
+
+.clm-chip__fechar:hover {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+}
+
+.clm-host {
+  pointer-events: none;
+}
+
+.clm-host > * {
+  pointer-events: auto;
+}

@@ -1,0 +1,124 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "474",
+  "metadata": {
+    "bloco_normativo": "compras_publicas",
+    "tema": "Compras públicas",
+    "papel": "complementar_gate",
+    "camada": "compras_publicas",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "transicao_percentuais_creditos_territoriais",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Reduz em 2029–2032 os percentuais dos arts. 447 §1º, 449 §1º e 465 §1º para 9/10, 8/10, 7/10 e 6/10."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "474",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 474.\nDurante o período compreendido entre 2027 e 2032, os percentuais\npara incidência ou creditamento de IBS e de CBS previstos nos arts. 447,\n§ 1º, 449, § 1º, e 465, § 1º, desta Lei Complementar serão reduzidos nas\nseguintes proporções:    Produção de\nefeitos\nI - 9/10\n(nove décimos), em 2029;\nII - 8/10\n(oito décimos), em 2030;\nIII - 7/10\n(sete décimos), em 2031; e\nIV - 6/10\n(seis décimos), em 2032.\nCAPÍTULO I\nDA AVALIAÇÃO QUINQUENAL"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "artigo": "447",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra os requisitos materiais, territoriais e documentais do art. 474."
+    ],
+    "duvida": [
+      "Operação sem prova territorial/documental suficiente ou dependente de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo ou que descumpra gate expresso do art. 474."
+    ],
+    "gates": [
+      "Aplicar somente aos percentuais citados e ao ano correspondente; 2027–2028 sem fração listada."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Reduz em 2029–2032 os percentuais dos arts. 447 §1º, 449 §1º e 465 §1º para 9/10, 8/10, 7/10 e 6/10.",
+    "explicacao_cliente": "Reduz em 2029–2032 os percentuais dos arts. 447 §1º, 449 §1º e 465 §1º para 9/10, 8/10, 7/10 e 6/10. A aplicação exige confirmar operação, território, habilitação e documentos.",
+    "documentos_para_confirmar": [
+      "Memória anual",
+      "Documento-base do crédito"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e recaptura"
+    ],
+    "decisoes": [
+      "Reduz em 2029–2032 os percentuais dos arts. 447 §1º, 449 §1º e 465 §1º para 9/10, 8/10, 7/10 e 6/10.",
+      "Aplicar somente aos percentuais citados e ao ano correspondente; 2027–2028 sem fração listada.",
+      "Modula percentuais territoriais; não cria benefício separado.",
+      "CNAE, NCM, descrição ou localização isolada não substituem enquadramento material e documental."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar documentação, habilitação, território e atos regulamentares no caso concreto.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Reduz em 2029–2032 os percentuais dos arts. 447 §1º, 449 §1º e 465 §1º para 9/10, 8/10, 7/10 e 6/10.",
+    "papel_no_bloco": "modulação transitória",
+    "condicoes_e_gates": [
+      "Aplicar somente aos percentuais citados e ao ano correspondente; 2027–2028 sem fração listada."
+    ],
+    "remissoes_expressas": [
+      "447 §1º",
+      "449 §1º",
+      "465 §1º"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": true,
+      "trechos": [
+        "Modula percentuais territoriais; não cria benefício separado."
+      ],
+      "nota": "Modula percentuais territoriais; não cria benefício separado."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Validar a data operacional no bloco de vigência da norma."
+    }
+  }
+}

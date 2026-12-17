@@ -1,0 +1,78 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "136",
+  "metadata": {
+    "bloco_normativo": "regimes_diferenciados",
+    "tema": "Regimes diferenciados e alíquota zero",
+    "papel": "ancora",
+    "camada": "beneficio_setorial",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "reducao",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "objeto": "Fornecimento dos produtos de higiene pessoal e limpeza relacionados no Anexo VIII.",
+    "efeito_credito": "A redução não é alíquota zero; créditos seguem as regras gerais, conforme operação, adquirente e documentação.",
+    "producao_efeitos": null,
+    "anexos": [
+      "VIII"
+    ],
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "A expressão baixa renda identifica a seção, mas o gate positivo do art. 136 é a presença do produto no Anexo VIII. Aplica-se fator 0,4, sem inferência por CNAE, público comprador ou semelhança comercial."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "136",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 136.\nFicam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da\nCBS incidentes sobre o fornecimento dos produtos de higiene pessoal e\nlimpeza relacionados no Anexo VIII desta Lei Complementar, com a\nespecificação das respectivas classificações da NCM/SH.\nSeção IX\nDos Produtos Agropecuários, Aquícolas, Pesqueiros, Florestais e\nExtrativistas Vegetais In Natura"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Produto de higiene pessoal ou limpeza relacionado no Anexo VIII."],
+    "duvida": ["Descrição residual ou composição diferente da descrição legal exige validação fiscal do NCM e do produto."],
+    "excluido": ["Produto de higiene ou limpeza fora do Anexo VIII.", "Hipótese alcançada por alíquota zero específica dos arts. 125, 147 ou 148, enquanto prevalecer esse enquadramento."],
+    "gates": ["Confirmar descrição e NCM/SH exatamente abrangidos pelo Anexo VIII.", "Não usar CNAE, perfil de renda do adquirente ou finalidade genérica como substitutos da lista.", "Confrontar com alíquota zero dos arts. 125, 147 e 148."],
+    "estado": "auditado_com_duvidas_deliberadas"
+  },
+  "pdf": {
+    "resumo_curto": "Reduz em 60% IBS e CBS dos produtos de higiene pessoal e limpeza do Anexo VIII.",
+    "explicacao_cliente": "O artigo aplica 40% da alíquota padrão aos produtos de higiene pessoal e limpeza expressamente listados no Anexo VIII. O enquadramento depende do produto e do NCM, e não apenas do ramo da empresa.",
+    "documentos_para_confirmar": ["XML/NF com NCM e descrição", "cadastro e ficha técnica do produto"],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material assistida"],
+    "evidencias": ["LC 214/2025 compilada local, art. 136 e Anexo VIII", "LC 227/2026, redação incorporada à compilação local"],
+    "decisoes": ["Fator confirmado em 0,4.", "Lista do Anexo VIII é fechada para este tratamento.", "Conflito com alíquota zero permanece gate deliberado."],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Revalidar os sete códigos e descrições do Anexo VIII após futuras alterações legais ou da NCM.",
+    "Deliberar a precedência automática frente aos arts. 125, 147 e 148 somente na etapa de integração do motor."
+  ]
+}

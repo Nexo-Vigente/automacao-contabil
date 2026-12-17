@@ -1,0 +1,113 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "261",
+  "metadata": {
+    "bloco_normativo": "imoveis",
+    "tema": "Operações com bens imóveis",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "reducao_aliquota_imoveis",
+    "reducao_percentual": [
+      50,
+      70
+    ],
+    "fator": [
+      0.5,
+      0.3
+    ],
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Regra auditada contra a redação compilada da LC 214/2025, com alterações da LC 227/2026. Aplicação depende dos gates documentais e regulamentares expressos."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "261",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 261.\nAs alíquotas do IBS e da CBS relativas às operações de que trata\neste Capítulo ficam reduzidas em 50% (cinquenta por cento).\nParágrafo\núnico. As alíquotas do IBS e da CBS relativas às operações de locação,\ncessão onerosa e arrendamento de bens imóveis ficam reduzidas em 70%\n(setenta por cento).\nSeção V\nDa Incorporação Imobiliária e do Parcelamento de Solo"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "Operações do capítulo, exceto locação/cessão onerosa/arrendamento: redução de 50%, fator 0,50.",
+      "Locação, cessão onerosa e arrendamento de imóveis: redução de 70%, fator 0,30.",
+      "Locação residencial de até 90 dias do art. 253 segue hotelaria e não este fator de locação."
+    ],
+    "estado": "auditado_com_duvidas_deliberadas"
+  },
+  "pdf": {
+    "resumo_curto": "Reduz as alíquotas das operações imobiliárias e prevê redução própria para locação, cessão e arrendamento.",
+    "explicacao_cliente": "Reduz as alíquotas das operações imobiliárias e prevê redução própria para locação, cessão e arrendamento. A aplicação depende da leitura conjunta das condições e remissões expressas, com validação do contador responsável.",
+    "documentos_para_confirmar": [
+      "Contrato, matrícula e histórico de aquisição do imóvel"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "Texto compilado local preservado integralmente",
+      "Resumo, gates e remissões derivados do próprio artigo",
+      "LC 214/2025 compilada com alterações da LC 227/2026",
+      "Fontes oficiais do Planalto registradas na base normativa"
+    ],
+    "decisoes": [
+      "Percentuais são redução da alíquota-padrão, não alíquotas nominais.",
+      "A natureza da operação determina fator 0,50 ou 0,30; CNAE isolado não determina."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Integração ao motor bloqueada até deliberação."
+  ],
+  "leitura_operacional": {
+    "objeto": "Reduz as alíquotas das operações imobiliárias e prevê redução própria para locação, cessão e arrendamento.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "Operações do capítulo, exceto locação/cessão onerosa/arrendamento: redução de 50%, fator 0,50.",
+      "Locação, cessão onerosa e arrendamento de imóveis: redução de 70%, fator 0,30.",
+      "Locação residencial de até 90 dias do art. 253 segue hotelaria e não este fator de locação."
+    ],
+    "remissoes_expressas": [],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

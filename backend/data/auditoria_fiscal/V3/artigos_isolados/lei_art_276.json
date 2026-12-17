@@ -1,0 +1,100 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "276",
+  "metadata": {
+    "bloco_normativo": "bares_restaurantes",
+    "tema": "Bares e restaurantes",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "vedacao_credito_adquirente",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "O adquirente não pode apropriar créditos de IBS/CBS relativos à alimentação e às bebidas sujeitas ao regime."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "276",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 276.\nFica vedada a apropriação de créditos do IBS e da CBS pelos\nadquirentes de alimentação e bebidas fornecidas pelos bares e\nrestaurantes, inclusive lanchonetes.\nSeção II\nDa Hotelaria, Parques de Diversão e Parques Temáticos"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "Fica vedada a apropriação de créditos do IBS e da CBS pelos adquirentes de alimentação e bebidas fornecidas pelos bares e restaurantes, inclusive lanchonetes."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Veda crédito ao adquirente nas operações de bares e restaurantes.",
+    "explicacao_cliente": "Veda crédito ao adquirente nas operações de bares e restaurantes. A aplicação depende da leitura conjunta das condições e remissões expressas, com validação do contador responsável.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e memória de cálculo da operação"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex - reauditoria material"
+    ],
+    "evidencias": [
+      "Texto compilado local preservado integralmente",
+      "Resumo, gates e remissões derivados do próprio artigo"
+    ],
+    "decisoes": [
+      "Vedação dirigida ao adquirente; não inferir vedação ao crédito do fornecedor sem outro fundamento."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Integração técnica futura; preservar a vedação no PDF quando o regime for confirmado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Veda crédito ao adquirente nas operações de bares e restaurantes.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "Fica vedada a apropriação de créditos do IBS e da CBS pelos adquirentes de alimentação e bebidas fornecidas pelos bares e restaurantes, inclusive lanchonetes."
+    ],
+    "remissoes_expressas": [],
+    "efeito_sobre_creditos": {
+      "expresso": true,
+      "trechos": [
+        "Fica vedada a apropriação de créditos do IBS e da CBS pelos adquirentes de alimentação e bebidas fornecidas pelos bares e restaurantes, inclusive lanchonetes."
+      ]
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

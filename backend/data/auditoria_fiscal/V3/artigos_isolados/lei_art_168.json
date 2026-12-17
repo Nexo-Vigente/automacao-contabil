@@ -1,0 +1,103 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "168",
+  "metadata": {
+    "bloco_normativo": "creditos_presumidos",
+    "tema": "Não contribuintes e créditos presumidos",
+    "papel": "ancora",
+    "camada": "credito_presumido",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "credito_presumido",
+    "reducao_percentual": null,
+    "fator": null,
+    "objeto": "Aquisição, por contribuinte regular, de bens ou serviços de produtor rural ou integrado não contribuinte do art. 164.",
+    "efeito_credito": "deducao_de_IBS_e_CBS_e_ressarcimento_nos_termos_do_paragrafo_8",
+    "producao_efeitos": "A partir de 1º de janeiro de 2027, conforme art. 544, III, na redação da LC 227/2026.",
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Crédito presumido do adquirente regular sobre aquisição de produtor rural/integrado não contribuinte. O percentual é anual, divulgado por ato conjunto, e pode variar por bem/serviço, receita e tipologia.",
+    "formula": "credito = percentual anual aplicavel × valor liquido fiscal do art. 168, § 1º, III"
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "168",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 168.\nO contribuinte de IBS e de CBS sujeito ao regime regular poderá\napropriar créditos presumidos dos referidos tributos relativos às\naquisições de bens e serviços de produtor rural ou de produtor rural\nintegrado, não contribuintes, de que trata o art. 164 desta Lei\nComplementar.   Produção\nde efeitos\n§ 1º O\ndocumento fiscal eletrônico relativo à aquisição deverá discriminar:\nI - o valor\nda operação, que corresponderá ao valor pago ao fornecedor;\nII - o valor\ndo crédito presumido; e\nIII - o valor\nlíquido para efeitos fiscais, que corresponderá à diferença entre os\nvalores discriminados nos incisos I e II deste parágrafo.\n§ 2º Na\nhipótese de bem ou serviço fornecido por produtor integrado, o valor da\noperação de que trata o inciso I do § 1º deste artigo será o valor da\nremuneração do produtor integrado determinado com base no contrato de\nintegração.\n§ 3º O valor\ndo crédito presumido de que trata o inciso II do § 1º deste artigo será\no resultado da aplicação dos percentuais de que trata o § 4º deste\nartigo sobre o valor da operação de que trata o inciso III do § 1º deste\nartigo.\n§ 4º Os\npercentuais serão definidos e divulgados anualmente até o mês de\nsetembro, por ato conjunto do Ministro de Estado da Fazenda e do Comitê\nGestor do IBS, e entrarão em vigor a partir de primeiro de janeiro do\nano subsequente.\n§ 5º A\ndefinição dos percentuais de que trata o § 4º:\nI - será\nrealizada, nos termos do regulamento, com base nas informações fiscais\ndisponíveis;\nII -\nresultará da proporção entre:\na) montante\ndo IBS e da CBS cobrados em relação ao valor total dos bens e serviços\nadquiridos pelos produtores rurais não contribuintes; e\nb) valor\ntotal dos bens e serviços fornecidos pelos produtores rurais não\ncontribuintes a que se refere o inciso III do § 1º deste artigo; e\nIII - tomará\npor base a média dos percentuais anuais relativos às operações\nrealizadas nos 5 (cinco) anos-calendário anteriores ao do prazo da\ndivulgação previsto no § 4º.\n§ 6º Os\npercentuais de que trata o § 4º deste artigo poderão ser diferenciados,\nobservadas as categorias estabelecidas em regulamento, em função do bem\nou serviço fornecido pelo produtor rural ou pelo produtor rural\nintegrado.\n§ 6º Os percentuais de que trata o § 4º poderão ser diferenciados,\nobservadas as categorias estabelecidas em regulamento, em função do\nbem ou serviço fornecido pelo produtor rural ou pelo produtor rural\nintegrado, do nível de receita anual e da tipologia de produtor\nrural.\n(Redação dada pela Lei Complementar nº\n227, de 2026)\n§ 7º Para\nefeito do disposto no § 5º deste artigo, não serão consideradas as\naquisições de bens e serviços de que trata o inciso I do caput do\nart. 57 desta Lei Complementar, nem a aquisição de bens e serviços\ndestinados ao uso e consumo pessoal do produtor rural ou de pessoas a\nele relacionadas, nos termos do inciso II do caput do art.\n57 desta Lei Complementar.\n§ 8º Os\ncréditos presumidos do IBS e da CBS de que trata o caput\ndeste artigo poderão ser utilizados para dedução, respectivamente, do\nvalor do IBS e da CBS devidos pelo contribuinte, permitido o\nressarcimento na forma da Seção X do Capítulo II do Título I deste\nLivro.\n§ 9º O\ndireito à apropriação e à utilização do crédito presumido de que trata\neste artigo aplica-se também à sociedade cooperativa em relação ao\nrecebimento de bens e serviços de seus associados não contribuintes do\nIBS e da CBS na forma do art. 164 desta Lei Complementar e não optantes\npelo Simples Nacional, inclusive no caso de opção pelo regime específico\nde que trata o art. 271 desta Lei Complementar, exceto na hipótese em\nque o bem seja enviado para beneficiamento na cooperativa e retorne ao\nassociado.\n§ 10.\nExcepcionalmente, de 2027 a 2031, o período de que trata o inciso III do\n§ 5º poderá ser inferior a 5 (cinco) anos, a depender da disponibilidade\nde informações.\nCAPÍTULO VIII\nDO TRANSPORTADOR AUTÔNOMO DE CARGA PESSOA FÍSICA NÃO CONTRIBUINTE"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Aquisição de fornecedor rural não contribuinte do art. 164 por adquirente no regime regular.",
+      "Recebimento por cooperativa de associado elegível, observada a exceção do § 9º."
+    ],
+    "duvida": [
+      "Percentuais são definidos anualmente por ato conjunto; não há percentual fixo no artigo."
+    ],
+    "excluido": [
+      "Aquisições excluídas pelo § 7º e bem enviado para beneficiamento que retorne ao associado na exceção do § 9º."
+    ],
+    "gates": [
+      "Documento fiscal deve discriminar os três valores do § 1º.",
+      "Confirmar fornecedor não contribuinte, efetivo pagamento e percentual anual vigente.",
+      "Aplicar categorias e metodologia dos §§ 4º a 6º."
+    ],
+    "estado": "auditado_com_percentual_anual_pendente"
+  },
+  "pdf": {
+    "resumo_curto": "Autoriza crédito presumido na compra de produtor rural não contribuinte, com percentual anual e documentação específica.",
+    "explicacao_cliente": "A compra pode gerar crédito presumido, mas o percentual não está fixado na lei: exige ato anual vigente, documento fiscal completo e fornecedor elegível.",
+    "documentos_para_confirmar": [
+      "Documento fiscal com valor da operação, crédito e valor líquido fiscal",
+      "Prova de que o fornecedor é não contribuinte do art. 164",
+      "Ato conjunto anual vigente e categoria aplicável",
+      "Contrato de integração, quando houver"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada, art. 168",
+      "LC 227/2026, conferência das alterações"
+    ],
+    "decisoes": [
+      "Não inventar percentual: aplicar somente o ato conjunto anual",
+      "Base operacional é o valor líquido fiscal indicado no § 1º, III, conforme fórmula do § 3º",
+      "IBS deduz IBS e CBS deduz CBS; ressarcimento permitido pela Seção X",
+      "Cooperativa pode usar no recebimento de associado elegível, salvo beneficiamento com retorno"
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Localizar e versionar o ato conjunto anual com percentuais e categorias.",
+    "Integração ao motor bloqueada até autorização expressa."
+  ]
+}

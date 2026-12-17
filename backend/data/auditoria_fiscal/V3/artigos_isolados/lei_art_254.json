@@ -1,0 +1,110 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "254",
+  "metadata": {
+    "bloco_normativo": "imoveis",
+    "tema": "Operações com bens imóveis",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "momento_fato_gerador_imobiliario",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Regra auditada contra a redação compilada da LC 214/2025, com alterações da LC 227/2026. Aplicação depende dos gates documentais e regulamentares expressos."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "254",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 254.\nConsidera-se ocorrido o fato gerador do IBS e da CBS:\nI - na\nalienação de bem imóvel, no momento do ato de alienação;\nII - na\ncessão ou no ato oneroso translativo ou constitutivo de direitos reais\nsobre bens imóveis, no momento da celebração do ato, inclusive de\nquaisquer ajustes posteriores, exceto os de garantia;\nIII - na\nlocação, cessão onerosa ou arrendamento de bem imóvel, no momento do\npagamento;\nIV - no\nserviço de administração e intermediação de bem imóvel, no momento do\npagamento; e\nV - no\nserviço de construção civil, no momento do fornecimento.\n§ 1º Para\nfins do disposto no inciso I do caput deste artigo,\nconsidera-se alienação a adjudicação, a celebração, inclusive de\nquaisquer ajustes posteriores, do contrato de alienação, ainda que\nmediante instrumento de promessa, carta de reserva com princípio de\npagamento ou qualquer outro documento representativo de compromisso, ou\nquando implementada a condição suspensiva a que estiver sujeita a\nalienação.\n§ 2º Nas\nhipóteses de que tratam os incisos III e IV do caput deste\nartigo, o IBS e a CBS incidentes na operação serão devidos em cada\npagamento.\nSeção III\nDa Base de Cálculo\nSubseção I\nDisposições Gerais"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "Alienação: ato de alienação, inclusive compromisso com princípio de pagamento ou implementação de condição suspensiva.",
+      "Direito real oneroso: celebração do ato e ajustes posteriores, exceto garantia.",
+      "Locação/cessão/arrendamento e administração/intermediação: cada pagamento.",
+      "Construção civil: momento do fornecimento."
+    ],
+    "estado": "auditado_com_duvidas_deliberadas"
+  },
+  "pdf": {
+    "resumo_curto": "Define o momento de ocorrência do fato gerador nas diferentes operações com bens imóveis.",
+    "explicacao_cliente": "Define o momento de ocorrência do fato gerador nas diferentes operações com bens imóveis. A aplicação depende da leitura conjunta das condições e remissões expressas, com validação do contador responsável.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e memória de cálculo da operação",
+      "Contrato, matrícula e histórico de aquisição do imóvel"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "Texto compilado local preservado integralmente",
+      "Resumo, gates e remissões derivados do próprio artigo",
+      "LC 214/2025 compilada com alterações da LC 227/2026",
+      "Fontes oficiais do Planalto registradas na base normativa"
+    ],
+    "decisoes": [
+      "O artigo define competência temporal; não concede redução nem altera a base.",
+      "Recebimentos parcelados de locação e intermediação geram incidência em cada pagamento."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Integração ao motor bloqueada até deliberação."
+  ],
+  "leitura_operacional": {
+    "objeto": "Define o momento de ocorrência do fato gerador nas diferentes operações com bens imóveis.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "Alienação: ato de alienação, inclusive compromisso com princípio de pagamento ou implementação de condição suspensiva.",
+      "Direito real oneroso: celebração do ato e ajustes posteriores, exceto garantia.",
+      "Locação/cessão/arrendamento e administração/intermediação: cada pagamento.",
+      "Construção civil: momento do fornecimento."
+    ],
+    "remissoes_expressas": [],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

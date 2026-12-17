@@ -1,0 +1,106 @@
+{
+  "schema": "serv_art_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "292",
+  "metadata": {
+    "tipo": "SERVICO_ISOLADO_LEI",
+    "tema": "Sociedade Anônima do Futebol — SAF",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "fonte_metodo": "LC 214/2025 compilada local + fontes oficiais registradas; sem inferência CNAE",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "regime_especifico_saf",
+    "rotulo": "regime específico / regra própria",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "condicoes": [
+      "Confirmar constituição como Sociedade Anônima do Futebol sob a legislação específica.",
+      "Confirmar que a atividade principal é a prática profissional de futebol feminino ou masculino.",
+      "Aplicar em conjunto os arts. 293 a 296; este artigo não fixa alíquota isoladamente."
+    ],
+    "excecoes": [
+      "Entidade que não atenda ao conceito legal de SAF."
+    ],
+    "regra_operacional": "NBS, descrição ou grupo são evidência de escopo, nunca concessão automática; validar operação, destinatário, prestador e documentação."
+  },
+  "base_normativa": {
+    "principal": [
+      {
+        "norma": "LC 214/2025, compilada com alterações posteriores",
+        "artigo": "292",
+        "texto": "Art. 292. As\noperações com bens e com serviços realizadas por Sociedade Anônima do\nFutebol - SAF ficam sujeitas a regime específico do IBS e da CBS, de\nacordo com o disposto neste Capítulo.\nParágrafo\núnico. Considera-se como SAF a companhia cuja atividade principal\nconsista na prática do futebol, feminino e masculino, em competição\nprofissional, sujeita às regras previstas na legislação específica.",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+        "fontes_oficiais": [
+          "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+        ]
+      }
+    ],
+    "correlacionada": [
+      {
+        "norma": "LC 214/2025",
+        "artigo": "293 a 296",
+        "funcao": "remissão expressa ou bloco necessário ao tratamento"
+      }
+    ],
+    "anexos": []
+  },
+  "mapa_operacional": {
+    "modelo": "lei_operacao_primeiro",
+    "entra": [
+      "Operação que satisfaça cumulativamente os gates do art. 292."
+    ],
+    "duvida": [
+      "Descrição fiscal genérica, classificação incompleta, ausência de prova do destinatário/prestador ou conflito entre regimes."
+    ],
+    "excluido": [
+      "Entidade que não atenda ao conceito legal de SAF."
+    ],
+    "gates": [
+      "Confirmar constituição como Sociedade Anônima do Futebol sob a legislação específica.",
+      "Confirmar que a atividade principal é a prática profissional de futebol feminino ou masculino.",
+      "Aplicar em conjunto os arts. 293 a 296; este artigo não fixa alíquota isoladamente."
+    ],
+    "prioridade": "Operação e lei prevalecem; NBS é prova de escopo; CNAE não foi inferido."
+  },
+  "codigos_expressos": {
+    "nbs": [],
+    "cnae": []
+  },
+  "pdf": {
+    "resumo_curto": "Submete as operações com bens e serviços realizadas por SAF ao regime específico de IBS e CBS e define SAF pela atividade principal de futebol profissional.",
+    "explicacao_cliente": "Submete as operações com bens e serviços realizadas por SAF ao regime específico de IBS e CBS e define SAF pela atividade principal de futebol profissional. O enquadramento depende dos requisitos legais e da documentação da operação.",
+    "documentos_para_confirmar": [
+      "Nota fiscal e descrição do serviço.",
+      "Contrato e identificação de prestador e adquirente.",
+      "Prova do gate setorial aplicável."
+    ],
+    "disclaimer": "Material tecnológico e informativo; a aplicação deve ser validada pelo contador responsável com base na operação e na legislação vigente."
+  },
+  "teses": [],
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "backend/data/base_legal/federal/LC_214_2025.txt",
+      "LC 214/2025 e LC 227/2026 — Planalto, consulta em 2026-08-19"
+    ],
+    "decisoes": [
+      "Artigo de escopo e definição; não concede redução nem fixa fator autônomo.",
+      "CNAE ou descrição de futebol é apenas indício e não substitui a prova societária de SAF."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Validar o ato societário e o enquadramento da companhia na legislação específica da SAF.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ]
+}

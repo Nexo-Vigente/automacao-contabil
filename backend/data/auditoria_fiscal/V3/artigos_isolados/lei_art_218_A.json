@@ -1,0 +1,79 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "218-A",
+  "metadata": {
+    "bloco_normativo": "servicos_financeiros",
+    "tema": "Operacionalização dos arranjos de pagamento",
+    "papel": "obrigacao_acessoria",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "operacionalizacao_recolhimento_credito",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": ["IBS", "CBS"],
+    "observacao": "O regulamento deve definir prazos específicos, retenção, extinção antecipada, identificação do recolhimento consolidado e informações para atribuir créditos e destinar a arrecadação, buscando não alterar os fluxos dos arranjos. O artigo não fixa alíquota nem cria crédito autônomo."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, com inclusão pela Lei Complementar 227/2026",
+      "artigo": "218-A",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 218-A. Para viabilizar a operacionalização do disposto no § 3º do art. 214, o regulamento deverá: I - prever prazos de recolhimentos específicos para o instituidor e os diferentes participantes do arranjo, inclusive mais curtos que aqueles aplicáveis aos participantes do arranjo que liquidem valores diretamente aos credenciados e demais destinatários do arranjo; II - estabelecer: a) hipóteses de retenção do IBS e da CBS, que deverão observar o disposto no art. 36 desta Lei Complementar; b) hipótese pela qual instituidor do arranjo e os demais participantes que iniciem o fluxo financeiro para outro participante do arranjo, inclusive por meio de câmara de compensação ou liquidação, efetuem a extinção antecipada dos tributos incidentes sobre o valor da sua própria remuneração, por quaisquer das modalidades previstas no art. 27 desta Lei Complementar; e c) que, nos casos em que o regulamento permitir o registro consolidado de operações, o documento de arrecadação relativo ao recolhimento de que trata a alínea ‘a’ deste inciso deverá identificá-lo. § 1º O contribuinte que liquidar valores diretamente aos credenciados fornecerá as informações necessárias para lhes atribuir os créditos do IBS e da CBS de que trata o art. 218 desta Lei Complementar, bem como para a destinação do produto do recolhimento, na forma do regulamento, dispensando o instituidor do arranjo e os demais participantes dessa obrigação. § 2º A regulamentação dos procedimentos previstos neste artigo deverá buscar a não alteração dos fluxos financeiros e operacionais dos instituidores e demais participantes do arranjo. (Incluído pela Lei Complementar nº 227, de 2026)"
+    ],
+    "alerta_consolidacao": "Dispositivo incluído pela LC 227/2026 e dependente de regulamentação; não aplicar apenas com base no texto legal abstrato.",
+    "correlacionada": ["Art. 27", "Art. 36", "Art. 214, § 3º", "Art. 218"],
+    "regulamentar": [
+      "Prazos específicos de recolhimento por participante.",
+      "Hipóteses de retenção e extinção antecipada.",
+      "Registro consolidado, identificação do recolhimento e informações para crédito e destinação."
+    ]
+  },
+  "codigos_expressos": {"ncm": [], "nbs": [], "cnae": [], "cclasstrib": []},
+  "mapa_operacional": {
+    "entra": [
+      "Instituidores e participantes de arranjo alcançados pelo fluxo do art. 214, § 3º.",
+      "Contribuinte que liquida valores diretamente ao credenciado ou outro destinatário."
+    ],
+    "duvida": ["Procedimentos concretos dependem do regulamento ainda aplicável ao período e ao participante."],
+    "excluido": ["O artigo não autoriza percentual, crédito ou retenção sem os pressupostos dos arts. 214 e 218 e sem regulamentação."],
+    "gates": [
+      "Identificar participante e posição no fluxo financeiro.",
+      "Comprovar extinção do débito e informações atribuídas ao credenciado.",
+      "Aplicar arts. 27 e 36 e o regulamento vigente."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Define como o regulamento deve operacionalizar recolhimento, retenção, extinção e atribuição de créditos nos arranjos de pagamento.",
+    "explicacao_cliente": "O art. 218-A organiza o fluxo operacional dos tributos nos arranjos de pagamento. A aplicação concreta depende do regulamento, da posição de cada participante e da comprovação da extinção e das informações do crédito.",
+    "documentos_para_confirmar": ["Regulamento vigente, contratos do arranjo, fluxo financeiro, documento de arrecadação e informação atribuída ao credenciado."],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à regulamentação vigente."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material"],
+    "evidencias": ["LC 214/2025 compilada e inclusão expressa pela LC 227/2026, fontes oficiais consultadas em 2026-08-19."],
+    "decisoes": [
+      "O dispositivo é operacional e regulamentar; não contém alíquota autônoma.",
+      "O crédito do art. 218 exige informação do liquidante direto e comprovação da extinção, sem presumir contratação ou alterar o fluxo do arranjo."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Identificar e versionar o regulamento aplicável aos procedimentos do artigo.",
+    "Manter fora do motor até revisão humana e autorização expressa."
+  ]
+}

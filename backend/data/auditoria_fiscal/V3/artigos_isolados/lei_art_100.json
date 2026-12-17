@@ -1,0 +1,110 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "100",
+  "metadata": {
+    "bloco_normativo": "aduaneiro_capital",
+    "tema": "Exportação, regimes aduaneiros e bens de capital",
+    "papel": "complementar_gate",
+    "camada": "excepcional",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "suspensao_zpe_insumos",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Insumos e embalagens de empresa autorizada em ZPE têm suspensão, convertida em zero quando o produto ou serviço é exportado.",
+    "producao_efeitos": "Observar o cronograma constitucional e legal do IBS/CBS e os marcos específicos expressos no artigo; não há data autônoma inferida neste arquivo.",
+    "efeito_credito": "Enquanto suspensa, a operação não permite crédito ao adquirente (art. 49); se o débito suspenso for exigido, o crédito do principal somente é admitido com sua extinção (art. 50)."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "100",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 100. As\nimportações ou as aquisições no mercado interno de matérias-primas, de\nprodutos intermediários e de materiais de embalagem realizadas por\nempresa autorizada a operar em zonas de processamento de exportação\nserão efetuadas com suspensão do pagamento do IBS e da CBS.\n§ 1º As\nmatérias-primas, os produtos intermediários e os materiais de embalagem\nde que trata o caput deste artigo deverão ser utilizados\nintegralmente no processo produtivo do produto final a ser exportado,\nsem prejuízo do disposto no art. 101 desta Lei Complementar.\n§ 2º A\nsuspensão de que trata o caput deste artigo converter-se-á\nem alíquota zero com a exportação do produto final ou da prestação de\nserviços fornecidos ou destinados exclusivamente para o exterior,\nobservado o disposto no § 4º.\n§ 3º\nConsidera-se matéria-prima para fins do disposto no caput\na energia elétrica proveniente de fontes renováveis de geração utilizada\npor empresas instaladas em Zonas de Processamento de Exportação.\n§ 4º A\nenergia elétrica proveniente de fontes renováveis de geração utilizada\npor empresas prestadoras de serviço instaladas em zonas de processamento\nde exportação terá tratamento equivalente ao estabelecido no caput\npara matérias-primas, produtos intermediários e materiais de\nembalagem."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "artigo": "101",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Exigir consumo integral no processo exportador.",
+      "Tratar energia renovável nas hipóteses expressamente previstas."
+    ],
+    "duvida": [
+      "Confirmar autorização ZPE, consumo produtivo e exportação.",
+      "Segregar eventual venda ao mercado interno tratada no art. 101."
+    ],
+    "excluido": [
+      "Aplicação automática por CNAE, NCM, NBS, descrição genérica ou analogia sem confirmação da operação e dos requisitos legais."
+    ],
+    "gates": [
+      "Confirmar autorização ZPE, consumo produtivo e exportação.",
+      "Segregar eventual venda ao mercado interno tratada no art. 101."
+    ],
+    "estado": "auditado_com_duvidas_deliberadas"
+  },
+  "pdf": {
+    "resumo_curto": "Insumos e embalagens de empresa autorizada em ZPE têm suspensão, convertida em zero quando o produto ou serviço é exportado.",
+    "explicacao_cliente": "Insumos e embalagens de empresa autorizada em ZPE têm suspensão, convertida em zero quando o produto ou serviço é exportado. A aplicação depende da operação real, dos documentos e dos requisitos expressos na lei.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e descrição completa da operação.",
+      "Confirmar autorização ZPE, consumo produtivo e exportação.",
+      "Segregar eventual venda ao mercado interno tratada no art. 101."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada localmente.",
+      "LC 227/2026 e fontes oficiais indicadas no arquivo."
+    ],
+    "decisoes": [
+      "Exigir consumo integral no processo exportador.",
+      "Tratar energia renovável nas hipóteses expressamente previstas."
+    ],
+    "ultima_revisao": "2026-08-19",
+    "status": "auditado_com_duvidas_deliberadas",
+    "certeza": {
+      "texto_normativo": "conferido",
+      "aplicacao_automatica": "bloqueada",
+      "aplicacao_empresa": "depende_da_operacao_documentos_competencia_e_regulamentacao"
+    }
+  },
+  "pendencias": [
+    "Confirmar atos, listas, habilitações e documentação vigentes na competência quando exigidos.",
+    "Integração ao motor bloqueada; nenhum código, alíquota ou enquadramento foi inferido."
+  ]
+}

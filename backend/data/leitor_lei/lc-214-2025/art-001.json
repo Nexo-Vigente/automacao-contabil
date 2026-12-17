@@ -1,0 +1,73 @@
+{
+  "tema": "Instituição do IBS e CBS",
+  "resumo": "Cria o IBS e a CBS conforme a Constituição. Define quem tem competência sobre cada tributo.",
+  "pontos": [
+    {
+      "marcador": "Caput",
+      "texto": "Institui (cria por lei para valer oficialmente) dois tributos, detalhados nos incisos seguintes."
+    },
+    {
+      "marcador": "I",
+      "texto": "Institui o Imposto sobre Bens e Serviços (IBS — imposto que incide sobre operações com bens e serviços), de competência compartilhada (poder de tributar dividido entre Estados, Municípios e Distrito Federal) entre esses entes, conforme o art. 156-A da Constituição Federal (norma máxima do país que define o IBS e sua competência)."
+    },
+    {
+      "marcador": "II",
+      "texto": "Institui a Contribuição Social sobre Bens e Serviços (CBS — contribuição que incide sobre operações com bens e serviços), de competência da União (a Constituição atribui à União o poder sobre este tributo), conforme o inciso V do caput do art. 195 da Constituição Federal (norma máxima do país que trata da CBS e sua competência)."
+    }
+  ],
+  "naPratica": "O escritório deve tratar dois tributos distintos nos cadastros, notas e apurações: IBS (envolve Estados, Municípios e DF) e CBS (federal). Configure campos separados para cada um e siga, nos demais artigos e regulamentos, como calcular, destacar em documentos e recolher.",
+  "exemplo": "Padaria Pão Quente Ltda. vende R$ 1.000,00 em pães e café na NF-e 12345. Ao emitir a nota, o sistema cria dois campos de tributos: IBS e CBS. A contabilidade lança dois passivos: Passivo de IBS e Passivo de CBS referentes àquela venda. No fechamento do período, gera duas guias separadas (uma para o IBS e outra para a CBS), conforme regras e prazos definidos nos dispositivos específicos da lei e regulamentos citados pelos artigos correspondentes.",
+  "palavras": [
+    {
+      "termo": "instituir",
+      "definicao": "criar por lei para passar a valer oficialmente"
+    },
+    {
+      "termo": "Imposto sobre Bens e Serviços (IBS)",
+      "definicao": "imposto que incide sobre operações com bens e serviços"
+    },
+    {
+      "termo": "Contribuição Social sobre Bens e Serviços (CBS)",
+      "definicao": "contribuição que incide sobre operações com bens e serviços"
+    },
+    {
+      "termo": "competência compartilhada",
+      "definicao": "poder de tributar dividido entre Estados, Municípios e Distrito Federal"
+    },
+    {
+      "termo": "competência da União",
+      "definicao": "poder de tributar atribuído pela Constituição à União"
+    },
+    {
+      "termo": "Constituição Federal",
+      "definicao": "norma máxima do país que define poderes e limites dos tributos"
+    },
+    {
+      "termo": "caput",
+      "definicao": "a parte inicial do artigo, antes dos incisos e parágrafos"
+    },
+    {
+      "termo": "inciso",
+      "definicao": "item enumerado que detalha comandos do artigo"
+    }
+  ],
+  "referencias": [
+    {
+      "norma": "Art. 156-A da Constituição Federal",
+      "explicacao": "dispositivo constitucional que trata do IBS; citado para indicar fundamento e competência do tributo"
+    },
+    {
+      "norma": "Art. 195, caput, inciso V, da Constituição Federal",
+      "explicacao": "dispositivo constitucional que trata da CBS; citado para indicar fundamento e competência da contribuição"
+    }
+  ],
+  "artigo": "1",
+  "rotulo": "Art. 1º",
+  "gerado": {
+    "em": "2026-08-14T11:31:17.503Z",
+    "modelo": "gpt-5",
+    "versao": 1,
+    "tokensEntrada": 797,
+    "tokensSaida": 3319
+  }
+}

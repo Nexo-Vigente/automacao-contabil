@@ -1,0 +1,155 @@
+{
+  "tema": "tomadores_que_nao_creditam_ibs_cbs",
+  "atualizado_em": "2026-07-26",
+  "fonte": "LC 214/2025 — arts. 9º, 26, 47, 51, 370; CTN art. 14",
+  "aviso": "Detecção por nome é indício (provável), não certeza. Contadora confirma. CNPJ sem match → natureza jurídica (T-REF37) ou nao_encontrado — não cravar art. 47.",
+  "caveats": [
+    "Art. 9º §1º II e §4º: entidade imune que exerce atividade econômica pode ser contribuinte naquela parte — não é absoluto.",
+    "Consórcio societário (Lei 6.404 art. 278) não credita; Administradora de Consórcio (serviços financeiros, arts. 181+) é contribuinte — marcar incerto, não cravar.",
+    "Instituto / Fundação sem qualificativo podem ser empresa com fins lucrativos — marcar incerto se não houver Federal/Estadual/Pública/imune clara.",
+    "Abreviações (ASSOC, SIND, COND) valem como token no nome normalizado.",
+    "T-REF37: seeds estadual / centro estadual / ceeteps / etec; sem match + sem natureza mapeada = nao_encontrado."
+  ],
+  "ordem_avaliacao": ["incerto", "nao_credita", "natureza_juridica", "nao_encontrado"],
+
+  "categorias": [
+    {
+      "id": "ambiguo_consorcio_adm",
+      "status": "incerto",
+      "label": "incerto — conferir (consórcio / administradora)",
+      "artigos": ["26", "181+"],
+      "motivo": "ambiguo_consorcio",
+      "prioridade": 10,
+      "padroes": [
+        { "modo": "frase", "match": "administradora de consorcio" },
+        { "modo": "frase", "match": "administradora de consorcios" },
+        { "modo": "frase", "match": "admin de consorcio" },
+        { "modo": "frase", "match": "adm de consorcio" },
+        { "modo": "frase", "match": "consorcio nacional" },
+        { "modo": "token", "match": "consorcio" },
+        { "modo": "token", "match": "consorcios" }
+      ]
+    },
+    {
+      "id": "ambiguo_instituto_fundacao",
+      "status": "incerto",
+      "label": "incerto — conferir (instituto/fundação pode ter fins lucrativos)",
+      "artigos": ["9º", "14 CTN"],
+      "motivo": "ambiguo_instituto_fundacao",
+      "prioridade": 20,
+      "padroes": [
+        { "modo": "token", "match": "instituto", "exceto_seguido_de": ["federal", "estadual", "municipal"] },
+        { "modo": "token", "match": "fundacao", "exceto_seguido_de": ["publica", "publico"] }
+      ]
+    },
+
+    {
+      "id": "adm_publica",
+      "status": "nao_credita",
+      "label": "provavelmente não credita (administração pública)",
+      "artigos": ["9º, I e §1º", "370"],
+      "motivo": "adm_publica",
+      "prioridade": 100,
+      "padroes": [
+        { "modo": "token", "match": "uniao" },
+        { "modo": "frase", "match": "estado de" },
+        { "modo": "frase", "match": "estado do" },
+        { "modo": "frase", "match": "estado da" },
+        { "modo": "frase", "match": "governo do estado" },
+        { "modo": "frase", "match": "governo da" },
+        { "modo": "frase", "match": "governo de" },
+        { "modo": "frase", "match": "distrito federal" },
+        { "modo": "token", "match": "municipio" },
+        { "modo": "token", "match": "prefeitura" },
+        { "modo": "frase", "match": "camara municipal" },
+        { "modo": "frase", "match": "camara de vereadores" },
+        { "modo": "frase", "match": "assembleia legislativa" },
+        { "modo": "frase", "match": "camara dos deputados" },
+        { "modo": "token", "match": "senado" },
+        { "modo": "token", "match": "tribunal" },
+        { "modo": "frase", "match": "tribunal de contas" },
+        { "modo": "token", "match": "ministerio" },
+        { "modo": "frase", "match": "ministerio publico" },
+        { "modo": "token", "match": "secretaria" },
+        { "modo": "token", "match": "autarquia" },
+        { "modo": "frase", "match": "fundacao publica" },
+        { "modo": "frase", "match": "instituto federal" },
+        { "modo": "frase", "match": "instituto estadual" },
+        { "modo": "frase", "match": "centro estadual" },
+        { "modo": "token", "match": "estadual" },
+        { "modo": "token", "match": "ceeteps" },
+        { "modo": "token", "match": "etec" },
+        { "modo": "frase", "match": "poder judiciario" },
+        { "modo": "frase", "match": "poder legislativo" },
+        { "modo": "token", "match": "correios" },
+        { "modo": "token", "match": "ect" },
+        { "modo": "frase", "match": "fundo municipal" },
+        { "modo": "frase", "match": "fundo estadual" },
+        { "modo": "frase", "match": "fundo nacional" },
+        { "modo": "token", "match": "der" },
+        { "modo": "token", "match": "detran" },
+        { "modo": "token", "match": "daee" },
+        { "modo": "token", "match": "inss" },
+        { "modo": "token", "match": "ibama" }
+      ]
+    },
+
+    {
+      "id": "imune_sem_fins",
+      "status": "nao_credita",
+      "label": "provavelmente não credita (imune / sem fins lucrativos)",
+      "artigos": ["9º, II e III", "51", "14 CTN"],
+      "motivo": "imune_sem_fins",
+      "prioridade": 110,
+      "padroes": [
+        { "modo": "token", "match": "associacao" },
+        { "modo": "token", "match": "assoc" },
+        { "modo": "token", "match": "oscip" },
+        { "modo": "token", "match": "ong" },
+        { "modo": "token", "match": "igreja" },
+        { "modo": "token", "match": "paroquia" },
+        { "modo": "token", "match": "diocese" },
+        { "modo": "token", "match": "templo" },
+        { "modo": "token", "match": "congregacao" },
+        { "modo": "token", "match": "sindicato" },
+        { "modo": "token", "match": "sind" },
+        { "modo": "token", "match": "partido" },
+        { "modo": "frase", "match": "partido politico" },
+        { "modo": "token", "match": "federacao" },
+        { "modo": "frase", "match": "santa casa" },
+        { "modo": "token", "match": "apae" },
+        { "modo": "token", "match": "apm" },
+        { "modo": "frase", "match": "associacao de pais e mestres" },
+        { "modo": "frase", "match": "a p m" },
+        { "modo": "token", "match": "rotary" },
+        { "modo": "token", "match": "lions" },
+        { "modo": "token", "match": "fraternidade" },
+        { "modo": "frase", "match": "loja maconica" },
+        { "modo": "frase", "match": "obras sociais" },
+        { "modo": "frase", "match": "lar dos" },
+        { "modo": "frase", "match": "casa de" }
+      ]
+    },
+
+    {
+      "id": "nao_contribuinte_art26",
+      "status": "nao_credita",
+      "label": "provavelmente não credita (não-contribuinte — art. 26)",
+      "artigos": ["26"],
+      "motivo": "nao_contribuinte",
+      "prioridade": 120,
+      "padroes": [
+        { "modo": "token", "match": "condominio" },
+        { "modo": "token", "match": "cond" },
+        { "modo": "frase", "match": "cond ed" },
+        { "modo": "frase", "match": "condominio edilicio" },
+        { "modo": "frase", "match": "fundo de investimento" },
+        { "modo": "token", "match": "fii" },
+        { "modo": "token", "match": "fiagro" },
+        { "modo": "token", "match": "scp" },
+        { "modo": "frase", "match": "conta de participacao" },
+        { "modo": "frase", "match": "sociedade em conta de participacao" }
+      ]
+    }
+  ]
+}

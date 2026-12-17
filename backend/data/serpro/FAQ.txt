@@ -1,0 +1,479 @@
+# Fonte: https://apicenter.estaleiro.serpro.gov.br/documentacao/api-integra-contador/pt/faq/
+# Baixado: 2026-06-08T12:44:11.590Z
+# HTTP 200
+
+Dúvidas/FAQ - Integra Contador Ir para o conteúdo
+ Integra Contador
+ Dúvidas/FAQ
+ Integra Contador Introdução
+ Como contratar
+ Guias rápidos Guias rápidos Como autenticar na API
+ Como usar a demonstração da API
+ Cenários de demonstração Cenários de demonstração AUTENTICAPROCURADOR
+ CAIXAPOSTAL
+ CCMEI
+ DCTFWEB
+ DEFIS
+ DTE
+ E-PROCESSO
+ EVENTOSATUALIZACAO
+ MIT
+ PAGTOWEB
+ PARCMEI-ESP
+ PARCMEI
+ PARCSN-ESP
+ PARCSN
+ PERTMEI
+ PERTSN
+ PGDASD
+ PGMEI
+ PNRCONTADOR
+ PROCURACOES
+ REGIMEAPURACAO
+ RELPMEI
+ RELPSN
+ SICALC
+ SITFIS
+ Modelos de autenticação Modelos de autenticação Dotnet
+ Python
+ Demonstração
+ Api Reference
+ Documentação Documentação Integra Contador
+ Catálogo de Serviços
+ Serviços x Procurações
+ Códigos de retorno
+ Mensagens do Gerenciador
+ Identificador opcional de Requisições
+ Soluções Soluções Visão geral
+ Integra-SN Integra-SN Contexto
+ DEFIS DEFIS Introdução
+ Serviços Serviços Transmitir declaração Transmitir declaração Entrada
+ Saida
+ Consultar declarações
+ Consultar última declaração e recibo
+ Consultar declaração e recibo
+ Exemplos Exemplos Retorno Transmitir declaração
+ Retorno Consultar declarações
+ Retorno Consultar última declaração e recibo
+ Retorno Consultar declaração e recibo
+ Regra da Informação Opcional
+ Mensagens
+ Dados de domínio
+ Changelog
+ PGDAS-D PGDAS-D Introdução
+ Serviços Serviços Entregar declaração mensal Entregar declaração mensal Entrada
+ Saída
+ Gerar DAS
+ Consultar declaração por ano
+ Consultar última declaração recibo
+ Consultar declaração recibo
+ Consultar extrato do DAS
+ Gerar DAS cobrança
+ Gerar DAS de processo
+ Gerar DAS avulso
+ Exemplos Exemplos Retorno Entregar declaração mensal
+ Retorno Gerar DAS
+ Retorno Consultar declaração por ano
+ Retorno Consultar última declaração recibo
+ Retorno Consultar declaração recibo
+ Retorno Consultar extrato do DAS
+ Retorno Gerar DAS Cobrança
+ Retorno Gerar DAS de Processo
+ Retorno Gerar DAS Avulso
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ REGIMEAPURACAO REGIMEAPURACAO Introdução
+ Serviços Serviços Efetuar opção regime
+ Consultar opção regime
+ Consultar anos-calendários
+ Consultar resolução
+ Exemplos Exemplos Retorno Efetuar opção regime
+ Retorno Consultar opção regime
+ Retorno Consultar anos-calendários
+ Retorno Consultar resolução
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-MEI Integra-MEI Contexto
+ PGMEI PGMEI Introdução
+ Serviços Serviços Gerar DAS
+ Gerar DAS código de barras
+ Atualizar benefício
+ Consultar dívida ativa
+ Exemplos Exemplos Retorno Gerar DAS
+ Retorno Gerar DAS código de barras
+ Retorno Atualizar benefício
+ Retorno Consultar dívida ativa
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ CCMEI CCMEI Introdução
+ Serviços Serviços Emitir CCMEI
+ Consultar dados CCMEI
+ Consultar situação cadastral CCMEI
+ Exemplos Exemplos Retorno Emitir CCMEI
+ Retorno Consultar dados CCMEI
+ Retorno Consultar situação cadastral CCMEI
+ Mensagens
+ Glossário
+ Changelog
+ DASN-SIMEI DASN-SIMEI Introdução
+ Serviços Serviços Entregar Declaração
+ Consultar Declaração
+ Emitir DAS de Excesso
+ Exemplos Exemplos Retorno Entregar Declaração
+ Retorno Consultar Declaração
+ Retorno Emitir DAS de Excesso
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-DCTFWeb Integra-DCTFWeb Contexto
+ DCTFWEB DCTFWEB Introdução
+ Serviços Serviços Gerar Documento de Arrecadação
+ Consultar Recibo Transmissão
+ Consultar Relatório Declaração Completa
+ Consultar o XML da Declaração
+ Transmitir Declaração
+ Gerar Documento de Arrecadação para Declaração em Andamento
+ Mensagens
+ Erros comuns ao usar o serviço
+ Dados de domínio
+ Glossário
+ Changelog
+ MIT MIT Introdução
+ Serviços Serviços Encerrar Apuração
+ Consultar Situação Encerramento
+ Consultar apuração
+ Consultar apuração por ano ou mês
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-Parcelamento Integra-Parcelamento Contexto
+ PARCSN PARCSN Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ PARCSN ESPECIAL PARCSN ESPECIAL Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ PERTSN PERTSN Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ RELPSN RELPSN Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ PARCMEI PARCMEI Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ PARCMEI ESPECIAL PARCMEI ESPECIAL Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ PERTMEI PERTMEI Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ RELPMEI RELPMEI Introdução
+ Serviços Serviços Consultar Pedidos de Parcelamento
+ Consultar Parcelamento
+ Consultar Detalhes de Pagamento de Parcela
+ Consultar Parcelas Disponíveis para Impressão
+ Emitir Documento de Arrecadação
+ Exemplos Exemplos Retorno Consultar Pedidos de Parcelamento
+ Retorno Consultar Parcelamento
+ Retorno Consultar Detalhes de Pagamento de Parcela
+ Retorno Consultar Parcelas Disponíveis para Impressão
+ Retorno Emitir Documento de Arrecadação
+ Mensagens
+ Changelog
+ Integra-Procurações Integra-Procurações Contexto
+ PROCURACOES PROCURACOES Introdução
+ Serviços Serviços Obter procuração
+ Exemplos Exemplos Retorno obter Procuração - entrada
+ Retorno obter Procuração - saída
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-Sicalc Integra-Sicalc Contexto
+ SICALC SICALC Introdução
+ Serviços Serviços Consolidar Emitir um DARF
+ Apoio de consulta receitas do SICALC
+ Consolidar Emitir o código de barras de um DARF calculado
+ Exemplos Exemplos Apoio de consulta receitas do SICALC
+ Consolidar Emitir o código de barras de um DARF calculado
+ Consolidar emitir um DARF de pessoa física
+ Consolidar emitir um DARF de pessoa jurídica
+ Consolidar emitir um DARF de pessoa jurídica com QRCode
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-CaixaPostal Integra-CaixaPostal Contexto
+ CAIXAPOSTAL CAIXAPOSTAL Introdução
+ Serviços Serviços Obter Lista de Mensagens por Contribuintes
+ Obter Detalhes de uma Mensagem Específica
+ Obter Indicador de Novas Mensagens
+ Exemplos Exemplos Retorno Obter Lista de Mensagens por Contribuintes
+ Retorno Obter Detalhes de uma Mensagem Específica
+ Retorno Obter Indicador de Novas Mensagens
+ Mensagens
+ Glossário
+ Changelog
+ DTE DTE Introdução
+ Serviços Serviços Obter indicador DTE
+ Mensagens
+ Exemplo Exemplo Retorno Obter indicador DTE
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-Pagamento Integra-Pagamento Contexto
+ PGTOWEB PGTOWEB Introdução
+ Serviços Serviços Consulta Pagamentos
+ Conta Consulta Pagamentos
+ Emite Comprovante Pagamento
+ Exemplos Exemplos Retorno Consulta Pagamentos
+ Retorno Conta Consulta Pagamentos
+ Retorno Emite Comprovante Pagamento
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-Sitfis Integra-Sitfis Contexto
+ SITFIS SITFIS Introdução
+ Serviços Serviços Solicitar relatório de situação fiscal
+ Emitir relatório de situação fiscal
+ Exemplos Exemplos Retorno Solicitar relatório de situação fiscal
+ Retorno Emitir relatório de situação fiscal
+ Mensagens
+ Tempo de espera
+ Cache
+ Glossário
+ Changelog
+ Integra-Redesim Integra-Redesim Contexto
+ PNRCONTADOR PNRCONTADOR Introdução
+ Serviços Serviços Consultar Vínculos
+ Emitir Comprovante
+ Consultar Renúncias
+ Solicitar Renúncia
+ Situação Solicitar Renúncia
+ Exemplos Exemplos Retorno Consultar Vínculos
+ Retorno Emitir Comprovante
+ Retorno Consultar Renúncias
+ Retorno Solicitar Renúncia
+ Retorno Situação Solicitar Renúncia
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-eProcesso Integra-eProcesso Contexto
+ E-PROCESSO E-PROCESSO Introdução
+ Serviços Serviços Consultar Processos
+ Exemplos Exemplos Retorno Consultar Processos
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ Integra-Contador-Gerenciador Integra-Contador-Gerenciador Contexto
+ AUTENTICAPROCURADOR AUTENTICAPROCURADOR Introdução
+ Termo de Autorização Termo de Autorização Cache
+ Padrões Técnicos
+ Modelo de Assinador Digital Modelo de Assinador Digital Dotnet
+ PHP
+ Serviço Serviço Envio de Termo de Autorização com assinatura digital
+ Exemplo Exemplo Retorno envio XML assinado
+ Mensagens
+ Dados de domínio
+ Glossário
+ Changelog
+ EVENTOSATUALIZACAO EVENTOSATUALIZACAO Introdução
+ Mapa de eventos
+ Serviços Serviços Solicitar eventos de PF
+ Obter eventos de PF
+ Solicitar eventos de PJ
+ Obter eventos de PJ
+ Exemplos Exemplos Retorno Solicitar eventos de PF
+ Retorno Obter eventos de PF
+ Retorno Solicitar eventos de PJ
+ Retorno Obter eventos de PJ
+ Mensagens
+ Limites
+ Dados de domínio
+ Glossário
+ Changelog
+ Suporte Suporte Como pedir ajuda
+ Dúvidas/FAQ Dúvidas/FAQ Índice Questões Frequentes ❓ O novo CNPJ alfanumérico impacta os CNPJs já existentes ou o uso da API Integra Contador?
+ ❓ Clientes com CNPJ alfanumérico podem contratar a API Integra Contador?
+ ❓ Houve mudança nos campos numero da estrutura do JSON de payload?
+ ❓ Onde eu encontro exemplos de validação do cálculo de DV do novo CNPJ?
+ ❓ Quero mais informações sobre a API Integra Contador, onde encontrá-las?
+ ❓ Quero contratar a API Integra Contador, como faço?
+ ❓ Contratei a API Integra Contador, onde obtenho informações para usar o serviço?
+ ❓ Quais chamadas são cobradas na API Integra Contador?
+ ❓ Como saber se o serviço exige procuração eletrônica?
+ ❓ Ao fazer uma requisição, recebo erro 403 com a mensagem '[AcessoNegado-ICGERENCIADOR-016] - NI do Contratante inválido'. O que isso significa e como resolver?
+ Índice Questões Frequentes ❓ O novo CNPJ alfanumérico impacta os CNPJs já existentes ou o uso da API Integra Contador?
+ ❓ Clientes com CNPJ alfanumérico podem contratar a API Integra Contador?
+ ❓ Houve mudança nos campos numero da estrutura do JSON de payload?
+ ❓ Onde eu encontro exemplos de validação do cálculo de DV do novo CNPJ?
+ ❓ Quero mais informações sobre a API Integra Contador, onde encontrá-las?
+ ❓ Quero contratar a API Integra Contador, como faço?
+ ❓ Contratei a API Integra Contador, onde obtenho informações para usar o serviço?
+ ❓ Quais chamadas são cobradas na API Integra Contador?
+ ❓ Como saber se o serviço exige procuração eletrônica?
+ ❓ Ao fazer uma requisição, recebo erro 403 com a mensagem '[AcessoNegado-ICGERENCIADOR-016] - NI do Contratante inválido'. O que isso significa e como resolver?
+ Dúvidas/FAQ
+ Questões Frequentes
+ ❓ O novo CNPJ alfanumérico impacta os CNPJs já existentes ou o uso da API Integra Contador?
+ Não. Conforme a Instrução Normativa RFB nº 2.119, de 6 de dezembro de 2022, o CNPJ em formato alfanumérico será atribuído, a partir de julho de 2026, exclusivamente para novas inscrições.
+ Os CNPJs já existentes não sofrerão qualquer alteração e continuarão válidos no formato atual.
+ A API Integra Contador permanece compatível com ambos os formatos, aceitando CNPJs com validação de dígito verificador (DV), tanto para o contratante da API quanto para autores e contribuintes envolvidos, contemplando o novo padrão alfanumérico.
+ Referência: https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-alfanumerico
+ ❓ Clientes com CNPJ alfanumérico podem contratar a API Integra Contador?
+ Sim. Clientes que possuam CNPJ no formato alfanumérico poderão contratar e utilizar a API Integra Contador normalmente. Com a adoção do novo padrão de CNPJ, conforme a Instrução Normativa RFB nº 2.119/2022, a API foi preparada para aceitar inscrições com validação de dígito verificador (DV), independentemente de serem:
+ CNPJ em formato numérico
+ CNPJ em formato alfanumérico
+ Dessa forma, não há restrição quanto ao formato do CNPJ do contratante, desde que este esteja válido perante a Receita Federal.
+ ❓ Houve mudança nos campos numero da estrutura do JSON de payload?
+ Não. Não houve alteração estrutural nos campos numero do JSON de payload da API Integra Contador. O campo numero continua sendo utilizado para representar o identificador de inscrição do contribuinte. No entanto, com a introdução do CNPJ em formato alfanumérico, houve uma ampliação do formato aceito para este campo.
+ ⚠️ Formato do campo numero O campo numero pode representar:
+ CPF
+ CNPJ (formato atual numérico)
+ CNPJ em novo formato alfanumérico
+ Embora o nome do campo seja numero , não há restrição a valores exclusivamente numéricos. Com a entrada em vigor do CNPJ alfanumérico, o campo passa a aceitar também caracteres alfanuméricos, mantendo-se a validação pelo dígito verificador (DV).
+ ✅ Exemplo de payload com CNPJ alfanumérico
+ Exemplo de um contratante com CNPJ alfanumérico invocando um serviço para um contribuinte também com CNPJ alfanumérico:
+ {
+ "contratante" : {
+ "numero" : "12ABC34501DE35" ,
+ "tipo" : 2
+ },
+ "autorPedidoDados" : {
+ "numero" : "12345678901" ,
+ "tipo" : 1
+ },
+ "contribuinte" : {
+ "numero" : "98XYZ76500FG91" ,
+ "tipo" : 2
+ },
+ "pedidoDados" : {
+ "idSistema" : "SISTEMA_EXEMPLO" ,
+ "idServico" : "SERVICO_EXEMPLO" ,
+ "versaoSistema" : "1.0" ,
+ "dados" : "conteudo do pedido"
+ }
+ }
+ 🔎 Observações importantes
+ O campo numero deve ser sempre tratado como string , podendo conter:
+ apenas números (CPF ou CNPJ atual)
+ ou caracteres alfanuméricos (novo CNPJ)
+ O campo tipo indica o tipo de inscrição:
+ 1 → CPF
+ 2 → CNPJ
+ O campo Contrante continua só aceitamdo CNPJ.
+ A validação do identificador (inclusive alfanumérico) continua considerando o dígito verificador (DV).
+ ✅ Boa prática para quem consome a API
+ Não restringir o campo numero a regex apenas numérica ([0-9]+)
+ Aceitar caracteres alfanuméricos ([A-Za-z0-9]+)
+ Os caracteres de A-Z devem ser maiúsculos
+ Garantir que o campo seja tratado como texto em todas as camadas (frontend, backend e banco)
+ ❓ Onde eu encontro exemplos de validação do cálculo de DV do novo CNPJ?
+ Utilize a documentação oficial da Receita Federal (RECOMENDADO).
+ A Receita publicou o material técnico com o algoritmo completo:
+ Documentação técnica: https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-alfanumerico
+ ❓ Quero mais informações sobre a API Integra Contador, onde encontrá-las?
+ Acesse a página do Integra Contador para mais informações sobre o serviço.
+ ❓ Quero contratar a API Integra Contador, como faço?
+ Acesse nosso passo a passo explicando como contratar .
+ ❓ Contratei a API Integra Contador, onde obtenho informações para usar o serviço?
+ Suas informações de contrato, como status de ativação do contrato, Consumer key, Consumer secret, endpoint consumir, link para documentação , estão na sua área de cliente em https://cliente.serpro.gov.br .
+ ❓ Quais chamadas são cobradas na API Integra Contador?
+ Todas as solicitações com o código de retorno 200, 202 e 403 são cobradas. Exceto nos casos de serviços gratuitos acionados pelos caminhos /Apoiar ou /Monitorar , em que a regra anterior não se aplica. Para ver quais códigos são retornados pela API Integra Contador, visite Códigos de retorno .
+ ❓ Como saber se o serviço exige procuração eletrônica?
+ Consulte a sessão Serviços x Procuração para saber quais serviços exigem procuração eletrônica do Portal eCAC.
+ ❓ Ao fazer uma requisição, recebo erro 403 com a mensagem '[AcessoNegado-ICGERENCIADOR-016] - NI do Contratante inválido'. O que isso significa e como resolver?
+ A resposta 403 - [AcessoNegado-ICGERENCIADOR-016] indica uma inconsistência entre o NI (Número de Inscrição) do Contratante informado na requisição e o NI extraído do certificado digital validado por meio do jwt_token no sistema SAPI. Para autenticação bem-sucedida, é necessário utilizar as credenciais (Customer Key e Customer Secret) e o e-CNPJ do próprio Contratante da API Integra Contador. O acesso será negado caso essa correspondência não seja respeitada.
+ O sistema realiza uma verificação de segurança comparando:
+ O NI informado na requisição;
+ O NI obtido a partir do certificado digital do Contratante (esse certificado é informado no momento da autenticação da API).
+ Se os valores forem diferentes, o acesso é negado.
+ Como proceder:
+ Verifique o certificado digital utilizado na autenticação:
+ Confirme se ele pertence ao Contratante correto.
+ O NI extraído do certificado deve coincidir com o informado na requisição.
+ Persistindo o erro: - Entre em contato com o suporte da API Integra Contador ou do sistema SAPI para análise detalhada.
+ 25 de maio de 2026
+ Made with Material for MkDocs

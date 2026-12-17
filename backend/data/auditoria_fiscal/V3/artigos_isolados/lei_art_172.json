@@ -1,0 +1,110 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "172",
+  "metadata": {
+    "bloco_normativo": "combustiveis",
+    "tema": "Regime específico de combustíveis",
+    "papel": "incidencia",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "regime_especifico",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Objeto: O IBS e a CBS incidirão uma única vez sobre as operações, ainda que iniciadas no exterior, com os seguintes combustíveis, qualquer que seja a sua finalidade: Créditos: o artigo não expressa efeito autônomo sobre créditos. Produção de efeitos: (Incluído pela Lei Complementar nº 227, de 2026) § 3º Ato conjunto do CGIBS e do Poder Executivo da União poderá postergar a implementação do regime específico dos combustíveis de que tratam os incisos IX, X e XI do caput deste artigo."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "172",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 172.\nO IBS e a CBS incidirão uma única vez sobre as operações, ainda que\niniciadas no exterior, com os seguintes combustíveis, qualquer que seja\na sua finalidade:\nI - gasolina;\nI - gasolina e suas correntes;\n(Redação dada pela Lei Complementar nº\n227, de 2026)\nII - etanol\nanidro combustível (EAC);\nIII\n- óleo diesel;\nIII - óleo diesel e suas correntes;\n(Redação dada pela Lei Complementar nº\n227, de 2026)\nIV\n- biodiesel (B100);\nV - gás\nliquefeito de petróleo (GLP), inclusive o gás liquefeito derivado de gás\nnatural (GLGN);\nVI - etanol\nhidratado combustível (EHC);\nVII -\nquerosene de aviação;\nVIII - óleo\ncombustível;\nIX - gás\nnatural processado;\nX - biometano;\nXI - gás\nnatural veicular (GNV); e\nXII - outros\ncombustíveis especificados e autorizados pela Agência Nacional do\nPetróleo, Gás Natural e Biocombustíveis (ANP), relacionados em ato\nconjunto do Comitê Gestor do IBS e do Poder Executivo da União.\n§ 1º Para efeitos dos incisos I e III do caput deste artigo,\nconsideram-se correntes os hidrocarbonetos líquidos derivados de\npetróleo e os hidrocarbonetos líquidos derivados de gás natural\nutilizados em mistura mecânica para a produção de gasolina ou de\ndiesel, em conformidade com as normas estabelecidas pela ANP.\n(Incluído pela Lei Complementar nº\n227, de 2026)\n§ 2º Ato conjunto da RFB e do CGIBS preverá hipóteses de suspensão\ndo IBS e da CBS incidentes nas operações com hidrocarbonetos\nlíquidos derivados de petróleo não combustíveis ou de gás natural,\ninclusive nafta, desde que:\n(Incluído pela Lei Complementar nº\n227, de 2026)\nI - os adquirentes sejam centrais petroquímicas devidamente\nautorizadas pela ANP;\n(Incluído pela Lei Complementar nº\n227, de 2026)\nII - sejam utilizados como insumo pela indústria petroquímica; e\n(Incluído pela Lei Complementar nº\n227, de 2026)\nIII - obedeçam a critérios e condições estabelecidos no referido ato\nconjunto.\n(Incluído pela Lei Complementar nº\n227, de 2026)\n§ 3º Ato conjunto do CGIBS e do Poder Executivo da União poderá\npostergar a implementação do regime específico dos combustíveis de\nque tratam os incisos IX, X e XI do caput deste artigo.\n(Incluído pela Lei Complementar nº\n227, de 2026)\nSeção II\nDa Base de Cálculo"
+    ],
+    "alerta_consolidacao": "O texto compilado contém alterações posteriores; confirmar a redação vigente e a cadeia normativa nas fontes oficiais antes de qualquer uso.",
+    "correlacionada": [],
+    "regulamentar": [
+      "XI - gás natural veicular (GNV); e XII - outros combustíveis especificados e autorizados pela Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP), relacionados em ato conjunto do Comitê Gestor do IBS e do Poder Executivo da União.",
+      "(Incluído pela Lei Complementar nº 227, de 2026) § 2º Ato conjunto da RFB e do CGIBS preverá hipóteses de suspensão do IBS e da CBS incidentes nas operações com hidrocarbonetos líquidos derivados de petróleo não combustíveis ou de gás natural, inclusive nafta, desde que:",
+      "(Incluído pela Lei Complementar nº 227, de 2026) II - sejam utilizados como insumo pela indústria petroquímica; e (Incluído pela Lei Complementar nº 227, de 2026) III - obedeçam a critérios e condições estabelecidos no referido ato conjunto.",
+      "(Incluído pela Lei Complementar nº 227, de 2026) § 3º Ato conjunto do CGIBS e do Poder Executivo da União poderá postergar a implementação do regime específico dos combustíveis de que tratam os incisos IX, X e XI do caput deste artigo."
+    ]
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Incidência única alcança combustíveis I–XII, inclusive operação iniciada no exterior.",
+      "Correntes dependem da definição e normas ANP.",
+      "Suspensão petroquímica exige CPQ autorizada, uso como insumo e ato conjunto.",
+      "Gás processado, biometano e GNV podem ter implementação postergada por ato."
+    ],
+    "duvida": [
+      "Confirmar produto, agente, operação, quantidade/unidade, destinação e competência.",
+      "Aplicar atos da ANP, RFB, CGIBS e Poder Executivo exigidos, sem inferência."
+    ],
+    "excluido": [
+      "Aplicação automática por CNAE, NCM, nomenclatura ou percentual inferido sem confirmação legal e operacional."
+    ],
+    "gates": [
+      "Confirmar produto, agente, operação, quantidade/unidade, destinação e competência.",
+      "Aplicar atos da ANP, RFB, CGIBS e Poder Executivo exigidos, sem inferência."
+    ],
+    "estado": "auditado_com_duvidas_deliberadas"
+  },
+  "pdf": {
+    "resumo_curto": "O IBS e a CBS incidirão uma única vez sobre as operações, ainda que iniciadas no exterior, com os seguintes combustíveis, qualquer que seja a sua finalidade:",
+    "explicacao_cliente": "O art. 172 o IBS e a CBS incidirão uma única vez sobre as operações, ainda que iniciadas no exterior, com os seguintes combustíveis, qualquer que seja a sua finalidade: A aplicação depende da confirmação dos fatos, documentos e demais dispositivos expressamente relacionados.",
+    "documentos_para_confirmar": [
+      "Descrição do combustível, unidade de medida, cadeia comercial e documentos fiscais da operação.",
+      "Competência e data da operação para validar o marco temporal expresso."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada localmente",
+      "Fontes oficiais LC 214/2025 e LC 227/2026 indicadas no arquivo"
+    ],
+    "decisoes": [
+      "Incidência única alcança combustíveis I–XII, inclusive operação iniciada no exterior.",
+      "Correntes dependem da definição e normas ANP.",
+      "Suspensão petroquímica exige CPQ autorizada, uso como insumo e ato conjunto.",
+      "Gás processado, biometano e GNV podem ter implementação postergada por ato."
+    ],
+    "ultima_revisao": "2026-08-19",
+    "status": "auditado_com_duvidas_deliberadas",
+    "certeza": {
+      "texto_normativo": "conferido",
+      "aplicacao_automatica": "bloqueada",
+      "aplicacao_empresa": "depende_da_operacao_documentos_competencia_e_regulamentacao"
+    }
+  },
+  "pendencias": [
+    "Confirmar atos, parâmetros regulatórios e documentação da cadeia vigentes na competência.",
+    "Integração ao motor bloqueada; nenhum percentual foi inventado."
+  ]
+}

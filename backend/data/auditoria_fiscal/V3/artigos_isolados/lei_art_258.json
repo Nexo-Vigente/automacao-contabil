@@ -1,0 +1,148 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "258",
+  "metadata": {
+    "bloco_normativo": "imoveis",
+    "tema": "Operações com bens imóveis",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "formacao_redutor_ajuste",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Regra auditada contra a redação compilada da LC 214/2025, com alterações da LC 227/2026. Aplicação depende dos gates documentais e regulamentares expressos."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "258",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 258.\nO valor inicial do redutor de ajuste corresponde:\nI - no caso\nde bens imóveis de propriedade do contribuinte em 31 de dezembro de\n2026:\na) ao valor\nde aquisição do imóvel atualizado nos termos do § 4º deste artigo; ou\nb) por opção\ndo contribuinte, ao valor de referência de que trata o art. 256 desta\nLei Complementar;\nII - no caso\nde bens imóveis em construção em 31 de dezembro de 2026, à soma:\na) do valor\nde aquisição do terreno, constante dos instrumentos mencionados na forma\ndo § 1º do art. 254, atualizado nos termos do § 4º deste artigo; e\na) do valor de aquisição do imóvel sobre o qual está sendo realizada\na construção, constante dos instrumentos mencionados na forma do\n§ 1º do art. 254, atualizado nos termos do § 4º deste artigo; e\n(Redação dada pela Lei Complementar nº\n227, de 2026)\nb) do valor\ndos bens e serviços que possam ser contabilizados como custo de produção\ndo bem imóvel ou como despesa direta relacionada à produção ou\ncomercialização do bem imóvel adquiridos anteriormente a 1º de janeiro\nde 2027, comprovado com base em documentos fiscais idôneos, atualizado\nnos termos do § 4º deste artigo;\nIII - no caso\nde bens imóveis adquiridos a partir de 1º de janeiro de 2027, ao valor\nde aquisição do bem imóvel.\nIII - no caso de bens imóveis adquiridos de não contribuinte do\nregime regular do IBS e da CBS a partir de 1º de janeiro de 2027, ao\nvalor de aquisição do bem imóvel.\n(Redação dada pela Lei Complementar nº\n227, de 2026)\n§ 1º A data\nde constituição do redutor de ajuste é:\nI - no caso\ndos incisos I e II do caput deste artigo, 31 de dezembro\nde 2026;\nII - no caso\ndo inciso III do caput deste artigo, a data da operação.\n§ 2º Caso o\nvalor de referência do imóvel não esteja disponível em 31 de dezembro de\n2026, o contribuinte que não optar pela fixação do redutor de ajuste na\nforma do inciso I do caput deste artigo, poderá calculá-lo\ncom base em estimativa de valor de mercado do bem imóvel realizada por\nmeio de procedimento específico, nos termos do regulamento.\n§ 3º Caso o\nvalor de aquisição de que tratam os incisos I, alínea a, II, alínea\na, e III do caput deste artigo seja baseado em\ndeclarações ou documentos que não estejam condizentes com o valor de\nmercado ou que não mereçam fé, poderá a autoridade fiscal instaurar\nprocesso administrativo, observado o contraditório e a ampla defesa,\npara determinar o efetivo valor de aquisição, nos termos do regulamento.\n§ 4º Os\nvalores a que se referem os incisos I, alínea a, e II, alíneas a e\nb, do caput deste artigo serão atualizados até 31 de\ndezembro de 2026 pelo IPCA ou por outro índice que vier a substituí-lo.\n§ 5º Na\nhipótese do inciso III do caput, o valor do redutor de\najuste fica limitado ao valor de aquisição do bem imóvel pelo alienante,\ncorrigido pelo IPCA ou por outro índice que vier a substituí-lo, caso:\nI - a\nalienação ocorra em prazo inferior a 3 (três) anos, contados da data de\naquisição do imóvel;\nII - o imóvel\ntenha sido adquirido de contribuinte do regime regular do IBS e da CBS;\ne\nIII - não\nseja comprovado o recolhimento, pelo alienante:\na) do Imposto\nde Renda sobre ganho de capital em relação à operação; e\nb) do Imposto\nsobre Transmissão de Bens Imóveis, em relação à aquisição pelo\nalienante.\n§ 6º Integram\no redutor de ajuste relativo ao bem imóvel, na data do efetivo\npagamento:\nI - o valor\ndo Imposto sobre a Transmissão de Bens Imóveis (ITBI) e do laudêmio\nincidentes na aquisição do imóvel ao qual se refere o redutor de ajuste;\ne\nII - as\ncontrapartidas de ordem urbanística e ambientais pagas ou entregues aos\nentes públicos em decorrência de legislação federal, estadual ou\nmunicipal, inclusive, mas não limitadas, aos valores despendidos a\ntítulo de outorga onerosa do direito de construir, de outorga onerosa\npor alteração de uso, e de quaisquer outras contrapartidas devidas a\nórgãos públicos para a execução do empreendimento imobiliário, desde que\nnão tenham sido incluídas no valor inicial do redutor de ajuste de que\ntrata o caput.\n§ 7º\nIncluem-se no conceito de contrapartidas municipais:\nI - o valor\ncorrespondente ao percentual destinado a doação de áreas públicas nos\ntermos do art. 22 da Lei nº 6.766, de 19 de dezembro de 1979, constante\ndo registro do loteamento e de sua matrícula imobiliária, aplicado sobre\no valor das operações, desde que o respectivo valor já não tenha sido\nconsiderado no redutor de ajuste; e\nII - as\ncontrapartidas estabelecidas no ato de aprovação do empreendimento\nregistradas no cartório de registro de imóveis, nos termos do\ninciso V\ndo caput do art. 18 da Lei nº 6.766, de 19 de dezembro de\n1979.\n§ 8º Fica\nvedada a apropriação de créditos em relação ao IBS e à CBS incidentes\nsobre os bens e serviços adquiridos para a realização das contrapartidas\na que se refere o inciso II do § 6º deste artigo que integrem o redutor\nde ajuste, nos termos do referido parágrafo.\n§ 9º A data\nde constituição dos valores incluídos ao redutor de ajuste nos termos do\n§ 6º deste artigo é a data do pagamento dos tributos e das\ncontrapartidas ou da transferência ao poder público dos bens cedidos em\ncontrapartida.\n§ 10. No caso de bens imóveis adquiridos de contribuinte sujeito ao\nregime regular do IBS e da CBS a partir de 1º de janeiro de 2027, é\nassegurada a manutenção do valor do redutor de ajuste, nos termos do\ninciso I do § 4º do art. 257, sem prejuízo do direito ao crédito do\nIBS e da CBS incidentes na operação.\n(Incluído pela Lei Complementar nº\n227, de 2026)\nSubseção III\nDo Redutor Social"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "256",
+        "origem": "remissao_expressa_no_texto"
+      },
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "254",
+        "origem": "remissao_expressa_no_texto"
+      },
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "22",
+        "origem": "remissao_expressa_no_texto"
+      },
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "18",
+        "origem": "remissao_expressa_no_texto"
+      },
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "257",
+        "origem": "remissao_expressa_no_texto"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "Imóvel em 31/12/2026: aquisição atualizada ou opção pelo valor de referência.",
+      "Em construção em 31/12/2026: aquisição do imóvel mais custos/despesas diretas pré-2027 com documentos idôneos.",
+      "Aquisição de não contribuinte a partir de 2027: valor de aquisição.",
+      "Somar ITBI, laudêmio e contrapartidas urbanísticas/ambientais na data do pagamento, se não incluídos antes.",
+      "Aplicar limite antiabuso de 3 anos quando presentes cumulativamente os requisitos legais."
+    ],
+    "estado": "auditado_com_duvidas_deliberadas"
+  },
+  "pdf": {
+    "resumo_curto": "Define o valor inicial, a composição, a atualização e os ajustes do redutor de ajuste dos imóveis.",
+    "explicacao_cliente": "Define o valor inicial, a composição, a atualização e os ajustes do redutor de ajuste dos imóveis. A aplicação depende da leitura conjunta das condições e remissões expressas, com validação do contador responsável.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e memória de cálculo da operação",
+      "Contrato, matrícula e histórico de aquisição do imóvel"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "Texto compilado local preservado integralmente",
+      "Resumo, gates e remissões derivados do próprio artigo",
+      "LC 214/2025 compilada com alterações da LC 227/2026",
+      "Fontes oficiais do Planalto registradas na base normativa"
+    ],
+    "decisoes": [
+      "Contrapartida incluída no redutor impede crédito dos respectivos bens e serviços.",
+      "Aquisição de contribuinte regular após 2027 mantém o redutor anterior sem prejuízo do crédito da operação.",
+      "Redutor depende de imóvel, origem, data e documento; não pode ser calculado por CNAE."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Regulamento de estimativa, contraditório e composição/alocação das contrapartidas.",
+    "Integração ao motor bloqueada até deliberação."
+  ],
+  "leitura_operacional": {
+    "objeto": "Define o valor inicial, a composição, a atualização e os ajustes do redutor de ajuste dos imóveis.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "Imóvel em 31/12/2026: aquisição atualizada ou opção pelo valor de referência.",
+      "Em construção em 31/12/2026: aquisição do imóvel mais custos/despesas diretas pré-2027 com documentos idôneos.",
+      "Aquisição de não contribuinte a partir de 2027: valor de aquisição.",
+      "Somar ITBI, laudêmio e contrapartidas urbanísticas/ambientais na data do pagamento, se não incluídos antes.",
+      "Aplicar limite antiabuso de 3 anos quando presentes cumulativamente os requisitos legais."
+    ],
+    "remissoes_expressas": [
+      "256",
+      "254",
+      "22",
+      "18",
+      "257"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": true,
+      "trechos": [
+        "§ 8º Fica vedada a apropriação de créditos em relação ao IBS e à CBS incidentes sobre os bens e serviços adquiridos para a realização das contrapartidas a que se refere o inciso II do § 6º deste artigo que integrem o redutor de ajuste, nos termos do referido parágrafo.",
+        "No caso de bens imóveis adquiridos de contribuinte sujeito ao regime regular do IBS e da CBS a partir de 1º de janeiro de 2027, é assegurada a manutenção do valor do redutor de ajuste, nos termos do inciso I do § 4º do art. 257, sem prejuízo do direito ao crédito do IBS e da CBS incidentes na operação. (Incluído pela Lei Complementar nº 227, de 2026) Subseção III Do Redutor Social"
+      ]
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

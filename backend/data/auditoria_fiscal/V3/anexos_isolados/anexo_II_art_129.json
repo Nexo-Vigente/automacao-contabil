@@ -1,0 +1,67 @@
+{
+  "schema": "reforma_anexo_isolado_v1",
+  "versao": "1.0.0",
+  "anexo": "II",
+  "artigo": "129",
+  "metadata": {
+    "diploma": "Lei Complementar 214/2025 compilada com alterações da LC 227/2026",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "auditado_em": "2026-08-19",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "tratamento": {
+    "tipo": "reducao",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ]
+  },
+  "objeto": "Serviços de educação",
+  "gates": [
+    "Confirmar a descrição do serviço e a referência literal de NBS no Anexo II; não expandir 1.2201.1, 1.2203 ou 1.2204 sem classificação oficial.",
+    "Aplicar a redução somente aos valores da contraprestação dos serviços listados e segregar outras operações da escola, instituição ou estabelecimento, conforme art. 129, parágrafo único.",
+    "O item 9 (educação especial) não traz NBS na tabela publicada; exige enquadramento humano pela descrição e não pode herdar automaticamente a NBS do item 8."
+  ],
+  "parametros_especificos": {
+    "itens_no_anexo": 9,
+    "itens_com_nbs_expressa": 8,
+    "efeito": "redução de 60% das alíquotas do IBS e da CBS sobre o fornecimento dos serviços de educação listados",
+    "duvidas_deliberadas": [
+      "O item 9 não possui NBS expressa no Anexo II publicado.",
+      "Os códigos 1.2201.1, 1.2203 e 1.2204 são referências em nível agregado e não foram expandidos."
+    ]
+  },
+  "codigos_expressos": {
+    "ncm_referencias_expressas": [],
+    "nbs_referencias_expressas": [
+      "1.2201.1",
+      "1.2201.20.00",
+      "1.2201.30.00",
+      "1.2202.00.00",
+      "1.2203",
+      "1.2204",
+      "1.2205.13.00"
+    ],
+    "capitulos_ncm_expressos": []
+  },
+  "linhas_com_referencias": [
+    "NBS",
+    "1.2201.1",
+    "1.2201.20.00",
+    "1.2201.30.00",
+    "1.2202.00.00",
+    "1.2205.13.00",
+    "1.2205.13.00"
+  ],
+  "linhas_com_excecoes_ou_ressalvas": [],
+  "fonte": {
+    "local": "data/base_legal/federal/LC_214_2025.txt",
+    "oficial_lc214": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+    "oficial_lc227": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
+    "sha256_trecho": "c349384a217b54ef43e2762af26964cb4d64dd20cc33fd24c1e60a418ab391ed"
+  },
+  "alerta": "Referências são literais e não foram expandidas para códigos-filhos; exige auditoria humana do anexo e da operação."
+}

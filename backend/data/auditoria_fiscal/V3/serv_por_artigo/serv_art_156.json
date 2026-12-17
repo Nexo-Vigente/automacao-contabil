@@ -1,0 +1,99 @@
+{
+  "schema": "serv_art_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "156",
+  "metadata": {
+    "tipo": "SERVICO_ISOLADO_LEI",
+    "tema": "Pesquisa e desenvolvimento por ICT sem fins lucrativos",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "fonte_metodo": "LC 214/2025 compilada local + fontes oficiais registradas; sem inferência CNAE"
+  },
+  "regra_tributaria": {
+    "tipo": "aliquota_zero_servico_pesquisa_desenvolvimento",
+    "rotulo": "alíquota zero",
+    "reducao_percentual": 100,
+    "fator": 0,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "condicoes": [
+      "Prestador deve ser ICT sem fins lucrativos ou fundação de apoio credenciada na forma da lei.",
+      "Destinatário deve ser administração pública direta, autarquia, fundação pública ou contribuinte sujeito ao regime regular.",
+      "ICT deve cumprir cumulativamente o objeto social/estatutário de pesquisa ou desenvolvimento e as condições de imunidade remetidas pelo artigo."
+    ],
+    "excecoes": [
+      "ICT com fins lucrativos.",
+      "Serviço diverso de pesquisa e desenvolvimento."
+    ],
+    "regra_operacional": "NBS, descrição ou grupo são evidência de escopo, nunca concessão automática; validar operação, destinatário, prestador e documentação."
+    ,"efeito_credito": "Mantém os créditos das operações anteriores conforme art. 52, por se tratar de alíquota zero."
+  },
+  "base_normativa": {
+    "principal": [
+      {
+        "norma": "LC 214/2025, compilada com alterações posteriores",
+        "artigo": "156",
+        "texto": "Art. 156.\nFicam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre\na prestação de serviços de pesquisa e desenvolvimento por Instituição\nCientífica, Tecnológica e de Inovação (ICT) sem fins lucrativos para:\nArt. 156. São reduzidas a zero as alíquotas\ndo IBS e da CBS\nincidentes sobre a prestação de serviços de pesquisa e\ndesenvolvimento por Instituição Científica, Tecnológica e de\nInovação (ICT) sem fins lucrativos, bem como por fundações de apoio\ncredenciadas na forma da lei, para:\n(Redação dada pela Lei Complementar nº\n227, de 2026)\nI - a\nadministração pública direta, autarquias e fundações públicas; ou\nII -\ncontribuinte sujeito ao regime regular do IBS e da CBS.\nParágrafo\núnico. A redução de alíquotas prevista no caput deste\nartigo aplica-se à ICT sem fins lucrativos que, cumulativamente:\nI - inclua em\nseu objetivo social ou estatutário:\na) a pesquisa\nbásica ou aplicada de caráter científico ou tecnológico; ou\nb) o\ndesenvolvimento de novos produtos, serviços ou processos;\nII - cumpra\nas condições para gozo da imunidade prevista no inciso III do caput\ndo art. 9º desta Lei Complementar para as operações realizadas por\ninstituições de educação e de assistência social sem fins lucrativos.\nCAPÍTULO V\nDO TRANSPORTE PÚBLICO COLETIVO DE PASSAGEIROS RODOVIÁRIO E METROVIÁRIO\nDE CARÁTER URBANO, SEMIURBANO E METROPOLITANO",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+        "fontes_oficiais": [
+          "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+        ]
+      }
+    ],
+    "correlacionada": [],
+    "anexos": []
+  },
+  "mapa_operacional": {
+    "modelo": "lei_operacao_primeiro",
+    "entra": [
+      "Operação que satisfaça cumulativamente os gates do art. 156."
+    ],
+    "duvida": [
+      "Descrição fiscal genérica, classificação incompleta, ausência de prova do destinatário/prestador ou conflito entre regimes."
+    ],
+    "excluido": [
+      "ICT com fins lucrativos.",
+      "Serviço diverso de pesquisa e desenvolvimento."
+    ],
+    "gates": [
+      "Prestador deve ser ICT sem fins lucrativos ou fundação de apoio credenciada na forma da lei.",
+      "Destinatário deve ser administração pública direta, autarquia, fundação pública ou contribuinte sujeito ao regime regular.",
+      "ICT deve cumprir cumulativamente o objeto social/estatutário de pesquisa ou desenvolvimento e as condições de imunidade remetidas pelo artigo."
+    ],
+    "prioridade": "Operação e lei prevalecem; NBS é prova de escopo; CNAE não foi inferido."
+  },
+  "codigos_expressos": {
+    "nbs": [],
+    "cnae": []
+  },
+  "pdf": {
+    "resumo_curto": "P&D por ICT sem fins lucrativos ou fundação de apoio credenciada",
+    "explicacao_cliente": "A alíquota zero exige P&D efetivo, prestador e destinatário elegíveis e prova dos requisitos institucionais. A LC 227/2026 incluiu fundações de apoio credenciadas.",
+    "documentos_para_confirmar": [
+      "Nota fiscal e descrição do serviço.",
+      "Contrato e identificação de prestador e adquirente.",
+      "Estatuto e requisitos do art. 9º, III, para ICT.",
+      "Credenciamento e escopo da fundação de apoio, quando aplicável.",
+      "Regime do destinatário."
+    ],
+    "disclaimer": "Material tecnológico e informativo; a aplicação deve ser validada pelo contador responsável com base na operação e na legislação vigente."
+  },
+  "teses": [],
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria jurídica estruturada"],
+    "evidencias": [
+      "backend/data/base_legal/federal/LC_214_2025.txt"
+    ],
+    "decisoes": ["Consolidada a inclusão de fundações de apoio pela LC 227/2026.", "Alíquota zero mantém créditos anteriores pelo art. 52.", "Nenhum CNAE ou NBS foi inferido."],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar credenciamento e escopo da fundação na operação.",
+    "Validar produção de efeitos na competência.",
+    "Manter desligado do motor até deliberação."
+  ]
+}

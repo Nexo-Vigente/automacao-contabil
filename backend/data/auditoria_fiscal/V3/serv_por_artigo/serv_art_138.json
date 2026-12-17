@@ -1,0 +1,325 @@
+{
+  "schema": "serv_art_v1",
+  "versao": "1.0.0-pre-auditoria",
+  "artigo": "138",
+  "metadata": {
+    "tipo": "SERVICO_ISOLADO_LEI",
+    "tema": "Insumos e serviços agropecuários/aquícolas do Anexo IX",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "fonte_metodo": "LC 214/2025 compilada local + fontes oficiais registradas; sem inferência CNAE"
+  },
+  "regra_tributaria": {
+    "tipo": "reducao_aliquota_anexo_nbs_com_diferimento",
+    "rotulo": "redução de 60%",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "condicoes": [
+      "Operação deve corresponder a item do Anexo IX.",
+      "Registro no órgão competente do Ministério da Agricultura e Pecuária quando exigido.",
+      "Diferimento depende do regime e da qualidade do destinatário previstos no § 2º.",
+      "Encerramento do diferimento deve seguir os §§ 5º a 9º."
+    ],
+    "excecoes": [
+      "Item não relacionado no Anexo IX.",
+      "Operação sem documento fiscal nas hipóteses de encerramento do diferimento."
+    ],
+    "regra_operacional": "NBS, descrição ou grupo são evidência de escopo, nunca concessão automática; validar operação, destinatário, prestador e documentação."
+  },
+  "base_normativa": {
+    "principal": [
+      {
+        "norma": "LC 214/2025, compilada com alterações posteriores",
+        "artigo": "138",
+        "texto": "Art. 138.\nFicam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da\nCBS incidentes sobre o fornecimento dos insumos agropecuários e\naquícolas relacionados no Anexo IX desta Lei Complementar, com a\nespecificação das respectivas classificações da NCM/SH e da NBS.\n§ 1º A\nredução de alíquotas prevista no caput deste artigo\nsomente se aplica aos produtos de que trata o Anexo IX desta\nComplementar que, quando exigido, estejam registrados como insumos\nagropecuários ou aquícolas no órgão competente do Ministério da\nAgricultura e Pecuária.\n§ 2º Fica\ndiferido o recolhimento do IBS e da CBS incidentes nas seguintes\noperações com insumos agropecuários e aquícolas de que trata o caput:\nI -\nfornecimento realizado por contribuinte sujeito ao regime regular do IBS\ne da CBS para:\na)\ncontribuinte sujeito ao regime regular do IBS e da CBS; e\nb) produtor\nrural não contribuinte do IBS e da CBS que utilize os insumos na\nprodução de bem vendido para adquirentes que têm direito à apropriação\ndos créditos presumidos estabelecidos pelo art. 168 desta Lei\nComplementar; e\nII -\nimportação realizada por:\na)\ncontribuinte sujeito ao regime regular do IBS e da CBS; e\nb) produtor\nrural não contribuinte do IBS e da CBS que utilize os insumos na\nprodução de bem vendido para adquirentes que têm direito à apropriação\ndos créditos presumidos estabelecidos pelo art. 168 desta Lei\nComplementar.\n§ 3º O\ndiferimento de que tratam a alínea b do inciso I e a alínea b do\ninciso II, ambos do § 2º, somente será aplicado sobre a parcela de\ninsumos utilizada pelo produtor rural não contribuinte do IBS e da CBS\nna produção de bem vendido para adquirentes que têm direito à\napropriação dos créditos presumidos estabelecidos pelo art. 168 desta\nLei Complementar.\n§ 4º\n(VETADO).\n§ 5º Nas\nhipóteses previstas na alínea a do inciso I e na alínea a do inciso\nII, ambas do § 2º deste artigo, o diferimento será encerrado caso:\nI - o\nfornecimento do insumo agropecuário e aquícola, ou do produto deles\nresultante:\na) não esteja\nalcançado pelo diferimento; ou\nb) seja\nisento, não tributado, inclusive em razão de suspensão do pagamento, ou\nsujeito à alíquota zero; ou\nII - a\noperação seja realizada sem emissão do documento fiscal.\n§ 6º O\nrecolhimento do IBS e da CBS relativos ao diferimento será efetuado pelo\ncontribuinte que promover a operação que encerrar a fase do diferimento,\nainda que não tributada, na forma prevista nos §§ 7º e 8º deste artigo.\n§ 7º Na\nhipótese a que se refere a alínea a do inciso I do § 5º deste artigo,\na incidência do IBS e da CBS observará as regras aplicáveis à operação\ntributada.\n§ 8º Na\nhipótese a que se refere a alínea b do inciso I do § 5º deste artigo,\nfica dispensado o recolhimento do IBS e da CBS caso seja permitida a\napropriação de crédito, nos termos previstos nos arts. 47 a 56.\n§ 9º Nas\nhipóteses previstas na alínea b do inciso I e na alínea b do inciso\nII, ambos do § 2º deste artigo, o diferimento será encerrado mediante:\nI - a redução\ndo valor dos créditos presumidos de IBS e de CBS estabelecidos pelo art.\n168, na forma do § 3º do referido artigo; ou\nII -\n(VETADO).\n§ 10. Sem\nprejuízo da avaliação quinquenal de que trata o Capítulo I do Título III\ndo Livro III desta Lei Complementar, o Ministro de Estado da Fazenda e o\nComitê Gestor do IBS, ouvido o Ministério da Agricultura e Pecuária,\nrevisarão, a cada 120 (cento e vinte) dias, por meio de ato conjunto, a\nlista de que trata o Anexo IX, tão somente para inclusão de insumos de\nque trata o caput deste artigo que sirvam às mesmas finalidades\ndaquelas já contempladas e de produtos destinados ao uso exclusivo para\na fabricação de defensivos agropecuários.\nSeção XI\nDas Produções Nacionais Artísticas, Culturais, de Eventos, Jornalísticas\ne Audiovisuais",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+        "fontes_oficiais": [
+          "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+        ]
+      }
+    ],
+    "correlacionada": [
+      {
+        "norma": "LC 214/2025",
+        "artigo": "47 a 56",
+        "funcao": "remissão expressa ou bloco necessário ao tratamento"
+      },
+      {
+        "norma": "LC 214/2025",
+        "artigo": "168",
+        "funcao": "remissão expressa ou bloco necessário ao tratamento"
+      }
+    ],
+    "anexos": [
+      {
+        "anexo": "IX",
+        "tipo_classificacao": "NBS",
+        "itens": [
+          {
+            "item": "22",
+            "descricao": "Serviços agronômicos",
+            "codigos": [
+              "1.1410.90.00"
+            ],
+            "status": "expresso_anexo_ix"
+          },
+          {
+            "item": "23",
+            "descricao": "Serviços de técnico agrícola, agropecuário ou em agroecologia",
+            "codigos": [
+              "1.1410.90.00"
+            ],
+            "status": "expresso_anexo_ix"
+          },
+          {
+            "item": "24",
+            "descricao": "Serviços veterinários para produção animal",
+            "codigos": [
+              "1.1405.21.00",
+              "1.1405.22.00",
+              "1.1405.90.00"
+            ],
+            "status": "expresso_anexo_ix"
+          },
+          {
+            "item": "25",
+            "descricao": "Serviços de zootecnistas",
+            "codigos": [
+              "1.1410.90.00"
+            ],
+            "status": "expresso_anexo_ix"
+          },
+          {
+            "item": "26",
+            "descricao": "Serviços de inseminação e fertilização de animais de criação",
+            "codigos": [
+              "1.1405.22.00"
+            ],
+            "status": "expresso_anexo_ix"
+          },
+          {
+            "item": "27",
+            "descricao": "Serviços de engenharia florestal",
+            "codigos": [
+              "1.1403.10.00"
+            ],
+            "status": "expresso_anexo_ix"
+          },
+          {
+            "item": "28",
+            "descricao": "Serviços de pulverização e controle de pragas",
+            "codigos": [
+              "1.1901.10.00"
+            ],
+            "status": "expresso_anexo_ix"
+          },
+          {
+            "item": "29",
+            "descricao": "Serviços de semeadura, adubação, inclusive mistura de adubos, reparação de solo, plantio e colheita",
+            "codigos": [
+              "1.1901.10.00"
+            ],
+            "status": "expresso_anexo_ix"
+          },
+          {
+            "item": "30",
+            "descricao": "Serviços de projetos para irrigação e fertirrigação",
+            "codigos": [
+              "1.1403.29.00"
+            ],
+            "status": "expresso_anexo_ix"
+          },
+          {
+            "item": "31",
+            "descricao": "Serviços de análise laboratorial de solos, sementes e outros materiais propagativos, fitossanitários, água de produção, bromatologia e sanidade animal",
+            "codigos": [
+              "1.1404.41.00"
+            ],
+            "status": "expresso_anexo_ix"
+          },
+          {
+            "item": "32",
+            "descricao": "Licenciamento de direitos sobre cultivares",
+            "codigos": [
+              "1.1105.10.00"
+            ],
+            "status": "expresso_anexo_ix"
+          },
+          {
+            "item": "33",
+            "descricao": "Cessão definitiva de direitos sobre cultivares",
+            "codigos": [
+              "1.1109.10.00"
+            ],
+            "status": "expresso_anexo_ix"
+          },
+          {
+            "item": "34",
+            "descricao": "Melhoramento genético de animais e plantas e biotecnologia, inclusive seus royalties",
+            "codigos": [],
+            "status": "sem_classificacao_nbs_expressa_no_anexo"
+          }
+        ]
+      }
+    ]
+  },
+  "mapa_operacional": {
+    "modelo": "lei_operacao_primeiro",
+    "entra": [
+      "Operação que satisfaça cumulativamente os gates do art. 138."
+    ],
+    "duvida": [
+      "Descrição fiscal genérica, classificação incompleta, ausência de prova do destinatário/prestador ou conflito entre regimes."
+    ],
+    "excluido": [
+      "Item não relacionado no Anexo IX.",
+      "Operação sem documento fiscal nas hipóteses de encerramento do diferimento."
+    ],
+    "gates": [
+      "Operação deve corresponder a item do Anexo IX.",
+      "Registro no órgão competente do Ministério da Agricultura e Pecuária quando exigido.",
+      "Diferimento depende do regime e da qualidade do destinatário previstos no § 2º.",
+      "Encerramento do diferimento deve seguir os §§ 5º a 9º."
+    ],
+    "prioridade": "Operação e lei prevalecem; NBS é prova de escopo; CNAE não foi inferido."
+  },
+  "codigos_expressos": {
+    "nbs": [
+      {
+        "item": "22",
+        "descricao": "Serviços agronômicos",
+        "codigos": [
+          "1.1410.90.00"
+        ],
+        "status": "expresso_anexo_ix"
+      },
+      {
+        "item": "23",
+        "descricao": "Serviços de técnico agrícola, agropecuário ou em agroecologia",
+        "codigos": [
+          "1.1410.90.00"
+        ],
+        "status": "expresso_anexo_ix"
+      },
+      {
+        "item": "24",
+        "descricao": "Serviços veterinários para produção animal",
+        "codigos": [
+          "1.1405.21.00",
+          "1.1405.22.00",
+          "1.1405.90.00"
+        ],
+        "status": "expresso_anexo_ix"
+      },
+      {
+        "item": "25",
+        "descricao": "Serviços de zootecnistas",
+        "codigos": [
+          "1.1410.90.00"
+        ],
+        "status": "expresso_anexo_ix"
+      },
+      {
+        "item": "26",
+        "descricao": "Serviços de inseminação e fertilização de animais de criação",
+        "codigos": [
+          "1.1405.22.00"
+        ],
+        "status": "expresso_anexo_ix"
+      },
+      {
+        "item": "27",
+        "descricao": "Serviços de engenharia florestal",
+        "codigos": [
+          "1.1403.10.00"
+        ],
+        "status": "expresso_anexo_ix"
+      },
+      {
+        "item": "28",
+        "descricao": "Serviços de pulverização e controle de pragas",
+        "codigos": [
+          "1.1901.10.00"
+        ],
+        "status": "expresso_anexo_ix"
+      },
+      {
+        "item": "29",
+        "descricao": "Serviços de semeadura, adubação, inclusive mistura de adubos, reparação de solo, plantio e colheita",
+        "codigos": [
+          "1.1901.10.00"
+        ],
+        "status": "expresso_anexo_ix"
+      },
+      {
+        "item": "30",
+        "descricao": "Serviços de projetos para irrigação e fertirrigação",
+        "codigos": [
+          "1.1403.29.00"
+        ],
+        "status": "expresso_anexo_ix"
+      },
+      {
+        "item": "31",
+        "descricao": "Serviços de análise laboratorial de solos, sementes e outros materiais propagativos, fitossanitários, água de produção, bromatologia e sanidade animal",
+        "codigos": [
+          "1.1404.41.00"
+        ],
+        "status": "expresso_anexo_ix"
+      },
+      {
+        "item": "32",
+        "descricao": "Licenciamento de direitos sobre cultivares",
+        "codigos": [
+          "1.1105.10.00"
+        ],
+        "status": "expresso_anexo_ix"
+      },
+      {
+        "item": "33",
+        "descricao": "Cessão definitiva de direitos sobre cultivares",
+        "codigos": [
+          "1.1109.10.00"
+        ],
+        "status": "expresso_anexo_ix"
+      },
+      {
+        "item": "34",
+        "descricao": "Melhoramento genético de animais e plantas e biotecnologia, inclusive seus royalties",
+        "codigos": [],
+        "status": "sem_classificacao_nbs_expressa_no_anexo"
+      }
+    ],
+    "cnae": []
+  },
+  "pdf": {
+    "resumo_curto": "Insumos e serviços agropecuários/aquícolas do Anexo IX",
+    "explicacao_cliente": "O art. 138 trata de insumos e serviços agropecuários/aquícolas do anexo ix. O enquadramento depende dos requisitos legais e da documentação da operação.",
+    "documentos_para_confirmar": [
+      "Nota fiscal e descrição do serviço.",
+      "Contrato e identificação de prestador e adquirente.",
+      "Prova do gate setorial aplicável."
+    ],
+    "disclaimer": "Material tecnológico e informativo; a aplicação deve ser validada pelo contador responsável com base na operação e na legislação vigente."
+  },
+  "teses": [],
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material assistida"],
+    "evidencias": [
+      "backend/data/base_legal/federal/LC_214_2025.txt"
+    ],
+    "decisoes": ["NBS dos itens 22 a 33 conferidas como referências expressas do Anexo IX.", "Item 34 permanece sem NBS expressa; não inferir código.", "Fator confirmado em 0,4 e diferimento tratado separadamente.", "CNAE não concede o benefício."],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Auditar periodicamente revisões oficiais do Anexo IX previstas no § 10.",
+    "Manter item 34 sem NBS até fonte oficial expressa.",
+    "Manter desligado do motor até modelar registro, destinação e diferimento."
+  ]
+}

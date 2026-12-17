@@ -1,0 +1,66 @@
+/* Páginas legais — Termos, Privacidade, Suporte */
+.legal-page {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 24px 48px;
+  color: var(--text-primary);
+}
+
+.legal-header {
+  margin-bottom: 32px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--bg-card);
+}
+
+.legal-title {
+  font-size: var(--fs-3xl);
+  font-weight: 700;
+  margin: 0 0 8px;
+  color: var(--accent);
+}
+
+.legal-subtitle {
+  margin: 0;
+  font-size: var(--fs-lg);
+  color: var(--text-secondary);
+}
+
+.legal-content {
+  line-height: 1.65;
+}
+
+.legal-content section {
+  margin-bottom: 28px;
+}
+
+.legal-content h2 {
+  font-size: var(--fs-xl);
+  font-weight: 600;
+  margin: 0 0 12px;
+  color: var(--text-primary);
+}
+
+.legal-content p {
+  margin: 0 0 12px;
+  color: var(--text-secondary);
+}
+
+.legal-content ul {
+  margin: 0 0 12px;
+  padding-left: 24px;
+  color: var(--text-secondary);
+}
+
+.legal-content li {
+  margin-bottom: 8px;
+}
+
+.legal-content a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.legal-content a:hover {
+  text-decoration: underline;
+}

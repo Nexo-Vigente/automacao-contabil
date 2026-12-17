@@ -1,0 +1,142 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "385",
+  "metadata": {
+    "bloco_normativo": "estoque_abertura",
+    "tema": "Transição e estoque de abertura",
+    "papel": "complementar_gate",
+    "camada": "transicao",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19", "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "definicoes_compensacao_beneficios_icms",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "ICMS"
+    ],
+    "observacao": "Define benefício oneroso, titular, prazo certo, condição, repercussão econômica, ato concessivo, implementação e expansão para a compensação do art. 384."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "385",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 385.\nPara os fins da compensação de que trata o art. 384 desta Lei\nComplementar, consideram-se:\nI -\nbenefícios onerosos: as repercussões econômicas oriundas de isenções,\nincentivos e benefícios fiscais ou financeiro-fiscais concedidos pela\nunidade federada por prazo certo e sob condição, na forma do\nart. 178 da\nLei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional;\nII -\ntitulares de benefícios onerosos: as pessoas que detêm o direito à\nfruição de benefícios onerosos mediante ato ou norma concessiva, caso\nestejam adimplentes com as condições exigidas pela norma concessiva do\nbenefício, observado o disposto no inciso III do parágrafo único do art.\n384 desta Lei Complementar;\nIII - prazo\ncerto: o prazo estabelecido para auferimento do benefício oneroso,\nobservada a data limite de 31 de dezembro de 2032, nos termos do\ncaput do art. 12 da Emenda Constitucional nº 132, de 20 de\ndezembro de 2023;\nIV -\ncondição, na forma do art. 178 da Lei nº 5.172, de 25 de outubro de 1966\n- Código Tributário Nacional: as contrapartidas previstas no ato\nconcessivo ou fixadas na legislação estadual ou distrital exigidas do\ntitular do benefício das quais resulte ônus ou restrições à sua\natividade, tais como as que:\na) têm por\nfinalidade a implementação ou expansão de empreendimento econômico\nvinculado a processos de transformação ou industrialização aptos à\nagregação de valor;\nb)\nestabelecem a geração de novos empregos; ou\nc) impõem a\nlimitação no preço de venda ou a restrição de contratação de\ndeterminados fornecedores;\nV -\nrepercussão econômica:\na) a parcela\ndo ICMS incidente na operação apropriada pelo contribuinte do imposto em\nrazão da concessão de benefício fiscal pela unidade federada, tal como\ncrédito presumido de ICMS, crédito outorgado de ICMS, entre outros;\nb) a parcela\ncorrespondente ao desconto concedido sobre o ICMS a recolher em função\nda antecipação do pagamento do imposto cujo prazo de pagamento havia\nsido ampliado; ou\nc) na\nhipótese do benefício de ampliação do prazo de pagamento do ICMS, o\nganho financeiro não realizado em função da redução das alíquotas do\nICMS prevista no\nart. 128 do ADCT, tendo como parâmetros de cálculo,\nentre outros, a Taxa Selic acumulada entre o mês seguinte ao do\nvencimento ordinário do débito de ICMS e o mês para o qual o\nrecolhimento foi diferido, limitado a dezembro de 2032;\nVI - ato\nconcessivo de benefícios onerosos: qualquer ato administrativo ou\nenquadramento em norma jurídica pelo qual se concretiza a concessão da\ntitularidade de benefícios onerosos a pessoa física ou jurídica pela\nunidade federada;\nVII -\nimplementação de empreendimento econômico: o estabelecimento de\nempreendimento econômico para o desenvolvimento da atividade a ser\nexplorada por pessoa jurídica não domiciliada na localização geográfica\nda unidade federada que concede a subvenção;\nVIII -\nexpansão de empreendimento econômico: a ampliação da capacidade, a\nmodernização ou a diversificação do comércio ou da produção de bens ou\nserviços do empreendimento econômico, inclusive mediante o\nestabelecimento de outra unidade, pela pessoa jurídica domiciliada na\nlocalização geográfica da unidade federada que concede a subvenção.\n§ 1º Para\nfins do disposto no inciso IV do caput, não se enquadram\nno conceito de condição as contrapartidas previstas em atos ou normas\nconcessivas de benefícios fiscais que:\nI - importem\nmero cumprimento de deveres de observância obrigatória para todos os\ncontribuintes e já previamente estabelecidos em legislação;\nII -\nconfigurem mera declaração de intenções, sem o estabelecimento de ônus\nou restrições efetivos; e\nIII - exijam\ncontribuição a fundo estadual ou distrital vinculada à fruição do\nbenefício.\n§ 2º Para\nfins da compensação de que trata este Capítulo, considera-se benefício\noneroso, não se aplicando o disposto no inciso III do § 1º deste artigo,\no benefício cuja contrapartida seja contribuição a fundo estadual ou\ndistrital cuja totalidade dos recursos sejam empregados em obras de\ninfraestrutura pública ou em projetos que fomentem a atividade econômica\ndo setor privado, inclusive quando exercida por empresas estatais,\nconstituído até 31 de maio de 2023.\n§ 3º Para o\ncálculo da repercussão econômica decorrente de benefício fiscal ou\nfinanceiro-fiscal, devem ser deduzidos todos os valores de natureza\ntributária correspondentes a direitos renunciados e obrigações\nassumidas, tais como créditos escriturais de ICMS que deixaram de ser\naproveitados ou contribuições a fundos efetuadas para fruição do\nbenefício, inclusive na hipótese do § 2º deste artigo.\n§ 4º Não\nimportam para o cálculo da repercussão econômica decorrente de benefício\nfiscal ou financeiro-fiscal os custos, despesas e investimentos\nrealizados como condição para fruição dos benefícios onerosos.\n§ 5º A RFB\npoderá elencar outras hipóteses com repercussões econômicas decorrentes\nde benefícios fiscais ou financeiro-fiscais relativos ao ICMS\nequivalentes às previstas no inciso V do caput.\nSeção II\nDas Competências Atribuídas à RFB"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "artigo": "384",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "178",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "12",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "128",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Benefícios de ICMS por prazo certo e sob condição, inclusive o fundo constituído até 31/5/2023 que cumpra integralmente o § 2º."],
+    "duvida": ["Outras repercussões econômicas equivalentes podem ser elencadas pela RFB."],
+    "excluido": ["Mero dever geral, declaração de intenção e, salvo a exceção do § 2º, simples contribuição a fundo estadual/distrital."],
+    "gates": [
+      {
+        "id": "gate_textual_1",
+        "texto": "Para os fins da compensação de que trata o art. 384 desta Lei Complementar, consideram-se: I - benefícios onerosos: as repercussões econômicas oriundas de isenções, incentivos e benefícios fiscais ou financeiro-fiscais concedidos pela unidade federada por prazo certo e sob condição, na forma do art. 178 da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional;",
+        "origem": "extraido_literalmente_sem_interpretacao",
+        "status": "confirmado"
+      },
+      {
+        "id": "gate_textual_2",
+        "texto": "II - titulares de benefícios onerosos: as pessoas que detêm o direito à fruição de benefícios onerosos mediante ato ou norma concessiva, caso estejam adimplentes com as condições exigidas pela norma concessiva do benefício, observado o disposto no inciso III do parágrafo único do art. 384 desta Lei Complementar;",
+        "origem": "extraido_literalmente_sem_interpretacao",
+        "status": "confirmado"
+      },
+      {
+        "id": "gate_textual_3",
+        "texto": "III - prazo certo: o prazo estabelecido para auferimento do benefício oneroso, observada a data limite de 31 de dezembro de 2032, nos termos do caput do art. 12 da Emenda Constitucional nº 132, de 20 de dezembro de 2023;",
+        "origem": "extraido_literalmente_sem_interpretacao",
+        "status": "confirmado"
+      },
+      {
+        "id": "gate_textual_4",
+        "texto": "IV - condição, na forma do art. 178 da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional: as contrapartidas previstas no ato concessivo ou fixadas na legislação estadual ou distrital exigidas do titular do benefício das quais resulte ônus ou restrições à sua atividade, tais como as que: a) têm por finalidade a implementação ou expansão de empreendimento econômico vinculado a processos de transformação ou industrialização aptos à agregação de valor; b) estabelecem a geração de novos empregos; ou c) impõem a limitação no preço de venda ou a restrição de contratação de determinados fornecedores;",
+        "origem": "extraido_literalmente_sem_interpretacao",
+        "status": "confirmado"
+      },
+      {
+        "id": "gate_textual_5",
+        "texto": "V - repercussão econômica: a) a parcela do ICMS incidente na operação apropriada pelo contribuinte do imposto em razão da concessão de benefício fiscal pela unidade federada, tal como crédito presumido de ICMS, crédito outorgado de ICMS, entre outros; b) a parcela correspondente ao desconto concedido sobre o ICMS a recolher em função da antecipação do pagamento do imposto cujo prazo de pagamento havia sido ampliado; ou c) na hipótese do benefício de ampliação do prazo de pagamento do ICMS, o ganho financeiro não realizado em função da redução das alíquotas do ICMS prevista no art. 128 do ADCT, tendo como parâmetros de cálculo, entre outros, a Taxa Selic acumulada entre o mês seguinte ao do vencimento ordinário do débito de ICMS e o mês para o qual o recolhimento foi diferido, limitado a dezembro de 2032;",
+        "origem": "extraido_literalmente_sem_interpretacao",
+        "status": "confirmado"
+      },
+      {
+        "id": "gate_textual_6",
+        "texto": "§ 1º Para fins do disposto no inciso IV do caput, não se enquadram no conceito de condição as contrapartidas previstas em atos ou normas concessivas de benefícios fiscais que: I - importem mero cumprimento de deveres de observância obrigatória para todos os contribuintes e já previamente estabelecidos em legislação;",
+        "origem": "extraido_literalmente_sem_interpretacao",
+        "status": "confirmado"
+      },
+      {
+        "id": "gate_textual_7",
+        "texto": "§ 4º Não importam para o cálculo da repercussão econômica decorrente de benefício fiscal ou financeiro-fiscal os custos, despesas e investimentos realizados como condição para fruição dos benefícios onerosos.",
+        "origem": "extraido_literalmente_sem_interpretacao",
+        "status": "confirmado"
+      }
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Define os conceitos e a apuração da repercussão econômica usados na compensação dos benefícios onerosos de ICMS.",
+    "explicacao_cliente": "Nem todo incentivo de ICMS gera compensação. É necessário comprovar prazo certo, condição efetiva e ato concessivo, além de apurar a repercussão econômica conforme a lei.",
+    "documentos_para_confirmar": ["Ato concessivo e legislação da data-base", "Contrapartidas e prova de adimplência", "Apuração do ICMS e créditos renunciados", "Contribuições a fundos e respectiva destinação", "Memória da repercussão econômica"],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material artigo a artigo"],
+    "evidencias": [
+      {
+        "tipo": "texto_legal_local_versionado",
+        "artigo": "385",
+        "total_ocorrencias": 1
+      }
+    ],
+    "decisoes": ["Não equiparar benefício fiscal genérico a benefício oneroso.", "Separar deduções tributárias obrigatórias de custos, despesas e investimentos, que não reduzem a repercussão.", "Manter aberta apenas a extensão regulamentar expressamente atribuída à RFB."],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar atos da RFB sobre outras repercussões econômicas equivalentes.",
+    "Manter desligado do motor até teste documental e deliberação."
+  ],
+  "leitura_operacional": {"objeto":"Conceitos materiais para habilitação e cálculo da compensação do art. 384.","papel_no_bloco":"definições e gates","condicoes_e_gates":["Prazo certo e condição efetiva.","Ato concessivo e titular adimplente.","Apuração líquida da repercussão conforme §§ 3º e 4º."],"remissoes_expressas":["384"],"efeito_sobre_creditos":{"expresso":false,"nota":"Não disciplina crédito de IBS/CBS; estrutura a compensação financeira de ICMS."},"producao_de_efeitos":{"expressa":false,"nota":"Segue o período e a habilitação do art. 384."}}
+}

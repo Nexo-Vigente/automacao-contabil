@@ -1,0 +1,91 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "249",
+  "metadata": {
+    "bloco_normativo": "concursos_apostas",
+    "tema": "Concursos de prognósticos e apostas",
+    "papel": "importacao",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "importacao_regime_especifico",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Objeto: Caso venha a ser permitida a importação de serviços de concursos de prognósticos, ficarão sujeitas à incidência do IBS e da CBS pela mesma alíquota prevista para concursos de prognósticos no País as entidades domiciliadas no exterior que prestarem, por meio virtual, serviços de concursos de… Créditos: o artigo não expressa efeito autônomo sobre créditos. Produção de efeitos: o artigo não expressa marco temporal autônomo; observar a vigência geral e as remissões."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "249",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 249.\nCaso venha a ser permitida a importação de serviços de concursos de\nprognósticos, ficarão sujeitas à incidência do IBS e da CBS pela mesma\nalíquota prevista para concursos de prognósticos no País as entidades\ndomiciliadas no exterior que prestarem, por meio virtual, serviços de\nconcursos de prognósticos de que trata este Capítulo para apostadores\nresidentes ou domiciliados no País.\n§ 1º O\nfornecedor do serviço de que trata o caput deste artigo é\no contribuinte do IBS e da CBS, podendo o apostador ser responsável\nsolidário pelo pagamento nas hipóteses previstas no art. 24 desta Lei\nComplementar.\n§ 2º A base\nde cálculo é a receita auferida pela entidade em razão da operação, com\na aplicação de um fator de redução previsto no regulamento, calculado\ncom base nas deduções da base de cálculo dos serviços de concursos de\nprognósticos no País.\n§ 3º\nAplica-se o disposto no Capítulo IV do Título I deste Livro às\nimportações de que trata esta Seção, naquilo que não conflitar com o\ndisposto neste artigo.\nSeção III\nDa Exportação de Serviços de Concursos de Prognósticos"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      "Remissão expressa ao art. 24; confirmar diploma e contexto na auditoria sistemática."
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Caso venha a ser permitida a importação de serviços de concursos de prognósticos, ficarão sujeitas à incidência do IBS e da CBS pela mesma alíquota prevista para concursos de prognósticos no País as entidades domiciliadas no exterior que prestarem, por meio virtual, serviços de concursos de…"
+    ],
+    "duvida": [
+      "Confirmar na auditoria a aplicação do art. 249 à operação concreta e a documentação de seus requisitos.",
+      "Verificar conjuntamente as remissões expressas aos arts. 24."
+    ],
+    "excluido": [],
+    "gates": [
+      "Caso venha a ser permitida a importação de serviços de concursos de prognósticos, ficarão sujeitas à incidência do IBS e da CBS pela mesma alíquota prevista para concursos de prognósticos no País as entidades domiciliadas no exterior que prestarem, por meio virtual, serviços de concursos de prognósticos de que trata este Capítulo para apostadores residentes ou domiciliados no País.",
+      "§ 1º O fornecedor do serviço de que trata o caput deste artigo é o contribuinte do IBS e da CBS, podendo o apostador ser responsável solidário pelo pagamento nas hipóteses previstas no art. 24 desta Lei Complementar."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Caso venha a ser permitida a importação de serviços de concursos de prognósticos, ficarão sujeitas à incidência do IBS e da CBS pela mesma alíquota prevista para concursos de prognósticos no País as entidades domiciliadas no exterior que prestarem, por meio virtual, serviços de concursos de…",
+    "explicacao_cliente": "O art. 249 caso venha a ser permitida a importação de serviços de concursos de prognósticos, ficarão sujeitas à incidência do IBS e da CBS pela mesma alíquota prevista para concursos de prognósticos no País as entidades domiciliadas no exterior que prestarem, por meio virtual, serviços de concursos de… A aplicação depende da confirmação dos fatos, documentos e demais dispositivos expressamente relacionados.",
+    "documentos_para_confirmar": [
+      "Autorização do operador, registros das apostas, premiações, destinações legais e localização das partes quando exigida."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material por texto compilado"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada com alterações da LC 227/2026 — texto local e fontes oficiais registradas na base normativa."
+    ],
+    "decisoes": [
+      "Regra condicional à permissão de importação: fornecedor virtual estrangeiro é contribuinte; apostador pode ser solidário nas hipóteses do art. 24.",
+      "Base é receita da entidade com fator regulamentar baseado nas deduções nacionais; não inventar fator."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar permissão da modalidade, residência do apostador, responsabilidade e fator regulamentar.",
+    "Manter fora do motor até autorização após consolidação da auditoria."
+  ]
+}

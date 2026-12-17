@@ -1,0 +1,94 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "199",
+  "metadata": {
+    "bloco_normativo": "servicos_financeiros",
+    "tema": "Regime específico de serviços financeiros",
+    "papel": "vedacao_credito",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "vedacao_credito",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Fora das permissões expressas dos arts. 194 a 198, é vedado crédito na aquisição dos serviços dos incisos I a V do art. 182. A decisão exige classificar operação, adquirente e hipótese legal; não basta CNAE/NBS."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "199",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 199.\nFica vedada a apropriação de créditos do IBS e da CBS na aquisição\ndos serviços financeiros de que tratam os incisos I a V do caput\ndo art. 182 da Lei Complementar que não estiverem permitidos\nexpressamente nos arts. 194 a 198."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      "Remissão expressa ao art. 182; confirmar diploma e contexto na auditoria sistemática.",
+      "Remissão expressa ao art. 194 a 198; confirmar diploma e contexto na auditoria sistemática."
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Fica vedada a apropriação de créditos do IBS e da CBS na aquisição dos serviços financeiros de que tratam os incisos I a V do caput do art. 182 da Lei Complementar que não estiverem permitidos expressamente nos arts. 194 a 198."
+    ],
+    "duvida": [
+      "Mapear operação aos arts. 194 a 198."
+    ],
+    "excluido": [
+      "Fica vedada a apropriação de créditos do IBS e da CBS na aquisição dos serviços financeiros de que tratam os incisos I a V do caput do art. 182 da Lei Complementar que não estiverem permitidos expressamente nos arts. 194 a 198."
+    ],
+    "gates": [
+      "Mapear operação aos arts. 194 a 198."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Fora das permissões expressas dos arts. 194 a 198, é vedado crédito na aquisição dos serviços dos incisos I a V do art. 182.",
+    "explicacao_cliente": "Art. 199: Fora das permissões expressas dos arts. 194 a 198, é vedado crédito na aquisição dos serviços dos incisos I a V do art. 182. A decisão exige classificar operação, adquirente e hipótese legal; não basta CNAE/NBS. A aplicação depende da confirmação dos documentos e gates indicados.",
+    "documentos_para_confirmar": [
+      "Mapear operação aos arts. 194 a 198."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada localmente, confrontada com alterações da LC 227/2026.",
+      "Fontes oficiais do Planalto em base_normativa, consultadas em 2026-08-19."
+    ],
+    "decisoes": [
+      "Fora das permissões expressas dos arts. 194 a 198, é vedado crédito na aquisição dos serviços dos incisos I a V do art. 182.",
+      "A decisão exige classificar operação, adquirente e hipótese legal; não basta CNAE/NBS."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Mapear operação aos arts. 194 a 198.",
+    "Manter fora do motor até revisão humana e autorização expressa."
+  ]
+}

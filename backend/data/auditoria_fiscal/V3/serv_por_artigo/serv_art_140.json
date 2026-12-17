@@ -1,0 +1,97 @@
+{
+  "schema": "serv_art_v1",
+  "versao": "1.0.0-pre-auditoria",
+  "artigo": "140",
+  "metadata": {
+    "tipo": "SERVICO_ISOLADO_LEI",
+    "tema": "Serviços de comunicação institucional à administração pública",
+    "status_auditoria": "auditado",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "fonte_metodo": "LC 214/2025 compilada local + fontes oficiais registradas; sem inferência CNAE"
+  },
+  "regra_tributaria": {
+    "tipo": "reducao_aliquota_servico_por_destinatario",
+    "rotulo": "redução de 60%",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "condicoes": [
+      "Adquirente deve ser órgão da administração pública direta, autarquia ou fundação pública; empresa pública, sociedade de economia mista e adquirente privado não foram incluídos no caput.",
+      "Serviço deve corresponder a página/canal digital institucional, relações com a imprensa ou relações públicas descritas no artigo."
+    ],
+    "excecoes": [
+      "Fornecimento a adquirente não mencionado no caput: alíquota-padrão."
+    ],
+    "regra_operacional": "NBS, descrição ou grupo são evidência de escopo, nunca concessão automática; validar operação, destinatário, prestador e documentação."
+  },
+  "base_normativa": {
+    "principal": [
+      {
+        "norma": "LC 214/2025, compilada com alterações posteriores",
+        "artigo": "140",
+        "texto": "Art. 140.\nFicam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da\nCBS incidentes sobre o fornecimento dos seguintes serviços de\ncomunicação institucional à administração pública direta, autarquias e\nfundações públicas:\nI - serviços\ndirecionados ao planejamento, criação, programação e manutenção de\npáginas eletrônicas da administração pública, ao monitoramento e gestão\nde suas redes sociais e à otimização de páginas e canais digitais para\nmecanismos de buscas e produção de mensagens, infográficos, painéis\ninterativos e conteúdo institucional;\nII - serviços\nde relações com a imprensa, que reúnem estratégias organizacionais para\npromover e reforçar a comunicação dos órgãos e das entidades\ncontratantes com seus públicos de interesse, por meio da interação com\nprofissionais da imprensa; e\nIII -\nserviços de relações públicas, que compreendem o esforço de comunicação\nplanejado, coeso e contínuo que tem por objetivo estabelecer adequada\npercepção da atuação e dos objetivos institucionais, a partir do\nestímulo à compreensão mútua e da manutenção de padrões de\nrelacionamento e fluxos de informação entre os órgãos e as entidades\ncontratantes e seus públicos de interesse, no País e no exterior.\nParágrafo\núnico. Os fornecedores dos serviços de comunicação institucional ficam\nsujeitos à alíquota-padrão em relação aos serviços fornecidos a\nadquirentes não mencionados no caput deste artigo.\nSeção XIII\nDas Atividades Desportivas",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+        "fontes_oficiais": [
+          "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+        ]
+      }
+    ],
+    "correlacionada": [],
+    "anexos": []
+  },
+  "mapa_operacional": {
+    "modelo": "lei_operacao_primeiro",
+    "entra": [
+      "Operação que satisfaça cumulativamente os gates do art. 140."
+    ],
+    "duvida": [
+      "Descrição fiscal genérica, classificação incompleta, ausência de prova do destinatário/prestador ou conflito entre regimes."
+    ],
+    "excluido": [
+      "Fornecimento a adquirente não mencionado no caput: alíquota-padrão."
+    ],
+    "gates": [
+      "Adquirente deve ser administração pública direta, autarquia ou fundação pública.",
+      "Serviço deve corresponder a página/canal digital institucional, relações com a imprensa ou relações públicas descritas no artigo."
+    ],
+    "prioridade": "Operação e lei prevalecem; NBS é prova de escopo; CNAE não foi inferido."
+  },
+  "codigos_expressos": {
+    "nbs": [],
+    "cnae": []
+  },
+  "pdf": {
+    "resumo_curto": "Serviços de comunicação institucional à administração pública",
+    "explicacao_cliente": "O art. 140 reduz em 60% as alíquotas de IBS e CBS de três grupos de comunicação institucional quando contratados pela administração pública direta, autarquias ou fundações públicas. O mesmo fornecedor aplica a alíquota-padrão quando o adquirente não pertence a esse rol.",
+    "documentos_para_confirmar": [
+      "Nota fiscal e descrição do serviço.",
+      "Contrato e identificação de prestador e adquirente.",
+      "Contrato, empenho ou documento que identifique o adquirente público abrangido.",
+      "Escopo técnico que demonstre correspondência com um dos três incisos."
+    ],
+    "disclaimer": "Material tecnológico e informativo; a aplicação deve ser validada pelo contador responsável com base na operação e na legislação vigente."
+  },
+  "teses": [],
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material por artigo"],
+    "evidencias": [
+      "backend/data/base_legal/federal/LC_214_2025.txt"
+    ],
+    "decisoes": [
+      "Confirmado redutor de 60% (fator 0,4) para IBS e CBS.",
+      "O artigo não remete a NBS, NCM ou anexo; não foi criado código por inferência.",
+      "O gate decisivo é cumulativo: serviço contido em um dos três incisos e adquirente público expressamente abrangido.",
+      "O parágrafo único determina alíquota-padrão para serviços fornecidos a adquirentes não mencionados no caput."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Não criar ponte CNAE/NBS sem fonte oficial e auditoria específica.",
+    "Manter desligado do motor até deliberação."
+  ]
+}

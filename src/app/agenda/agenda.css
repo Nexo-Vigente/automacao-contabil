@@ -1,0 +1,1205 @@
+/* Agenda Tributária — Ato declaratório + Tabela de obrigações */
+.agenda-page {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0 0 32px;
+  color: var(--text-primary);
+}
+
+/* Largura/altura total — igual Simples / Lucro Presumido */
+.agenda-page.agenda-page--wide {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 8px 0 12px;
+  min-height: 0;
+  flex: 1;
+}
+
+.app-main:has(.agenda-page--wide),
+.app-main:has(.dashboard--wide) {
+  max-width: none;
+  padding: 12px 16px 24px;
+}
+
+/* Dashboard: lista completa — rola a página, não corta embaixo */
+.agenda-page.agenda-page--wide.agenda-page--dashboard {
+  display: block;
+  flex: none;
+  min-height: auto;
+  padding: 0 0 32px;
+}
+
+.agenda-page--dashboard .agenda-mes-row {
+  gap: var(--strip-gap);
+  padding: var(--strip-pad);
+  margin-bottom: 0;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--border-solid);
+  border-radius: 0;
+}
+
+.agenda-page--dashboard .agenda-filtros__select,
+.agenda-page--dashboard .agenda-solicitar-novo-btn {
+  min-height: var(--ctrl-h);
+  padding-top: 4px;
+  padding-bottom: 4px;
+  font-size: var(--fs-sm);
+}
+
+.agenda-page--dashboard .agenda-filtros__contador { font-size: var(--fs-sm); }
+
+.agenda-page--dashboard .agenda-tabela { font-size: var(--fs-sm); }
+.agenda-page--dashboard .agenda-tabela th { padding: 5px 8px; font-size: var(--fs-sm); }
+.agenda-page--dashboard .agenda-tabela td { padding: 3px 8px; line-height: 1.22; font-size: var(--fs-sm); }
+
+.agenda-page--dashboard .agenda-tabela-wrap.agenda-tabela-wrap--show-all {
+  border: 0;
+  border-radius: 0;
+}
+
+.agenda-page--dashboard .agenda-tabela th {
+  background: var(--bg-card-hover);
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border-solid);
+}
+
+.agenda-page--dashboard .agenda-tabela__badge-regime {
+  background: var(--bg-card-hover);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-solid);
+}
+
+.agenda-header {
+  margin-bottom: 12px;
+  flex-shrink: 0;
+}
+
+.agenda-title {
+  font-size: var(--fs-3xl);
+  font-weight: 700;
+  margin: 0;
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+}
+
+.agenda-title::before {
+  content: '';
+  display: inline-block;
+  width: 5px;
+  height: 24px;
+  background: var(--accent);
+  margin-right: 15px;
+  border-radius: 3px;
+}
+
+.agenda-subtitle {
+  font-size: var(--fs-lg);
+  color: var(--text-secondary);
+  margin-top: 8px;
+}
+
+/* Dropdown de meses + botão Solicitar de novo */
+.agenda-lista-label {
+  font-size: var(--fs-lg);
+  color: var(--text-secondary);
+  margin: 0 0 12px 0;
+}
+
+.agenda-mes-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+}
+
+.agenda-solicitar-novo-btn {
+  padding: 12px 18px;
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: var(--accent);
+  background: rgba(191, 161, 74, 0.12);
+  border: 1px solid rgba(191, 161, 74, 0.4);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.agenda-solicitar-novo-btn:hover:not(:disabled) {
+  background: rgba(191, 161, 74, 0.2);
+  border-color: var(--accent);
+}
+
+.agenda-solicitar-novo-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.agenda-btn-compartilhar {
+  padding: 7px 12px;
+  font-size: var(--fs-md);
+}
+
+.agenda-img-feedback {
+  margin: 8px 0 0;
+  padding: 8px 13px;
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: var(--accent);
+  background: rgba(191, 161, 74, 0.1);
+  border: 1px solid rgba(191, 161, 74, 0.35);
+  border-radius: var(--radius);
+  display: inline-block;
+}
+
+.agenda-dropdown {
+  position: relative;
+  max-width: 320px;
+}
+
+.agenda-dropdown__trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 12px 16px;
+  background: var(--bg-card);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius);
+  color: var(--text-primary);
+  font-size: var(--fs-lg);
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.agenda-dropdown__trigger:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.agenda-dropdown__trigger:disabled {
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+.agenda-dropdown__status--ok {
+  color: var(--success);
+  font-weight: 500;
+}
+
+.agenda-dropdown__status--nao {
+  color: var(--text-secondary);
+}
+
+.agenda-dropdown__seta {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  margin-left: 8px;
+  transition: transform 0.2s;
+}
+
+.agenda-dropdown__seta.open {
+  transform: rotate(180deg);
+  color: var(--accent);
+}
+
+.agenda-dropdown__panel {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 6px;
+  max-height: 280px;
+  overflow-y: auto;
+  background: var(--bg-card);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  z-index: 10;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(191, 161, 74, 0.5) rgba(255, 255, 255, 0.06);
+}
+
+.agenda-dropdown__panel::-webkit-scrollbar {
+  width: 3px;
+}
+
+.agenda-dropdown__panel::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 4px;
+}
+
+.agenda-dropdown__panel::-webkit-scrollbar-thumb {
+  background: rgba(191, 161, 74, 0.4);
+  border-radius: 4px;
+}
+
+.agenda-dropdown__panel::-webkit-scrollbar-thumb:hover {
+  background: rgba(191, 161, 74, 0.6);
+}
+
+.agenda-dropdown__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px 14px;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: var(--fs-lg);
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.agenda-dropdown__item:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.agenda-dropdown__item--sel {
+  background: rgba(191, 161, 74, 0.12);
+  color: var(--accent);
+}
+
+.agenda-dropdown__item-label {
+  font-weight: 500;
+}
+
+.agenda-dropdown__badge {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.agenda-dropdown__badge--ok {
+  background: rgba(22, 163, 74, 0.2);
+  color: var(--success);
+}
+
+.agenda-dropdown__badge--nao {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-secondary);
+}
+
+/* Painel "Solicitar" quando o mês ainda não está disponível */
+.agenda-solicitar {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  border-left: 4px solid var(--accent);
+  padding: 24px 28px;
+  margin-bottom: 24px;
+}
+
+.agenda-solicitar__msg {
+  margin: 0 0 16px 0;
+  font-size: var(--fs-lg);
+  color: var(--text-secondary);
+}
+
+.agenda-solicitar__btn {
+  padding: 12px 20px;
+  background: var(--accent);
+  color: #000;
+  border: none;
+  border-radius: var(--radius);
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.agenda-solicitar__btn:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.agenda-solicitar__btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Toasts clicáveis e expansíveis (estilo empresa) */
+.agenda-toast {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  border-left: 4px solid var(--accent);
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.agenda-toast:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.agenda-toast__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  gap: 12px;
+}
+
+.agenda-toast__titulo {
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.agenda-toast__chevron {
+  flex-shrink: 0;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  transition: transform 0.2s;
+}
+
+.agenda-toast__chevron.open {
+  transform: rotate(180deg);
+  color: var(--accent);
+}
+
+.agenda-toast__body {
+  padding: 0 20px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  animation: agendaSlideDown 0.25s ease-out;
+}
+
+@keyframes agendaSlideDown {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Bloco do Ato Declaratório (dentro do toast) */
+.agenda-ato {
+  padding: 20px 0 0;
+  margin: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+.agenda-ato__titulo-secao {
+  display: none;
+}
+
+.agenda-ato__disclaimer {
+  margin: 16px 0 0;
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.agenda-ato__link {
+  font-size: var(--fs-md);
+  color: var(--accent);
+  margin-bottom: 20px;
+  display: inline-block;
+  word-break: break-all;
+}
+
+.agenda-ato__link:hover {
+  text-decoration: underline;
+}
+
+.agenda-ato__conteudo {
+  font-size: var(--fs-lg);
+  line-height: 1.7;
+  text-align: justify;
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+/* Estrutura do ato (estilo Receita: Art., §, incisos I/II/III) */
+.agenda-ato__espaco {
+  height: 0.6em;
+}
+
+.agenda-ato__art {
+  font-weight: 600;
+  color: var(--accent);
+  margin-top: 1em;
+  margin-bottom: 0.25em;
+}
+
+.agenda-ato__art:first-child {
+  margin-top: 0;
+}
+
+.agenda-ato__paragrafo {
+  margin-left: 1.5em;
+  margin-bottom: 0.35em;
+}
+
+.agenda-ato__inciso {
+  margin-left: 2.5em;
+  margin-bottom: 0.35em;
+}
+
+.agenda-ato__texto {
+  margin-bottom: 0.35em;
+}
+
+.agenda-ato__vazio {
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+/* Filtros da tabela de obrigações */
+.agenda-filtros {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.agenda-filtros__busca,
+.agenda-filtros__select {
+  height: 36px;
+  padding: 0 12px;
+  box-sizing: border-box;
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius);
+  color: var(--text-primary);
+  font-size: var(--fs-md);
+  line-height: 1.25;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.agenda-filtros__busca {
+  width: 260px;
+  max-width: 260px;
+  min-width: 160px;
+  flex: 0 0 auto;
+}
+
+.agenda-filtros__busca::placeholder {
+  color: var(--text-secondary);
+  opacity: 0.8;
+}
+
+.agenda-filtros__busca:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.agenda-filtros__select {
+  min-width: 120px;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23fff' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  padding-right: 28px;
+}
+
+.agenda-filtros__select--dia {
+  width: 56px;
+  min-width: 52px;
+  max-width: 58px;
+  padding-right: 24px;
+}
+
+.agenda-filtros__select--mes {
+  min-width: 140px;
+}
+
+.agenda-filtros__select--ano {
+  min-width: 88px;
+}
+
+.agenda-filtros__contador--inline {
+  margin-left: 0;
+}
+
+.agenda-filtros__select:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.agenda-filtros__contador {
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+  margin-left: auto;
+}
+
+/* Tabela de obrigações */
+.agenda-tabela-wrap {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-top: 0;
+  width: 100%;
+}
+
+.agenda-tabela-wrap--wide {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.agenda-tabela-scroll {
+  overflow: auto;
+  max-height: 420px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(191, 161, 74, 0.5) rgba(255, 255, 255, 0.06);
+  width: 100%;
+}
+
+/* Dashboard / tela cheia — preenche área útil, sem scroll horizontal */
+.agenda-tabela-scroll--full {
+  max-height: none;
+}
+
+.agenda-tabela-scroll--wide {
+  flex: 1;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+/* Dashboard — lista pequena: mostra tudo, sem scroll interno */
+.agenda-tabela-wrap.agenda-tabela-wrap--show-all {
+  overflow: visible;
+  flex: none;
+  min-height: auto;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.agenda-tabela-scroll.agenda-tabela-scroll--show-all {
+  overflow: visible;
+  max-height: none;
+  flex: none;
+  min-height: auto;
+}
+
+/* WebKit (Chrome, Safari, Edge): scrollbars dourados e clean */
+.agenda-tabela-scroll::-webkit-scrollbar {
+  width: 3px;
+  height: 3px;
+}
+
+.agenda-tabela-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 5px;
+}
+
+.agenda-tabela-scroll::-webkit-scrollbar-thumb {
+  background: rgba(191, 161, 74, 0.4);
+  border-radius: 5px;
+  border: 2px solid rgba(0, 0, 0, 0.1);
+}
+
+.agenda-tabela-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(191, 161, 74, 0.6);
+}
+
+.agenda-tabela-scroll::-webkit-scrollbar-corner {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 0 0 4px 0;
+}
+
+.agenda-tabela-titulo {
+  display: none;
+}
+
+.agenda-tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-md);
+}
+
+/* Modo tributos (muitas colunas) — scroll interno na /agenda */
+.agenda-tabela:not(.agenda-tabela--declaracoes) {
+  min-width: 960px;
+}
+
+.agenda-tabela--declaracoes {
+  min-width: 0;
+  width: 100%;
+  table-layout: fixed;
+}
+
+.agenda-col-prazo { width: 4%; }
+.agenda-col-inter { width: 7%; }
+.agenda-col-desc { width: 36%; }
+.agenda-col-reg { width: 14%; }
+.agenda-col-per { width: 11%; }
+.agenda-col-fund { width: 28%; }
+
+.agenda-tabela th {
+  background: rgba(191, 161, 74, 0.12);
+  color: var(--accent);
+  font-weight: 600;
+  text-align: left;
+  padding: 6px 10px;
+  border-bottom: 2px solid rgba(191, 161, 74, 0.3);
+  line-height: 1.25;
+}
+
+.agenda-tabela--declaracoes th {
+  white-space: normal;
+  word-break: break-word;
+}
+
+.agenda-tabela:not(.agenda-tabela--declaracoes) th {
+  white-space: nowrap;
+}
+
+.agenda-tabela__th-dia {
+  width: 56px;
+  min-width: 56px;
+  max-width: 56px;
+  text-align: center;
+  padding: 6px 6px;
+  box-sizing: border-box;
+}
+
+.agenda-tabela--declaracoes .agenda-tabela__th-dia,
+.agenda-tabela--declaracoes .agenda-tabela__cell-dia {
+  width: auto;
+  min-width: 0;
+  max-width: none;
+  padding: 4px 8px;
+}
+
+.agenda-tabela__th-num {
+  min-width: 72px;
+  text-align: center;
+  padding-left: 12px;
+}
+
+.agenda-tabela td {
+  padding: 4px 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  color: var(--text-primary);
+  vertical-align: top;
+  word-break: break-word;
+  line-height: 1.3;
+}
+
+.agenda-tabela tbody tr:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.agenda-tabela__row--proximo {
+  background: rgba(191, 161, 74, 0.14) !important;
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.agenda-tabela__row--proximo:hover {
+  background: rgba(191, 161, 74, 0.2) !important;
+}
+
+.agenda-tabela__row--proximo .agenda-tabela__cell-dia {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* Dashboard — bloco próximo prazo + empresas */
+.dash-proximo {
+  margin-top: 0;
+  padding: 10px 12px;
+  border-radius: 0;
+  border: 0;
+  border-top: 1px solid var(--border-solid);
+  background: transparent;
+}
+
+.dash-proximo__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--card-head-gap);
+  margin-bottom: 8px;
+}
+
+.dash-proximo__badge {
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-secondary);
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.dash-proximo__data {
+  font-size: var(--fs-xl);
+  color: var(--text-primary);
+}
+
+.dash-proximo__meta {
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+}
+
+.dash-proximo__lista {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dash-proximo__item {
+  padding: 8px 10px;
+  border-radius: 0;
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--border-solid);
+}
+
+.dash-proximo__item-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 12px;
+  margin-bottom: 8px;
+}
+
+.dash-proximo__obrig {
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.dash-proximo__regimes {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.dash-proximo__track {
+  margin-top: 6px;
+}
+
+.dash-proximo__track-label {
+  margin: 0 0 4px;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.dash-proximo__pend-label {
+  margin: 0 0 6px;
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+}
+
+.dash-proximo__hint,
+.dash-proximo__ok {
+  margin: 4px 0 0;
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+}
+
+.dash-proximo__ok {
+  color: var(--success);
+}
+
+.dash-proximo__empresas {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dash-proximo__empresas li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.dash-proximo__emp-link {
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.dash-proximo__emp-link:hover {
+  text-decoration: underline;
+}
+
+.dash-proximo__emp-reg {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: rgba(191, 161, 74, 0.15);
+  color: var(--accent);
+}
+
+.dash-proximo__emp-reg--sn {
+  background: rgba(34, 197, 94, 0.18);
+  color: var(--success);
+}
+
+.dash-proximo__emp-reg--lp {
+  background: rgba(191, 161, 74, 0.24);
+  color: var(--accent-text);
+}
+
+.dash-proximo__emp-reg--lr {
+  background: rgba(148, 163, 184, 0.06);
+  color: rgba(148, 163, 184, 0.5);
+  opacity: 0.55;
+}
+
+.dash-proximo__emp-reg--mei {
+  background: rgba(34, 197, 94, 0.12);
+  color: var(--success);
+}
+
+.agenda-tabela__cell-dia {
+  width: 56px;
+  min-width: 56px;
+  max-width: 56px;
+  white-space: nowrap;
+  color: var(--text-secondary);
+  font-weight: 500;
+  text-align: center;
+  padding: 4px 6px;
+  box-sizing: border-box;
+}
+
+.agenda-tabela--declaracoes .agenda-tabela__cell-dia {
+  width: auto;
+  min-width: 0;
+  max-width: none;
+}
+
+.agenda-tabela__cell-num {
+  min-width: 72px;
+  white-space: nowrap;
+  color: var(--text-secondary);
+  font-weight: 500;
+  text-align: center;
+  padding-left: 12px;
+}
+
+.agenda-tabela__cell {
+  min-width: 0;
+  max-width: none;
+  font-size: var(--fs-md);
+  color: var(--text-primary);
+}
+
+.agenda-tabela__cell-desc {
+  min-width: 0;
+  max-width: none;
+  font-size: var(--fs-md);
+  color: var(--text-primary);
+}
+
+.agenda-tabela__cell-fund {
+  min-width: 0;
+  max-width: none;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.agenda-tabela__link-fund {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.agenda-tabela__link-fund:hover {
+  text-decoration: underline;
+}
+
+.agenda-tabela__th-regimes {
+  min-width: 100px;
+}
+
+.agenda-tabela__cell-regimes {
+  font-size: var(--fs-sm);
+  vertical-align: middle;
+}
+
+.agenda-tabela__badge-regime {
+  display: inline-block;
+  margin: 0 3px 0 0;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgba(191, 161, 74, 0.2);
+  color: var(--accent);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+/* Simples — verde */
+.agenda-tabela__badge-regime--sn {
+  background: rgba(34, 197, 94, 0.18);
+  color: var(--success);
+}
+
+/* Lucro Presumido — dourado (foco) */
+.agenda-tabela__badge-regime--lp {
+  background: rgba(191, 161, 74, 0.24);
+  color: var(--accent-text);
+}
+
+/* Lucro Real — discreto / transparente */
+.agenda-tabela__badge-regime--lr {
+  background: rgba(148, 163, 184, 0.06);
+  color: rgba(148, 163, 184, 0.5);
+  font-weight: 500;
+  opacity: 0.55;
+}
+
+/* MEI — verde claro */
+.agenda-tabela__badge-regime--mei {
+  background: rgba(34, 197, 94, 0.12);
+  color: var(--success);
+}
+
+.agenda-tabela__vazio {
+  padding: 32px;
+  text-align: center;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.agenda-loading,
+.agenda-erro {
+  padding: 40px 24px;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.agenda-erro {
+  color: var(--error);
+}
+
+/* Aviso "parcial": Ato publicado, planilha de obrigações ainda não — não é erro. */
+.agenda-aviso {
+  margin: 12px 0 4px;
+  padding: 12px 16px;
+  border-radius: var(--radius, 10px);
+  background: rgba(191, 161, 74, 0.12);
+  border-left: 3px solid var(--accent, #bfa14a);
+  color: var(--text-primary);
+  font-size: var(--fs-lg);
+  line-height: 1.5;
+}
+
+/* ——— APENAS MOBILE ——— */
+@media (max-width: 768px) {
+  .agenda-page {
+    padding: 0 12px 24px;
+  }
+
+  .agenda-header {
+    margin-bottom: 18px;
+  }
+
+  .agenda-title {
+    font-size: var(--fs-xl);
+    flex-wrap: wrap;
+  }
+
+  .agenda-title::before {
+    height: 18px;
+    margin-right: 10px;
+  }
+
+  .agenda-subtitle {
+    font-size: var(--fs-md);
+    margin-top: 6px;
+  }
+
+  .agenda-lista-label {
+    font-size: var(--fs-md);
+    margin-bottom: 10px;
+  }
+
+  .agenda-dropdown {
+    max-width: 100%;
+    margin-bottom: 18px;
+  }
+
+  .agenda-dropdown__trigger {
+    padding: 10px 14px;
+    font-size: var(--fs-md);
+  }
+
+  .agenda-dropdown__status {
+    display: block;
+    font-size: var(--fs-sm);
+    margin-top: 2px;
+  }
+
+  .agenda-solicitar {
+    padding: 18px 16px;
+    margin-bottom: 18px;
+  }
+
+  .agenda-solicitar__msg {
+    font-size: var(--fs-md);
+    margin-bottom: 12px;
+  }
+
+  .agenda-solicitar__btn {
+    width: 100%;
+    padding: 10px 16px;
+    font-size: var(--fs-md);
+  }
+
+  .agenda-toast__header {
+    padding: 12px 16px;
+  }
+
+  .agenda-toast__titulo {
+    font-size: var(--fs-lg);
+  }
+
+  .agenda-toast__body {
+    padding: 0 16px 16px;
+  }
+
+  .agenda-ato {
+    padding: 16px 0 0;
+  }
+
+  .agenda-ato__conteudo {
+    font-size: var(--fs-md);
+    line-height: 1.6;
+  }
+
+  .agenda-ato__art,
+  .agenda-ato__paragrafo,
+  .agenda-ato__inciso,
+  .agenda-ato__texto {
+    margin-left: 0;
+    text-align: left;
+  }
+
+  .agenda-ato__paragrafo {
+    margin-left: 1em;
+  }
+
+  .agenda-ato__inciso {
+    margin-left: 1.5em;
+  }
+
+  .agenda-filtros {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .agenda-filtros__busca {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    height: 40px;
+  }
+
+  .agenda-filtros__select {
+    min-width: 0;
+    width: 100%;
+    height: 40px;
+  }
+
+  .agenda-filtros__select--dia {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .agenda-filtros__contador {
+    margin-left: 0;
+    margin-top: 4px;
+    font-size: var(--fs-sm);
+  }
+
+  .agenda-tabela-wrap {
+    margin: 0 -4px;
+    border-radius: 8px;
+  }
+
+  .agenda-tabela-scroll {
+    max-height: 360px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .agenda-tabela {
+    min-width: 900px;
+    font-size: var(--fs-sm);
+  }
+
+  .agenda-tabela th {
+    padding: 8px 10px;
+  }
+
+  .agenda-tabela td {
+    padding: 6px 10px;
+  }
+
+  .agenda-tabela__th-dia {
+    width: 56px;
+    min-width: 56px;
+    max-width: 56px;
+    padding: 8px 6px;
+  }
+
+  .agenda-tabela__th-num {
+    min-width: 60px;
+    padding-left: 10px;
+  }
+
+  .agenda-tabela__cell-dia {
+    width: 56px;
+    min-width: 56px;
+    max-width: 56px;
+    padding: 6px;
+  }
+
+  .agenda-tabela__cell-num {
+    min-width: 60px;
+    padding-left: 10px;
+  }
+
+  .agenda-tabela__cell {
+    min-width: 80px;
+    max-width: 160px;
+    font-size: var(--fs-sm);
+  }
+
+  .agenda-tabela__cell-desc {
+    min-width: 180px;
+    max-width: 320px;
+    font-size: var(--fs-sm);
+    word-break: break-word;
+  }
+
+  .agenda-tabela__cell-fund {
+    min-width: 120px;
+    max-width: 180px;
+    font-size: var(--fs-sm);
+  }
+
+  .agenda-loading,
+  .agenda-erro {
+    padding: 24px 12px;
+    font-size: var(--fs-md);
+  }
+}

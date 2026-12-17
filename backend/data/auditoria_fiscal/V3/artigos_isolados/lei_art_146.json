@@ -1,0 +1,77 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "146",
+  "metadata": {
+    "bloco_normativo": "regimes_diferenciados",
+    "tema": "Regimes diferenciados e alíquota zero",
+    "papel": "ancora",
+    "camada": "beneficio_setorial",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "aliquota_zero",
+    "reducao_percentual": 100,
+    "fator": 0,
+    "objeto": "Medicamentos registrados na Anvisa destinados às linhas de cuidado do caput; medicamentos públicos/CEBAS-SUS, soros e vacinas do § 1º; e composições nutricionais do Anexo VI nas condições do § 2º.",
+    "efeito_credito": "adquirente_sem_credito_da_operacao_zerada_art_49_fornecedor_mantem_creditos_anteriores_art_52",
+    "producao_efeitos": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "A LC 227/2026 substituiu a antiga lista fixa do Anexo XIV por critérios sanitários e por lista conjunta divulgada a cada 120 dias. O Anexo XIV revogado é apenas histórico e não pode alimentar o benefício vigente."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "146",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 146.\nFicam reduzidas a zero as alíquotas do IBS e da CBS sobre o\nfornecimento dos medicamentos relacionados no Anexo XIV desta Lei\nComplementar, com a especificação das respectivas classificações da NCM/SH.\n§ 1º Ficam\ntambém reduzidas a zero as alíquotas do IBS e da CBS sobre o\nfornecimento de medicamentos registrados na Anvisa, quando adquiridos\npor:\nI - órgãos da\nadministração pública direta, autarquias e fundações públicas; e\nII - as\nentidades de saúde imunes ao IBS e à CBS que possuam CEBAS por\ncomprovarem a prestação de serviços ao SUS, nos termos dos\narts. 9º a 11 da Lei Complementar nº 187, de\n2021.\n§ 2º A\nredução de alíquotas de que trata o caput deste artigo\naplica-se também ao fornecimento das composições para nutrição enteral e\nparenteral, composições especiais e fórmulas nutricionais destinadas às\npessoas com erros inatos do metabolismo relacionadas no\nAnexo VI desta\nLei Complementar, com a especificação das respectivas classificações da NCM/SH, quando adquiridas pelos órgãos e entidades mencionados nos\nincisos do § 1º deste artigo.\n§ 3º Sem\nprejuízo da avaliação quinquenal de que trata o Capítulo I do Título III\ndo Livro III desta Lei Complementar, o chefe do Poder Executivo da União\ne o Comitê Gestor do IBS, ouvido o Ministério da Saúde, poderão editar\nanualmente ato conjunto para revisar a lista de que trata o\nAnexo XIV\ndesta Lei Complementar, tão somente para inclusão de medicamentos\ninexistentes na data de publicação da revisão anterior que atendam às\nmesmas finalidades daqueles constantes do referido anexo e cujos limites\nde preço já tenham sido estabelecidos pela CMED.\n§ 4º Em caso\nde emergência de saúde pública reconhecida pelo Poder Legislativo\nfederal, estadual, distrital ou municipal competente, ato conjunto do\nMinistro de Estado da Fazenda e do Comitê Gestor do IBS poderá ser\neditado, a qualquer momento, para incluir medicamentos não listados no\nAnexo XIV desta Lei Complementar, limitada a vigência do\nbenefício ao período e à localidade da emergência de saúde pública.",
+      "Art. 146. São reduzidas a zero as alíquotas\ndo IBS e da CBS sobre o\nfornecimento dos medicamentos registrados na Anvisa, desde que\ndestinados, de acordo com o registro sanitário, a:\n(Redação dada pela Lei Complementar nº\n227, de 2026)\nI - doenças raras;\n(Incluído pela Lei Complementar nº\n227, de 2026)\nII - doenças negligenciadas;\n(Incluído pela Lei Complementar nº\n227, de 2026)\nIII - oncologia;\n(Incluído pela Lei Complementar nº\n227, de 2026)\nIV - diabetes;\n(Incluído pela Lei Complementar nº\n227, de 2026)\nV - HIV/aids e outras infecções sexualmente transmissíveis (IST);\n(Incluído pela Lei Complementar nº\n227, de 2026)\nVI - doenças cardiovasculares; e\n(Incluído pela Lei Complementar nº\n227, de 2026)\nVII - Programa Farmácia Popular do Brasil ou equivalente.\n(Incluído pela Lei Complementar nº\n227, de 2026)\n§ 1º São também reduzidas a zero as alíquotas do IBS e da CBS sobre\no fornecimento de medicamentos registrados na Anvisa quando:\n(Redação dada pela Lei Complementar nº\n227, de 2026)\nI - adquiridos por órgãos da administração pública direta, por\nautarquias e por fundações públicas;\n(Redação dada pela Lei Complementar nº\n227, de 2026)\nII - adquiridos por entidades de saúde imunes ao IBS e à CBS que\npossuam Cebas por comprovarem a prestação de serviços ao SUS, nos\ntermos dos\narts. 9º a 11 da Lei Complementar nº 187, de 16 de\ndezembro de 2021; ou\n(Redação dada pela Lei Complementar nº\n227, de 2026)\nIII - classificados como soros ou vacinas, conforme regulamentação\nsanitária específica.\n(Incluído pela Lei Complementar nº\n227, de 2026)\n§ 2º A redução de alíquotas de que trata o caput deste artigo\naplica-se também ao fornecimento de composições para nutrição\nenteral e parenteral, composições especiais e fórmulas nutricionais\ndestinadas às pessoas com erros inatos do metabolismo relacionadas\nno\nAnexo VI desta Lei Complementar,\ncom a especificação das\nrespectivas classificações da NCM/SH, quando adquiridas por órgãos e\nentidades mencionados nos incisos I e II do § 1º deste artigo.\n(Redação dada pela Lei Complementar nº\n227, de 2026)\n§ 3º Ato conjunto do Ministério da Fazenda e do CGIBS, ouvido o\nMinistério da Saúde, divulgará, a cada 120 (cento e vinte) dias, a\nlista dos medicamentos que terão direito a alíquota zero do IBS e da\nCBS, conforme disposto no caput deste artigo e no inciso III\ndo § 1º deste artigo.\n(Redação dada pela Lei Complementar nº\n227, de 2026)\n§ 4º Em caso de emergência de saúde pública reconhecida pelo Poder\nLegislativo federal, estadual, distrital ou municipal competente,\nato conjunto do Ministro da Fazenda, do Ministério da Saúde e do\nCGIBS poderá ser editado, a qualquer momento, tão somente para\nincluir medicamentos e linhas de cuidado não contemplados na redução\nde alíquota a que se refere este artigo, limitada a vigência do\nbenefício ao período da respectiva emergência de saúde pública.\n(Redação dada pela Lei Complementar nº\n227, de 2026)\nSeção V\nDos Produtos de Cuidados Básicos à Saúde Menstrual"
+    ],
+    "alerta_consolidacao": "Há mais de uma ocorrência no texto compilado local (redação anterior e nova). A auditoria deve consolidar a redação vigente.",
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Medicamento registrado na Anvisa e destinado, conforme o registro sanitário, a doença rara, doença negligenciada, oncologia, diabetes, HIV/aids ou outra IST, doença cardiovascular, ou ao Programa Farmácia Popular/equivalente, desde que presente na lista conjunta vigente.", "Medicamento registrado na Anvisa adquirido por órgão público abrangido ou entidade imune com CEBAS-SUS.", "Soro ou vacina conforme regulamentação sanitária específica e lista conjunta vigente.", "Composição nutricional do Anexo VI destinada a pessoas com erros inatos do metabolismo e adquirida por órgão público ou entidade imune com CEBAS-SUS."],
+    "duvida": ["Medicamento ou linha de cuidado incluído por ato emergencial: confirmar validade temporal e reconhecimento da emergência.", "Ausência ou desatualização da lista conjunta divulgada a cada 120 dias impede concessão automática."],
+    "excluido": [],
+    "gates": ["Confirmar registro Anvisa e destinação conforme o registro sanitário.", "Confirmar presença na lista conjunta vigente para o caput e soros/vacinas.", "Para órgão público ou CEBAS-SUS, confirmar registro e natureza do adquirente.", "Para composição nutricional, confirmar NCM/SH no Anexo VI, destinação a erro inato do metabolismo e adquirente qualificado.", "Não usar o Anexo XIV revogado pela LC 227/2026."],
+    "estado": "auditado_com_gates_operacionais"
+  },
+  "pdf": {
+    "resumo_curto": "Zera IBS e CBS de medicamentos registrados e enquadrados nas linhas de cuidado/lista vigente, além das hipóteses públicas, soros, vacinas e composições do Anexo VI previstas no artigo.",
+    "explicacao_cliente": "A alíquota zero depende do enquadramento material do produto e do cumprimento cumulativo dos requisitos legais; a classificação fiscal isolada não concede o benefício.",
+    "documentos_para_confirmar": ["Registro sanitário Anvisa e destinação aprovada.", "Lista conjunta vigente do Ministério da Fazenda e CGIBS.", "Documento fiscal e descrição do medicamento.", "Quando aplicável, prova do adquirente público ou da entidade imune com CEBAS-SUS.", "Para Anexo VI, NCM/SH e destinação a erro inato do metabolismo."],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria jurídica assistida"],
+    "evidencias": ["LC 214/2025 compilada, arts. 49, 52 e 146.", "LC 227/2026 oficial."],
+    "decisoes": ["Fator 0 somente após confirmação cumulativa dos gates do artigo.", "O adquirente não se credita da operação zerada (art. 49); o fornecedor mantém créditos anteriores (art. 52)."],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Integração técnica futura somente após autorização expressa.",
+    "Cadastrar e versionar a lista conjunta prevista no § 3º antes de automatizar o benefício.",
+    "Detalhar a regulamentação sanitária de soros e vacinas e os atos emergenciais eventualmente vigentes."
+  ]
+}

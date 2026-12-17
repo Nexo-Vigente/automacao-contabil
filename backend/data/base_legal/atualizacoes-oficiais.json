@@ -1,0 +1,503 @@
+{
+  "versao": 1,
+  "normas": {
+    "ATO_CONJUNTO_RFB_CGIBS_6_2026.txt": {
+      "titulo": "Ato Conjunto RFB/CGIBS 6/2026",
+      "nome": "",
+      "ementa": "Dispõe sobre a dispensa da obrigatoriedade de inscrição no cadastro com identificação única, mediante inscrição no CNPJ, e de emissão dos documentos fiscais previstos nos regulamentos da CBS e do IBS.",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202608/28193542-ade-rfb-cgibs-n-6-28-8-2026-com-paragrafo-unico-assinado.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/atos-conjuntos",
+      "data": "2026-08-28",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs-atos",
+      "importadoEm": "2026-08-30T15:08:44.439Z"
+    },
+    "ATO_TECNICO_CONJUNTO_RFB_CGIBS_2_2026.txt": {
+      "titulo": "Ato Técnico Conjunto RFB/CGIBS 2/2026",
+      "nome": "",
+      "ementa": "Aprova documentação técnica de documentos fiscais eletrônicos aplicável à CBS e ao IBS.",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202608/24185346-20260821-ato-tecnico-conjunto-n-2-assinado-cgibs.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/atos-tecnicos-conjuntos",
+      "data": "2026-08-21",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs-atos-tecnicos",
+      "importadoEm": "2026-08-30T15:08:45.971Z"
+    },
+    "LC_236_2026.txt": {
+      "slug": "lc-236-2026",
+      "titulo": "LC 236/2026",
+      "nome": "CTN — controvérsias e processo tributário",
+      "ementa": "Altera o Código Tributário Nacional para dispor sobre normas gerais para solução de controvérsias, consensualidade e processo administrativo em matéria tributária e aduaneira, e revoga dispositivo da Lei nº 9.430/1996.",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp236.htm",
+      "paginaOficial": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp236.htm",
+      "data": "2026-09-04",
+      "categoria": "reforma-lei",
+      "fonte": "planalto",
+      "destaque": true,
+      "importadoEm": "2026-09-05T21:08:21.630877+00:00",
+      "publicacao": "DOU de 04/09/2026 — Edição extra",
+      "sha256Texto": "c1326edf02725bc0b85617577ed1e340dd9182ef7528af095b17b6e00784860e"
+    },
+    "RESOLUCAO_CGIBS_1_2026.txt": {
+      "titulo": "Resolução CGIBS 1/2026",
+      "nome": "",
+      "ementa": "COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS CONSELHO SUPERIOR RESOLUÇÃO Nº 1, DE 23 DE FEVEREIRO DE 2026 Institui Comissões de Trabalho de caráter transitório no âmbito do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS, define suas competências, estabelece regras de funcionamento e dá outras providências. O CONSELHO SUPERIOR DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS –",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202602/27102250-resoluc-a-o-csibs-n-1-de-23-de-fevereiro-de-2026-assinatura.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/resolucoes",
+      "data": "2026-02-23",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs",
+      "importadoEm": "2026-09-18T14:24:58.359Z"
+    },
+    "RESOLUCAO_CGIBS_2_2026.txt": {
+      "titulo": "Resolução CGIBS 2/2026",
+      "nome": "",
+      "ementa": "COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS CONSELHO SUPERIOR RESOLUÇÃO CGIBS Nº 2, DE 10 DE MARÇO DE 2026 Dispõe sobre o processo de eleição do Presidente e dos Vice-Presidentes do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS, nos termos das Leis Complementares nº 214, de 16 de janeiro de 2025, e nº 227, de 13 de janeiro de 2026. O PRESIDENTE DO CONSELHO SUP",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202603/11173106-resolucao-cgibs-n-2-de-10-de-marco-de-2026-regimento-eleitoral.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/resolucoes",
+      "data": "2026-03-10",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs",
+      "importadoEm": "2026-09-18T14:24:58.687Z"
+    },
+    "RESOLUCAO_CGIBS_3_2026.txt": {
+      "titulo": "Resolução CGIBS 3/2026",
+      "nome": "",
+      "ementa": "COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS CONSELHO SUPERIOR RESOLUÇÃO CGIBS Nº 3, DE 10 DE MARÇO DE 2026 Altera dispositivos da Resolução CGIBS nº 1, de 23 de fevereiro de 2026. O PRESIDENTE DO CONSELHO SUPERIOR DO CGIBS. Faço saber que o Conselho Superior do CGIBS aprova e eu promulgo a seguinte resolução: RESOLVE Art. 1º Fica acrescentado à Resolução CGIBS n. 1, de 23 de fevere",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202603/11173011-resolucao-cgibs-n-3-de-10-de-marco-de-2026-altera-resolucao-n-1.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/resolucoes",
+      "data": "2026-03-10",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs",
+      "importadoEm": "2026-09-18T14:24:58.986Z"
+    },
+    "RESOLUCAO_CGIBS_4_2026.txt": {
+      "titulo": "Resolução CGIBS 4/2026",
+      "nome": "",
+      "ementa": "COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS CONSELHO SUPERIOR RESOLUÇÃO CG-IBS Nº 4, DE 8 DE ABRIL DE 2026 Aprova o Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços. O Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços, com fundamento no art. 156-B, § 2º, VII, da Constituição Federal, RESOLVE: CAPÍTULO I DISPOSIÇÕES PRELIMINARES Art",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202604/13174441-resolucao-cgibs-n-4-de-8-de-abril-de-2026-regimento-interno-procedimental.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/resolucoes",
+      "data": "2026-04-08",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs",
+      "importadoEm": "2026-09-18T14:24:59.093Z"
+    },
+    "RESOLUCAO_CGIBS_5_2026.txt": {
+      "titulo": "Resolução CGIBS 5/2026",
+      "nome": "",
+      "ementa": "COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS CONSELHO SUPERIOR RESOLUÇÃO CGIBS Nº 5, DE 30 DE ABRIL DE 2026 Altera a Resolução CGIBS nº 4, de 8 de abril de 2026, para dispor sobre a estrutura organizacional mínima do CGIBS e sobre a eleição e o provimento do cargo de Diretor Executivo. O CONSELHO SUPERIOR DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CS-CG",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202604/30221158-resolucao-cgibs-n-5-de-30-de-abril-de-2026.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/resolucoes",
+      "data": "2026-04-30",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs",
+      "importadoEm": "2026-09-18T14:24:59.408Z"
+    },
+    "RESOLUCAO_CGIBS_7_2026.txt": {
+      "titulo": "Resolução CGIBS 7/2026",
+      "nome": "",
+      "ementa": "1 COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS RESOLUÇÃO CGIBS Nº 07, DE 18 DE MAIO DE 2026. Dispõe sobre as Diretrizes para a Elaboração da Proposta Orçamentária do Comitê Gestor do Imposto sobre Bens e Serviços para o exercício financeiro de 2026 e dá outras providências. O PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS (CGIBS), no uso de suas atri",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202606/15121804-19123917-2026-05-18-min-resoluc-ao-diretrizes-orc-amento-cg-ct-tes-alterada-versa-o3-2-l.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/resolucoes",
+      "data": "2026-05-18",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs",
+      "importadoEm": "2026-09-18T14:24:59.618Z"
+    },
+    "RESOLUCAO_CGIBS_8_2026.txt": {
+      "titulo": "Resolução CGIBS 8/2026",
+      "nome": "",
+      "ementa": "COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS CONSELHO SUPERIOR RESOLUÇÃO CGIBS Nº 8, DE 26 DE MAIO DE 2026 Institui o Sistema Eletrônico de Informações – SEI como sistema oficial de processo eletrônico interno no âmbito do Comitê Gestor do Imposto sobre Bens e Serviços. O CONSELHO SUPERIOR DO COMITÊ GESTOR DO IBS, no uso das atribuições que lhe confe",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202605/26184150-resolucao-cgibs-n-8-de-2026-3.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/resolucoes",
+      "data": "2026-05-26",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs",
+      "importadoEm": "2026-09-18T14:25:00.001Z"
+    },
+    "RESOLUCAO_CGIBS_9_2026.txt": {
+      "titulo": "Resolução CGIBS 9/2026",
+      "nome": "",
+      "ementa": "COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS CONSELHO SUPERIOR RESOLUÇÃO CGIBS Nº 9, DE 10 DE JUNHO DE 2026 Altera as Resoluções CGIBS nº 1, de 23 de fevereiro de 2026, que institui Comissões de Trabalho de caráter transitório no âmbito do Comitê Gestor do Imposto sobre Bens e Serviços – CGIBS, define suas competências, estabelece regras de funcionamento e dá outras providências, e nº",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202606/17170454-resolucao-cgibs-n-9-de-10-de-junho-de-2026-altera-o-regimento-procedimental-1.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/resolucoes",
+      "data": "2026-06-10",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs",
+      "importadoEm": "2026-09-18T14:25:00.378Z"
+    },
+    "RESOLUCAO_CGIBS_10_2026.txt": {
+      "titulo": "Resolução CGIBS 10/2026",
+      "nome": "",
+      "ementa": "1 COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS RESOLUÇÃO CGIBS Nº 10, DE 29 DE JUNHO DE 2026. Publica a Proposta Orçamentária do Comitê Gestor do Imposto sobre Bens e Serviços para o exercício financeiro de 2026. Publicada no DOU, de 01.07.2026, Edição 121, Seção 3, p. 226-227. O CONSELHO SUPERIOR DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS (CGIBS), no uso de sua atribuiçã",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202607/01163740-resolucao-cgibs-n-10-de-29-de-junho-de-2026-proposta-orcamentaria-2026.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/resolucoes",
+      "data": "2026-06-29",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs",
+      "importadoEm": "2026-09-18T14:25:00.929Z"
+    },
+    "RESOLUCAO_CGIBS_11_2026.txt": {
+      "titulo": "Resolução CGIBS 11/2026",
+      "nome": "",
+      "ementa": "COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS CONSELHO SUPERIOR RESOLUÇÃO CGIBS Nº 11, DE 30 DE JUNHO DE 2026 Dispõe, em caráter provisório, sobre a adoção subsidiária do marco regulamentar federal de licitações e contratações e sobre as competências instrutória e decisória dos processos de contratação do CGIBS, e dá outras providências. O COMITÊ GESTOR DO IMPOST",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202607/01163901-resolucao-cgibs-n-11-de-30-de-junho-de-2026-adocao-do-marco-regulatorio-de-licitacoes.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/resolucoes",
+      "data": "2026-06-30",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs",
+      "importadoEm": "2026-09-18T14:25:01.265Z"
+    },
+    "RESOLUCAO_CGIBS_12_2026.txt": {
+      "titulo": "Resolução CGIBS 12/2026",
+      "nome": "",
+      "ementa": "1 COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS RESOLUÇÃO CGIBS Nº 12, DE 17 DE JULHO DE 2026. Dispõe sobre as Diretrizes para a Elaboração da Proposta Orçamentária do Comitê Gestor do Imposto sobre Bens e Serviços para o exercício financeiro de 2027 e dá outras providências. O CONSELHO SUPERIOR DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS (CGIBS), no uso das atribui",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202607/20110450-resolucao-cgibs-n-12-de-17-de-julho-de-2026-diretrizes-para-elaboracao-do-orcamento-do-cgibs-2027.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/resolucoes",
+      "data": "2026-07-17",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs",
+      "importadoEm": "2026-09-18T14:25:01.492Z"
+    },
+    "RESOLUCAO_CGIBS_14_2026.txt": {
+      "titulo": "Resolução CGIBS 14/2026",
+      "nome": "",
+      "ementa": "1 COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS RESOLUÇÃO CGIBS Nº 14, DE 29 DE JULHO DE 2026. Publica a proposta do percentual do produto da arrecadação do IBS de cada ente federativo destinado ao financiamento do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) no exercício financeiro de 2027 e a estimativa de arrecadação do IBS para o exercício ",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202607/31144942-resoluc-ao-cgibs-n-14-de-29-de-julho-de-2026-proposta-percentual-ibs-cgibs-2027.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/resolucoes",
+      "data": "2026-07-29",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs",
+      "importadoEm": "2026-09-18T14:25:02.046Z"
+    },
+    "RESOLUCAO_CGIBS_15_2026.txt": {
+      "titulo": "Resolução CGIBS 15/2026",
+      "nome": "",
+      "ementa": "1 COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS RESOLUÇÃO CGIBS Nº 15, DE 29 DE JULHO DE 2026. Publica a Proposta Orçamentária do Comitê Gestor do Imposto sobre Bens e Serviços para o exercício financeiro de 2027. Publicada no DOU, de 31.07.2026, Edição 143, Seção 3, p. 189-191. O CONSELHO SUPERIOR DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS (CGIBS), no uso de sua atribuição pr",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202607/31145053-resoluc-ao-cgibs-n-15-de-29-de-julho-de-2026-proposta-orc-amenta-ria-cgibs-2027.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/resolucoes",
+      "data": "2026-07-29",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs",
+      "importadoEm": "2026-09-18T14:25:02.452Z"
+    },
+    "RESOLUCAO_CGIBS_16_2026.txt": {
+      "titulo": "Resolução CGIBS 16/2026",
+      "nome": "",
+      "ementa": "1 COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS — CGIBS RESOLUÇÃO CGIBS Nº 16, DE 29 DE JULHO DE 2026 Atribui competência provisória ao Presidente do Conselho Superior para decidir sobre o teor e os limites do ato conjunto da RFB e do CGIBS relativo à obrigatoriedade de emissão de documentos fiscais eletrônicos. O COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, por intermédio do seu ",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202607/29175824-doc-20260729-wa0035-260729-175811.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/resolucoes",
+      "data": "2026-07-29",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs",
+      "importadoEm": "2026-09-18T14:25:02.591Z"
+    },
+    "RESOLUCAO_CGIBS_17_2026.txt": {
+      "titulo": "Resolução CGIBS 17/2026",
+      "nome": "",
+      "ementa": "1 COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS — CGIBS RESOLUÇÃO CGIBS Nº 17, 30 DE JULHO DE 2026 Atribui competências à Diretoria Executiva e às suas Diretorias para a aprovação de atos técnicos de natureza operacional relativos aos sistemas e às plataformas digitais administrados pelo Comitê Gestor do IBS. O COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, por i",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202607/30184100-doc-20260730-wa0034-260730-183903.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/resolucoes",
+      "data": "2026-07-30",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs",
+      "importadoEm": "2026-09-18T14:25:02.767Z"
+    },
+    "RESOLUCAO_CGIBS_18_2026.txt": {
+      "titulo": "Resolução CGIBS 18/2026",
+      "nome": "",
+      "ementa": "COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS RESOLUÇÃO CGIBS Nº 18, 15 SETEMBRO DE 2026 Autoriza e estabelece diretrizes, em caráter emergencial e provisório, para a ampliação da força de trabalho do Comitê Gestor do IBS mediante indicação de servidores pelo CGIBS e designação provisória pelos entes federativos, e dá outras providências. O COMITÊ GES",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202609/15150334-resolucao-cgibs-ampliacao-da-forca-de-trabalho.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/resolucoes",
+      "data": "2026-09-15",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs",
+      "importadoEm": "2026-09-18T14:25:02.929Z"
+    },
+    "ATO_TECNICO_CONJUNTO_RFB_CGIBS_3_2026.txt": {
+      "titulo": "Ato Técnico Conjunto RFB/CGIBS 3/2026",
+      "nome": "",
+      "ementa": "1 de 2 ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 3, DE 2 DE SETEMBRO DE 2026 Dispõe sobre a aprovação conjunta da Secretaria Especial da Receita Federal do Brasil (RFB) e do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) da documentação técnica da Declaração de Regimes Específicos - DeRE. A SUBSECRETÁRIA DE FISCALIZAÇÃO DA RECEITA FEDERAL DO BRASIL (RFB), o COOR",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202609/04223716-ato-tecnico-conjunto-n-3-dere.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/atos-tecnicos-conjuntos",
+      "data": "2026-09-02",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs",
+      "importadoEm": "2026-09-18T14:25:03.452Z"
+    },
+    "ATO_TECNICO_CONJUNTO_RFB_CGIBS_4_2026.txt": {
+      "titulo": "Ato Técnico Conjunto RFB/CGIBS 4/2026",
+      "nome": "",
+      "ementa": "1 de 2 ATO TÉCNICO CONJUNTO RFB/SUARA/CGIBS/DIRETORIA-EXECUTIVA Nº 4, DE 28 DE AGOSTO DE 2026 Dispõe sobre a aprovação conjunta da Secretaria Especial da Receita Federal do Brasil (RFB) e do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) da documentação técnica que especifica referente a procedimentos e padrões operacionais aplicáveis à Plataforma Pública do Split Payment. O SUBSECRETÁRI",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202609/08090150-minuta-ato-tecnico-conjunto-nba-4-split-assinado-assinado-assinado-1.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/atos-tecnicos-conjuntos",
+      "data": "2026-08-28",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs",
+      "importadoEm": "2026-09-18T14:25:03.934Z"
+    },
+    "RESOLUCAO_CGSN_140_2018.txt": {
+      "titulo": "Resolução CGSN 140/2018",
+      "nome": "",
+      "ementa": "Dispõe sobre o Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional).",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/92278",
+      "paginaOficial": "https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/Legislacao/TelaLegislacao.aspx",
+      "data": "2018-05-22",
+      "categoria": "simples",
+      "fonte": "sijut-cgsn",
+      "importadoEm": "2026-09-18T14:29:01.020Z",
+      "destaque": true
+    },
+    "RESOLUCAO_CGSN_176_2024.txt": {
+      "titulo": "Resolução CGSN 176/2024",
+      "nome": "",
+      "ementa": "RESOLUÇÃO CGSN Nº 176, DE 19 DE JUNHO DE 2024 Publicado(a) no DOU de 21/06/2024, seção 1, página 34 Multivigente Vigente Original Relacional Aprova o Regimento Interno do Comitê Gestor do Simples Nacional de que trata o inciso I do caput do art. 2º da Lei Complementar nº 123, de 14 de dezembro de 2006. Histórico de alterações expand_less [Alterado(",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138852",
+      "paginaOficial": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138852",
+      "data": "2024-06-19",
+      "categoria": "simples",
+      "fonte": "sijut-cgsn",
+      "importadoEm": "2026-09-18T14:29:26.075Z"
+    },
+    "RESOLUCAO_CGSN_187_2026.txt": {
+      "titulo": "Resolução CGSN 187/2026",
+      "nome": "",
+      "ementa": "Altera a Resolução CGSN nº 140, de 22 de maio de 2018, para dispor sobre a prorrogação dos prazos de vencimento das parcelas referentes aos parcelamentos, em virtude da decretação de calamidade pública.",
+      "url": "https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-187-9-de-abril-de-2026-700221762",
+      "paginaOficial": "https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/Legislacao/TelaLegislacao.aspx",
+      "data": "2026-04-17",
+      "categoria": "simples",
+      "fonte": "dou-cgsn",
+      "importadoEm": "2026-09-18T14:25:07.471Z"
+    },
+    "RESOLUCAO_CGSN_193_2026.txt": {
+      "titulo": "Resolução CGSN 193/2026",
+      "nome": "",
+      "ementa": "Altera o Regimento Interno do Comitê Gestor do Simples Nacional, aprovado pela Resolução CGSN nº 176, de 19 de junho de 2024.",
+      "url": "https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-193-de-4-de-agosto-de-2026-724208269",
+      "paginaOficial": "https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/Legislacao/TelaLegislacao.aspx",
+      "data": "2026-08-10",
+      "categoria": "simples",
+      "fonte": "dou-cgsn",
+      "importadoEm": "2026-09-18T14:25:07.783Z"
+    },
+    "PORTARIA_CGSN_58_2026.txt": {
+      "titulo": "Portaria CGSN 58/2026",
+      "ementa": "Altera a Portaria CGSN nº 35, de 26 de outubro de 2022, que dispõe sobre a composição da Secretaria-Executiva do Comitê Gestor do Simples Nacional.",
+      "url": "https://www.in.gov.br/web/dou/-/portaria-cgsn-n-58-de-2-de-setembro-de-2026-730141496",
+      "data": "2026-09-02",
+      "categoria": "simples",
+      "fonte": "dou-cgsn",
+      "importadoEm": "2026-09-18T14:29:00.934Z"
+    },
+    "RESOLUCAO_CGSN_184_2025.txt": {
+      "titulo": "Resolução CGSN 184/2025",
+      "ementa": "Altera a Resolução CGSN nº 140, de 22 de maio de 2018, para dispor sobre a aplicação do art. 6º, § 5º, e art. 14, parágrafo único, até que seja implementado o Módulo da Administração Tributária no Portal da Rede Nacional para a Simplificação da Escrituração Digital Fiscal.",
+      "url": "https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-184-de-4-de-novembro-de-2025-667763019",
+      "data": "2025-11-04",
+      "categoria": "simples",
+      "fonte": "dou-cgsn",
+      "importadoEm": "2026-09-18T14:29:00.936Z"
+    },
+    "PORTARIA_CGSN_56_2026.txt": {
+      "titulo": "Portaria CGSN 56/2026",
+      "ementa": "Dispõe sobre prorrogação das datas de vencimento dos tributos apurados no Simples Nacional para contribuintes com matriz nos municípios de Juiz de Fora, Matias Barbosa e Ubá - MG.",
+      "url": "https://www.in.gov.br/web/dou/-/portaria-cgsn-n-56-de-3-de-marco-de-2026-690538516",
+      "paginaOficial": "https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/Legislacao/TelaLegislacao.aspx",
+      "data": "2026-03-05",
+      "categoria": "simples",
+      "fonte": "dou-cgsn",
+      "importadoEm": "2026-09-18T14:29:01.822Z"
+    },
+    "PORTARIA_CGSN_57_2026.txt": {
+      "titulo": "Portaria CGSN 57/2026",
+      "ementa": "Altera a Portaria CGSN nº 35, de 26 de outubro de 2022, que dispõe sobre a composição da Secretaria-Executiva do Comitê Gestor do Simples Nacional.",
+      "url": "https://www.in.gov.br/web/dou/-/portaria-cgsn-n-57-de-11-de-marco-de-2026-*-693463291",
+      "paginaOficial": "https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/Legislacao/TelaLegislacao.aspx",
+      "data": "2026-03-11",
+      "categoria": "simples",
+      "fonte": "dou-cgsn",
+      "importadoEm": "2026-09-18T14:29:02.259Z"
+    },
+    "RESOLUCAO_CGSN_177_2024.txt": {
+      "titulo": "Resolução CGSN 177/2024",
+      "ementa": "RESOLUÇÃO CGSN Nº 177, DE 19 DE JUNHO DE 2024 Publicado(a) no DOU de 21/06/2024, seção 1, página 36 Multivigente Vigente Original Relacional import_export[Revogado(a) pelo(a) Resolução CGSN nº 188, de 23 de abril de 2026]date_range Autoriza, excepcionalmente, a utilização do Documento de Arrecadação do Simples Nacional para recolhimento do Imposto ",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138847",
+      "paginaOficial": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138847",
+      "data": "2024-06-21",
+      "categoria": "simples",
+      "fonte": "sijut-cgsn",
+      "importadoEm": "2026-09-18T14:29:29.626Z"
+    },
+    "RESOLUCAO_CGSN_178_2024.txt": {
+      "titulo": "Resolução CGSN 178/2024",
+      "ementa": "RESOLUÇÃO CGSN Nº 178, DE 3 DE DEZEMBRO DE 2024 Publicado(a) no DOU de 10/12/2024, seção 1, página 57 Multivigente Vigente Original Relacional Altera o anexo XI da Resolução CGSN nº 140, de 22 de maio de 2018, que dispõe sobre o Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Po",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141973",
+      "paginaOficial": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141973",
+      "data": "2024-12-10",
+      "categoria": "simples",
+      "fonte": "sijut-cgsn",
+      "importadoEm": "2026-09-18T14:29:33.180Z"
+    },
+    "RESOLUCAO_CGSN_179_2025.txt": {
+      "titulo": "Resolução CGSN 179/2025",
+      "ementa": "RESOLUÇÃO CGSN Nº 179, DE 23 DE MAIO DE 2025 Publicado(a) no DOU de 23/05/2025, seção 1-B, página 1 Multivigente Vigente Original Relacional Dispõe sobre a prorrogação excepcional da data de vencimento de obrigações tributárias no âmbito do Simples Nacional, em razão da indisponibilidade momentânea no sistema de emissão dos Documentos de Arrecadaçã",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144372",
+      "paginaOficial": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144372",
+      "data": "2025-05-23",
+      "categoria": "simples",
+      "fonte": "sijut-cgsn",
+      "importadoEm": "2026-09-18T14:29:36.738Z"
+    },
+    "RESOLUCAO_CGSN_180_2025.txt": {
+      "titulo": "Resolução CGSN 180/2025",
+      "ementa": "RESOLUÇÃO CGSN Nº 180, DE 1º DE SETEMBRO DE 2025 Publicado(a) no DOU de 03/09/2025, seção 1, página 36 Multivigente Vigente Original Relacional Dispõe sobre a prorrogação de prazos para o recolhimento de tributos e parcelas mensais relativas aos parcelamentos administrados pela Secretaria Especial da Receita Federal do Brasil e pela Procuradoria-Ge",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146050",
+      "paginaOficial": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146050",
+      "data": "2025-09-03",
+      "categoria": "simples",
+      "fonte": "sijut-cgsn",
+      "importadoEm": "2026-09-18T14:29:40.298Z"
+    },
+    "RESOLUCAO_CGSN_181_2025.txt": {
+      "titulo": "Resolução CGSN 181/2025",
+      "ementa": "RESOLUÇÃO CGSN Nº 181, DE 26 DE SETEMBRO DE 2025 Publicado(a) no DOU de 01/10/2025, seção 1, página 57 Multivigente Vigente Original Relacional Altera o Regimento Interno do Comitê Gestor do Simples Nacional, aprovado pela Resolução CGSN nº 176, de 19 de junho de 2024. O COMITÊ GESTOR DO SIMPLES NACIONAL, no uso das atribuições que lhe conferem a L",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146768",
+      "paginaOficial": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146768",
+      "data": "2025-10-01",
+      "categoria": "simples",
+      "fonte": "sijut-cgsn",
+      "importadoEm": "2026-09-18T14:29:43.848Z"
+    },
+    "RESOLUCAO_CGSN_182_2025.txt": {
+      "titulo": "Resolução CGSN 182/2025",
+      "ementa": "RESOLUÇÃO CGSN Nº 182, DE 26 DE SETEMBRO DE 2025 Publicado(a) no DOU de 01/10/2025, seção 1, página 57 Multivigente Vigente Original Relacional Altera o anexo XI (ocupações permitidas ao MEI) da Resolução CGSN nº 140, de 22 de maio de 2018, que dispõe sobre o Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microem",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146769",
+      "paginaOficial": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146769",
+      "data": "2025-10-01",
+      "categoria": "simples",
+      "fonte": "sijut-cgsn",
+      "importadoEm": "2026-09-18T14:29:47.401Z"
+    },
+    "RESOLUCAO_CGSN_183_2025.txt": {
+      "titulo": "Resolução CGSN 183/2025",
+      "ementa": "RESOLUÇÃO CGSN Nº 183, DE 26 DE SETEMBRO DE 2025 Publicado(a) no DOU de 13/10/2025, seção 1, página 26 Multivigente Vigente Original Relacional Altera a Resolução CGSN nº 140, de 22 de maio de 2018, que dispõe sobre o Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simpl",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147034",
+      "paginaOficial": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147034",
+      "data": "2025-10-13",
+      "categoria": "simples",
+      "fonte": "sijut-cgsn",
+      "importadoEm": "2026-09-18T14:29:50.965Z"
+    },
+    "RESOLUCAO_CGSN_185_2026.txt": {
+      "titulo": "Resolução CGSN 185/2026",
+      "ementa": "RESOLUÇÃO CGSN Nº 185, DE 9 DE MARÇO DE 2026 Publicado(a) no DOU de 11/03/2026, seção 1, página 28 Multivigente Vigente Original Relacional Prorroga, excepcionalmente, os prazos para o pagamento de parcelamentos de contribuintes com matriz localizada nos Municípios de Juiz de Fora, Ubá e Matias Barbosa, no Estado de Minas Gerais, em decorrência dos",
+      "url": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149833",
+      "paginaOficial": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149833",
+      "data": "2026-03-11",
+      "categoria": "simples",
+      "fonte": "sijut-cgsn",
+      "importadoEm": "2026-09-18T14:29:54.506Z"
+    },
+    "ATO_TECNICO_CONJUNTO_RFB_CGIBS_5_2026.txt": {
+      "titulo": "Ato Técnico Conjunto RFB/CGIBS 5/2026",
+      "ementa": "Split Payment — documentação técnica atualizada.",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202609/24094106-ato-tecnico-conjunto-5-rfb-cgibs-assinado-assinado.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/atos-tecnicos-conjuntos",
+      "data": "2026-09-22",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs-atos-tecnicos",
+      "importadoEm": "2026-10-01T22:09:03Z"
+    },
+    "ATO_TECNICO_CONJUNTO_RFB_CGIBS_6_2026.txt": {
+      "titulo": "Ato Técnico Conjunto RFB/CGIBS 6/2026",
+      "ementa": "DeRE documentação técnica versão 1.3.",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202610/01120219-dere-atc-rfb-sufis-cgibs-diretoria-executiva-n-6-de-28-de-setembro-de-2026.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/atos-tecnicos-conjuntos",
+      "data": "2026-09-28",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs-atos-tecnicos",
+      "importadoEm": "2026-10-01T22:09:03Z"
+    },
+    "ATO_TECNICO_CONJUNTO_RFB_CGIBS_7_2026.txt": {
+      "titulo": "Ato Técnico Conjunto RFB/CGIBS 7/2026",
+      "ementa": "NFS-e e NFS-e Via — documentação técnica.",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202610/01120218-nfse-e-nfsevia-atc-rfb-sufis-cgibs-diretoria-executiva-n-7-de-28-de-setembro-de-2026.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/atos-tecnicos-conjuntos",
+      "data": "2026-09-28",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs-atos-tecnicos",
+      "importadoEm": "2026-10-01T22:09:03Z"
+    },
+    "ATO_TECNICO_CONJUNTO_RFB_CGIBS_8_2026.txt": {
+      "titulo": "Ato Técnico Conjunto RFB/CGIBS 8/2026",
+      "ementa": "Documentação técnica dos DF-e (NF-e/NFC-e e demais).",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202610/01120217-nfe-nfc-cte-notas-faturas-e-demais-atc-rfb-sufis-cgibs-diretoria-executiva-n-8-de-29-de-setembro-de-2026.pdf",
+      "paginaOficial": "https://www.cgibs.gov.br/atos-tecnicos-conjuntos",
+      "data": "2026-09-29",
+      "categoria": "reforma-atos",
+      "fonte": "cgibs-atos-tecnicos",
+      "importadoEm": "2026-10-01T22:09:03Z"
+    },
+    "RESOLUCAO_CGSN_194_2026.txt": {
+      "titulo": "Resolução CGSN 194/2026",
+      "ementa": "Prorroga prazos de opção Simples e regime regular IBS/CBS para 2027.",
+      "url": "https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-194-de-25-de-setembro-de-2026-735097948",
+      "paginaOficial": "https://www8.receita.fazenda.gov.br/SimplesNacional/ConteudoApoio/Legislacao/TelaLegislacao.aspx",
+      "data": "2026-09-25",
+      "categoria": "simples",
+      "fonte": "dou-cgsn",
+      "importadoEm": "2026-10-01T22:09:03Z"
+    },
+    "IN_RFB_2342_2026.txt": {
+      "titulo": "IN RFB 2.342/2026",
+      "ementa": "Altera IN 2.228/2024 (CSLL/GloBE).",
+      "url": "https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.342-de-15-de-setembro-de-2026-732885968",
+      "paginaOficial": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao",
+      "data": "2026-09-15",
+      "categoria": "tributos-atuais",
+      "fonte": "dou-rfb",
+      "importadoEm": "2026-10-01T22:09:03Z"
+    },
+    "IN_RFB_2343_2026.txt": {
+      "titulo": "IN RFB 2.343/2026",
+      "ementa": "Altera IN 1.700/2017 (hospitalares e perdas em créditos).",
+      "url": "https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.343-de-17-de-setembro-de-2026-732611655",
+      "paginaOficial": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao",
+      "data": "2026-09-17",
+      "categoria": "tributos-atuais",
+      "fonte": "dou-rfb",
+      "importadoEm": "2026-10-01T22:09:03Z"
+    },
+    "IN_RFB_2344_2026.txt": {
+      "titulo": "IN RFB 2.344/2026",
+      "ementa": "Compensação de saldos credores PIS/Cofins de produtores de etanol (LC 235/2026).",
+      "url": "https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.344-de-18-de-setembro-de-2026-733208159",
+      "paginaOficial": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao",
+      "data": "2026-09-18",
+      "categoria": "tributos-atuais",
+      "fonte": "dou-rfb",
+      "importadoEm": "2026-10-01T22:09:03Z"
+    },
+    "LC_235_2026.txt": {
+      "titulo": "LC 235/2026",
+      "ementa": "Renúncias de receita e benefícios tributários excepcionais.",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp235.htm",
+      "paginaOficial": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp235.htm",
+      "data": "2026-08-27",
+      "categoria": "tributos-atuais",
+      "fonte": "planalto",
+      "importadoEm": "2026-10-01T22:09:03Z"
+    },
+    "LC_237_2026.txt": {
+      "titulo": "LC 237/2026",
+      "ementa": "Altera LC 229/2026 (exceções a regras de benefícios tributários).",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp237.htm",
+      "paginaOficial": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp237.htm",
+      "data": "2026-09-15",
+      "categoria": "tributos-atuais",
+      "fonte": "planalto",
+      "importadoEm": "2026-10-01T22:09:03Z"
+    }
+  }
+}

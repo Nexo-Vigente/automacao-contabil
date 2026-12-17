@@ -1,0 +1,204 @@
+PLP nº 304/2026 — devolução progressiva de CBS e IBS por renda domiciliar
+Fonte: inteiro teor oficial
+URL: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3195943
+Página oficial: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653940
+Data: 2026-11-13
+
+Apresentação: 13/11/2026 17:27:43.753 - Mesa
+PLP n.304/2026
+PROJETO DE LEI COMPLEMENTAR Nº ___, DE 2026
+(Do Sr. Deputado Luiz Carlos Hauly)
+Altera a Lei Complementar nº 214, de
+16 de janeiro de 2025, para instituir
+devolução geral progressiva da CBS e
+do IBS segundo a renda domiciliar per
+capita e ampliar os mecanismos de
+identificação das famílias beneficiárias
+e dá outras providências.
+O CONGRESSO NACIONAL decreta:
+Art. 1º Esta Lei Complementar amplia a devolução personalizada
+da CBS e do IBS, mediante critério progressivo de renda domiciliar mensal per
+capita, e institui cadastro complementar de beneficiários.
+Art. 2º O art. 112 da Lei Complementar nº 214, de 16 de janeiro
+de 2025, passa a vigorar com a seguinte redação:
+“Art. 112. Serão devolvidos, nos termos e limites deste
+Capítulo, às pessoas físicas integrantes das unidades
+familiares elegíveis:
+I – a CBS, pela União;
+II – o IBS, pelos Estados, pelo Distrito Federal e pelos
+Municípios.
+Parágrafo único. A devolução observará o percentual
+progressivo geral previsto no art. 118, sem prejuízo das
+disposições de operacionalização e dos percentuais
+específicos legalmente admitidos.” (NR)
+Art. 3º O art. 113 da Lei Complementar nº 214, de 2025, passa a
+vigorar com a seguinte redação:
+“Art. 113. Será destinatário da devolução o responsável por
+unidade familiar residente no território nacional, com CPF
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD265120616200
+Assinado eletronicamente pelo(a) Dep. Luiz Carlos Hauly
+Apresentação: 13/11/2026 17:27:43.753 - Mesa
+PLP n.304/2026
+regular e renda domiciliar mensal per capita inferior ao dobro
+do rendimento nominal mensal domiciliar per capita médio
+nacional divulgado pelo IBGE.
+§ 1º A identificação ocorrerá prioritariamente pelo CadÚnico,
+admitido cadastro complementar nacional para famílias não
+abrangidas.
+§ 2º A inclusão poderá ser automática quando os dados
+necessários estiverem disponíveis, assegurados inscrição
+simplificada, revisão e contestação.
+§ 3º A renda domiciliar per capita corresponderá à soma dos
+rendimentos mensais dos moradores dividida pelo número
+de moradores, com metodologia compatível com o indicador
+oficial.
+§ 4º O indicador de referência será o rendimento nominal
+mensal domiciliar per capita da população residente,
+apurado e divulgado pelo IBGE com base na PNAD
+Contínua.
+§ 5º Aplicar-se-á o último indicador anual oficialmente
+divulgado, a partir do primeiro dia do ano-calendário
+seguinte à divulgação.
+§ 6º A ausência de inscrição no CadÚnico ou de declaração
+de ajuste anual do imposto de renda não impedirá, por si só,
+a habilitação.
+§ 7º O tratamento de dados pessoais e o compartilhamento
+de informações entre a Receita Federal do Brasil, o Comitê
+Gestor do IBS e o órgão gestor do CadÚnico, para os fins
+deste Capítulo, observarão a Lei nº 13.709, de 14 de agosto
+de 2018 (Lei Geral de Proteção de Dados Pessoais), o sigilo
+fiscal de que trata o art. 198 da Lei nº 5.172, de 25 de
+outubro de 1966 (Código Tributário Nacional), e a finalidade
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD265120616200
+Assinado eletronicamente pelo(a) Dep. Luiz Carlos Hauly
+Apresentação: 13/11/2026 17:27:43.753 - Mesa
+PLP n.304/2026
+exclusiva da devolução, mediante convênio ou instrumento
+equivalente.
+§ 8º O valor devolvido não constitui rendimento tributável
+pelo imposto sobre a renda das pessoas físicas e não
+integra a renda familiar para os fins deste Capítulo e do
+CadÚnico.
+§ 9º O beneficiário que receber valores indevidos, em razão
+de informação falsa, omitida ou inexata, restituirá o montante
+com atualização pela taxa Selic, sem prejuízo das sanções
+administrativas, civis e penais, no prazo decadencial de
+cinco anos contado da devolução. ” (NR)
+Art. 4º Fica instituído o Cadastro Nacional de Devolução do IVA
+5.0, integrado, mediante bases legais e governança própria, ao CadÚnico e aos
+sistemas administrativos necessários à verificação de renda, composição
+domiciliar e documentos fiscais.
+Parágrafo único. O regulamento assegurará cadastro
+complementar, atualização, acesso e correção de dados, revisão administrativa
+e meios de atendimento não digitais.
+Art. 5º O art. 118 da Lei Complementar nº 214, de 2025, passa a
+vigorar com a seguinte redação:
+“Art. 118. O percentual geral de devolução da CBS e do IBS
+será:
+I – de 100% para renda domiciliar mensal per capita igual ou
+inferior à média nacional referida no art. 113;
+II – linear e continuamente decrescente de 100% a zero para
+renda superior à média nacional e inferior ao seu dobro;
+III – zero para renda igual ou superior ao dobro da média.
+§ 1º Na hipótese do inciso II, D(r) = 100 × (2 − r/M), em que
+D(r) é o percentual de devolução, r é a renda domiciliar
+mensal per capita e M é a média nacional referida no art.
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD265120616200
+Assinado eletronicamente pelo(a) Dep. Luiz Carlos Hauly
+Apresentação: 13/11/2026 17:27:43.753 - Mesa
+PLP n.304/2026
+113. § 2º O percentual será aplicado separadamente à CBS
+e ao IBS efetivamente suportados no consumo familiar
+elegível, respeitada a titularidade da receita.
+§ 3º A devolução não excederá o tributo suportado, apurado
+nos termos dos arts. 117, 119 e 120.
+§ 4º Não haverá devolução de tributo inexistente em
+operação imune, isenta ou sujeita a alíquota zero.
+§ 5º Os entes federativos poderão fixar, por lei específica,
+percentuais superiores para sua parcela, respeitadas as
+regras constitucionais e fiscais.” (NR)
+Art. 6º A aplicação dos arts. 117, 119, 120, 121, 123 e 124 da LC
+nº 214, de 2025, deverá ser harmonizada com os percentuais gerais
+progressivos previstos nesta Lei Complementar, inclusive quanto ao cálculo
+das alíquotas de referência e à segregação da CBS e do IBS.
+Art. 7º A União e o Comitê Gestor do IBS publicarão, previamente
+à implementação, estudo de impacto fiscal e distributivo por faixa de renda,
+com memória de cálculo, número de famílias, consumo elegível, devoluções já
+existentes, custos incrementais e efeitos federativos.
+Art. 8º O Poder Executivo e o Comitê Gestor do IBS publicarão
+plano de implementação cadastral e operacional em até 180 dias da publicação
+desta Lei Complementar, observados o sigilo fiscal e a proteção de dados.
+Art. 9º A ampliação das devoluções observará o calendário legal
+de implantação da CBS e do IBS e produzirá efeitos a partir de data fixada em
+lei, após a apresentação da estimativa de impacto e a adoção das medidas
+orçamentárias pertinentes.
+Art. 10. Esta Lei Complementar entra em vigor noventa dias a
+partir da data de sua publicação.
+JUSTIFICAÇÃO
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD265120616200
+Assinado eletronicamente pelo(a) Dep. Luiz Carlos Hauly
+Apresentação: 13/11/2026 17:27:43.753 - Mesa
+PLP n.304/2026
+A tributação do consumo pode representar parcela
+proporcionalmente maior da renda das famílias de menor capacidade
+contributiva. A devolução personalizada permite direcionar o benefício à
+condição econômica de quem consome, sem depender exclusivamente da
+classificação de cada produto.
+A proposta amplia o cashback já previsto na LC 214/2025,
+assegurando devolução integral do imposto efetivamente suportado até a renda
+domiciliar per capita média nacional e redução contínua até zero no dobro
+dessa média.
+O indicador do IBGE torna a referência pública, verificável e
+periodicamente atualizável.
+O CadÚnico será preservado como porta de entrada, com
+cadastro complementar para famílias que não integram os programas
+assistenciais.
+O sistema utilizará documentos fiscais e meios de aferição
+legalmente admitidos, com respeito à LGPD, ao sigilo fiscal e às competências
+federativas.
+A presente proposição não revoga automaticamente a cesta
+básica com alíquota zero ou demais tratamentos diferenciados.
+Eventual projeto de alíquota uniforme constitui etapa legislativa
+distinta, sujeita a análise de compatibilidade constitucional e cálculo de
+neutralidade arrecadatória.
+O custo fiscal não pode ser afirmado com base apenas em
+contagens hipotéticas de famílias.
+Por isso, a proposta exige avaliação oficial com distribuição de
+renda e consumo, tributo efetivamente suportado e dedução do cashback já
+previsto, discriminando CBS e IBS e os anos de transição.
+Entretanto, para subsidiar a analise estimamos que ampliação da
+devolução personalizada da Contribuição sobre Bens e Serviços (CBS) e do
+Imposto sobre Bens e Serviços (IBS), nos termos desta proposição, apresenta,
+em cenário preliminar de simulação, impacto orçamentário e financeiro
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD265120616200
+Assinado eletronicamente pelo(a) Dep. Luiz Carlos Hauly
+Apresentação: 13/11/2026 17:27:43.753 - Mesa
+PLP n.304/2026
+estimado em R$ 22,68 bilhões anuais, considerado o custo incremental da
+devolução em relação aos benefícios já previstos na Lei Complementar nº 214,
+de 16 de janeiro de 2025. A estimativa considera a ampliação do universo de
+beneficiários e a restituição integral dos tributos às famílias com renda
+domiciliar mensal per capita igual ou inferior à média nacional apurada pelo
+IBGE, atualmente utilizada na simulação no valor de R$ 2.316, com redução
+linear e progressiva da devolução até sua extinção para rendimentos iguais ou
+superiores ao dobro dessa média.
+Para a obtenção do valor estimado, adotou-se, como hipótese de
+cálculo, um universo de 30 milhões de famílias beneficiárias de devolução
+adicional média de R$ 63 mensais, durante doze meses, resultando na
+operação de 30.000.000 × R$ 63 × 12 = R$ 22.680.000.000,00 por exercício
+financeiro. O montante representa cenário ilustrativo de impacto incremental da
+CBS, ainda sujeito à validação por dados oficiais de renda, consumo tributável
+e devoluções existentes, não abrangendo automaticamente o custo integral do
+IBS nem os custos administrativos de implementação. A apuração definitiva
+deverá considerar a implantação gradual dos tributos, a distribuição das
+famílias por faixa de renda e os efeitos sobre as alíquotas de referência,
+observadas as exigências de responsabilidade fiscal e de adequação
+orçamentária previstas no art. 113 do Ato das Disposições Constitucionais
+Transitórias.
+Conto com o apoio dos nobres pares para aprovação da presente
+proposição.
+Sala das Sessões, novembro de 2026.
+LUIZ CARLOS HAULY
+Deputado Federal — PODE/PR
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD265120616200
+Assinado eletronicamente pelo(a) Dep. Luiz Carlos Hauly

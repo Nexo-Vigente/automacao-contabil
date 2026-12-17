@@ -1,0 +1,85 @@
+{
+  "tema": "Dispensa de CNPJ e DF-e",
+  "resumo": "Dispensa o nanoempreendedor de ter CNPJ e de emitir documentos fiscais eletrônicos. A dispensa não vale se ele optar pelo regime regular do IBS e da CBS.",
+  "pontos": [
+    {
+      "marcador": "Caput",
+      "texto": "O nanoempreendedor (empreendedor de muito pequeno porte definido no art. 25, caput, inciso IV, do Decreto 12.955/2026, e na Resolução CGIBS 6/2026) fica dispensado (não precisa cumprir) das exigências listadas nos incisos I e II."
+    },
+    {
+      "marcador": "I",
+      "texto": "Dispensa da inscrição no cadastro com identificação única (registro oficial com um único número para identificar o contribuinte), feita mediante inscrição no CNPJ (Cadastro Nacional da Pessoa Jurídica; número federal que identifica empresas e equiparados), conforme o art. 105, § 3º, inciso VI, alínea b, do Decreto 12.955/2026, e a Resolução CGIBS 6/2026 (o conteúdo detalhado está nessas normas)."
+    },
+    {
+      "marcador": "II",
+      "texto": "Dispensa da emissão de documentos fiscais eletrônicos (comprovantes fiscais gerados em sistema eletrônico exigidos pelo fisco), de que trata o art. 115, caput, inciso VI, alínea b, do Decreto 12.955/2026, e a Resolução CGIBS 6/2026 (o conteúdo detalhado está nessas normas)."
+    },
+    {
+      "marcador": "Parágrafo único",
+      "texto": "A dispensa não se aplica se o nanoempreendedor exercer a opção (escolha formal perante o fisco) pelo regime regular do IBS e da CBS (modelo padrão de apuração e pagamento desses tributos), conforme o inciso II do § 1º do art. 26 da Lei Complementar 214/2025."
+    }
+  ],
+  "naPratica": "Se o cliente se enquadra como nanoempreendedor nas normas citadas, não exija CNPJ nem a emissão de documentos fiscais eletrônicos. Se ele optar pelo regime regular do IBS e da CBS, passe a exigir a inscrição via CNPJ e a emissão dos documentos fiscais eletrônicos, seguindo as normas para cada obrigação citada.",
+  "exemplo": "Carlos vende sanduíches como nanoempreendedor. Em maio de 2026, ele vende 50 lanches a R$ 20 cada para pessoas físicas e recebe por Pix. Nessas vendas, ele não faz inscrição no CNPJ nem emite documento fiscal eletrônico, por força deste artigo. Em 01/09/2026, Carlos protocola a opção pelo regime regular do IBS e da CBS, conforme o art. 26, § 1º, II, da LC 214/2025. A partir dessa opção, ele precisa providenciar a inscrição no cadastro com identificação única via CNPJ e passar a emitir os documentos fiscais eletrônicos exigidos pelas normas citadas.",
+  "palavras": [
+    {
+      "termo": "nanoempreendedor",
+      "definicao": "empreendedor de muito pequeno porte, conforme definição do Decreto 12.955/2026 e da Resolução CGIBS 6/2026"
+    },
+    {
+      "termo": "cadastro com identificação única",
+      "definicao": "registro oficial que usa um único número para identificar o contribuinte perante o fisco"
+    },
+    {
+      "termo": "CNPJ",
+      "definicao": "número federal que identifica empresas e equiparados"
+    },
+    {
+      "termo": "documentos fiscais eletrônicos",
+      "definicao": "comprovantes fiscais exigidos pelo fisco, emitidos e armazenados eletronicamente"
+    },
+    {
+      "termo": "regime regular do IBS e da CBS",
+      "definicao": "modelo padrão de apuração e pagamento dos tributos IBS e CBS"
+    },
+    {
+      "termo": "opção",
+      "definicao": "ato formal de escolher um regime tributário perante o fisco"
+    },
+    {
+      "termo": "dispensa",
+      "definicao": "liberação de cumprir uma obrigação prevista em lei"
+    }
+  ],
+  "referencias": [
+    {
+      "norma": "Art. 25, caput, IV do Decreto 12.955/2026",
+      "explicacao": "define quem é nanoempreendedor; este artigo usa essa definição para dizer a quem a dispensa vale."
+    },
+    {
+      "norma": "Resolução CGIBS 6/2026",
+      "explicacao": "regulamenta o nanoempreendedor; o artigo remete ao seu conteúdo para enquadramento e procedimentos."
+    },
+    {
+      "norma": "Art. 105, § 3º, VI, b do Decreto 12.955/2026",
+      "explicacao": "trata do cadastro com identificação única via CNPJ; por isso é citado na dispensa do inciso I."
+    },
+    {
+      "norma": "Art. 115, caput, VI, b do Decreto 12.955/2026",
+      "explicacao": "trata dos documentos fiscais eletrônicos; por isso é citado na dispensa do inciso II."
+    },
+    {
+      "norma": "Art. 26, § 1º, II da LC 214/2025",
+      "explicacao": "traz a opção pelo regime regular do IBS e da CBS; o parágrafo único usa essa opção para afastar a dispensa."
+    }
+  ],
+  "artigo": "2",
+  "rotulo": "Art. 2º",
+  "gerado": {
+    "em": "2026-08-30T15:19:13.861Z",
+    "modelo": "gpt-5",
+    "versao": 1,
+    "tokensEntrada": 909,
+    "tokensSaida": 4773
+  }
+}

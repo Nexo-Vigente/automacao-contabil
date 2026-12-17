@@ -1,0 +1,95 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "219",
+  "metadata": {
+    "bloco_normativo": "servicos_financeiros",
+    "tema": "Regime específico de serviços financeiros",
+    "papel": "base_calculo",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "base_calculo",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Antecipação de recebíveis de arranjo: base é desconto menos curva futura DI; perdas a mercado são dedutíveis e saldo excedente carrega. Alíquota é a dos demais serviços do arranjo, sem percentual autônomo; crédito do tomador regular limita-se ao excedente da curva DI no caixa. FIDC/fundo só é contribuinte se não for entidade de investimento; cotistas não incidem. Programa de fidelidade tem disciplina própria no art. 219-A e não deve ser misturado à antecipação."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "219",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 219.\nA liquidação antecipada de recebíveis de arranjos de pagamento será\ntributada pelo IBS e pela CBS na forma deste artigo.\n§ 1º A base\nde cálculo do IBS e da CBS corresponderá ao desconto aplicado na\nliquidação antecipada, com a dedução de valor correspondente à curva de\njuros futuros da taxa DI, pelo prazo da antecipação.\n§ 2º Poderão\nser deduzidas da base de cálculo referida no § 1º as perdas incorridas\nno recebimento de créditos e as perdas na cessão destes créditos e na\nconcessão de descontos, desde que sejam realizados a valor de mercado.\n§ 3º As\nperdas referidas no § 2º que não puderem ser integralmente deduzidas da\nbase de cálculo de um determinado período de apuração, por excederem os\nvalores tributáveis em tal período, poderão ser deduzidas nos períodos\nsubsequentes.\n§ 4º A\nalíquota do IBS e da CBS incidente sobre as operações de que trata o\ncaput deste artigo será igual à alíquota aplicada aos demais\nserviços de arranjos de pagamento.\n§ 5º O\ntomador dos serviços de liquidação antecipada de recebíveis de arranjos\nde pagamento que for contribuinte do IBS e da CBS sujeito ao regime\nregular poderá creditar-se do IBS e da CBS nessas operações, em relação\nà parcela do desconto aplicado, no momento da liquidação antecipada,\npelo regime de caixa, que for superior à curva de juros futuros da taxa\nDI, pelo prazo da antecipação.\n§ 6º O\ndisposto neste artigo aplica-se também ao FIDC e aos demais fundos de\ninvestimentos que liquidem antecipadamente recebíveis de arranjos de\npagamento, que serão considerados contribuintes do IBS e da CBS caso não\nsejam classificados como entidades de investimento, de acordo com o\ndisposto no art. 23 da Lei nº 14.754, de 12 de dezembro de 2023, e em\nsua regulamentação.\n§ 7º Não\nficam sujeitos à incidência do IBS e da CBS os cotistas dos fundos a que\nse refere o § 6º deste artigo."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      "Remissão expressa ao art. 23; confirmar diploma e contexto na auditoria sistemática."
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "A liquidação antecipada de recebíveis de arranjos de pagamento será tributada pelo IBS e pela CBS na forma deste artigo."
+    ],
+    "duvida": [
+      "Fonte/data DI, valor de mercado e classificação do fundo; fidelidade pelo 219-A."
+    ],
+    "excluido": [
+      "§ 7º Não ficam sujeitos à incidência do IBS e da CBS os cotistas dos fundos a que se refere o § 6º deste artigo."
+    ],
+    "gates": [
+      "Fonte/data DI, valor de mercado e classificação do fundo; fidelidade pelo 219-A."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Antecipação de recebíveis de arranjo: base é desconto menos curva futura DI; perdas a mercado são dedutíveis e saldo excedente carrega.",
+    "explicacao_cliente": "Art. 219: Antecipação de recebíveis de arranjo: base é desconto menos curva futura DI; perdas a mercado são dedutíveis e saldo excedente carrega. Alíquota é a dos demais serviços do arranjo, sem percentual autônomo; crédito do tomador regular limita-se ao excedente da curva DI no caixa. A aplicação depende da confirmação dos documentos e gates indicados.",
+    "documentos_para_confirmar": [
+      "Fonte/data DI, valor de mercado e classificação do fundo; fidelidade pelo 219-A."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada localmente, confrontada com alterações da LC 227/2026.",
+      "Fontes oficiais do Planalto em base_normativa, consultadas em 2026-08-19."
+    ],
+    "decisoes": [
+      "Antecipação de recebíveis de arranjo: base é desconto menos curva futura DI; perdas a mercado são dedutíveis e saldo excedente carrega.",
+      "Alíquota é a dos demais serviços do arranjo, sem percentual autônomo; crédito do tomador regular limita-se ao excedente da curva DI no caixa.",
+      "FIDC/fundo só é contribuinte se não for entidade de investimento; cotistas não incidem.",
+      "Programa de fidelidade tem disciplina própria no art. 219-A e não deve ser misturado à antecipação."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Fonte/data DI, valor de mercado e classificação do fundo; fidelidade pelo 219-A.",
+    "Manter fora do motor até revisão humana e autorização expressa."
+  ]
+}

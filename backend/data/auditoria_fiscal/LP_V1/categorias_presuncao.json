@@ -1,0 +1,902 @@
+{
+  "schema": "lucro_presumido_categorias_presuncao_v1",
+  "versao": "1.1.0",
+  "unidade": "pontos_base",
+  "politica": {
+    "aplicacao": "por parcela de receita",
+    "cnae_nbs_codigo_servico": "somente evidência",
+    "sem_evidencia_suficiente": "pendente_revisao",
+    "categoria_residual": "somente após refutar categorias específicas",
+    "finalidade_condicoes": "texto jurídico que será exibido ao cliente para ele e o contador confirmarem a hipótese; não é autorização automática",
+    "selecao": "indícios fiscais e cadastrais apenas acionam a apresentação dos cenários possíveis",
+    "decisao": "o sistema nunca certifica o atendimento das condições"
+  },
+  "categorias": [
+    {
+      "id": "combustivel_revenda_consumo",
+      "nome": "Revenda para consumo de combustível",
+      "presuncao_base_bp": {
+        "irpj": 160,
+        "csll": 1200
+      },
+      "descricao_positiva": "Revenda, para consumo, de combustível derivado de petróleo, álcool etílico carburante ou gás natural.",
+      "condicoes": [
+        "A receita deve decorrer de revenda, para consumo, e não de industrialização, prestação de serviço ou outra operação.",
+        "O produto revendido deve ser combustível derivado de petróleo, álcool etílico carburante ou gás natural."
+      ],
+      "fundamentos": [
+        {
+          "fonte": "LEI_9249_1995",
+          "dispositivo": "art. 15, §1º, I",
+          "tributo": "IRPJ"
+        },
+        {
+          "fonte": "LEI_9249_1995",
+          "dispositivo": "art. 20, III",
+          "tributo": "CSLL"
+        }
+      ],
+      "situacoes_que_afastam": [
+        "Produto ou operação fora do rol legal."
+      ],
+      "documentos_para_confirmacao": [
+        "documento fiscal e itens da operação",
+        "descrição do produto",
+        "natureza da operação"
+      ],
+      "apresentacao_cliente": {
+        "tipo": "regra_especifica_por_natureza",
+        "titulo": "Revenda de combustível para consumo — IRPJ 1,6% / CSLL 12%",
+        "decisao_automatica": false,
+        "orientacao": "Simulação condicionada: cliente e contador devem confirmar as condições antes de adotar o cenário."
+      },
+      "indicios_para_exibir": [
+        "item_documento_fiscal",
+        "descricao_produto",
+        "natureza_operacao"
+      ],
+      "aplicacao_automatica": false
+    },
+    {
+      "id": "venda_industria_rural_regra_geral",
+      "nome": "Venda, indústria, atividade rural e regra geral não alcançada por exceção",
+      "presuncao_base_bp": {
+        "irpj": 800,
+        "csll": 1200
+      },
+      "descricao_positiva": "Venda de bens, industrialização, atividade rural e demais receitas operacionais que não pertençam a hipótese específica de presunção.",
+      "condicoes": [
+        "A parcela da receita deve decorrer de venda de bens por conta própria, industrialização, atividade rural ou outra receita operacional alcançada pela regra geral.",
+        "Receitas de atividades diferentes devem ser segregadas e receber o percentual próprio."
+      ],
+      "residual": true,
+      "fallback_para_dados_insuficientes": false,
+      "fundamentos": [
+        {
+          "fonte": "LEI_9249_1995",
+          "dispositivo": "art. 15, caput",
+          "tributo": "IRPJ"
+        },
+        {
+          "fonte": "LEI_9249_1995",
+          "dispositivo": "art. 20, III",
+          "tributo": "CSLL"
+        },
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "arts. 33, caput, e 34, caput",
+          "tributo": "IRPJ_CSLL"
+        }
+      ],
+      "situacoes_que_afastam": [
+        "Prestação de serviço ou atividade enquadrada em percentual específico.",
+        "Receita sem natureza identificada, que não pode ser enquadrada silenciosamente na regra geral."
+      ],
+      "documentos_para_confirmacao": [
+        "documento fiscal e itens da operação",
+        "natureza da operação",
+        "descrição da atividade efetivamente geradora da receita"
+      ],
+      "apresentacao_cliente": {
+        "tipo": "regra_geral_por_natureza",
+        "titulo": "Venda, indústria e atividade rural — IRPJ 8% / CSLL 12%",
+        "decisao_automatica": false,
+        "orientacao": "Simulação condicionada: cliente e contador devem confirmar as condições antes de adotar o cenário."
+      },
+      "indicios_para_exibir": [
+        "familia_operacao",
+        "item_documento_fiscal",
+        "atividade_operacional"
+      ],
+      "aplicacao_automatica": false
+    },
+    {
+      "id": "transporte_carga",
+      "nome": "Transporte de carga",
+      "presuncao_base_bp": {
+        "irpj": 800,
+        "csll": 1200
+      },
+      "descricao_positiva": "Prestação de serviço de transporte de carga.",
+      "condicoes": [
+        "A parcela da receita deve decorrer efetivamente de prestação de serviço de transporte de carga."
+      ],
+      "fundamentos": [
+        {
+          "fonte": "LEI_9249_1995",
+          "dispositivo": "art. 15, caput e §1º, II, a",
+          "tributo": "IRPJ"
+        },
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "arts. 33, §1º, II, b, e 34, §2º",
+          "tributo": "IRPJ_CSLL"
+        },
+        {
+          "fonte": "DECRETO_9580_2018",
+          "dispositivo": "art. 591, §3º",
+          "efeito": "exclusao_vale_pedagio"
+        }
+      ],
+      "situacoes_que_afastam": [
+        "Transporte de passageiros ou qualquer modalidade de transporte que não seja de carga.",
+        "O valor legalmente qualificado como vale-pedágio não integra o frete nem a receita operacional desta hipótese."
+      ],
+      "documentos_para_confirmacao": [
+        "documento de transporte",
+        "descrição do serviço",
+        "contrato ou conhecimento de transporte"
+      ],
+      "apresentacao_cliente": {
+        "tipo": "regra_especifica_por_natureza",
+        "titulo": "Transporte de carga — IRPJ 8% / CSLL 12%",
+        "decisao_automatica": false,
+        "orientacao": "Simulação condicionada: cliente e contador devem confirmar as condições antes de adotar o cenário."
+      },
+      "indicios_para_exibir": [
+        "descricao_servico",
+        "codigo_servico_quando_existente",
+        "documento_transporte"
+      ],
+      "aplicacao_automatica": false
+    },
+    {
+      "id": "transporte_passageiros_outros",
+      "nome": "Transporte de passageiros e demais transportes",
+      "presuncao_base_bp": {
+        "irpj": 1600,
+        "csll": 1200
+      },
+      "descricao_positiva": "Prestação de serviços de transporte, exceto transporte de carga.",
+      "condicoes": [
+        "A parcela da receita deve decorrer de prestação de serviço de transporte que não seja transporte de carga."
+      ],
+      "fundamentos": [
+        {
+          "fonte": "LEI_9249_1995",
+          "dispositivo": "art. 15, §1º, II, a",
+          "tributo": "IRPJ"
+        },
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "arts. 33, §1º, III, a, e 34, §2º",
+          "tributo": "IRPJ_CSLL"
+        }
+      ],
+      "situacoes_que_afastam": [
+        "Transporte de carga, sujeito à presunção própria de IRPJ de 8%."
+      ],
+      "documentos_para_confirmacao": [
+        "documento de transporte",
+        "descrição do serviço",
+        "contrato ou documento equivalente"
+      ],
+      "apresentacao_cliente": {
+        "tipo": "regra_especifica_por_natureza",
+        "titulo": "Transporte, exceto carga — IRPJ 16% / CSLL 12%",
+        "decisao_automatica": false,
+        "orientacao": "Simulação condicionada: cliente e contador devem confirmar as condições antes de adotar o cenário."
+      },
+      "indicios_para_exibir": [
+        "descricao_servico",
+        "codigo_servico_quando_existente",
+        "documento_transporte"
+      ],
+      "aplicacao_automatica": false
+    },
+    {
+      "id": "hospitalar_diagnostico_terapia",
+      "nome": "Serviços hospitalares e auxílio diagnóstico ou terapia",
+      "presuncao_base_bp": {
+        "irpj": 800,
+        "csll": 1200
+      },
+      "descricao_positiva": "Serviços hospitalares e serviços de auxílio diagnóstico ou terapia expressamente enumerados na legislação.",
+      "condicoes": [
+        "A receita deve decorrer de serviço hospitalar ou de serviço expressamente enumerado: auxílio diagnóstico e terapia, fisioterapia, terapia ocupacional, fonoaudiologia, patologia clínica, imagenologia, radiologia, anatomia patológica, citopatologia, medicina nuclear, análises e patologias clínicas, exames por métodos gráficos, procedimentos endoscópicos, radioterapia, quimioterapia, diálise ou oxigenoterapia hiperbárica.",
+        "A prestadora deve estar organizada sob a forma de sociedade empresária.",
+        "A prestadora deve atender às normas da Anvisa.",
+        "O ambiente de prestação deve atender às exigências sanitárias aplicáveis, inclusive as instalações da RDC Anvisa nº 50/2002 indicadas pela IN, com comprovação por alvará da vigilância sanitária estadual ou municipal."
+      ],
+      "aplicacao_automatica": false,
+      "fundamentos": [
+        {
+          "fonte": "LEI_9249_1995",
+          "dispositivo": "art. 15, caput e §1º, III, a",
+          "tributo": "IRPJ"
+        },
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "arts. 33, §1º, II, a e §§3º-4º, 34, §2º, e 215, §3º-A",
+          "tributo": "IRPJ_CSLL"
+        }
+      ],
+      "situacoes_que_afastam": [
+        "Pessoa jurídica organizada sob a forma de sociedade simples.",
+        "Serviço prestado com utilização de ambiente de terceiro.",
+        "Serviço médico ambulatorial com recursos para realização de exames complementares.",
+        "Serviço médico prestado em residência, coletivo ou particular (home care).",
+        "Receita de serviço não pertencente ao rol legal, ainda que a empresa atue na área da saúde."
+      ],
+      "documentos_para_confirmacao": [
+        "descrição do serviço efetivamente prestado",
+        "ato constitutivo e forma societária",
+        "alvará da vigilância sanitária estadual ou municipal",
+        "prova do local e do ambiente em que o serviço foi executado"
+      ],
+      "apresentacao_cliente": {
+        "tipo": "hipotese_condicionada",
+        "titulo": "Hipótese hospitalar e auxílio diagnóstico ou terapia — IRPJ 8% / CSLL 12%",
+        "decisao_automatica": false,
+        "orientacao": "Simulação condicionada: cliente e contador devem confirmar as condições antes de adotar o cenário.",
+        "cenario_sem_hipotese": {
+          "categoria_id": "outros_servicos",
+          "irpj_bp": 3200,
+          "csll_bp": 3200,
+          "rotulo": "Serviços em geral — sem hipótese hospitalar"
+        }
+      },
+      "indicios_para_exibir": [
+        "descricao_servico",
+        "atividade_operacional",
+        "forma_societaria",
+        "licenca_sanitaria",
+        "local_execucao_quando_relevante"
+      ]
+    },
+    {
+      "id": "atividade_imobiliaria",
+      "nome": "Loteamento, incorporação, construção para venda e revenda imobiliária",
+      "presuncao_base_bp": {
+        "irpj": 800,
+        "csll": 1200
+      },
+      "descricao_positiva": "Desmembramento ou loteamento, incorporação, construção de prédios destinados à venda e venda de imóveis construídos ou adquiridos para revenda.",
+      "condicoes": [
+        "A parcela da receita deve decorrer de desmembramento ou loteamento de terrenos, incorporação imobiliária, construção de prédios destinados à venda ou venda de imóveis construídos ou adquiridos para revenda.",
+        "Receita financeira somente acompanha os percentuais de 8% e 12% quando decorrer da comercialização de imóveis e for apurada por índice ou coeficiente previsto em contrato.",
+        "O reconhecimento da receita deve seguir o regime de caixa ou de competência adotado para o Lucro Presumido, com os controles exigidos para o regime escolhido."
+      ],
+      "fundamentos": [
+        {
+          "fonte": "LEI_9249_1995",
+          "dispositivo": "art. 15, §4º, e art. 20, §2º",
+          "tributo": "IRPJ_CSLL"
+        },
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "arts. 33, §1º, II, c, 34, caput, e 215, caput, §§1º, 9º e 26",
+          "tributo": "IRPJ_CSLL"
+        },
+        {
+          "fonte": "DECRETO_9580_2018",
+          "dispositivo": "art. 591, §2º, I a III",
+          "efeito": "segregacao_regime_especial"
+        },
+        {
+          "fonte": "DECRETO_9580_2018",
+          "dispositivo": "art. 592, §7º",
+          "efeito": "receita_financeira_imobiliaria"
+        }
+      ],
+      "situacoes_que_afastam": [
+        "Corretagem ou intermediação imobiliária, sujeita à regra de intermediação.",
+        "Administração ou locação de bens como atividade, sujeita à presunção de serviços de 32% e 32%.",
+        "Locação eventual de imóvel fora do objeto social, acrescentada integralmente às bases.",
+        "Receita financeira sem vínculo e sem critério contratual ligado à comercialização do imóvel.",
+        "Receita imobiliária submetida a regime especial de tributação específico, que deve permanecer segregada do cenário comum de Lucro Presumido."
+      ],
+      "documentos_para_confirmacao": [
+        "contrato e natureza da operação imobiliária",
+        "documento de venda da unidade",
+        "cláusula de índice ou coeficiente contratual para receita financeira",
+        "eventual opção e recolhimentos de regime especial de tributação do empreendimento",
+        "controle de faturamento ou recebimentos conforme o regime adotado"
+      ],
+      "apresentacao_cliente": {
+        "tipo": "hipotese_por_natureza_da_receita",
+        "titulo": "Venda e produção imobiliária — IRPJ 8% / CSLL 12%",
+        "decisao_automatica": false,
+        "orientacao": "Simulação condicionada: cliente e contador devem confirmar as condições antes de adotar o cenário."
+      },
+      "indicios_para_exibir": [
+        "atividade_operacional",
+        "contrato",
+        "natureza_receita",
+        "documento_venda"
+      ],
+      "aplicacao_automatica": false
+    },
+    {
+      "id": "construcao_empreitada_material_integral",
+      "nome": "Construção por empreitada com materiais integrais",
+      "presuncao_base_bp": {
+        "irpj": 800,
+        "csll": 1200
+      },
+      "descricao_positiva": "Construção por empreitada com emprego de todos os materiais indispensáveis, incorporados à obra.",
+      "condicoes": [
+        "A receita deve decorrer de construção por empreitada.",
+        "A contratada deve empregar todos os materiais indispensáveis à execução.",
+        "Os materiais indispensáveis devem ser incorporados à obra."
+      ],
+      "fundamentos": [
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "arts. 33, §1º, II, d, e 34, caput, e 215, caput e §1º",
+          "tributo": "IRPJ_CSLL"
+        }
+      ],
+      "situacoes_que_afastam": [
+        "Construção por administração.",
+        "Empreitada somente de mão de obra.",
+        "Emprego apenas parcial de materiais.",
+        "Ausência de comprovação contratual e documental dos materiais indispensáveis incorporados."
+      ],
+      "documentos_para_confirmacao": [
+        "contrato de empreitada",
+        "descrição do serviço",
+        "documentos de aquisição e emprego dos materiais",
+        "prova da incorporação dos materiais à obra"
+      ],
+      "apresentacao_cliente": {
+        "tipo": "hipotese_condicionada",
+        "titulo": "Empreitada com todos os materiais — IRPJ 8% / CSLL 12%",
+        "decisao_automatica": false,
+        "orientacao": "Simulação condicionada: cliente e contador devem confirmar as condições antes de adotar o cenário.",
+        "cenario_sem_hipotese": {
+          "categoria_id": "construcao_administracao_mao_obra_parcial",
+          "irpj_bp": 3200,
+          "csll_bp": 3200,
+          "rotulo": "Construção por administração, mão de obra ou materiais parciais"
+        }
+      },
+      "indicios_para_exibir": [
+        "contrato",
+        "descricao_servico",
+        "documentos_materiais"
+      ],
+      "aplicacao_automatica": false
+    },
+    {
+      "id": "profissao_legalmente_regulamentada",
+      "nome": "Serviço de profissão legalmente regulamentada",
+      "presuncao_base_bp": {
+        "irpj": 3200,
+        "csll": 3200
+      },
+      "descricao_positiva": "Serviço cujo exercício depende de profissão legalmente regulamentada e está vinculado à habilitação profissional correspondente.",
+      "condicoes": [
+        "A receita deve decorrer de serviço relativo ao exercício de profissão legalmente regulamentada.",
+        "O serviço efetivamente prestado deve estar vinculado à habilitação profissional correspondente."
+      ],
+      "fundamentos": [
+        {
+          "fonte": "LEI_9249_1995",
+          "dispositivo": "art. 15, §1º, III, a, e art. 20, I",
+          "tributo": "IRPJ_CSLL"
+        },
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "arts. 33, §1º, IV, a, e 34, §1º, I",
+          "tributo": "IRPJ_CSLL"
+        }
+      ],
+      "situacoes_que_afastam": [
+        "Receita de operação distinta do serviço profissional regulamentado."
+      ],
+      "documentos_para_confirmacao": [
+        "descrição do serviço",
+        "habilitação ou registro profissional quando aplicável",
+        "contrato da prestação"
+      ],
+      "apresentacao_cliente": {
+        "tipo": "regra_especifica_por_natureza",
+        "titulo": "Profissão legalmente regulamentada — IRPJ 32% / CSLL 32%",
+        "decisao_automatica": false,
+        "orientacao": "Simulação condicionada: cliente e contador devem confirmar as condições antes de adotar o cenário."
+      },
+      "indicios_para_exibir": [
+        "descricao_servico",
+        "atividade_operacional",
+        "registro_profissional_quando_aplicavel"
+      ],
+      "aplicacao_automatica": false
+    },
+    {
+      "id": "intermediacao_negocios",
+      "nome": "Intermediação de negócios",
+      "presuncao_base_bp": {
+        "irpj": 3200,
+        "csll": 3200
+      },
+      "descricao_positiva": "Receita de intermediação de negócios.",
+      "condicoes": [
+        "A receita deve remunerar a aproximação ou intermediação de partes em negócio alheio, normalmente por comissão."
+      ],
+      "fundamentos": [
+        {
+          "fonte": "LEI_9249_1995",
+          "dispositivo": "art. 15, §1º, III, b, e art. 20, I",
+          "tributo": "IRPJ_CSLL"
+        }
+      ],
+      "situacoes_que_afastam": [
+        "Venda de bem ou serviço por conta própria.",
+        "Valor de terceiro que não represente receita própria da intermediadora."
+      ],
+      "documentos_para_confirmacao": [
+        "contrato de intermediação",
+        "descrição do serviço",
+        "documento da comissão ou remuneração"
+      ],
+      "apresentacao_cliente": {
+        "tipo": "regra_especifica_por_natureza",
+        "titulo": "Intermediação de negócios — IRPJ 32% / CSLL 32%",
+        "decisao_automatica": false,
+        "orientacao": "Simulação condicionada: cliente e contador devem confirmar as condições antes de adotar o cenário."
+      },
+      "indicios_para_exibir": [
+        "contrato",
+        "descricao_servico",
+        "natureza_receita"
+      ],
+      "aplicacao_automatica": false
+    },
+    {
+      "id": "administracao_locacao_cessao",
+      "nome": "Administração, locação ou cessão de bens e direitos",
+      "presuncao_base_bp": {
+        "irpj": 3200,
+        "csll": 3200
+      },
+      "descricao_positiva": "Administração, locação ou cessão de bens imóveis, bens móveis ou direitos de qualquer natureza como objeto da atividade.",
+      "condicoes": [
+        "A receita deve decorrer de administração, locação ou cessão de bens imóveis, bens móveis ou direitos de qualquer natureza como atividade ou objeto da pessoa jurídica."
+      ],
+      "fundamentos": [
+        {
+          "fonte": "LEI_9249_1995",
+          "dispositivo": "art. 15, §1º, III, c, e art. 20, I",
+          "tributo": "IRPJ_CSLL"
+        },
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "art. 215, §3º, I, c",
+          "tributo": "IRPJ_CSLL"
+        }
+      ],
+      "situacoes_que_afastam": [
+        "Locação de imóvel fora do objeto social, cuja receita líquida dos encargos necessários à percepção é acrescentada integralmente às bases.",
+        "Venda ou revenda imobiliária enquadrada na hipótese própria de 8% e 12%."
+      ],
+      "documentos_para_confirmacao": [
+        "objeto social",
+        "contrato de administração, locação ou cessão",
+        "identificação da natureza da receita"
+      ],
+      "apresentacao_cliente": {
+        "tipo": "regra_especifica_por_natureza",
+        "titulo": "Administração, locação ou cessão — IRPJ 32% / CSLL 32%",
+        "decisao_automatica": false,
+        "orientacao": "Simulação condicionada: cliente e contador devem confirmar as condições antes de adotar o cenário."
+      },
+      "indicios_para_exibir": [
+        "objeto_social",
+        "contrato",
+        "natureza_receita"
+      ],
+      "aplicacao_automatica": false
+    },
+    {
+      "id": "construcao_administracao_mao_obra_parcial",
+      "nome": "Construção por administração, mão de obra ou materiais parciais",
+      "presuncao_base_bp": {
+        "irpj": 3200,
+        "csll": 3200
+      },
+      "descricao_positiva": "Construção por administração, por empreitada somente de mão de obra ou com emprego parcial de materiais.",
+      "condicoes": [
+        "A receita deve decorrer de construção por administração, empreitada somente de mão de obra ou empreitada com emprego parcial de materiais."
+      ],
+      "fundamentos": [
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "arts. 33, §1º, IV, d, e 34, §1º, IX, e 215, caput e §1º",
+          "tributo": "IRPJ_CSLL"
+        }
+      ],
+      "situacoes_que_afastam": [
+        "Empreitada com emprego comprovado de todos os materiais indispensáveis incorporados à obra, que possui hipótese própria de 8% e 12%."
+      ],
+      "documentos_para_confirmacao": [
+        "contrato",
+        "descrição do serviço",
+        "documentos relativos aos materiais empregados"
+      ],
+      "apresentacao_cliente": {
+        "tipo": "regra_especifica_por_natureza",
+        "titulo": "Construção por administração, mão de obra ou materiais parciais — IRPJ 32% / CSLL 32%",
+        "decisao_automatica": false,
+        "orientacao": "Simulação condicionada: cliente e contador devem confirmar as condições antes de adotar o cenário."
+      },
+      "indicios_para_exibir": [
+        "contrato",
+        "descricao_servico",
+        "documentos_materiais"
+      ],
+      "aplicacao_automatica": false
+    },
+    {
+      "id": "infraestrutura_concessao_publica",
+      "nome": "Infraestrutura vinculada a concessão de serviço público",
+      "presuncao_base_bp": {
+        "irpj": 3200,
+        "csll": 3200
+      },
+      "descricao_positiva": "Construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura vinculados a concessão de serviço público.",
+      "condicoes": [
+        "A obra deve consistir em construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura vinculada a contrato de concessão de serviço público.",
+        "O percentual de 32% aplica-se independentemente do emprego parcial ou total de materiais.",
+        "A receita de construção cuja contrapartida seja ativo intangível representativo do direito de exploração é excluída da receita bruta do lucro presumido.",
+        "Valores de ajuste a valor presente vinculados a ativo financeiro a receber integram a receita bruta conforme a regra legal."
+      ],
+      "fundamentos": [
+        {
+          "fonte": "LEI_9249_1995",
+          "dispositivo": "art. 15, §1º, III, e, e art. 20, I",
+          "tributo": "IRPJ_CSLL"
+        },
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "arts. 37 e 215, §8º",
+          "tributo": "IRPJ_CSLL"
+        }
+      ],
+      "situacoes_que_afastam": [
+        "Obra sem vínculo com contrato de concessão de serviço público."
+      ],
+      "documentos_para_confirmacao": [
+        "contrato de concessão",
+        "contrato e medição da obra",
+        "identificação da contrapartida como ativo intangível ou financeiro"
+      ],
+      "apresentacao_cliente": {
+        "tipo": "regra_especifica_com_tratamento_contratual",
+        "titulo": "Infraestrutura vinculada a concessão pública — IRPJ 32% / CSLL 32%",
+        "decisao_automatica": false,
+        "orientacao": "Simulação condicionada: cliente e contador devem confirmar as condições antes de adotar o cenário."
+      },
+      "indicios_para_exibir": [
+        "contrato_concessao",
+        "descricao_servico",
+        "natureza_receita"
+      ],
+      "aplicacao_automatica": false
+    },
+    {
+      "id": "coleta_transporte_residuos",
+      "nome": "Coleta e transporte de resíduos",
+      "presuncao_base_bp": {
+        "irpj": 3200,
+        "csll": 3200
+      },
+      "descricao_positiva": "Coleta de resíduos e seu transporte até aterro sanitário ou local de descarte.",
+      "condicoes": [
+        "A receita deve corresponder à coleta de resíduos juntamente com o transporte desses resíduos até aterro sanitário ou local de descarte."
+      ],
+      "fundamentos": [
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "arts. 33, §1º, IV, g, e 34, §1º, VII, e 215, caput e §1º",
+          "tributo": "IRPJ_CSLL"
+        }
+      ],
+      "situacoes_que_afastam": [
+        "Transporte isolado que não componha a atividade conjunta descrita na norma.",
+        "Serviço sem destinação a aterro sanitário ou local de descarte."
+      ],
+      "documentos_para_confirmacao": [
+        "contrato",
+        "descrição do serviço",
+        "comprovação do destino dos resíduos"
+      ],
+      "apresentacao_cliente": {
+        "tipo": "regra_especifica_por_natureza",
+        "titulo": "Coleta e transporte de resíduos — IRPJ 32% / CSLL 32%",
+        "decisao_automatica": false,
+        "orientacao": "Simulação condicionada: cliente e contador devem confirmar as condições antes de adotar o cenário."
+      },
+      "indicios_para_exibir": [
+        "descricao_servico",
+        "contrato",
+        "atividade_operacional"
+      ],
+      "aplicacao_automatica": false
+    },
+    {
+      "id": "rodovia_concedida",
+      "nome": "Exploração de rodovia concedida",
+      "presuncao_base_bp": {
+        "irpj": 3200,
+        "csll": 3200
+      },
+      "descricao_positiva": "Exploração de rodovia mediante cobrança de preço dos usuários e serviços conexos previstos na concessão ou permissão.",
+      "fundamentos": [
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "arts. 33, §1º, IV, h, e 34, §1º, VI, e 215, caput e §1º",
+          "tributo": "IRPJ_CSLL"
+        }
+      ],
+      "condicoes": [
+        "A receita deve decorrer da exploração de rodovia mediante cobrança de preço dos usuários por concessionária ou subconcessionária, incluindo os serviços definidos no contrato, ato de concessão ou permissão ou em norma oficial."
+      ],
+      "situacoes_que_afastam": [
+        "Rodovia sem concessão, subconcessão ou permissão aplicável.",
+        "Receita que não decorra da exploração e cobrança dos usuários na hipótese legal."
+      ],
+      "documentos_para_confirmacao": [
+        "ato ou contrato de concessão, subconcessão ou permissão",
+        "descrição da cobrança e dos serviços",
+        "documentos da receita dos usuários"
+      ],
+      "apresentacao_cliente": {
+        "tipo": "regra_especifica_por_natureza",
+        "titulo": "Exploração de rodovia concedida — IRPJ 32% / CSLL 32%",
+        "decisao_automatica": false,
+        "orientacao": "Simulação condicionada: cliente e contador devem confirmar as condições antes de adotar o cenário."
+      },
+      "indicios_para_exibir": [
+        "ato ou contrato de concessão, subconcessão ou permissão",
+        "descrição da cobrança e dos serviços",
+        "documentos da receita dos usuários"
+      ],
+      "aplicacao_automatica": false
+    },
+    {
+      "id": "agua_esgoto_concedidos",
+      "nome": "Suprimento de água tratada e esgoto concedidos",
+      "presuncao_base_bp": {
+        "irpj": 3200,
+        "csll": 3200
+      },
+      "descricao_positiva": "Suprimento de água tratada e coleta e tratamento de esgoto decorrentes, cobrados diretamente dos usuários por concessionária ou subconcessionária.",
+      "fundamentos": [
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "arts. 33, §1º, IV, i, e 34, §1º, VIII, e 215, caput e §1º",
+          "tributo": "IRPJ_CSLL"
+        }
+      ],
+      "condicoes": [
+        "A receita deve decorrer do suprimento de água tratada ou dos serviços de coleta e tratamento de esgoto dele decorrentes.",
+        "Os serviços devem ser prestados por concessionária ou subconcessionária de serviço público e cobrados diretamente dos usuários."
+      ],
+      "situacoes_que_afastam": [
+        "Prestação sem concessão ou subconcessão.",
+        "Receita não cobrada diretamente dos usuários.",
+        "Serviço de esgoto sem vínculo com a hipótese material descrita na norma."
+      ],
+      "documentos_para_confirmacao": [
+        "ato ou contrato de concessão ou subconcessão",
+        "faturas cobradas diretamente dos usuários",
+        "descrição dos serviços de água e esgoto"
+      ],
+      "apresentacao_cliente": {
+        "tipo": "regra_especifica_por_natureza",
+        "titulo": "Água tratada e esgoto concedidos — IRPJ 32% / CSLL 32%",
+        "decisao_automatica": false,
+        "orientacao": "Simulação condicionada: cliente e contador devem confirmar as condições antes de adotar o cenário."
+      },
+      "indicios_para_exibir": [
+        "ato ou contrato de concessão ou subconcessão",
+        "faturas cobradas diretamente dos usuários",
+        "descrição dos serviços de água e esgoto"
+      ],
+      "aplicacao_automatica": false
+    },
+    {
+      "id": "outros_servicos",
+      "nome": "Demais serviços",
+      "presuncao_base_bp": {
+        "irpj": 3200,
+        "csll": 3200
+      },
+      "descricao_positiva": "Prestação de serviço não enquadrada em hipótese específica, inclusive limpeza e locação de mão de obra ainda que haja fornecimento de materiais.",
+      "condicoes": [
+        "A parcela da receita deve decorrer de prestação de serviço não enquadrada em percentual específico.",
+        "Limpeza e locação de mão de obra permanecem em 32% e 32%, mesmo quando houver fornecimento de materiais."
+      ],
+      "residual_servicos": true,
+      "fallback_para_dados_insuficientes": false,
+      "fundamentos": [
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "arts. 33, §1º, IV, j e §2º, e 34, §§1º e 3º, e 215, caput e §1º",
+          "tributo": "IRPJ_CSLL"
+        }
+      ],
+      "situacoes_que_afastam": [
+        "Serviço alcançado por hipótese específica de presunção.",
+        "Receita cuja natureza não esteja identificada."
+      ],
+      "documentos_para_confirmacao": [
+        "descrição do serviço",
+        "contrato",
+        "atividade efetivamente geradora da receita"
+      ],
+      "apresentacao_cliente": {
+        "tipo": "regra_residual_de_servicos",
+        "titulo": "Demais serviços — IRPJ 32% / CSLL 32%",
+        "decisao_automatica": false,
+        "orientacao": "Simulação condicionada: cliente e contador devem confirmar as condições antes de adotar o cenário."
+      },
+      "indicios_para_exibir": [
+        "familia_operacao_servico",
+        "descricao_servico",
+        "atividade_operacional"
+      ],
+      "aplicacao_automatica": false
+    },
+    {
+      "id": "factoring",
+      "nome": "Factoring",
+      "presuncao_base_bp": {
+        "irpj": 3200,
+        "csll": 3200
+      },
+      "descricao_positiva": "Prestação cumulativa e contínua dos serviços legalmente caracterizadores de factoring.",
+      "condicoes": [
+        "A atividade consiste na prestação cumulativa e contínua dos serviços legalmente caracterizadores de factoring.",
+        "A pessoa jurídica que explora factoring está obrigada ao Lucro Real e não pode usar esta categoria para simulação como optante do Lucro Presumido."
+      ],
+      "elegibilidade_lucro_presumido": "impedida",
+      "fundamentos": [
+        {
+          "fonte": "LEI_9249_1995",
+          "dispositivo": "art. 15, §1º, III, d, e art. 20, I",
+          "tributo": "IRPJ_CSLL"
+        },
+        {
+          "fonte": "LEI_9718_1998",
+          "dispositivo": "art. 14, VI",
+          "efeito": "obrigacao_lucro_real"
+        },
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "art. 59, VI",
+          "efeito": "obrigacao_lucro_real"
+        }
+      ],
+      "situacoes_que_afastam": [],
+      "documentos_para_confirmacao": [
+        "objeto social",
+        "contratos",
+        "descrição das atividades efetivamente exploradas"
+      ],
+      "apresentacao_cliente": {
+        "tipo": "impedimento_lucro_presumido",
+        "titulo": "Factoring — atividade obrigada ao Lucro Real",
+        "decisao_automatica": false,
+        "orientacao": "Simulação condicionada: cliente e contador devem confirmar as condições antes de adotar o cenário."
+      },
+      "indicios_para_exibir": [
+        "objeto_social",
+        "atividade_operacional",
+        "contratos"
+      ],
+      "aplicacao_automatica": false
+    },
+    {
+      "id": "empresa_simples_credito",
+      "nome": "Empresa Simples de Crédito",
+      "presuncao_base_bp": {
+        "irpj": 3840,
+        "csll": 3840
+      },
+      "descricao_positiva": "Operações de empréstimo, financiamento e desconto de títulos de crédito realizadas por Empresa Simples de Crédito.",
+      "condicoes": [
+        "A pessoa jurídica deve estar juridicamente enquadrada como Empresa Simples de Crédito.",
+        "A receita deve decorrer de operação de empréstimo, financiamento ou desconto de título de crédito própria da ESC."
+      ],
+      "fundamentos": [
+        {
+          "fonte": "LEI_9249_1995",
+          "dispositivo": "art. 15, §1º, IV, e art. 20, II",
+          "tributo": "IRPJ_CSLL"
+        }
+      ],
+      "situacoes_que_afastam": [
+        "Pessoa jurídica que não seja ESC.",
+        "Receita de operação diversa das três modalidades enumeradas."
+      ],
+      "documentos_para_confirmacao": [
+        "ato constitutivo e enquadramento como ESC",
+        "objeto social",
+        "contrato da operação de crédito"
+      ],
+      "apresentacao_cliente": {
+        "tipo": "regra_especifica_por_natureza",
+        "titulo": "Empresa Simples de Crédito — IRPJ 38,4% / CSLL 38,4%",
+        "decisao_automatica": false,
+        "orientacao": "Simulação condicionada: cliente e contador devem confirmar as condições antes de adotar o cenário."
+      },
+      "indicios_para_exibir": [
+        "tipo_societario",
+        "objeto_social",
+        "contrato_operacao"
+      ],
+      "aplicacao_automatica": false
+    },
+    {
+      "id": "instituicoes_financeiras_estimativa",
+      "nome": "Instituições financeiras e equiparadas",
+      "presuncao_base_bp": {
+        "irpj": 1600,
+        "csll": 1200
+      },
+      "descricao_positiva": "Categoria legal da estimativa mensal das instituições financeiras e equiparadas.",
+      "condicoes": [
+        "A categoria representa percentuais da estimativa mensal e não autorização para opção pelo Lucro Presumido.",
+        "Instituições financeiras e equiparadas enumeradas na legislação estão obrigadas ao Lucro Real."
+      ],
+      "elegibilidade_lucro_presumido": "impedida",
+      "fundamentos": [
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "arts. 33, §1º, III, b, 34 e 36",
+          "efeito": "base_estimativa"
+        },
+        {
+          "fonte": "LEI_9718_1998",
+          "dispositivo": "art. 14, II",
+          "efeito": "obrigacao_lucro_real"
+        },
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "art. 59, II",
+          "efeito": "obrigacao_lucro_real"
+        }
+      ],
+      "situacoes_que_afastam": [],
+      "documentos_para_confirmacao": [
+        "tipo de entidade regulada",
+        "objeto social",
+        "autorização ou enquadramento regulatório"
+      ],
+      "apresentacao_cliente": {
+        "tipo": "impedimento_lucro_presumido",
+        "titulo": "Instituições financeiras e equiparadas — obrigadas ao Lucro Real",
+        "decisao_automatica": false,
+        "orientacao": "Simulação condicionada: cliente e contador devem confirmar as condições antes de adotar o cenário."
+      },
+      "indicios_para_exibir": [
+        "tipo_entidade",
+        "objeto_social",
+        "atividade_regulada"
+      ],
+      "aplicacao_automatica": false
+    }
+  ]
+}

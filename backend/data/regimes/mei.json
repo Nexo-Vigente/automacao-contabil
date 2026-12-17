@@ -1,0 +1,111 @@
+{
+  "regime": "MEI",
+  "nome": "Microempreendedor Individual (MEI)",
+  "atualizado_em": "2026-02-11",
+  "descricao": "Regime simplificado para microempreendedores com tributação fixa mensal",
+  "limite_faturamento_anual": "R$ 81.000,00",
+  "limite_empregados": 1,
+  "tributacao": "Valores fixos mensais entre R$ 70,60 e R$ 76,60 conforme atividade",
+  "quando_se_aplica": "Faturamento até R$ 81 mil/ano, até 1 empregado, atividades permitidas",
+  "obrigacoes": [
+    {
+      "codigo": "DASN_SIMEI",
+      "nome": "Declaração Anual do Simples Nacional (MEI)",
+      "periodicidade": "anual",
+      "prazo": "até 31/05 do ano seguinte ao ano-calendário (exercício 2025: até 31/05/2026)",
+      "sistema": "Portal do Simples Nacional (DASN-SIMEI)",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "sempre, mesmo sem faturamento ou CNPJ baixado",
+      "fonte": "Gov.br - Declaração Anual MEI | Resolução CGSN",
+      "fonte_url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/declaracao-anual-de-faturamento"
+    },
+    {
+      "codigo": "DAS_MEI",
+      "nome": "DAS do SIMEI (contribuição mensal)",
+      "periodicidade": "mensal",
+      "prazo": "até dia 20 do mês seguinte",
+      "sistema": "PGDAS-D / Portal do Simples Nacional / Portal do Empreendedor",
+      "documento_arrecadacao": "DAS",
+      "quando_se_aplica": "sempre (valores fixos: R$81,05 a R$87,05 conforme atividade - 2026)",
+      "fonte": "Portal do Empreendedor | Sebrae | Resolução CGSN nº 140/2018 e atualizações",
+      "fonte_url": "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/quero-ser-mei/entenda-o-mei"
+    },
+    {
+      "codigo": "ESOCIAL_MEI_EMPREGADO",
+      "nome": "eSocial Web MEI (informações trabalhistas do empregado)",
+      "periodicidade": "por evento/mensal",
+      "prazo": "conforme calendário do eSocial (admissões, folha mensal, afastamentos, desligamentos)",
+      "sistema": "eSocial Web MEI (Gov.br)",
+      "documento_arrecadacao": "DAE (FGTS + INSS + encargos trabalhistas)",
+      "quando_se_aplica": "se tiver empregado (MEI pode ter até 1 empregado com salário mínimo ou piso da categoria)",
+      "fonte": "Manual eSocial Web MEI v.06/02/2026 | MOS S-1.3 | Gov.br/eSocial",
+      "fonte_url": "https://www.gov.br/esocial/pt-br/microempreendedor-individual"
+    },
+    {
+      "codigo": "GFIP_MEI",
+      "nome": "GFIP (Guia de Recolhimento do FGTS e Informações à Previdência Social)",
+      "periodicidade": "mensal",
+      "prazo": "até dia 7 do mês seguinte",
+      "sistema": "SEFIP/Conectividade Social (Caixa Econômica Federal)",
+      "documento_arrecadacao": "GRF/GPS (gerado pela GFIP)",
+      "quando_se_aplica": "se tiver empregado (FGTS 8% + INSS parte empregador)",
+      "fonte": "Caixa Econômica Federal | Legislação trabalhista e previdenciária",
+      "fonte_url": "https://www.caixa.gov.br/empresa/fgts-empresas/conectividade-social/Paginas/default.aspx"
+    },
+    {
+      "codigo": "RAIS_MEI",
+      "nome": "RAIS (Relação Anual de Informações Sociais)",
+      "periodicidade": "anual",
+      "prazo": "até 31/03 do ano seguinte (exercício 2025: até 31/03/2026)",
+      "sistema": "Portal Gov.br RAIS ou integrado ao eSocial",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "se tiver empregado (informações anuais sobre o vínculo empregatício)",
+      "fonte": "Ministério do Trabalho e Emprego | Gov.br RAIS",
+      "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/rais"
+    },
+    {
+      "codigo": "CAGED_ESOCIAL",
+      "nome": "CAGED (Cadastro Geral de Empregados e Desempregados) via eSocial",
+      "periodicidade": "por evento",
+      "prazo": "admissão: até o dia anterior ao início das atividades; demissão: até 1º dia útil seguinte",
+      "sistema": "eSocial (eventos S-2190 e S-2200/S-2299)",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "se tiver empregado (admissões, transferências e desligamentos)",
+      "fonte": "Portaria MTE nº 671/2021 | eSocial",
+      "fonte_url": "https://www.gov.br/esocial/pt-br"
+    },
+    {
+      "codigo": "LIVRO_CAIXA_MEI",
+      "nome": "Relatório Mensal de Receitas Brutas (Livro Caixa simplificado)",
+      "periodicidade": "mensal",
+      "prazo": "registro mensal obrigatório (guarda mínima 5 anos)",
+      "sistema": "Controle próprio ou sistema de gestão",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "sempre (controle de receitas e despesas para comprovação e declaração anual)",
+      "fonte": "Resolução CGSN nº 140/2018, art. 106 | Lei Complementar nº 123/2006",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm"
+    },
+    {
+      "codigo": "NF_E_DOCUMENTOS",
+      "nome": "Emissão de nota fiscal quando obrigatória + guarda de documentos",
+      "periodicidade": "contínua",
+      "prazo": "conforme legislação (federal/estadual/municipal) - guarda mínima 5 anos",
+      "sistema": "Sistema da prefeitura/estado (NFS-e, NF-e, NFC-e conforme atividade)",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "conforme atividade e tomador: obrigatório para PJ, órgãos públicos e optativo para PF (consultar legislação local)",
+      "fonte": "Lei Complementar nº 123/2006 | Legislação municipal/estadual | Sebrae",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm"
+    },
+    {
+      "codigo": "ALVARA_LICENCAS",
+      "nome": "Alvará de funcionamento e licenças específicas",
+      "periodicidade": "anual ou conforme validade",
+      "prazo": "renovação anual ou conforme prazo da licença (varia por município/atividade)",
+      "sistema": "Prefeitura municipal / órgãos reguladores (Anvisa, Corpo de Bombeiros, etc.)",
+      "documento_arrecadacao": "taxa municipal/estadual quando aplicável",
+      "quando_se_aplica": "conforme atividade e legislação municipal (algumas atividades dispensadas)",
+      "fonte": "Legislação municipal | Lei nº 13.874/2019 (Declaração de Liberdade Econômica)",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13874.htm"
+    }
+  ]
+}

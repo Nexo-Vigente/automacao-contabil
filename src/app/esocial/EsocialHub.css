@@ -1,0 +1,1718 @@
+/* e-Social — modo Hub (embedded) */
+
+.eso-hub-head .fis-toolbar {
+  width: 100%;
+  margin-left: 0;
+}
+
+.eso-page--hub {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+.eso-page--hub .eso-page--embedded .fis-header {
+  display: none;
+}
+
+.eso-page--hub .eso-page--embedded {
+  flex: 1 0 auto;
+  min-height: min-content;
+  display: flex;
+  flex-direction: column;
+  max-width: none;
+  width: 100%;
+  margin: 0;
+  padding: 8px 10px 12px;
+  box-sizing: border-box;
+}
+
+.eso-page--hub .eso-layout {
+  flex: 1 0 auto;
+  min-height: 0;
+  align-items: start;
+}
+
+.eso-page--hub .eso-layout--editor-full {
+  grid-template-columns: 1fr;
+}
+
+.eso-page--hub .eso-layout--editor-full .eso-sidebar {
+  display: none;
+}
+
+.eso-page--hub .eso-main {
+  min-width: 0;
+  width: 100%;
+}
+
+.eso-page--hub .eso-btn--primary {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+}
+
+.eso-mock-banner {
+  flex-shrink: 0;
+  margin: 0 0 12px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(34, 197, 94, 0.45);
+  background: rgba(34, 197, 94, 0.12);
+  color: var(--text-primary);
+}
+
+.eso-mock-banner strong {
+  display: block;
+  font-size: var(--fs-sm);
+  margin-bottom: 2px;
+  color: var(--success);
+}
+
+.eso-mock-banner p {
+  margin: 0;
+  font-size: var(--fs-sm);
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+.eso-mock-banner--alert {
+  border-color: rgba(245, 158, 11, 0.5);
+  background: rgba(245, 158, 11, 0.12);
+}
+
+/* ——— Envio — uma faixa + cards soltos, tipografia uniforme ——— */
+
+.eso-envio {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+  font-size: var(--fs-sm);
+  color: var(--text-primary);
+}
+
+/* Header Opção A — 2 faixas full-bleed */
+.eso-page--hub .eso-envio__header {
+  margin-left: -10px;
+  margin-right: -10px;
+  width: auto;
+}
+
+.eso-envio__header {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.eso-envio__toolbar {
+  margin: 0;
+  border-radius: 0;
+  border-left: none;
+  border-right: none;
+  border-top: none;
+  border-bottom: var(--strip-border);
+  padding: var(--strip-pad);
+  padding-left: 10px;
+  padding-right: 10px;
+  min-height: var(--strip-min-h);
+  background: var(--strip-bg-view);
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 12px;
+  overflow-x: auto;
+}
+
+.eso-envio__toolbar--nav {
+  background: var(--strip-bg-view);
+}
+
+.eso-envio__toolbar--status {
+  background: transparent;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.eso-envio__header + .sn-view-card,
+.eso-envio__corpo.sn-view-card {
+  margin-top: 0;
+}
+
+.eso-envio__title {
+  margin: 0;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--accent-text);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.eso-envio__toolbar .fis-toolbar__field--mes .fis-toolbar__select {
+  min-width: 6.5rem;
+}
+
+.eso-envio__toolbar .fis-toolbar__actions {
+  flex-shrink: 0;
+  margin-left: auto;
+  gap: 8px;
+}
+
+.eso-envio__toolbar .fis-btn {
+  font-size: var(--fs-sm);
+  white-space: nowrap;
+}
+
+.eso-envio__toolbar--status .ui-badge {
+  flex-shrink: 0;
+}
+
+.eso-zero-simple__summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--strip-gap);
+  margin-top: 8px;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.eso-zero-simple__summary strong { color: var(--accent-text); }
+
+.eso-zero-simple__details {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: var(--strip-border);
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.eso-zero-simple__details summary {
+  width: max-content;
+  cursor: pointer;
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+.eso-zero-receipt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--strip-gap);
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-top: var(--strip-border);
+  background: var(--bg-elevated);
+}
+
+.eso-zero-receipt__body {
+  display: grid;
+  min-width: 0;
+  gap: 2px;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.eso-zero-receipt__body strong { color: var(--text-primary); }
+
+.eso-zero-receipt__eyebrow {
+  color: var(--success-text, var(--accent-text));
+  font-weight: 600;
+}
+
+.eso-zero-receipt__actions {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: var(--strip-gap);
+}
+
+@media (max-width: 640px) {
+  .eso-zero-receipt {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .eso-zero-receipt__actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .eso-zero-receipt .fis-btn { width: 100%; }
+}
+
+/* Cálculo: faixa de input + card de tributos */
+.eso-calc {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.eso-calc-panel,
+.eso-calc-tributos,
+.eso-dom__fase {
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--border-solid, var(--border));
+  border-radius: var(--radius);
+  background: var(--bg-card);
+  font-size: var(--fs-sm);
+  box-sizing: border-box;
+}
+
+.eso-sec-head__title,
+.eso-calc-panel__title {
+  margin: 0;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--accent-text);
+  white-space: nowrap;
+  line-height: var(--ctrl-h);
+  height: var(--ctrl-h);
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Uma linha: título · valor · Calcular · badge */
+.eso-calc-panel__row--head {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 10px 12px;
+  margin-bottom: 0;
+  min-height: var(--ctrl-h);
+}
+
+.eso-calc-panel__valor {
+  width: 148px;
+  height: var(--ctrl-h);
+  min-height: var(--ctrl-h);
+  max-height: var(--ctrl-h);
+  font-size: var(--fs-sm);
+  line-height: 1.2;
+  padding: 0 8px;
+  box-sizing: border-box;
+  font-variant-numeric: tabular-nums;
+}
+
+.eso-calc-panel__row--head .fis-btn {
+  height: var(--ctrl-h);
+  min-height: var(--ctrl-h);
+  padding: 0 10px;
+  font-size: var(--fs-sm);
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.eso-calc-panel__row--head .ui-badge {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.eso-calc-panel__grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px 12px;
+  margin: 0;
+  padding: 0 0 12px;
+  border: none;
+  border-bottom: 1px solid var(--border-solid, var(--border));
+  font-size: var(--fs-sm);
+}
+
+.eso-calc-panel__grid span {
+  display: block;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  margin-bottom: 2px;
+}
+
+.eso-calc-panel__grid strong {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.eso-calc-panel__destaque strong {
+  color: var(--accent-text);
+}
+
+/* Um card só: resumo + IRRF (sem caixa aninhada) */
+.eso-calc-tributos {
+  padding: 0;
+  overflow: hidden;
+}
+
+.eso-calc-tributos .eso-calc-panel__grid {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border-solid, var(--border));
+}
+
+.eso-calc-tributos .eso-irrf {
+  margin: 0;
+  border: none;
+  border-radius: 0;
+}
+
+.eso-calc-tributos .eso-irrf__head {
+  padding: 8px 14px;
+}
+
+.eso-calc-tributos .eso-irrf__tab th,
+.eso-calc-tributos .eso-irrf__tab td {
+  padding-left: 14px;
+  padding-right: 14px;
+}
+
+@media (max-width: 900px) {
+  .eso-calc-panel__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .eso-envio__toolbar {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 560px) {
+  .eso-calc-panel__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .eso-calc-panel__row--head {
+    flex-wrap: wrap;
+  }
+}
+
+.eso-pipe__check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+}
+
+/* Badges — mesma escala do restante (--fs-sm) */
+.eso-envio .ui-badge,
+.eso-pipe .ui-badge,
+.eso-calc-panel .ui-badge,
+.eso-calc-tributos .ui-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  line-height: 1.3;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.eso-envio .ui-badge--ok,
+.eso-pipe .ui-badge--ok,
+.eso-calc-panel .ui-badge--ok,
+.eso-calc-tributos .ui-badge--ok {
+  color: var(--success);
+  background: var(--success-soft);
+  border-color: var(--success-border);
+}
+
+.eso-envio .ui-badge--warn,
+.eso-pipe .ui-badge--warn,
+.eso-calc-panel .ui-badge--warn {
+  color: var(--warning);
+  background: var(--warning-soft);
+  border-color: var(--warning-border);
+}
+
+.eso-envio .ui-badge--err,
+.eso-pipe .ui-badge--err,
+.eso-calc-panel .ui-badge--err {
+  color: var(--error);
+  background: var(--error-soft);
+  border-color: var(--error-border);
+}
+
+.eso-page--hub .eso-panel--editor {
+  margin-bottom: 24px;
+}
+
+.eso-page--hub .eso-btn--primary:hover:not(:disabled) {
+  background: var(--btn-primary-hover-bg);
+}
+
+.eso-mock-banner--alert strong {
+  color: var(--warning);
+}
+
+/* ——— Histórico pró-labore (estilo MIT no hub) ——— */
+
+.eso-historico {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 0 4px 16px;
+}
+
+.eso-historico__stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.eso-historico__count {
+  font-size: var(--fs-sm);
+  color: var(--text-tertiary);
+}
+
+.eso-historico .fis-card {
+  margin-bottom: 0;
+  width: 100%;
+}
+
+.eso-historico .apu-sec-title {
+  margin: 0;
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.eso-historico .apu-mit-lista__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: var(--card-head-border);
+}
+
+.eso-historico .apu-mit-tabela-wrap {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  overflow-x: auto;
+}
+
+.eso-historico .apu-tabela {
+  width: 100%;
+  min-width: 640px;
+}
+
+.eso-historico .apu-tabela thead {
+  background: var(--bg-well);
+}
+
+.eso-historico .apu-tabela th {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-tertiary);
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.eso-historico .apu-tabela td {
+  padding: 12px 14px;
+  font-size: var(--fs-md);
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.eso-historico .apu-tabela tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.eso-historico .apu-mit-row--sel td {
+  background: rgba(191, 161, 74, 0.1);
+}
+
+.eso-historico .apu-mit-row-acoes {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  flex-wrap: nowrap;
+}
+
+.eso-historico .apu-mit-detalhe {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: 8px;
+  background: var(--bg-well);
+  border: 1px solid var(--border);
+}
+
+.eso-historico .apu-transmit-detalhes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 10px 20px;
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+}
+
+.eso-historico .apu-transmit-detalhes li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.eso-historico .apu-transmit-detalhes span {
+  font-size: var(--fs-sm);
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.eso-historico .apu-transmit-detalhes strong {
+  font-size: var(--fs-lg);
+  color: var(--text-primary);
+  word-break: break-all;
+}
+
+.eso-historico .apu-modulo-card {
+  border: 1px solid rgba(191, 161, 74, 0.35);
+  background: var(--bg-card);
+}
+
+.eso-historico .apu-sec-sub {
+  margin: 0 0 14px;
+  font-size: var(--fs-lg);
+  color: var(--text-primary);
+}
+
+.eso-historico .apu-card-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--strip-gap-row) var(--strip-gap);
+}
+
+.eso-historico .apu-card-toolbar__info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 32px;
+}
+
+.eso-historico .apu-responsavel-linha {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.eso-historico .apu-card-toolbar__acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.eso-historico .fis-empty {
+  padding: 32px 20px;
+  text-align: center;
+  color: var(--text-tertiary);
+  font-size: var(--fs-md);
+}
+
+/* ——— Painel mensal de pró-labore / DCTFWeb — layout aprovado ——— */
+
+.eso-monthly {
+  width: 100%;
+  min-width: 0;
+  color: var(--text-primary);
+}
+
+.eso-monthly * {
+  box-sizing: border-box;
+}
+
+.eso-monthly__head p,
+.eso-monthly__section-title p,
+.eso-monthly__decision p,
+.eso-monthly__dctf p {
+  margin: 4px 0 0;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  line-height: 1.45;
+}
+
+.eso-monthly__card {
+  overflow: hidden;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+}
+
+.eso-monthly__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.eso-monthly__eyebrow {
+  display: block;
+  color: var(--accent-text);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+
+.eso-monthly__head h3 {
+  margin: 4px 0 5px;
+  color: var(--text-primary);
+  font-size: var(--fs-xl);
+  font-weight: 600;
+}
+
+.eso-monthly__mode {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+}
+
+.eso-monthly__mode label {
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.eso-monthly__mode select {
+  padding: 7px 10px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.eso-monthly__status {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+}
+
+.eso-monthly__status > div {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 3px;
+  padding: 12px 18px;
+  border-right: 1px solid var(--border-subtle);
+}
+
+.eso-monthly__status > div:last-child {
+  border-right: 0;
+}
+
+.eso-monthly__status small,
+.eso-monthly__register small,
+.eso-monthly__value small {
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+}
+
+.eso-monthly__status strong {
+  overflow: hidden;
+  color: var(--text-primary);
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.eso-monthly__dot {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  margin: 5px 0 0 -10px;
+  border-radius: 50%;
+  background: var(--warning);
+}
+
+.eso-monthly__dot--ok {
+  background: var(--success);
+}
+
+.eso-monthly__section-title {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 17px 20px 9px;
+}
+
+.eso-monthly__section-title h4,
+.eso-monthly__decision h4,
+.eso-monthly__dctf h4 {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: var(--fs-lg);
+  font-weight: 600;
+}
+
+.eso-monthly__section-title > span {
+  flex: 0 0 auto;
+  color: var(--accent-text);
+  font-size: var(--fs-sm);
+}
+
+.eso-monthly__partners {
+  display: grid;
+  gap: 7px;
+  padding: 0 20px;
+}
+
+.eso-monthly__partner {
+  display: grid;
+  grid-template-columns: 22px 34px minmax(180px, 1.8fr) minmax(100px, .8fr) minmax(135px, .9fr) auto;
+  align-items: center;
+  gap: 10px;
+  min-height: 61px;
+  padding: 9px 11px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius);
+  background: var(--bg-elevated);
+}
+
+.eso-monthly__partner--selected {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+}
+
+.eso-monthly__partner > input[type='checkbox'] {
+  accent-color: var(--accent);
+}
+
+.eso-monthly__avatar {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border: 1px solid var(--border-subtle);
+  border-radius: 50%;
+  background: var(--bg-card);
+  color: var(--accent-text);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+}
+
+.eso-monthly__partner-name,
+.eso-monthly__register,
+.eso-monthly__value {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.eso-monthly__partner-name strong {
+  overflow: hidden;
+  color: var(--text-primary);
+  font-size: var(--fs-md);
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.eso-monthly__partner-name small {
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+}
+
+.eso-monthly__register strong {
+  font-size: var(--fs-md);
+  font-weight: 600;
+}
+
+.eso-monthly__register .is-ok {
+  color: var(--success);
+}
+
+.eso-monthly__register .is-warning {
+  color: var(--warning);
+}
+
+.eso-monthly__value .ui-input {
+  width: 120px;
+  min-height: 30px;
+  padding: 6px 8px;
+  border-color: var(--accent-border);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-size: var(--fs-md);
+  font-variant-numeric: tabular-nums;
+}
+
+.eso-monthly__value .ui-input:disabled {
+  border-color: var(--border-solid);
+  color: var(--text-secondary);
+  opacity: .65;
+}
+
+.eso-monthly__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.eso-monthly__actions .fis-btn {
+  white-space: nowrap;
+}
+
+.eso-monthly__message {
+  margin: 0 20px 7px;
+  padding: 12px;
+  border: 1px dashed var(--border-solid);
+  border-radius: var(--radius);
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  text-align: center;
+}
+
+.eso-monthly__message--error {
+  border-color: var(--error-border);
+  background: var(--error-soft);
+  color: var(--error);
+}
+
+.eso-monthly__decision {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 15px 20px 17px;
+  padding: 13px 14px;
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+}
+
+.eso-monthly__decision-copy,
+.eso-monthly__dctf > div {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 11px;
+}
+
+.eso-monthly__icon {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--bg-card);
+  color: var(--accent-text);
+}
+
+.eso-monthly__icon--muted {
+  color: var(--text-secondary);
+}
+
+.eso-monthly__icon svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.eso-monthly__decision-actions {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 8px;
+}
+
+.eso-monthly__decision-actions .fis-btn--primary {
+  border-color: var(--btn-primary-bg);
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+}
+
+.eso-monthly__zero-note {
+  margin: 0;
+  padding: 7px 20px 0;
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+  text-align: right;
+}
+
+.eso-monthly__dctf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 13px 20px 17px;
+  padding: 12px 14px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  background: var(--bg-elevated);
+}
+
+.eso-monthly__dctf .ui-badge {
+  flex: 0 0 auto;
+}
+
+/* fechamento único da empresa: checklist dos sócios + guia da folha */
+.eso-monthly__fechamento {
+  display: grid;
+  gap: 12px;
+  margin: 13px 20px 17px;
+  padding: 13px 14px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  background: var(--bg-elevated);
+}
+
+.eso-monthly__fechamento-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.eso-monthly__fechamento h4 {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: var(--fs-lg);
+  font-weight: 600;
+}
+
+.eso-monthly__fechamento p {
+  margin: 4px 0 0;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  line-height: 1.45;
+}
+
+.eso-monthly__fechamento .ui-badge {
+  flex: 0 0 auto;
+}
+
+.eso-monthly__checklist {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0 0 0 45px;
+  list-style: none;
+}
+
+.eso-monthly__checklist li {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: var(--fs-sm);
+}
+
+.eso-monthly__checklist li > span {
+  width: 14px;
+  flex: 0 0 auto;
+  font-weight: 700;
+  color: var(--text-tertiary, var(--text-secondary));
+}
+
+.eso-monthly__checklist li.is-ok > span {
+  color: var(--success, var(--accent-text));
+}
+
+.eso-monthly__checklist strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.eso-monthly__checklist small {
+  color: var(--text-secondary);
+}
+
+.eso-monthly__checklist li.is-pending small {
+  color: var(--warning, var(--text-secondary));
+}
+
+.eso-monthly__guia {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-left: 45px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.eso-monthly__guia-copy {
+  display: grid;
+  min-width: 0;
+  gap: 3px;
+}
+
+.eso-monthly__guia-copy strong {
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.eso-monthly__guia-copy small {
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+}
+
+.eso-monthly__guia-copy small.is-warning {
+  color: var(--warning, var(--text-secondary));
+}
+
+@media (max-width: 760px) {
+  .eso-monthly__fechamento-head,
+  .eso-monthly__guia {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .eso-monthly__checklist,
+  .eso-monthly__guia {
+    margin-left: 0;
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .eso-monthly__partner {
+    grid-template-columns: 22px 34px minmax(0, 1fr) auto;
+  }
+
+  .eso-monthly__register,
+  .eso-monthly__value {
+    grid-column: 3;
+  }
+
+  .eso-monthly__actions {
+    grid-column: 4;
+    grid-row: 1 / span 3;
+  }
+}
+
+@media (max-width: 640px) {
+  .eso-monthly__head,
+  .eso-monthly__section-title,
+  .eso-monthly__decision,
+  .eso-monthly__dctf {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .eso-monthly__status {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .eso-monthly__status > div:nth-child(2) {
+    border-right: 0;
+  }
+
+  .eso-monthly__status > div:nth-child(-n + 2) {
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .eso-monthly__partner {
+    grid-template-columns: 22px 34px minmax(0, 1fr);
+  }
+
+  .eso-monthly__register,
+  .eso-monthly__value,
+  .eso-monthly__actions {
+    grid-column: 3;
+    grid-row: auto;
+  }
+
+  .eso-monthly__decision-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .eso-monthly__decision-actions .fis-btn {
+    width: 100%;
+  }
+
+  .eso-monthly__zero-note {
+    text-align: left;
+  }
+}
+
+.eso-page--hub .eso-toolbar {
+  margin-bottom: 16px;
+}
+
+.eso-page--hub .eso-main {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+}
+
+/* Empresa no eSocial — cadastro do empregador, uma vez por empresa */
+.eso-empresa {
+  margin-bottom: 14px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+}
+
+.eso-empresa__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.eso-empresa__titulo {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 11px;
+}
+
+.eso-empresa__titulo h4 {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: var(--fs-lg);
+  font-weight: 600;
+}
+
+.eso-empresa__titulo p,
+.eso-empresa__rodape p {
+  margin: 3px 0 0;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  line-height: 1.45;
+}
+
+.eso-empresa .ui-badge,
+.eso-monthly .ui-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  line-height: 1.3;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.eso-empresa .ui-badge--ok,
+.eso-monthly .ui-badge--ok {
+  border-color: var(--success-border);
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.eso-empresa .ui-badge--warn {
+  border-color: var(--warning-border);
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+.eso-empresa .ui-badge--err {
+  border-color: var(--error-border);
+  background: var(--error-soft);
+  color: var(--error);
+}
+
+.eso-empresa__resumo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  padding: 12px 20px 4px;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.eso-empresa__resumo strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.eso-empresa__tabelas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 6px 12px;
+  margin: 0;
+  padding: 10px 20px;
+  list-style: none;
+}
+
+.eso-empresa__tabelas li {
+  display: flex;
+  min-width: 0;
+}
+
+.eso-empresa__recusados {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin: 4px 20px 12px;
+  padding: 10px 14px;
+  border: 1px solid var(--error-border);
+  border-radius: var(--radius);
+  background: var(--error-soft);
+  color: var(--error);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.eso-empresa__verificado {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 16px;
+  margin: 4px 20px 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--success-border);
+  border-radius: var(--radius);
+  background: var(--success-soft);
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+}
+
+.eso-empresa__verificado strong {
+  flex-basis: 100%;
+  color: var(--success);
+}
+
+.eso-empresa__verificado p {
+  flex: 1 1 320px;
+  margin: 0;
+  line-height: 1.45;
+}
+
+/* cada evento do cadastro é um botão que abre os campos dele. */
+.eso-empresa__tabela {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 10px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  background: var(--bg-elevated);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.eso-empresa__tabela:hover,
+.eso-empresa__tabela:focus-visible {
+  border-color: var(--accent);
+  outline: none;
+}
+
+.eso-empresa__tabela--aberta {
+  border-color: var(--accent);
+  background: var(--accent-soft, var(--bg-elevated));
+}
+
+.eso-evento {
+  margin: 4px 20px 12px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius);
+  background: var(--bg-elevated);
+}
+
+.eso-evento__head,
+.eso-evento__rodape {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 16px;
+}
+
+.eso-evento__head {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.eso-evento__rodape {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.eso-evento__head h5 {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: var(--fs-md, var(--fs-sm));
+  font-weight: 600;
+}
+
+.eso-evento__head p,
+.eso-evento__rodape small,
+.eso-evento__recibo {
+  margin: 3px 0 0;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  line-height: 1.45;
+}
+
+.eso-evento__recibo {
+  padding: 8px 16px 0;
+}
+
+.eso-evento__head-acoes {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 8px;
+}
+
+.eso-evento__erros {
+  margin: 10px 16px 0;
+  padding: 10px 12px;
+  border: 1px solid var(--error-border);
+  border-radius: var(--radius);
+  background: var(--error-soft);
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+}
+
+.eso-evento__erros strong {
+  color: var(--error);
+}
+
+.eso-evento__erros p {
+  margin: 4px 0 0;
+  line-height: 1.45;
+}
+
+.eso-evento__campos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px 16px;
+  padding: 12px 16px;
+}
+
+.eso-evento__campo {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.eso-evento__campo label {
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.eso-evento__campo code,
+.eso-evento code {
+  color: var(--text-secondary);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.85em;
+  font-weight: 400;
+}
+
+.eso-evento__campo small {
+  color: var(--text-secondary);
+  font-size: var(--fs-xs, var(--fs-sm));
+  line-height: 1.4;
+}
+
+.eso-evento__fixo {
+  padding: 7px 10px;
+  border: 1px dashed var(--border-subtle);
+  border-radius: var(--radius);
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+}
+
+.eso-evento__xml {
+  margin: 0 16px 10px;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.eso-evento__xml summary {
+  cursor: pointer;
+}
+
+.eso-evento__xml pre {
+  max-height: 320px;
+  margin: 8px 0 0;
+  padding: 10px 12px;
+  overflow: auto;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 12px;
+  line-height: 1.45;
+  white-space: pre;
+}
+
+@media (max-width: 720px) {
+  .eso-evento__head,
+  .eso-evento__rodape {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+.eso-empresa__evento {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.eso-empresa__rodape {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 20px 14px;
+}
+
+.eso-empresa__rodape p {
+  margin: 0;
+}
+
+.eso-empresa__acoes {
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.eso-empresa__acoes .fis-btn {
+  white-space: nowrap;
+}
+
+.eso-empresa__acoes .fis-btn--primary,
+.eso-monthly__dctf .fis-btn--primary {
+  border-color: var(--btn-primary-bg);
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+}
+
+.eso-monthly__register small.is-ok {
+  color: var(--success);
+}
+
+.eso-monthly__dctf .eso-pipe__check {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  white-space: nowrap;
+}
+
+.eso-empdados__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-items: start;
+}
+
+.eso-empdados__span2 {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 760px) {
+  .eso-empresa__head,
+  .eso-empresa__rodape {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .eso-empresa__acoes {
+    justify-content: flex-start;
+  }
+
+  .eso-empdados__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ——— Histórico de folha ——— */
+.eso-folha {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.eso-folha__periodo {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.eso-folha__periodo .ui-input {
+  width: 150px;
+}
+
+.eso-folha__cota {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.eso-folha__aviso {
+  margin: 0;
+  padding: 10px 14px;
+  border: 1px solid var(--warning-border);
+  border-radius: var(--radius-md);
+  background: var(--warning-soft);
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.eso-folha__socio {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.eso-folha__socio-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 14px;
+  color: var(--text-primary);
+}
+
+.eso-folha__cpf,
+.eso-folha__msg {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.eso-folha__status {
+  margin-left: auto;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.eso-folha__status--concluido { color: var(--success); }
+.eso-folha__status--erro { color: var(--error); }
+.eso-folha__status--limite { color: var(--warning); }
+
+.eso-folha__num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.eso-folha__vazio td {
+  color: var(--text-tertiary);
+}
+
+.eso-folha__tabela tfoot td {
+  font-weight: 600;
+  border-top: 1px solid var(--border-solid);
+}
+
+/* Avisos do eSocial */
+.eso-avisos__vazio {
+  margin: 0;
+  padding: 14px;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.eso-avisos__lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.eso-avisos__item {
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--warning);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+}
+
+.eso-avisos__item--erro {
+  border-left-color: var(--error);
+}
+
+.eso-avisos__topo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.eso-avisos__meta {
+  font-size: var(--fs-xs, 12px);
+  color: var(--text-secondary);
+}
+
+.eso-avisos__msg {
+  margin: 8px 0;
+  font-size: var(--fs-sm);
+  color: var(--text-primary);
+}
+
+.eso-avisos__resolver {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.eso-avisos__resolver ul {
+  margin: 4px 0 4px 18px;
+  padding: 0;
+}
+
+.eso-avisos__resolver small {
+  display: block;
+  margin-top: 2px;
+}
+
+.eso-avisos .ui-badge--erro {
+  background: var(--error-soft);
+  color: var(--error);
+  border: 1px solid var(--error-border);
+}

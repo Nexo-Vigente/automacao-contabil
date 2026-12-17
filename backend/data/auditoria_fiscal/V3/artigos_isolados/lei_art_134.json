@@ -1,0 +1,75 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "134",
+  "metadata": {
+    "bloco_normativo": "regimes_diferenciados",
+    "tema": "Revisão periódica do Anexo VI",
+    "papel": "complementar_gate",
+    "camada": "beneficio_setorial",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "revisao_de_anexo",
+    "reducao_percentual": null,
+    "fator": null,
+    "objeto": "Revisão periódica do Anexo VI para inclusão de novas composições equivalentes às já contempladas.",
+    "efeito_credito": "nao_aplicavel_diretamente",
+    "producao_efeitos": "A lista pode ser revista a cada 120 dias por ato conjunto, sem prejuízo da avaliação quinquenal.",
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "É regra de governança do catálogo, não benefício autônomo nem autorização para inferir NCM. Somente ato conjunto válido pode incluir composição nova e apenas para as finalidades do art. 133, § 1º."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "134",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 134.\nSem prejuízo da avaliação quinquenal de que trata o Capítulo I do\nTítulo III do Livro III desta Lei Complementar, o Ministro de Estado da\nFazenda e o Comitê Gestor do IBS, ouvido o Ministério da Saúde,\nrevisarão, a cada 120 (cento e vinte) dias, por meio de ato conjunto, a\nlista de que trata o Anexo VI, tão somente para inclusão de composições\nde que trata o § 1º do art. 133 desta Lei Complementar inexistentes na\ndata de publicação da revisão anterior e que sirvam às mesmas\nfinalidades daquelas já contempladas.\nSeção VII\nDos Alimentos Destinados ao Consumo Humano"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [{"artigo":"126, § 3º","papel":"limite agregado de 0,02 p.p. para revisão excepcional"},{"artigo":"133, § 1º","papel":"objeto material das composições"}],
+    "regulamentar": ["Ato conjunto do Ministro da Fazenda e do Comitê Gestor do IBS, ouvido o Ministério da Saúde."]
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Composição inexistente na revisão anterior e destinada às mesmas finalidades das composições já contempladas no Anexo VI."],
+    "duvida": ["Composição anunciada ou tecnicamente semelhante, mas ainda não formalmente incluída por ato conjunto."],
+    "excluido": ["Exclusão ou substituição de item por esta via.", "Inclusão de medicamento ou produto fora das composições do art. 133, § 1º.", "Inclusão retroativa ou por mera analogia."],
+    "gates": ["Exigir ato conjunto publicado e vigente.", "Confirmar oitiva do Ministério da Saúde.", "Confirmar que a composição inexistia na revisão anterior e serve às mesmas finalidades.", "Observar o limite agregado do art. 126, § 3º."],
+    "estado": "documentado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Autoriza revisão do Anexo VI a cada 120 dias apenas para incluir composições novas de mesma finalidade.",
+    "explicacao_cliente": "O Anexo VI pode receber novas composições a cada 120 dias, mas apenas por ato conjunto oficial e para produtos novos com a mesma finalidade das composições já previstas. A revisão não autoriza enquadramento por semelhança antes da publicação.",
+    "documentos_para_confirmar": ["ato conjunto publicado", "data de vigência", "versão anterior e atual do Anexo VI", "NCM e finalidade da composição"],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material documental"],
+    "evidencias": ["LC 214/2025 compilada, arts. 126, § 3º; 133, § 1º; e 134"],
+    "decisoes": ["artigo complementar, sem fator próprio", "sem inclusão por analogia", "somente ato publicado altera catálogo"],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Levantar atos conjuntos posteriores à fonte local e suas vigências.",
+    "Controlar versões do Anexo VI antes de qualquer integração futura."
+  ]
+}

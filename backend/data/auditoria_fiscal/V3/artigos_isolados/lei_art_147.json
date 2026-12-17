@@ -1,0 +1,76 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "147",
+  "metadata": {
+    "bloco_normativo": "regimes_diferenciados",
+    "tema": "Regimes diferenciados e alíquota zero",
+    "papel": "ancora",
+    "camada": "beneficio_setorial",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "aliquota_zero",
+    "reducao_percentual": 100,
+    "fator": 0,
+    "objeto": "Tampões, absorventes, calcinhas absorventes e coletores menstruais classificados no código NCM/SH expresso.",
+    "efeito_credito": "adquirente_sem_credito_da_operacao_zerada_art_49_fornecedor_mantem_creditos_anteriores_art_52",
+    "producao_efeitos": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Tratamento preliminar extraído do inventário. Confirmar caput, parágrafos, remissões, vigência e efeito sobre créditos antes de promover o status."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "147",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 147.\nFicam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre\no fornecimento dos seguintes produtos de cuidados básicos à saúde\nmenstrual:\nI - tampões\nhigiênicos classificados no código 9619.00.00 da NCM/SH;\nII -\nabsorventes higiênicos internos ou externos, descartáveis ou\nreutilizáveis, e calcinhas absorventes classificados no código\n9619.00.00 da NCM/SH; e\nIII -\ncoletores menstruais classificados no código 9619.00.00 da NCM/SH.\nParágrafo\núnico. A redução de alíquotas prevista no caput deste\nartigo somente se aplica aos produtos de cuidados básicos à saúde\nmenstrual que atendam aos requisitos previstos em norma da Anvisa.\nSeção VI\nDos Produtos Hortícolas, Frutas e Ovos"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": ["9619.00.00"],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Produto de cuidado básico à saúde menstrual listado nos incisos e classificado no código 9619.00.00 da NCM/SH."],
+    "duvida": [],
+    "excluido": [],
+    "gates": ["Confirmar a natureza material do produto, além do código NCM/SH.", "Confirmar atendimento aos requisitos de norma da Anvisa."],
+    "estado": "auditado_com_gates_operacionais"
+  },
+  "pdf": {
+    "resumo_curto": "Zera IBS e CBS de produtos menstruais expressamente listados no código NCM/SH 9619.00.00 e conformes à Anvisa.",
+    "explicacao_cliente": "A alíquota zero depende do enquadramento material do produto e do cumprimento cumulativo dos requisitos legais; a classificação fiscal isolada não concede o benefício.",
+    "documentos_para_confirmar": ["Documento fiscal com NCM/SH 9619.00.00.", "Descrição que prove tratar-se de produto menstrual listado no artigo.", "Comprovação dos requisitos da norma Anvisa aplicável."],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria jurídica assistida"],
+    "evidencias": ["LC 214/2025 compilada, arts. 49, 52 e 147.", "LC 227/2026 oficial."],
+    "decisoes": ["Fator 0 somente após confirmação cumulativa dos gates do artigo.", "O adquirente não se credita da operação zerada (art. 49); o fornecedor mantém créditos anteriores (art. 52)."],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Integração técnica futura somente após autorização expressa.",
+    "Detalhar a norma Anvisa aplicável e sua evidência operacional.",
+    "Não incluir fraldas, cueiros e outros produtos do mesmo NCM que não sejam os produtos menstruais enumerados."
+  ]
+}

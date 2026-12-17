@@ -1,0 +1,170 @@
+PLP nº 248/2026 — ressarcimento instantâneo de IBS e CBS
+Fonte: inteiro teor oficial
+URL: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3177432
+Página oficial: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2645664
+Data: 2026-09-03
+
+Apresentação: 03/09/2026 10:39:32.243 - Mesa
+PLP n.248/2026
+PROJETO DE LEI COMPLEMENTAR Nº _____, DE 2026
+(Do Sr. BIBO NUNES)
+Altera a Lei Complementar nº 214, de 16 de
+janeiro de 2025, para dispor sobre o
+ressarcimento instantâneo do Imposto sobre
+Bens e Serviços (IBS) e da Contribuição Social
+sobre Bens e Serviços (CBS), no mesmo prazo
+e na mesma sistemática em que ocorre o
+recolhimento dos tributos.
+O CONGRESSO NACIONAL decreta:
+Art. 1º O art. 39 da Lei Complementar nº 214, de 16 de janeiro de
+2025, passa a vigorar com a seguinte redação:
+"Art. 39. O contribuinte do IBS e da CBS que apurar saldo a
+recuperar na forma do art. 45 ao final do período de apuração terá direito
+ao ressarcimento integral ou parcial, de forma instantânea, no mesmo
+prazo e na mesma sistemática em que ocorre o recolhimento dos tributos,
+inclusive na liquidação financeira da operação (split payment), de que
+tratam os arts. 31 a 35 desta Lei Complementar, mediante solicitação
+eletrônica fundamentada.
+§ 1º A solicitação de que trata o caput deste artigo será realizada
+por meio de sistema eletrônico próprio, com a devida fundamentação, e
+será processada de forma automatizada pelo Comitê Gestor do IBS, em
+relação ao IBS, e pela Receita Federal do Brasil, em relação à CBS.
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD268955504800
+Assinado eletronicamente pelo(a) Dep. Bibo Nunes
+Apresentação: 03/09/2026 10:39:32.243 - Mesa
+§ 2º Na hipótese de recolhimento na liquidação financeira da
+PLP n.248/2026
+operação, o valor do saldo a recuperar será compensado automaticamente
+com os débitos de IBS e de CBS do contribuinte na mesma liquidação, e a
+diferença, se houver, será devolvida na conta bancária indicada pelo
+contribuinte naquele mesmo ciclo de liquidação.
+§ 3º Caso o ressarcimento não seja solicitado ou a solicitação seja
+parcial, o valor remanescente do saldo a recuperar constituirá crédito do
+contribuinte, o qual poderá ser utilizado para compensação ou ressarcido
+em períodos posteriores.
+§ 4º Se não houver manifestação do Comitê Gestor do IBS ou da
+Receita Federal do Brasil no prazo de 7 (sete) dias contado da solicitação,
+o crédito será ressarcido ao contribuinte nos 7 (sete) dias subsequentes.
+§ 5º Caso seja iniciado procedimento de fiscalização relativo ao
+pedido de ressarcimento, serão suspensos os prazos, e os créditos
+homologados serão ressarcidos em até 7 (sete) dias contados da
+conclusão da fiscalização.
+§ 6º O procedimento de fiscalização de que trata o § 5º deste artigo
+não poderá estender-se por mais de 360 (trezentos e sessenta) dias.
+§ 7º O ressarcimento efetuado nos termos deste artigo não afasta a
+possibilidade de fiscalização posterior dos créditos ressarcidos nem
+prejudica a conclusão do procedimento de que trata o § 6º deste artigo.
+§ 8º Os prazos de que trata este artigo serão suspensos, por até 5
+(cinco) anos, não aplicado o disposto no § 9º deste artigo, caso o
+contribuinte realize a opção:
+I - pelo Simples Nacional ou pelo MEI, exceto na hipótese de que
+trata o § 3º do art. 41 desta Lei Complementar; ou
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD268955504800
+Assinado eletronicamente pelo(a) Dep. Bibo Nunes
+Apresentação: 03/09/2026 10:39:32.243 - Mesa
+II - por não ser contribuinte de IBS e de CBS, nas hipóteses
+PLP n.248/2026
+autorizadas nesta Lei Complementar.
+§ 9º Na hipótese de descumprimento do prazo de devolução
+previsto nos §§ 2º e 4º deste artigo, o valor do saldo credor será corrigido
+diariamente pela taxa Selic a partir do primeiro dia do prazo para devolução
+até o dia anterior ao do efetivo ressarcimento.
+§ 10. O regulamento disporá sobre o sistema eletrônico de que trata
+o § 1º deste artigo, inclusive quanto à forma de devolução na liquidação
+financeira, que não poderá ocorrer em prazo superior ao do recolhimento
+dos tributos pelo contribuinte." (NR)
+Art. 2º Ficam revogados o art. 40 da Lei Complementar nº 214, de 16
+de janeiro de 2025, e o inciso II do art. 471-C da Lei Complementar nº 214,
+de 16 de janeiro de 2025, acrescentado pela Lei Complementar nº 227, de
+13 de janeiro de 2026.
+Art. 3º O Poder Executivo, no prazo de 90 (noventa) dias contados
+da publicação desta Lei Complementar, alterará o Decreto nº 12.955, de 29
+de abril de 2026, para adequá-lo ao disposto no art. 39 da Lei
+Complementar nº 214, de 16 de janeiro de 2025, com a redação dada pelo
+art. 1º desta Lei Complementar.
+Art. 4º Esta Lei Complementar entra em vigor na data de sua
+publicação.
+JUSTIFICAÇÃO
+A presente proposição tem por finalidade assegurar ao contribuinte
+do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre
+Bens e Serviços (CBS) o ressarcimento de seu saldo credor de forma
+instantânea, no mesmo prazo e na mesma sistemática em que ocorre o
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD268955504800
+Assinado eletronicamente pelo(a) Dep. Bibo Nunes
+Apresentação: 03/09/2026 10:39:32.243 - Mesa
+recolhimento dos tributos, eliminando a demora hoje imposta pelo regime
+PLP n.248/2026
+de prazos de até cento e oitenta dias previsto no art. 39 da Lei
+Complementar nº 214, de 16 de janeiro de 2025.
+O Brasil construiu, no âmbito da reforma tributária sobre o consumo,
+um dos sistemas eletrônicos de arrecadação mais robustos do mundo, o
+split payment, mecanismo que vincula o pagamento do IBS e da CBS
+diretamente à liquidação financeira da operação, segregando e recolhendo
+o valor devido no momento em que a transação é realizada, nos termos dos
+arts. 31 a 35 da Lei Complementar nº 214, de 2025. Segundo o Ministério
+da Fazenda, o novo sistema de arrecadação será cento e setenta vezes
+maior que o Pix, processando cerca de setenta bilhões de documentos
+fiscais por ano, e já exigiu investimento de R$ 2 bilhões do referido
+Ministério para sua estruturação, de acordo com o Valor Econômico,
+publicado em 9 de julho de 2026. A magnitude do investimento público e a
+capacidade tecnológica do sistema demonstram que o Estado brasileiro
+dispõe de infraestrutura eletrônica plenamente apta a apurar, validar e
+devolver créditos tributários com a mesma celeridade com que os recolhe.
+A assimetria entre a velocidade da cobrança e a lentidão da
+devolução revela-se ainda mais injusta quando confrontada com o quadro
+fiscal e empresarial atual. A arrecadação federal bateu recorde histórico,
+somando R$ 264,4 bilhões apenas em junho de 2026, com alta real de
+7,72% em relação ao mesmo mês do ano anterior, e o primeiro semestre de
+2026 fechou em R$ 1,587 trilhão, o maior valor da série histórica para o
+período, de acordo com o Ministério da Fazenda, publicado em 30 de julho
+de 2026. Em contraste, o setor produtivo enfrenta o maior nível de
+insolvência já registrado: o Brasil alcançou 7.980 empresas em recuperação
+judicial em junho de 2026, alta de 21,2% em doze meses, movimento
+puxado justamente pelos juros elevados que pressionam o fluxo de caixa
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD268955504800
+Assinado eletronicamente pelo(a) Dep. Bibo Nunes
+Apresentação: 03/09/2026 10:39:32.243 - Mesa
+das companhias, de acordo com o Monitor RGF Bizdoc, publicado em 6 de
+PLP n.248/2026
+agosto de 2026.
+A carga tributária brasileira atingiu 32,4% do Produto Interno Bruto
+em 2025, o maior valor da série histórica, conforme estimativa do Tesouro
+Nacional, publicada em 10 de abril de 2026, e a alíquota de referência do
+novo imposto sobre o consumo foi estimada pelo Comitê Gestor do IBS em
+aproximadamente 28%, o que tornaria o IVA brasileiro o maior do mundo,
+de acordo com o Comitê Gestor do IBS, publicado em 5 de agosto de 2026.
+Nesse cenário, a taxa básica de juros permanece em patamar de 14,25%
+ao ano, com projeção de 14% para o exercício de 2026, conforme o Boletim
+Focus, publicado em 10 de julho de 2026, o que encarece o crédito e eleva
+o custo do capital de giro das empresas, especialmente daquelas de menor
+porte, que dependem de financiamento e pagam spreads mais altos.
+A retenção do valor do crédito tributário por prazo de até cento e
+oitenta dias, enquanto o Estado dispõe de sistema eletrônico apto a
+recolher o tributo no momento da liquidação da operação, transfere ao
+empresário o custo financeiro de um dinheiro que não lhe pertence, mas
+que foi retirado de seu caixa. O custo anual de manutenção do Pix,
+estimado pelo Banco Central em cerca de R$ 55 milhões, de acordo com o
+Banco Central, publicado em 4 de outubro de 2024, evidencia que a
+infraestrutura eletrônica de pagamentos já consolidada no país é operada
+com eficiência e segurança, o que reforça a viabilidade técnica da
+devolução instantânea dos créditos tributários no mesmo ciclo em que
+ocorre o recolhimento. A presente proposição, portanto, restaura a simetria
+entre a cobrança e a devolução: recolheu-se na liquidação financeira,
+devolve-se na liquidação; recolheu-se no ciclo mensal, devolve-se no
+mesmo ciclo. Para tanto, o art. 3º determina ao Poder Executivo que altere
+o Decreto nº 12.955, de 29 de abril de 2026, que regulamenta a CBS,
+adequando-o ao novo regime de ressarcimento instantâneo, de modo a
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD268955504800
+Assinado eletronicamente pelo(a) Dep. Bibo Nunes
+Apresentação: 03/09/2026 10:39:32.243 - Mesa
+conferir eficácia operacional imediata à norma. Diante desse quadro
+PLP n.248/2026
+altamente prejudicial ao empresário brasileiro, fica difícil manter um negócio
+aberto e gerando empregos e renda. Este projeto busca corrigir uma das
+injustiças tributárias, que é o governo pegar dinheiro que não é dele e,
+mesmo diante de um sistema eletronicamente robusto, demorar para
+ressarcir, prejudicando o fluxo de caixa do empresário.
+Sala das Sessões, em de de 2026.
+Deputado BIBO NUNES
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD268955504800
+Assinado eletronicamente pelo(a) Dep. Bibo Nunes

@@ -1,0 +1,88 @@
+{
+  "_doc": "Registro FECHADO de tipos de fato. Tipo fora desta lista lança erro no coletor. `disponivel_hoje: false` significa que o sistema não coleta esse fato — a exigência que depende dele sai `condicionado` com o documento nomeado, que é a resposta honesta.",
+  "_forcas": "prova > indicio > declaracao. Exigência com forca_minima 'prova' não é satisfeita por indício.",
+
+  "fatos": [
+    { "id": "ncm", "rotulo": "NCM do item", "forca_maxima": "indicio",
+      "origem_runtime": "xml_nfe", "documento_que_prova": null, "disponivel_hoje": true,
+      "nota": "A constituição diz: evidencia_de_triagem_nao_concede_direito." },
+
+    { "id": "nbs", "rotulo": "NBS do serviço", "forca_maxima": "indicio",
+      "origem_runtime": "nfse", "documento_que_prova": null, "disponivel_hoje": true },
+
+    { "id": "cclasstrib", "rotulo": "Classificação tributária da operação", "forca_maxima": "indicio",
+      "origem_runtime": "documento_fiscal", "documento_que_prova": null, "disponivel_hoje": true,
+      "nota": "Propõe a hipótese jurídica; operação e requisitos legais confirmam o tratamento." },
+
+    { "id": "codigo_servico", "rotulo": "Código de serviço municipal", "forca_maxima": "indicio",
+      "origem_runtime": "nfse", "documento_que_prova": null, "disponivel_hoje": true },
+
+    { "id": "item_lc116", "rotulo": "Item da lista da LC 116", "forca_maxima": "indicio",
+      "origem_runtime": "nfse", "documento_que_prova": null, "disponivel_hoje": true },
+
+    { "id": "cnae_estabelecimento", "rotulo": "CNAE do cadastro", "forca_maxima": "indicio",
+      "origem_runtime": "cadastro_empresa", "documento_que_prova": null, "disponivel_hoje": true,
+      "nota": "evidencia_de_atividade_nao_concede_direito." },
+
+    { "id": "cnae_nota", "rotulo": "CNAE informado na nota", "forca_maxima": "indicio",
+      "origem_runtime": "nfse", "documento_que_prova": null, "disponivel_hoje": true },
+
+    { "id": "cnae_operacao_identificado", "rotulo": "CNAE operacional compatível com o serviço e o cadastro ativo", "forca_maxima": "indicio",
+      "origem_runtime": "identificacao_operacional_v3", "documento_que_prova": null, "disponivel_hoje": true,
+      "nota": "Interseção entre o serviço documental e os CNAEs ativos; propõe hipótese jurídica, não concede direito." },
+
+    { "id": "identificacao_operacional_aplicada", "rotulo": "Código de serviço processado pela camada de identificação operacional", "forca_maxima": "prova",
+      "origem_runtime": "identificacao_operacional_v3", "documento_que_prova": null, "disponivel_hoje": true,
+      "nota": "Impede que código municipal genérico seja reutilizado diretamente como hipótese jurídica." },
+
+    { "id": "cfop", "rotulo": "CFOP da operação", "forca_maxima": "indicio",
+      "origem_runtime": "xml_nfe", "documento_que_prova": null, "disponivel_hoje": true,
+      "nota": "evidencia_do_sentido_e_natureza_documental_nao_concede_direito." },
+
+    { "id": "descricao_item", "rotulo": "Descrição do item no documento", "forca_maxima": "indicio",
+      "origem_runtime": "xml_nfe", "documento_que_prova": null, "disponivel_hoje": true,
+      "nota": "evidencia_necessaria_mas_nao_suficiente." },
+
+    { "id": "valor_item", "rotulo": "Valor do item", "forca_maxima": "prova",
+      "origem_runtime": "xml_nfe", "documento_que_prova": null, "disponivel_hoje": true },
+
+    { "id": "familia_operacao_documental", "rotulo": "Família documental da operação", "forca_maxima": "prova",
+      "origem_runtime": "camada_fiscal_v3", "documento_que_prova": null, "disponivel_hoje": true,
+      "nota": "Restringe o universo de normas antes da candidatura; não concede tratamento tributário." },
+
+    { "id": "competencia", "rotulo": "Competência da operação", "forca_maxima": "prova",
+      "origem_runtime": "xml_nfe", "documento_que_prova": null, "disponivel_hoje": true },
+
+    { "id": "destinatario_tipo", "rotulo": "Destinatário é PF ou PJ", "forca_maxima": "prova",
+      "origem_runtime": "xml_nfe", "documento_que_prova": null, "disponivel_hoje": true },
+
+    { "id": "destinatario_regime", "rotulo": "Regime tributário do destinatário", "forca_maxima": "indicio",
+      "origem_runtime": "cadastro_empresa", "documento_que_prova": "consulta_cnpj", "disponivel_hoje": true },
+
+    { "id": "socio_pessoa_juridica", "rotulo": "Existe sócio pessoa jurídica no quadro societário",
+      "forca_maxima": "indicio", "origem_runtime": "empresa_socios",
+      "documento_que_prova": "contrato_social_consolidado", "disponivel_hoje": true,
+      "nota": "Derivável da qualificação do sócio, mas a qualificação é proxy — por isso indício, não prova. Exigência que pede prova continuará condicionada." },
+
+    { "id": "habilitacao_conselho", "rotulo": "Sócios com habilitação em conselho profissional",
+      "forca_maxima": "prova", "origem_runtime": null,
+      "documento_que_prova": "certidao_conselho_profissional", "disponivel_hoje": false,
+      "nota": "O sistema NÃO coleta. Exigências que dependem disso saem condicionadas com o documento nomeado." },
+
+    { "id": "socia_de_outra_pj", "rotulo": "A empresa é sócia de outra pessoa jurídica",
+      "forca_maxima": "prova", "origem_runtime": null,
+      "documento_que_prova": "quadro_societario_receita", "disponivel_hoje": false },
+
+    { "id": "atividade_diversa_habilitacao", "rotulo": "Exerce atividade diversa da habilitação dos sócios",
+      "forca_maxima": "prova", "origem_runtime": null,
+      "documento_que_prova": "contrato_social_consolidado", "disponivel_hoje": false },
+
+    { "id": "servico_prestado_pelos_socios", "rotulo": "Serviço da atividade-fim prestado diretamente pelos sócios",
+      "forca_maxima": "prova", "origem_runtime": null,
+      "documento_que_prova": "declaracao_do_contribuinte", "disponivel_hoje": false },
+
+    { "id": "segregacao_documental", "rotulo": "O documento fiscal segrega os tratamentos",
+      "forca_maxima": "prova", "origem_runtime": "xml_nfe",
+      "documento_que_prova": "documento_fiscal_segregado", "disponivel_hoje": true }
+  ]
+}

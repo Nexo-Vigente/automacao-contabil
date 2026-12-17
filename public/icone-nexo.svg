@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Nexo Vigente</title>
+  <rect width="64" height="64" rx="14" fill="#174A4E"/>
+  <path d="M17.5 46V18h4.2l14.6 21.2V18h4.2v28h-4.2L21.7 24.8V46z" fill="#FFFFFF"/>
+  <circle cx="47.8" cy="43.2" r="3.6" fill="#C06B3E"/>
+</svg>

@@ -1,0 +1,674 @@
+{
+  "tema": "NBS → redutor LC 214 (serviço)",
+  "tarefa": "T-REF86",
+  "gerado_em": "2026-07-31",
+  "fonte": "LC_214_2025.txt (Anexos II educação · III saúde · X produções · XI soberania/TI)",
+  "meta": {
+    "total_prefixos": 82,
+    "total_nbs": 82
+  },
+  "cobertura": {
+    "II": {
+      "itens": 9,
+      "esperados": 9,
+      "nbs": 7,
+      "redutor": "reducao_60",
+      "perfil": "educacao_art129",
+      "itens_sem_nbs": [],
+      "itens_ncm_produto": []
+    },
+    "III": {
+      "itens": 30,
+      "esperados": 30,
+      "nbs": 21,
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "itens_sem_nbs": [],
+      "itens_ncm_produto": []
+    },
+    "X": {
+      "itens": 57,
+      "esperados": 57,
+      "nbs": 47,
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "itens_sem_nbs": [],
+      "itens_ncm_produto": [
+        42,
+        43,
+        44,
+        45
+      ]
+    },
+    "XI": {
+      "itens": 44,
+      "esperados": 44,
+      "nbs": 7,
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "itens_sem_nbs": [],
+      "itens_ncm_produto": [
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8",
+        "2.9",
+        "2.10",
+        "2.11",
+        "2.12",
+        "2.13",
+        "2.14",
+        "2.15",
+        "2.16",
+        "2.17",
+        "2.18",
+        "2.19",
+        "2.20",
+        "2.21",
+        "2.22",
+        "2.23",
+        "2.24",
+        "2.25",
+        "2.26",
+        "2.27",
+        "2.28",
+        "2.29",
+        "2.30"
+      ],
+      "itens_pendente_classificacao": [
+        "1.6",
+        "1.7",
+        "1.8",
+        "1.9",
+        "1.10",
+        "1.11",
+        "1.12"
+      ],
+      "itens_vetado": [
+        "1.4",
+        "1.5"
+      ],
+      "nota": "Folhas 1.1–1.14 = serviço (NBS); 2.1–2.30 = bem (NCM). Pendente/VETADO sem código = justificado, não órfão."
+    }
+  },
+  "por_prefixo": {
+    "11103": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 1
+    },
+    "11106": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 47
+    },
+    "12203": {
+      "redutor": "reducao_60",
+      "perfil": "educacao_art129",
+      "anexo": "II",
+      "artigo": "129",
+      "item": 5
+    },
+    "12204": {
+      "redutor": "reducao_60",
+      "perfil": "educacao_art129",
+      "anexo": "II",
+      "artigo": "129",
+      "item": 6
+    },
+    "12302": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 27
+    },
+    "111034": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 8
+    },
+    "111064": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 15
+    },
+    "118066": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 22
+    },
+    "122011": {
+      "redutor": "reducao_60",
+      "perfil": "educacao_art129",
+      "anexo": "II",
+      "artigo": "129",
+      "item": 1
+    },
+    "11103360": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 7
+    },
+    "11106360": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 14
+    },
+    "12301990": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 29
+    },
+    "101057000": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 56
+    },
+    "111031000": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 2
+    },
+    "111033100": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 3
+    },
+    "111033200": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 4
+    },
+    "111033400": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 5
+    },
+    "111033500": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 6
+    },
+    "111034200": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 46
+    },
+    "111061000": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 9
+    },
+    "111063100": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 10
+    },
+    "111063200": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 11
+    },
+    "111063400": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 12
+    },
+    "111063500": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 13
+    },
+    "111064200": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 48
+    },
+    "111071000": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 16
+    },
+    "111073100": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 17
+    },
+    "111073200": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 18
+    },
+    "111074000": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 19
+    },
+    "115012000": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "1.1"
+    },
+    "115029000": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "1.2"
+    },
+    "115100000": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "1.3"
+    },
+    "117041000": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 20
+    },
+    "117042000": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 21
+    },
+    "118023000": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "1.5"
+    },
+    "118029000": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "1.4"
+    },
+    "118053200": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 41
+    },
+    "120013500": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "1.13"
+    },
+    "120018300": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "1.14"
+    },
+    "122012000": {
+      "redutor": "reducao_60",
+      "perfil": "educacao_art129",
+      "anexo": "II",
+      "artigo": "129",
+      "item": 2
+    },
+    "122013000": {
+      "redutor": "reducao_60",
+      "perfil": "educacao_art129",
+      "anexo": "II",
+      "artigo": "129",
+      "item": 3
+    },
+    "122020000": {
+      "redutor": "reducao_60",
+      "perfil": "educacao_art129",
+      "anexo": "II",
+      "artigo": "129",
+      "item": 4
+    },
+    "122051300": {
+      "redutor": "reducao_60",
+      "perfil": "educacao_art129",
+      "anexo": "II",
+      "artigo": "129",
+      "item": 7
+    },
+    "123011100": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 1
+    },
+    "123011200": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 2
+    },
+    "123011300": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 3
+    },
+    "123011400": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 4
+    },
+    "123011500": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 5
+    },
+    "123011900": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 6
+    },
+    "123012100": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 7
+    },
+    "123012200": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 8
+    },
+    "123012300": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 9
+    },
+    "123019100": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 10
+    },
+    "123019200": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 11
+    },
+    "123019300": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 12
+    },
+    "123019400": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 13
+    },
+    "123019500": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 14
+    },
+    "123019600": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 15
+    },
+    "123019700": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 16
+    },
+    "123019800": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 17
+    },
+    "123019900": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 18
+    },
+    "125011100": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 23
+    },
+    "125011200": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 24
+    },
+    "125012100": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 25
+    },
+    "125012200": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 26
+    },
+    "125013100": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 27
+    },
+    "125013200": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 28
+    },
+    "125013300": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 29
+    },
+    "125013400": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 30
+    },
+    "125013500": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 31
+    },
+    "125013600": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 32
+    },
+    "125013700": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 33
+    },
+    "125015000": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 34
+    },
+    "125019000": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 35
+    },
+    "125021000": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 36
+    },
+    "125022000": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 37
+    },
+    "125023000": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 55
+    },
+    "125029000": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 57
+    },
+    "125031000": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 38
+    },
+    "125032000": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 39
+    },
+    "125041100": {
+      "redutor": "reducao_60",
+      "perfil": "producoes_artisticas_art139",
+      "anexo": "X",
+      "artigo": "139",
+      "item": 40
+    },
+    "126030000": {
+      "redutor": "reducao_60",
+      "perfil": "saude_art130",
+      "anexo": "III",
+      "artigo": "130",
+      "item": 30
+    }
+  }
+}

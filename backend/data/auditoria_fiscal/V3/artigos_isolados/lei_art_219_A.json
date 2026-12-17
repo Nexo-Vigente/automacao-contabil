@@ -1,0 +1,76 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "219-A",
+  "metadata": {
+    "bloco_normativo": "servicos_financeiros",
+    "tema": "Programas de fidelização",
+    "papel": "base_calculo_vedacao_credito",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "base_calculo_vedacao_credito",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": ["IBS", "CBS"],
+    "observacao": "Na administração de programas de fidelização, a base do período é o valor dos pontos emitidos menos os valores pagos no resgate e os valores ressarcidos por pontos não utilizados que tenham sido computados como receita. O adquirente dos pontos não tem crédito. Programas próprios também entram, com dedução dos pontos usados como contraprestação conforme o art. 12, § 4º, III."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, com inclusão pela Lei Complementar 227/2026",
+      "artigo": "219-A",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 219-A. A administração de programas de fidelização será tributada na forma deste artigo, hipótese em que: I - a base de cálculo do IBS e da CBS corresponderá, a cada período de apuração, ao valor dos pontos emitidos, deduzidos os valores pagos no resgate dos pontos e os ressarcidos por pontos não utilizados computados como receita; II - o adquirente dos pontos não terá direito ao crédito de IBS e de CBS. Parágrafo único. O regime específico de que trata este artigo aplica-se inclusive aos programas de fidelidade próprios em que os pontos sejam utilizados como contraprestação no fornecimento de bens e serviços pelo próprio emissor dos pontos, hipótese em que os pontos utilizados como contraprestação serão deduzidos da base de cálculo tendo por base o valor considerado na fixação da base de cálculo do IBS e da CBS na operação, nos termos do inciso III do § 4º do art. 12 desta Lei Complementar. (Incluído pela Lei Complementar nº 227, de 2026)"
+    ],
+    "alerta_consolidacao": "Dispositivo incluído pela LC 227/2026; não confundir programa de fidelização com antecipação de recebíveis disciplinada no art. 219.",
+    "correlacionada": ["Art. 12, § 4º, III"],
+    "regulamentar": []
+  },
+  "codigos_expressos": {"ncm": [], "nbs": [], "cnae": [], "cclasstrib": []},
+  "mapa_operacional": {
+    "entra": [
+      "Administração de programa de fidelização com emissão e resgate de pontos.",
+      "Programa próprio em que pontos sejam contraprestação de fornecimento do emissor."
+    ],
+    "duvida": ["Mensuração depende da trilha por período entre pontos emitidos, resgatados, ressarcidos e reconhecidos como receita."],
+    "excluido": ["Adquirente dos pontos não pode apropriar crédito de IBS ou CBS."],
+    "gates": [
+      "Conciliar quantidade e valor dos pontos por evento e período.",
+      "Comprovar pagamentos de resgate e ressarcimentos já reconhecidos como receita.",
+      "No programa próprio, vincular o valor deduzido à base da operação do art. 12, § 4º, III."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Programa de fidelização tributa pontos emitidos líquidos dos resgates e ressarcimentos admitidos, sem crédito para quem adquire os pontos.",
+    "explicacao_cliente": "O art. 219-A cria fórmula própria por período para programas de fidelização e inclui programas próprios. A apuração exige conciliação completa dos pontos e o adquirente não recebe crédito.",
+    "documentos_para_confirmar": ["Regulamento do programa, razão de pontos emitidos e resgatados, pagamentos, ressarcimentos, reconhecimento contábil e operações pagas com pontos."],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação dos eventos e registros do programa."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material"],
+    "evidencias": ["LC 214/2025 compilada e inclusão expressa pela LC 227/2026, fontes oficiais consultadas em 2026-08-19."],
+    "decisoes": [
+      "Base é uma reconciliação monetária periódica dos pontos, não o faturamento bruto geral da empresa.",
+      "A vedação de crédito do adquirente é expressa e o programa próprio usa a referência de valor do art. 12, § 4º, III.",
+      "O artigo não fixa percentual de alíquota."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Definir modelo contábil de conciliação de pontos e documentos mínimos antes do motor.",
+    "Manter fora do motor até revisão humana e autorização expressa."
+  ]
+}

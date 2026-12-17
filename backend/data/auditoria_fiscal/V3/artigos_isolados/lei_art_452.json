@@ -1,0 +1,125 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "452",
+  "metadata": {
+    "bloco_normativo": "zona_franca_manaus",
+    "tema": "Zona Franca de Manaus",
+    "papel": "complementar_gate",
+    "camada": "territorial",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "limitacao_creditos_presumidos_zfm",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Créditos dos arts. 444, 447, 449 e 450 só compensam o próprio IBS/CBS, sem compensação cruzada ou ressarcimento, por cinco anos."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "452",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 452. Os\ncréditos presumidos de IBS e de CBS estabelecidos pelos arts. 444, 447,\n449 e 450 desta Lei Complementar somente poderão ser utilizados para\ncompensação, respectivamente, com o valor do IBS e da CBS devidos pelo\ncontribuinte, vedada a compensação com outros tributos e o ressarcimento\nem dinheiro.\nParágrafo\núnico. O direito à utilização dos créditos presumidos de que trata o\ncaput extingue-se após 5 (cinco) anos, contados do primeiro\ndia do mês subsequente àquele em que ocorrer sua apropriação."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "artigo": "444",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra os requisitos materiais, territoriais e documentais do art. 452."
+    ],
+    "duvida": [
+      "Operação sem prova territorial/documental suficiente ou dependente de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo ou que descumpra gate expresso do art. 452."
+    ],
+    "gates": [
+      "Separar por tributo e controlar cinco anos desde o mês subsequente à apropriação."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Créditos dos arts. 444, 447, 449 e 450 só compensam o próprio IBS/CBS, sem compensação cruzada ou ressarcimento, por cinco anos.",
+    "explicacao_cliente": "Créditos dos arts. 444, 447, 449 e 450 só compensam o próprio IBS/CBS, sem compensação cruzada ou ressarcimento, por cinco anos. A aplicação exige confirmar operação, território, habilitação e documentos.",
+    "documentos_para_confirmar": [
+      "Controle de apropriação",
+      "Memória por tributo"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e recaptura"
+    ],
+    "decisoes": [
+      "Créditos dos arts. 444, 447, 449 e 450 só compensam o próprio IBS/CBS, sem compensação cruzada ou ressarcimento, por cinco anos.",
+      "Separar por tributo e controlar cinco anos desde o mês subsequente à apropriação.",
+      "Extingue o direito após cinco anos.",
+      "CNAE, NCM, descrição ou localização isolada não substituem enquadramento material e documental."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar documentação, habilitação, território e atos regulamentares no caso concreto.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Créditos dos arts. 444, 447, 449 e 450 só compensam o próprio IBS/CBS, sem compensação cruzada ou ressarcimento, por cinco anos.",
+    "papel_no_bloco": "limitação de créditos",
+    "condicoes_e_gates": [
+      "Separar por tributo e controlar cinco anos desde o mês subsequente à apropriação."
+    ],
+    "remissoes_expressas": [
+      "444",
+      "447",
+      "449",
+      "450"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": true,
+      "trechos": [
+        "Extingue o direito após cinco anos."
+      ],
+      "nota": "Extingue o direito após cinco anos."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Validar a data operacional no bloco de vigência da norma."
+    }
+  }
+}

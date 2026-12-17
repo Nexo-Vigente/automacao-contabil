@@ -1,0 +1,61 @@
+{
+  "tema": "Aluguel consignado na folha de pagamento",
+  "resumo": "O texto aprovado pela Câmara permite que empregados regidos pela CLT autorizem o desconto de aluguel e encargos locatícios diretamente na folha, quando essa forma de pagamento estiver prevista no contrato. O projeto ainda depende do Senado e de sanção para virar lei.",
+  "pontos": [
+    {
+      "marcador": "Caput",
+      "texto": "O projeto altera a Lei 10.820/2003, que disciplina descontos consignados, para incluir aluguel e encargos locatícios entre os valores que podem ser descontados diretamente da folha do empregado."
+    },
+    {
+      "marcador": "Art. 1º alterado",
+      "texto": "O empregado regido pela CLT poderá autorizar o desconto do aluguel e dos encargos locatícios na folha ou na remuneração disponível, desde que isso esteja previsto no contrato. A autorização é descrita como irrevogável e irretratável enquanto permanecer válida a relação contratual."
+    },
+    {
+      "marcador": "§ 1º alterado",
+      "texto": "Se houver previsão contratual, o desconto também poderá alcançar verbas rescisórias devidas pelo empregador, observados os limites definidos no projeto."
+    },
+    {
+      "marcador": "Art. 2º, § 2º, III alterado",
+      "texto": "A soma destinada ao aluguel e aos encargos locatícios não poderá ultrapassar 30% da remuneração disponível do locatário."
+    }
+  ],
+  "naPratica": "A empresa não passa a pagar o aluguel do empregado. Ela atuará como responsável pelo desconto e pelo repasse do valor consignado, conforme o contrato e a regulamentação aplicável. Como o projeto ainda não é lei, nenhum empregador deve implantar essa modalidade com fundamento apenas neste texto.",
+  "exemplo": "Um empregado com remuneração disponível de R$ 5.000 firma contrato residencial que prevê aluguel consignado. Se o projeto virar lei nos termos aprovados, aluguel e encargos consignados ficarão limitados a R$ 1.500 por mês, correspondentes a 30% da remuneração disponível.",
+  "palavras": [
+    {
+      "termo": "consignação em folha",
+      "definicao": "desconto efetuado diretamente na folha de pagamento para posterior repasse ao destinatário"
+    },
+    {
+      "termo": "remuneração disponível",
+      "definicao": "parcela da remuneração considerada pela legislação depois das consignações compulsórias"
+    },
+    {
+      "termo": "encargos locatícios",
+      "definicao": "valores ligados à locação além do aluguel, conforme o contrato e a legislação"
+    },
+    {
+      "termo": "verbas rescisórias",
+      "definicao": "valores devidos ao empregado quando ocorre o encerramento do vínculo de trabalho"
+    }
+  ],
+  "referencias": [
+    {
+      "norma": "PL 462/2011 — texto aprovado pela Câmara em 12/08/2026",
+      "explicacao": "Texto legislativo ainda não vigente, encaminhado ao Senado Federal como PL 462-C/2011."
+    },
+    {
+      "norma": "Lei 10.820/2003",
+      "explicacao": "Lei que o projeto pretende alterar para incluir aluguel e encargos locatícios entre as consignações."
+    }
+  ],
+  "artigo": "3",
+  "rotulo": "Art. 3º",
+  "gerado": {
+    "em": "2026-08-14T12:00:00.000Z",
+    "modelo": "curadoria jurídica interna",
+    "versao": 1,
+    "tokensEntrada": 0,
+    "tokensSaida": 0
+  }
+}

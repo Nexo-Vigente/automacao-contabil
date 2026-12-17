@@ -1,0 +1,36 @@
+Fonte: inteiro teor oficial
+URL: https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=10&data=03/12/2026
+Data: 2026-12-03
+RESOLUÇÃO GECEX Nº 996, DE 2 DE DEZEMBRO DE 2026
+Altera os Anexos V e VI da Resolução Gecex nº 272, de 19 de novembro de 2021, para fins de
+inclusão de produtos na Lista de Exceções à Tarifa Externa Comum e na Lista de Exceções de Bens
+de Informática e Telecomunicações e Bens de Capital.
+O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atribuição que lhe confere o art. 6º, caput, inciso IV, do Decreto nº 11.428, de 2 de março
+de 2023; com fundamento nas Decisões nº 58/10, 08/21 e 01/25 do Conselho do Mercado Comum do Mercosul; e tendo em vista as deliberações de sua 243ª Reunião Ordinária, ocorrida
+em 26 de novembro de 2026, resolve:
+Art. 1º Ficam incluídos no Anexo V da Resolução Gecex nº 272, de 19 de novembro de 2021, os produtos conforme descrições, alíquotas, quotas e prazos discriminados no Anexo
+I desta Resolução.
+Art. 2º Fica incluído no Anexo VI da Resolução Gecex nº 272, de 19 de novembro de 2021, o produto conforme descrição, alíquota, quota e prazo discriminados no Anexo II desta
+Resolução.
+Art. 3º A Secretaria de Comércio Exterior do Ministério do Desenvolvimento, Indústria, Comércio e Serviços editará norma complementar visando estabelecer os critérios de
+alocação das quotas estabelecidas aos produtos elencados no Anexo I desta Resolução.
+Art. 4º Esta Resolução entra em vigor na data de sua publicação.
+MÁRCIO FERNANDO ELIAS ROSA
+Presidente do Comitê
+ANEXO I
+. .NCM .Nº Ex .Alíquota (%) .Descrição .Quota .Início da Vigência .Término da Vigência
+. .2833.29.60 .001 .3,6 .Sulfato de cromo em pó, obtido por redução inorgânica .20.000 toneladas .05/12/2026 .04/12/2027
+. .3906.90.54 .- .20 .Poli(acrilato de sódio), com capacidade de absorção de uma solução aquosa de cloreto de sódio 0,9 %, em peso, igual ou superior a vinte vezes seu próprio
+peso
+.- .05/12/2026 .04/12/2027
+. .5407.10.19 .001 .0 .Tecido plano de poliamida de alta tenacidade, com título igual ou superior a 235 decitex e inferior ou igual a 700 decitex, largura igual ou superior a 1.400 mm e
+inferior ou igual a 2.500 mm, gramatura igual ou superior a 140 g/m² e inferior ou igual a 600 g/m², flamabilidade inferior ou igual a 75 mm/min, rigidez inferior
+ou igual a 150 N e resistência ao rasgo mínima de 60 N, apresentado em rolos, próprio para confecção de bolsas infláveis para airbags
+.130 toneladas .05/12/2026 .04/04/2027
+ANEXO II
+. .NCM .Nº Ex .Alíquota (%) .Descrição .Quota .Início da Vigência .Término da Vigência
+. .9018.19.80 .239 .0 .Aparelhos digitais destinados a medir a pressão arterial (sistólica e diastólica) e os batimentos cardíacos, incorporam detecção de batimentos cardíacos irregulares
+e indicação de possível fibrilação atrial, de braço ou de pulso, com recurso de indicação de correta aplicação da braçadeira; faixas típicas de pressão da braçadeira
+de 0 a 299 mmHg e de pulso de 40 a 180 bpm; com alimentação por pilhas ou adaptador CA; destinados ao monitoramento domiciliar ou ambulatorial de uso
+doméstico e profissional.
+.- .05/12/2026 .-

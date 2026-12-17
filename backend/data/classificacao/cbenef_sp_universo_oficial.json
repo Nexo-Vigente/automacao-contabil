@@ -1,0 +1,4495 @@
+{
+  "fonte": "SEFAZ-SP — Tabela cBenef SP",
+  "url": "https://portal.fazenda.sp.gov.br/servicos/nfe/Paginas/cBenef.aspx",
+  "arquivo": "data/cbenef_sp/Tabela-cBenef-SP-v20260626.xlsx",
+  "versao": "20260626",
+  "uf": "SP",
+  "gerado_em": "2026-08-06T16:25:02.100793+00:00",
+  "regra_sem_preenchimento": {
+    "tipo": "sem_preenchimento_obrigatorio",
+    "csts": [
+      "00",
+      "02",
+      "10",
+      "15",
+      "60",
+      "61"
+    ],
+    "objeto": "Sem preenchimento do cBenef",
+    "observacao": "Contribuintes que utilizem CST 00, 02, 10, 15, 60 e 61 não estão obrigados ao preenchimento do campo Cbenef"
+  },
+  "total_codigos": 311,
+  "codigos": [
+    {
+      "codigo": "SEM CBENEF",
+      "tipo": "placeholder",
+      "aplica_simples": true,
+      "csts": [
+        "20",
+        "30",
+        "40",
+        "41",
+        "50",
+        "51",
+        "53",
+        "70",
+        "90"
+      ],
+      "dispositivo": null,
+      "objeto": "Item sem cBenef e UF exige cBenef para o CST",
+      "observacao": "Informar a tag, preenchendo com \"SEM CBENEF\" em maiúsculas; indicar fundamentação legal nas informações complementares do documento fiscal\nUtilização não permitida a partir de 01/07/2026",
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP099090",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "20",
+        "30",
+        "40",
+        "41",
+        "50",
+        "51",
+        "53",
+        "70",
+        "90"
+      ],
+      "dispositivo": null,
+      "objeto": "Benefício concedido por decisão judicial em sentença individual ou coletiva",
+      "observacao": "Indicar o processo judicial nas informações complementares do documento fiscal",
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP099000",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "90"
+      ],
+      "dispositivo": null,
+      "objeto": "Remessas de mercadorias entre estabelecimentos do mesmo titular",
+      "observacao": "Observar as disposições do Anexo XI da Portaria SRE 41/2023",
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP099009",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "20",
+        "30",
+        "40",
+        "41",
+        "50",
+        "51",
+        "53",
+        "70",
+        "90"
+      ],
+      "dispositivo": null,
+      "objeto": "Operações com emissão de documento realizada por meio do Regime Especial da NFF - Nota Fiscal Fácil",
+      "observacao": "Utilizado exclusivamente na emissão de documentos fiscais por meio do regime especial de alcance nacional instituído pelo Ajuste SINIEF 37/2019 e disciplinado pela Portaria SRE 97/22",
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP099999",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "41",
+        "90"
+      ],
+      "dispositivo": null,
+      "objeto": "Operações, sem benefício fiscal, para as quais a legislação determine a emissão da NF sem destaque de ICMS",
+      "observacao": "Indicar fundamentação legal nas informações complementares do documento fiscal",
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010010",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 001 do Anexo I do RICMS",
+      "objeto": "Isenção - ADJUDICAÇÃO EFETUADA PELO ESTADO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010020",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 002 do Anexo I do RICMS",
+      "objeto": "Isenção - AIDS - MEDICAMENTOS PARA TRATAMENTO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010030",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 003 do Anexo I do RICMS",
+      "objeto": "Isenção - AMOSTRA GRÁTIS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010040",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 004 do Anexo I do RICMS",
+      "objeto": "Isenção - APAE - IMPORTAÇÃO DE MEDICAMENTOS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010070",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 007 do Anexo I do RICMS",
+      "objeto": "Isenção - ARRENDAMENTO MERCANTIL",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010080",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 008 do Anexo I do RICMS",
+      "objeto": "Isenção - BAGAGEM DE VIAJANTE",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010090",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 009 do Anexo I do RICMS",
+      "objeto": "Isenção - BANCO DE ALIMENTOS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010140",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 014 do Anexo I do RICMS",
+      "objeto": "Isenção - CIRURGIAS - EQUIPAMENTOS E INSUMOS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010160",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 016 do Anexo I do RICMS",
+      "objeto": "Isenção - DEFICIENTES - CADEIRA DE RODAS E PRÓTESES",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010170",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 017 do Anexo I do RICMS",
+      "objeto": "Isenção - DEFICIENTES - PRODUTOS DIVERSOS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010180",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 018 do Anexo I do RICMS",
+      "objeto": "Isenção - DEFICIENTES - PRODUTOS PARA INSTITUIÇÃO PÚBLICA OU ENTIDADE ASSISTENCIAL",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010190",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "20",
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 019 do Anexo I do RICMS",
+      "objeto": "Isenção - PESSOA COM DEFICIÊNCIA OU AUTISTA -\nVEÍCULO AUTOMOTOR",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010220",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 022 do Anexo I do RICMS",
+      "objeto": "Isenção - \"DRAWBACK\"",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010230",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 023 do Anexo I do RICMS",
+      "objeto": "Isenção - EMBARCAÇÃO NACIONAL",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010260",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 026 do Anexo I do RICMS",
+      "objeto": "Isenção - EMBRAPA - IMPORTAÇÃO DE PRODUTOS PARA PESQUISA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010270",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 027 do Anexo I do RICMS",
+      "objeto": "Isenção - EMBRAPA - OPERAÇÕES DIVERSAS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010280",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 028 do Anexo I do RICMS",
+      "objeto": "Isenção - OÓCITO/EMBRIÃO/SÊMEN",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010290",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 029 do Anexo I do RICMS",
+      "objeto": "Isenção - ENERGIA ELÉTRICA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010300",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 030 do Anexo I do RICMS",
+      "objeto": "Isenção - ENERGIA SOLAR E EÓLICA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010310",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 031 do Anexo I do RICMS",
+      "objeto": "Isenção - ENTIDADE ASSISTENCIAL OU DE EDUCAÇÃO - PRODUÇÃO PRÓPRIA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010330",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 033 do Anexo I do RICMS",
+      "objeto": "Isenção - EXPOSIÇÕES/FEIRAS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010340",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 034 do Anexo I do RICMS",
+      "objeto": "Isenção - FUNDAÇÃO NACIONAL DE SAÚDE - IMPORTAÇÃO - MEDICAMENTOS",
+      "observacao": "Vigorou até 30/04/2026",
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010360",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 036 do Anexo I do RICMS",
+      "objeto": "Isenção - HORTIFRUTIGRANJEIROS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010370",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 037 do Anexo I do RICMS",
+      "objeto": "Isenção - IMPORTAÇÃO - HIPÓTESES DIVERSAS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010380",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 038 do Anexo I do RICMS",
+      "objeto": "Isenção - IMPORTAÇÃO DE PRODUTOS HOSPITALARES",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010390",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 039 do Anexo I do RICMS",
+      "objeto": "Isenção - IMPORTAÇÃO - RETORNO DE EXPORTAÇÃO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010400",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 040 do Anexo I do RICMS",
+      "objeto": "Isenção - IMPORTAÇÃO - SANEAMENTO BÁSICO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010410",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 041 do Anexo I do RICMS",
+      "objeto": "Isenção - INSUMOS AGROPECUÁRIOS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010420",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 042 do Anexo I do RICMS",
+      "objeto": "Isenção - ITAIPU BINACIONAL",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010440",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 044 do Anexo I do RICMS",
+      "objeto": "Isenção - LOJA FRANCA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010510",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 051 do Anexo I do RICMS",
+      "objeto": "Isenção - ÓLEO LUBRIFICANTE USADO OU CONTAMINADO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010520",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 052 do Anexo I do RICMS",
+      "objeto": "Isenção - ÓRGÃOS PÚBLICOS - DOAÇÕES PARA A SECRETARIA DA EDUCAÇÃO",
+      "observacao": "Vigorou até 30/04/2026",
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010530",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 053 do Anexo I do RICMS",
+      "objeto": "Isenção - ÓRGÃOS PÚBLICOS - DOAÇÕES PARA VÍTIMAS DA SECA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010540",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 054 do Anexo I do RICMS",
+      "objeto": "Isenção - ÓRGÃOS PÚBLICOS - DOAÇÕES PARA VÍTIMAS DE CATÁSTROFES",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010550",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 055 do Anexo I do RICMS",
+      "objeto": "Isenção - ÓRGÃOS PÚBLICOS - AQUISIÇÃO DE BENS, MERCADORIAS OU SERVIÇOS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010560",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 056 do Anexo I do RICMS",
+      "objeto": "Isenção - ÓRGÃOS PÚBLICOS - IMPORTAÇÃO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010590",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 059 do Anexo I do RICMS",
+      "objeto": "Isenção - ÓRGÃOS PÚBLICOS - PRODUTO FARMACÊUTICO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010600",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 060 do Anexo I do RICMS",
+      "objeto": "Isenção - ÓRGÃOS PÚBLICOS - PRODUTOS E EQUIPAMENTOS MÉDICOS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010630",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 063 do Anexo I do RICMS",
+      "objeto": "Isenção - ÓRGÃOS PÚBLICOS - VEÍCULOS PARA AS SECRETARIAS DA FAZENDA E DE SEGURANÇA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010640",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 064 do Anexo I do RICMS",
+      "objeto": "Isenção - PENITENCIÁRIAS - MERCADORIAS PRODUZIDAS POR DETENTOS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010680",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 068 do Anexo I do RICMS",
+      "objeto": "Isenção - PRÓ-TAMAR",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010710",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 071 do Anexo I do RICMS",
+      "objeto": "Isenção - REPRESENTAÇÕES DIPLOMÁTICAS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010730",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 073 do Anexo I do RICMS",
+      "objeto": "Isenção - REPRODUTOR/MATRIZ",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010750",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 075 do Anexo I do RICMS",
+      "objeto": "Isenção - SANGUE - IMPORTAÇÃO DE INSUMOS POR ENTIDADE DE HEMATOLOGIA OU HEMOTERAPIA",
+      "observacao": "Vigorou até 30/04/2026",
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010760",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 076 do Anexo I do RICMS",
+      "objeto": "Isenção - SENAI, SENAC E SENAR",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010770",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 077 do Anexo I do RICMS",
+      "objeto": "Isenção - TÁXI - PRESTAÇÃO DE SERVIÇO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010780",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 078 do Anexo I do RICMS",
+      "objeto": "Isenção - TRANSPORTE DE PASSAGEIROS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010800",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 080 do Anexo I do RICMS",
+      "objeto": "Isenção - TRENS METROPOLITANOS - IMPORTAÇÃO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010820",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 082 do Anexo I do RICMS",
+      "objeto": "Isenção - VASILHAME/RECIPIENTE/EMBALAGEM",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010830",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 083 do Anexo I do RICMS",
+      "objeto": "Isenção - VÍTIMAS DE CALAMIDADES - DOAÇÃO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010840",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 084 do Anexo I do RICMS",
+      "objeto": "Isenção - ZONA FRANCA DE MANAUS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010880",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 088 do Anexo I do RICMS",
+      "objeto": "Isenção - TÁXI - VEÍCULO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010890",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 089 do Anexo I do RICMS",
+      "objeto": "Isenção - AGROTÓXICO - EMBALAGEM - VAZIA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010910",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 091 do Anexo I do RICMS",
+      "objeto": "Isenção - FUNDO SOCIAL DE SÃO PAULO - DOAÇÕES",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010920",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 092 do Anexo I do RICMS",
+      "objeto": "Isenção - MEDICAMENTOS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010940",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 094 do Anexo I do RICMS",
+      "objeto": "Isenção - MEDICAMENTOS - ÓRGÃOS PÚBLICOS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010970",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 097 do Anexo I do RICMS",
+      "objeto": "Isenção - PROGRAMA DE SEGURANÇA ALIMENTAR E NUTRICIONAL",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010980",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 098 do Anexo I do RICMS",
+      "objeto": "Isenção - ALGODÃO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP010990",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 099 do Anexo I do RICMS",
+      "objeto": "Isenção - BORRACHA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011010",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 101 do Anexo I do RICMS",
+      "objeto": "Isenção - COELHO E AVE",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011020",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 102 do Anexo I do RICMS",
+      "objeto": "Isenção - GADO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011030",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 103 do Anexo I do RICMS",
+      "objeto": "Isenção - LEITE",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011040",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 104 do Anexo I do RICMS",
+      "objeto": "Isenção - HORTIFRUTIGRANJEIROS PARA INDUSTRIALIZAÇÃO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011050",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 105 do Anexo I do RICMS",
+      "objeto": "Isenção - PARTES E PEÇAS PARA FABRICAÇÃO DE TRATOR, CAMINHÃO E ÔNIBUS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011070",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 107 do Anexo I do RICMS",
+      "objeto": "Isenção - INDÚSTRIA NAVAL/INFRA-ESTRUTURA PORTUÁRIA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011090",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 109 do Anexo I do RICMS",
+      "objeto": "Isenção - AERONAVES - INSUMOS PARA A FABRICAÇÃO",
+      "observacao": "Vigorou até 30/04/2026",
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011120",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 112 do Anexo I do RICMS",
+      "objeto": "Isenção - FUNDAÇÃO ZERBINI",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011130",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 113 do Anexo I do RICMS",
+      "objeto": "Isenção - AMIGOS DO BEM - DOAÇÃO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011150",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 115 do Anexo I do RICMS",
+      "objeto": "Isenção - FARMÁCIA POPULAR DO BRASIL",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011160",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 116 do Anexo I do RICMS",
+      "objeto": "Isenção - REPORTO - MODERNIZAÇÃO DE ZONAS PORTUÁRIAS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011170",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 117 do Anexo I do RICMS",
+      "objeto": "Isenção - DEPÓSITO AFIANÇADO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011190",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 119 do Anexo I do RICMS",
+      "objeto": "Isenção - PILHAS E BATERIAS USADAS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011200",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 120 do Anexo I do RICMS",
+      "objeto": "Isenção - ÓRGÃOS PÚBLICOS - PROGRAMAS DE FORTALECIMENTO E MODERNIZAÇÃO ESTADUAL",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011230",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 123 do Anexo I do RICMS",
+      "objeto": "Isenção - FARINHA DE MANDIOCA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011270",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 127 do Anexo I do RICMS",
+      "objeto": "Isenção - PEÇA DE VEÍCULO AUTOMOTOR SUBSTITUÍDA EM GARANTIA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011290",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 129 do Anexo I do RICMS",
+      "objeto": "Isenção - REAGENTE PARA DIAGNÓSTICO DA DOENÇA DE CHAGAS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011300",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 130 do Anexo I do RICMS",
+      "objeto": "Isenção - MEDICAMENTOS E EQUIPAMENTOS DESTINADOS À PESQUISA COM SERES HUMANOS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011320",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 132 do Anexo I do RICMS",
+      "objeto": "Isenção - PEÇA SUBSTITUÍDA EM VIRTUDE DE GARANTIA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011330",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 133 do Anexo I do RICMS",
+      "objeto": "Isenção - METRÔ - IMPLANTAÇÃO DA LINHA 4",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011340",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 134 do Anexo I do RICMS",
+      "objeto": "Isenção - PROGRAMA CAMINHO DA ESCOLA - MINISTÉRIO DA EDUCAÇÃO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011350",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 135 do Anexo I do RICMS",
+      "objeto": "Isenção - FARINHA DE TRIGO E PRODUTOS RESULTANTES DE SUA INDUSTRIALIZAÇÃO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011360",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 136 do Anexo I do RICMS",
+      "objeto": "Isenção - GESAC - GOVERNO FEDERAL",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011370",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 137 do Anexo I do RICMS",
+      "objeto": "Isenção - ÓLEO COMESTÍVEL",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011400",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 140 do Anexo I do RICMS",
+      "objeto": "Isenção - OPERAÇÕES INTERNAS COM MAÇÃ E PÊRA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011420",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 142 do Anexo I do RICMS",
+      "objeto": "Isenção - AACD",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011430",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 143 do Anexo I do RICMS",
+      "objeto": "Isenção - PEÇA DE AERONAVE SUBSTITUÍDA EM VIRTUDE DE GARANTIA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011470",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 147 do Anexo I do RICMS",
+      "objeto": "Isenção - ÓRGÃOS PÚBLICOS - EQUIPAMENTOS DE SEGURANÇA ELETRÔNICA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011480",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 148 do Anexo I do RICMS",
+      "objeto": "Isenção - IMPORTAÇÃO - FORÇAS ARMADAS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011490",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 149 do Anexo I do RICMS",
+      "objeto": "Isenção - SERVIÇO DE TRANSPORTE - EXPORTAÇÃO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011500",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 150 do Anexo I do RICMS",
+      "objeto": "Isenção - GRIPE A - MEDICAMENTO PARA TRATAMENTO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011510",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 151 do Anexo I do RICMS",
+      "objeto": "Isenção - LOCOMOTIVA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011520",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 152 do Anexo I do RICMS",
+      "objeto": "Isenção - UNIÃO DOS ESCOTEIROS DO BRASIL",
+      "observacao": "Vigorou até 30/04/2026",
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011530",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 153 do Anexo I do RICMS",
+      "objeto": "Isenção - FUNDAÇÃO FACULDADE DE MEDICINA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011540",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 154 do Anexo I do RICMS",
+      "objeto": "Isenção - TRATAMENTO DE CÂNCER",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011550",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 155 do Anexo I do RICMS",
+      "objeto": "Isenção - TRANSPORTE DE PASSAGEIROS - CPTM",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011560",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 156 do Anexo I do RICMS",
+      "objeto": "Isenção - OBRA SOCIAL NOSSA SENHORA DA GLÓRIA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011570",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 157 do Anexo I do RICMS",
+      "objeto": "Isenção - HEMOBRÁS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011580",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 158 do Anexo I do RICMS",
+      "objeto": "Isenção - TREM, LOCOMOTIVA OU VAGÃO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011590",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 159 do Anexo I do RICMS",
+      "objeto": "Isenção - MATÉRIA-PRIMA, MATERIAL SECUNDÁRIO, EMBALAGENS, PARTES, PEÇAS, MÁQUINAS E EQUIPAMENTOS - TRANSPORTE PÚBLICO SOBRE TRILHOS DE PASSAGEIROS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011600",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 160 do Anexo I do RICMS",
+      "objeto": "Isenção - METRÔ - IMPLANTAÇÃO DA LINHA 6",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011610",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 161 do Anexo I do RICMS",
+      "objeto": "Isenção - METRÔ - IMPLANTAÇÃO DA LINHA 18",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011620",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 162 do Anexo I do RICMS",
+      "objeto": "Isenção - PARCERIA PÚBLICO-PRIVADA - HOSPITAIS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011660",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 166 do Anexo I do RICMS",
+      "objeto": "Isenção - ENERGIA ELÉTRICA - MICROGERADORES E\nMINIGERADORES",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011680",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 168 do Anexo I do RICMS",
+      "objeto": "Isenção - ARROZ",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011690",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 169 do Anexo I do RICMS",
+      "objeto": "Isenção - FEIJÃO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011700",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 170 do Anexo I do RICMS",
+      "objeto": "Isenção - ENERGIA SOLAR - PRÉDIOS PÚBLICOS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011710",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 171 do Anexo I do RICMS",
+      "objeto": "Isenção - IPT - MATERIAIS DE REFERÊNCIA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011730",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 173 do Anexo I do RICMS",
+      "objeto": "Isenção - AME - MEDICAMENTO PARA\nTRATAMENTO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011740",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 174 do Anexo I do RICMS",
+      "objeto": "Isenção - AUTOMATED PEOPLE MOVER",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011760",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 176 do Anexo I do RICMS",
+      "objeto": "Isenção - ABSORVENTES",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011770",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 177 do Anexo I do RICMS",
+      "objeto": "Isenção - ACELERADORES LINEARES",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011780",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 178 do Anexo I do RICMS",
+      "objeto": "Isenção - METRÔ - EXPANSÃO DA LINHA 2",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011790",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 179 do Anexo I do RICMS",
+      "objeto": "Isenção - FIBROSE CÍSTICA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011810",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 181 do Anexo I do RICMS",
+      "objeto": "Isenção - EQUIPAMENTOS RECREATIVOS PARA USO EM PARQUE DE DIVERSÃO - IMPORTAÇÃO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011820",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 182 do Anexo I do RICMS",
+      "objeto": "Isenção - REFEIÇÃO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011830",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 183 do Anexo I do RICMS",
+      "objeto": "Isenção - LEVEDURAS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011840",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 184 do Anexo I do RICMS",
+      "objeto": "Isenção - TREM INTERCIDADES - TIC EIXO NORTE",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP011850",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Artigo 185 do Anexo I do RICMS",
+      "objeto": "Isenção - ÁREAS DE LIVRE COMÉRCIO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020010",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 001 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - AERONAVES, PARTES E PEÇAS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020030",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 003 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - CESTA BÁSICA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020080",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 008 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - GÁS NATURAL",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020090",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 009 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - INSUMOS AGROPECUÁRIOS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020100",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 010 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - INSUMOS AGROPECUÁRIOS - RAÇÕES E ADUBOS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020110",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 011 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - MÁQUINAS, APARELHOS E VEÍCULOS USADOS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020120",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 012 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - MÁQUINAS INDUSTRIAIS E IMPLEMENTOS AGRÍCOLAS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020150",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 015 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - PÓ DE ALUMÍNIO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020190",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 019 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - TRANSPORTE DE LEITE",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020260",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 026 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - DESENVOLVIMENTO AGROPECUÁRIO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020290",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 029 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - CARROÇARIA DE ÔNIBUS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020300",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 030 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - PRODUTOS DE COURO, SAPATOS, BOLSAS, CINTOS, CARTEIRAS E OUTROS ACESSÓRIOS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020320",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 032 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - ATACADISTA DE COURO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020330",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 033 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - VINHO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020340",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 034 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - PERFUMES, COSMETICOS E PRODUTOS DE HIGIENE PESSOAL",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020350",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 035 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - INSTRUMENTOS MUSICAIS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020370",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 037 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - BRINQUEDOS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020380",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 038 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - REGIME DE ADMISSÃO TEMPORÁRIA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020390",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 039 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - PRODUTOS ALIMENTÍCIOS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020450",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 045 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - CARNE",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020520",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 052 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - PRODUTOS TÊXTEIS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020530",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 053 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - HIDROCARBONETOS LÍQUIDOS - SOLVENTES",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020550",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 055 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - LÂMPADAS LED, LUMINÁRIAS LED, REFLETORES LED, FITAS LED E PAINÉIS LED",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020560",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 056 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - MDP, MDF e CHAPAS DE FIBRAS DE MADEIRA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020580",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 058 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - BARRAS DE AÇO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020590",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 059 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - TRATAMENTO DE EFLUENTES DOMÉSTICOS E INDUSTRIAIS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020610",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 061 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - SUCO DE LARANJA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020620",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 062 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - SOLUÇÃO PARENTERAL",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020630",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 063 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - REGIME DE TRIBUTAÇÃO UNIFICADA - RTU",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020650",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 065 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - CARROCERIAS SOBRE CHASSI, VAGÕES FERROVIÁRIOS DE CARGA, CARROCERIAS PARA VEÍCULOS AUTOMÓVEIS, REBOQUES E SEMIRREBOQUES",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020660",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 066 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - MERCADORIAS DE COBRE",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020690",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 069 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - BIOGÁS E BIOMETANO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020710",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 071 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - AMIDO DE MILHO, GLICOSE E XAROPE DE GLICOSE, OUTROS AÇÚCARES E XAROPES DE AÇÚCARES ORIUNDOS DO MILHO, AMIDO MODIFICADO E DEXTRINA DE MILHO, COLAS À BASE DE AMIDOS DE MILHO, DE DEXTRINA OU DE OUTROS AMIDOS MODIFICADOS DE MILHO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP050710",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 071 do Anexo II do RICMS, § 1º",
+      "objeto": "Diferimento amparado por regime especial concedido nos termos do § 1º do artigo 71 do Anexo II do RICMS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020740",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 074 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - CARNE",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020750",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 075 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - PNEUS E CÂMARAS DE AR – SAÍDA INTERNA",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020770",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 077 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - INSUMOS AGROPECUÁRIOS - ADUBOS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020780",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 078 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - FABRICANTE DE ÔNIBUS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP020800",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Artigo 080 do Anexo II do RICMS",
+      "objeto": "Redução de Base de Cálculo - IMPORTAÇÃO POR REMESSAS POSTAIS OU EXPRESSAS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP040100",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "90"
+      ],
+      "dispositivo": "Decreto 51.597/07",
+      "objeto": "Tributação sobre a Receita Bruta - FORNECIMENTO DE ALIMENTAÇÃO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP040200",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "90"
+      ],
+      "dispositivo": "Decreto 62.647/17",
+      "objeto": "Tributação sobre a Receita Bruta -  COMÉRCIO VAREJISTA DE CARNES",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP018000",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "30",
+        "40"
+      ],
+      "dispositivo": "Decreto 63.208/18",
+      "objeto": "Isenção - REPETRO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP028000",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Decreto 63.208/18",
+      "objeto": "Redução de Base de Cálculo - REPETRO",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP029000",
+      "tipo": "cbenef",
+      "aplica_simples": false,
+      "csts": [
+        "20",
+        "70"
+      ],
+      "dispositivo": "Decreto 51.624/07",
+      "objeto": "Redução de Base de Cálculo - Indústria de informática",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP070010",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "41"
+      ],
+      "dispositivo": "Artigo 7º, I do RICMS",
+      "objeto": "Não incidência - Saída de mercadoria com destino a armazém geral situado neste Estado, para depósito em nome do remetente",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP070020",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "41"
+      ],
+      "dispositivo": "Artigo 7º, II do RICMS",
+      "objeto": "Não incidência - Saída de mercadoria com destino a depósito fechado, localizado neste Estado, do próprio contribuinte",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP070030",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "41"
+      ],
+      "dispositivo": "Artigo 7º, III do RICMS",
+      "objeto": "Não incidência - Saída de mercadoria de estabelecimento referido no inciso I ou II, em retorno ao estabelecimento depositante",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP070040",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "41"
+      ],
+      "dispositivo": "Artigo 7º, IV do RICMS",
+      "objeto": "Não incidência - Saída de mercadoria, pertencente a terceiro, de estabelecimento de empresa de transporte ou de depósito, por conta e ordem desta, ressalvada a aplicação do disposto no inciso X do Artigo 2º",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP070050",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "41"
+      ],
+      "dispositivo": "Artigo 7º, V do RICMS",
+      "objeto": "Não incidência - Saída de mercadoria com destino ao exterior e a prestação que destine serviço ao exterior",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP070060",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "30",
+        "41"
+      ],
+      "dispositivo": "Artigo 7º, VI do RICMS",
+      "objeto": "Não incidência - Saída com destino a outro Estado de energia elétrica ou de petróleo, inclusive lubrificante ou combustível líquido ou gasoso, dele derivados",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP070070",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "41"
+      ],
+      "dispositivo": "Artigo 7º, VII do RICMS",
+      "objeto": "Não incidência - Saída e o correspondente retorno de equipamentos e materiais, promovidos por pessoa ou entidade adiante indicada, utilizados exclusivamente nas operações vinculadas às suas atividades ou finalidades essenciais, observado o disposto no § 4º: a) a União, os Estados e os Municípios; b) os templos de qualquer culto; c) os partidos políticos e suas fundações, as entidades sindicais dos trabalhadores e as instituições de educação ou de assistência social, sem fins lucrativos, atendidos os requisitos da lei",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP070080",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "41"
+      ],
+      "dispositivo": "Artigo 7º, VIII  do RICMS",
+      "objeto": "Não incidência - Saída, de estabelecimento prestador de serviço de qualquer natureza definido em lei complementar como de competência tributária do município, de mercadoria a ser ou que tenha sido utilizada na prestação de tal serviço, ressalvadas as hipóteses previstas na alínea \"b\" do inciso III do artigo 2º",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP070090",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "41"
+      ],
+      "dispositivo": "Artigo 7º, IX do RICMS",
+      "objeto": "Não incidência - Saída de máquinas, equipamentos, ferramentas ou objetos de uso do contribuinte, bem como de suas partes e peças, com destino a outro estabelecimento para lubrificação, limpeza, revisão, conserto, restauração ou recondicionamento ou em razão de empréstimo ou locação, desde que os referidos bens voltem ao estabelecimento de origem",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP070100",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "41"
+      ],
+      "dispositivo": "Artigo 7º, X do RICMS",
+      "objeto": "Não incidência - Saída, em retorno ao estabelecimento de origem, de bem mencionado no inciso anterior, ressalvadas as hipóteses de fornecimento de mercadoria previstas no inciso III do artigo 2º",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP070110",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "41"
+      ],
+      "dispositivo": "Artigo 7º, XI do RICMS",
+      "objeto": "Não incidência - Operação com ouro, quando definido em lei como ativo financeiro ou instrumento cambial",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP070120",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "41"
+      ],
+      "dispositivo": "Artigo 7º, XII do RICMS",
+      "objeto": "Não incidência - Operação decorrente de alienação fiduciária em garantia, bem como sobre a operação posterior ao vencimento do respectivo contrato de financiamento efetuada pelo credor fiduciário em razão do inadimplemento do devedor;",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP070130",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "41"
+      ],
+      "dispositivo": "Artigo 7º, XIII do RICMS",
+      "objeto": "Não incidência - Operação ou prestação que envolver livro, jornal ou periódico ou o papel destinado à sua impressão",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP070140",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "41"
+      ],
+      "dispositivo": "Artigo 7º, XIV do RICMS",
+      "objeto": "Não incidência - Saída de bem do ativo permanente",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP070150",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "41"
+      ],
+      "dispositivo": "Artigo 7º, XV do RICMS",
+      "objeto": "Não incidência - Saída, com destino a outro estabelecimento do mesmo titular, de material de uso ou consumo",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP070160",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "41"
+      ],
+      "dispositivo": "Artigo 7º, XVI do RICMS",
+      "objeto": "Não incidência - Operação de qualquer natureza de que decorra a transmissão de bens móveis salvados de sinistro para companhias seguradoras.",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP070170",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "41"
+      ],
+      "dispositivo": "Artigo 7º, XVII do RICMS",
+      "objeto": "Não incidência - Saída de bem ou mercadoria com destino ao exterior sob amparo do Regime Aduaneiro Especial de Exportação Temporária, bem como a posterior reimportação, em retorno, desse mesmo bem ou mercadoria, desde que observados os prazos e condições previstos na legislação federal",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP070180",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "41"
+      ],
+      "dispositivo": "Artigo 7º, XVIII do RICMS",
+      "objeto": "Não incidência - Operações e prestações praticadas por órgãos da administração pública direta estadual paulista, bem como pelas autarquias e fundações instituídas e mantidas pelo Estado de São Paulo",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP052600",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 260 do RICMS",
+      "objeto": "Diferimento - Saída promovida por produtor situado em território paulista com destino a comerciante, industrial, cooperativa ou qualquer outro contribuinte, exceto produtor",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053160",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 316 do RICMS",
+      "objeto": "Diferimento - Prestação de serviço de transporte de carga, com início em território paulista, realizada por transportador autônomo, qualquer que seja o seu domicílio, ou por empresa transportadora estabelecida fora do território paulista, inclusive a optante pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - “Simples Nacional” e não inscrita no Cadastro de Contribuintes",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053190",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 319 do RICMS",
+      "objeto": "Suspensão - Saída de mercadoria remetida para demonstração, inclusive com destino a consumidor ou usuário final, até o momento em que ocorrer a transmissão de sua propriedade",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053191",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 319-A do RICMS",
+      "objeto": "Suspensão - Saída de mercadoria remetida para mostruário, condicionada ao seu retorno ao estabelecimento de origem em até 180 (cento e oitenta) dias",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053260",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 326 do RICMS",
+      "objeto": "Suspensão - Saída, de estabelecimento fabricante, de produtos específicos com destino a hospitais para utilização em cirurgia cardiovascular ou de implantação de prótese de silicone",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053270",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 327 do RICMS",
+      "objeto": "Suspensão - Saída de moldes, matrizes, gabaritos, padrões, chapelonas, modelos e estampos, não integrados ao ativo imobilizado, para fornecimento de trabalho fora do estabelecimento, ou com destino a outro estabelecimento inscrito como contribuinte para serem utilizados na elaboração de produtos encomendados pelo remetente, e desde que devam retornar ao estabelecimento de origem dentro do prazo de 180 (cento e oitenta) dias",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053271",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 327-A do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro de mercadoria ou bem importados sem cobertura cambial, destinados à manutenção e ao reparo de aeronave pertencente a empresa autorizada a operar no transporte comercial internacional, e utilizados nessa atividade para estocagem no Regime Aduaneiro Especial de Depósito Afiançado (DAF), nos termos da legislação federal",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053272",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 327-D do RICMS",
+      "objeto": "Suspensão - Saída de partes, peças e componentes aeronáuticos para estoque próprio em poder de terceiros",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053273",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 327-H do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro de mercadoria ou bem importado do exterior e admitido nos Regimes Aduaneiros Especiais de Depósito Especial, Entreposto Aduaneiro na Importação e Trânsito Aduaneiro",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053274",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 327-I do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro de cátodo de cobre, NCM 7403.11.00, quando a importação for efetuada diretamente por estabelecimento industrial que realize a metalurgia do cobre importado em seu próprio estabelecimento localizado em território paulista, na proporção de 33,33% (trinta e três inteiros e trinta e três centésimos por cento) do valor da respectiva base de cálculo, para o momento em que o estabelecimento importador promover a saída do produto resultante da industrialização",
+      "observacao": null,
+      "ncm_mencoes": [
+        "74031100"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053275",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50",
+        "51",
+        "90"
+      ],
+      "dispositivo": "Artigo 327-J do RICMS",
+      "objeto": "Suspensão ou diferimento amparado por regime especial concedido nos termos do artigo 327-J do RICMS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053276",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 327-K do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro de bens destinados à integração ao ativo imobilizado, importados do exterior por estabelecimento industrial paulista classificado na CNAE 29.10-7/01 – “Fabricação de automóveis, camionetas e utilitários”",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053280",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 328 do RICMS",
+      "objeto": "Diferimento - Saída de mercadoria, promovida por estabelecimento rural com destino a cooperativa de que fizer parte, situado neste Estado",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053290",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 329 do RICMS",
+      "objeto": "Diferimento - Saídas de algodão em caroço de produção paulista",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053300",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 330 do RICMS",
+      "objeto": "Diferimento - Saídas de algodão em pluma ou de caroço de algodão, resultantes do beneficiamento de algodão em caroço de produção paulista",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053330",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 333 do RICMS",
+      "objeto": "Diferimento - Saídas de café cru, em coco ou em grão",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053450",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 345 do RICMS",
+      "objeto": "Diferimento - Saídas internas das matérias-primas de produção paulista e subprodutos destinados à fabricação de açúcar, álcool ou melaço",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053460",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 346 do RICMS",
+      "objeto": "Diferimento - Saída interna dos produtos resultantes da industrialização de matérias-primas de produção paulista e subprodutos relacionados no § 4º do artigo 345, com destino à cooperativa de que faça parte o remetente",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053461",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 346-A do RICMS",
+      "objeto": "Diferimento - Saídas com destino a empresa geradora de energia termoelétrica de bagaço e torta de filtro resultantes da fabricação de açúcar, álcool ou melaço, palha, cavaco e outros resíduos da colheita das matérias- primas indicadas no item 1 do § 4º do artigo 345 e água ou vapor d’água",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053462",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 346-B do RICMS",
+      "objeto": "Diferimento - Saídas internas de energia elétrica e de energia térmica (vapor d’água), promovidas por empresa geradora de energia termoelétrica, com destino a estabelecimento fabricante de açúcar, álcool ou melaço",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053480",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 348 do RICMS",
+      "objeto": "Diferimento - Saídas de feijão",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053500",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 3​50 do RICMS",
+      "objeto": "Diferimento - Saídas de produtos agropecuários relacionados no artigo 350 do RICMS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053512",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 351-B do RICMS",
+      "objeto": "Diferimento - Saída interna de amendoim em baga ou em grão de estabelecimento industrial beneficiador com destino a outro estabelecimento industrial, na proporção de 40% (quarenta por cento) do valor da operação.",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053520",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 352 do RICMS",
+      "objeto": "Diferimento - Ope​rações com cominho",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053521",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 352-A do RICMS",
+      "objeto": "Diferimento - Operações internas com trigo em grão, exceto para semeadura, classificado na posição 1001.00 da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH",
+      "observacao": null,
+      "ncm_mencoes": [
+        "POS:1001"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053522",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 352-B do RICMS",
+      "objeto": "Diferimento - Operações internas com triticale, exceto para semeadura, classificado na posição 1008.60 da Nomenclatura Comum do Mercosul - Sistema Harmonizado - NCM/SH",
+      "observacao": null,
+      "ncm_mencoes": [
+        "POS:1008"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053530",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 353 do RICMS",
+      "objeto": "Diferimento - Saída dos produtos hortifrutigranjeiros em estado natural relacionados no artigo 36 do Anexo I do RICMS com destino a estabelecimento industrial localizado neste Estado, para fins de industrialização",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053540",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 354 do RICMS",
+      "objeto": "Diferimento - Primeira saída, para o território do Estado, de produto \"in natura\" relacionado no artigo 354 do RICMS, ainda que acondicionado ou embalado para transporte, promovida pelo estabelecimento em que tiver sido produzido, com destino a estabelecimento comercial ou industrial",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053550",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 355 do RICMS",
+      "objeto": "Diferimento - Operações com semente destinada ao plantio",
+      "observacao": "Aplicação suspensa enquanto vigorar o benefício fiscal de isenção previsto no artigo 41 do Anexo I e de redução da base de cálculo previsto no artigo 77 do Anexo II, exclusivamente em relação aos produtos ali indicados, conforme artigo 17 DDTT do RICMS (diferimento dos artigos 355 a 361).",
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053560",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 356 do RICMS",
+      "objeto": "Diferimento - Operações com ração animal, concentrado ou suplemento, sendo o fabricante ou importador registrado no Ministério da Agricultura e do Abastecimento",
+      "observacao": "Aplicação suspensa enquanto vigorar o benefício fiscal de isenção previsto no artigo 41 do Anexo I e de redução da base de cálculo previsto no artigo 77 do Anexo II, exclusivamente em relação aos produtos ali indicados, conforme artigo 17 DDTT do RICMS (diferimento dos artigos 355 a 361).",
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053570",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 357 do RICMS",
+      "objeto": "Diferimento - Operações com amônia, ácido nítrico, ácido sulfúrico, ácido fosfórico, cloreto de potássio, enxofre, fosfato de amônia, fosfato natural bruto, nitrato de amônio, ou de suas soluções, nitrocálcio, uréia, sulfato de amônio, MAP (mono-amônio-fosfato), DAP (di-amônio fosfato)",
+      "observacao": "Aplicação suspensa enquanto vigorar o benefício fiscal de isenção previsto no artigo 41 do Anexo I e de redução da base de cálculo previsto no artigo 77 do Anexo II, exclusivamente em relação aos produtos ali indicados, conforme artigo 17 DDTT do RICMS (diferimento dos artigos 355 a 361).",
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053580",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 358 do RICMS",
+      "objeto": "Diferimento - Operações com adubo, simples ou composto, fertilizante, calcário ou gesso, destinados exclusivamente a uso na agricultura",
+      "observacao": "Aplicação suspensa enquanto vigorar o benefício fiscal de isenção previsto no artigo 41 do Anexo I e de redução da base de cálculo previsto no artigo 77 do Anexo II, exclusivamente em relação aos produtos ali indicados, conforme artigo 17 DDTT do RICMS (diferimento dos artigos 355 a 361).",
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053590",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 359 do RICMS",
+      "objeto": "Diferimento - Operações com acaricida, carrapaticida, desfolhante, desinfetante, dessecante, espalhante adesivo, estimulador ou inibidor de crescimento (regulador), germicida, fungicida, formicida, herbicida, inseticida, nematicida, parasiticida, raticida, sarnicida, soro ou medicamento de uso veterinário, vacina, vermífugo, vermicida, com destinação exclusiva a uso na agricultura, pecuária, apicultura, aqüicultura, avicultura, cunicultura, ranicultura ou sericicultura",
+      "observacao": "Aplicação suspensa enquanto vigorar o benefício fiscal de isenção previsto no artigo 41 do Anexo I e de redução da base de cálculo previsto no artigo 77 do Anexo II, exclusivamente em relação aos produtos ali indicados, conforme artigo 17 DDTT do RICMS (diferimento dos artigos 355 a 361).",
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053600",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 360 do RICMS",
+      "objeto": "Diferimento - Operações realizadas com insumos destinados à alimentação animal ou a emprego na composição ou fabricação de ração animal, concentrado ou suplemento, em qualquer caso com destinação exclusiva a uso na pecuária, apicultura, aqüicultura, avicultura, cunicultura, ranicultura, ou sericicultura",
+      "observacao": "Aplicação suspensa enquanto vigorar o benefício fiscal de isenção previsto no artigo 41 do Anexo I e de redução da base de cálculo previsto no artigo 77 do Anexo II, exclusivamente em relação aos produtos ali indicados, conforme artigo 17 DDTT do RICMS (diferimento dos artigos 355 a 361).",
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053610",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 361 do RICMS",
+      "objeto": "Diferimento - Operações realizadas com insumos agropecuários indicados no artigo 361 do RICMS",
+      "observacao": "Aplicação suspensa enquanto vigorar o benefício fiscal de isenção previsto no artigo 41 do Anexo I e de redução da base de cálculo previsto no artigo 77 do Anexo II, exclusivamente em relação aos produtos ali indicados, conforme artigo 17 DDTT do RICMS (diferimento dos artigos 355 a 361).",
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053611",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 361-A do RICMS",
+      "objeto": "Diferimento - Primeira saída de levedura inativa seca, levedura autolisada, levedura hidrolisada, parede celular de levedura e extrato de levedura",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053620",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 362 do RICMS",
+      "objeto": "Diferimento - Saídas de coelho",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053630",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 363 do RICMS",
+      "objeto": "Diferimento - Saídas de aves",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053640",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 364 do RICMS",
+      "objeto": "Diferimento - Operações com gado em pé bovino ou suíno",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053650",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 365 do RICMS",
+      "objeto": "Diferimento - Operações com gado em pé das demais espécies",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053830",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 383 do RICMS",
+      "objeto": "Diferimento - Saídas internas de subprodutos da matança do gado (couro ou pele, em estado fresco, salmourado ou salgado, de produto gorduroso não comestível de origem animal, inclusive o sebo, de osso, de chifre ou de casco)",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053880",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 388, § 13  do RICMS",
+      "objeto": "Suspensão - Saída de equino de raça com idade superior a 3 (três) anos para fora do Estado, para cobertura ou para participação em provas ou para treinamento, e cujo imposto ainda não tenha sido pago, desde que emitida a Nota Fiscal respectiva e que o retorno do animal ocorra dentro do prazo de 60 (sessenta) dias, prorrogável, uma única vez, por período igual ou menor, a critério da repartição fiscal a que estiver vinculado o remetente",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053890",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 389 do RICMS",
+      "objeto": "Diferimento - Saídas de leite cru, pasteurizado ou reidratado",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053910",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 391 do RICMS",
+      "objeto": "Diferimento - Saídas internas com pescados, exceto os crustáceos e os moluscos, em estado natural, resfriados, congelados, salgados, secos, eviscerados, filetados, postejados ou defumados para conservação, desde que não enlatados ou cozidos, excluídas as saídas internas realizadas por estabelecimento que tenha como CNAE principal os códigos 1020-1/01 ou 1020-1/02",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053920",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 392 do RICMS",
+      "objeto": "Diferimento - Saídas de papel usado ou apara de papel, sucata de metal, caco de vidro, retalho, fragmento ou resíduo de plástico, de borracha ou de tecido",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053941",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 394-A do RICMS",
+      "objeto": "Diferimento - Saídas de garrafas PET usadas e do produto resultante de sua moagem ou trituração",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053942",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 394-B do RICMS",
+      "objeto": "Diferimento - Saídas internas de garrafas de vidro com valor comercial",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053951",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 395-A do RICMS",
+      "objeto": "Diferimento - Operação interna promovida pelo estabelecimento fabricante de partes, peças e componentes destinados ao estabelecimento fabricante de máquinas e equipamentos de uso na extração mineral e na construção, classificado no código do grupo 285 da Classificação Nacional de Atividades Econômicas - CNAE",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053952",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 395-B do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro de partes, peças e componentes, quando a importação for efetuada diretamente por estabelecimento fabricante de máquinas e equipamentos de uso na extração mineral e na construção, classificado no código do grupo 285 da Classificação Nacional de Atividades Econômicas - CNAE",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053953",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 395-C do RICMS",
+      "objeto": "Diferimento - Saída interna de matéria-prima e produto intermediário destinados a estabelecimento fabricante de fogões, refrigeradores, congeladores (freezers), máquinas de lavar louça, máquinas de lavar roupa ou máquinas de secar roupa, fornos elétricos de cozinha do tipo fritadeira a ar, ventiladores de mesa e liquidificadores de uso doméstico.",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053954",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 395-C1 do RICMS",
+      "objeto": "Diferimento - Saída interna de matéria-prima e produto intermediário destinados a estabelecimento fabricante de compressores para uso não industrial, classificado no código 2814-3/02 da Classificação Nacional de Atividades Econômicas - CNAE",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053955",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 395-D do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro de matéria-prima e produto intermediário, quando a importação for efetuada diretamente por estabelecimento fabricante de fogões, refrigeradores, congeladores (freezers), máquinas de lavar louça, máquinas de lavar roupa ou máquinas de secar roupa, fornos elétricos de cozinha do tipo fritadeira a ar, ventiladores de mesa e liquidificadores de uso doméstico.",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053956",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 395-F do RICMS",
+      "objeto": "Diferimento - Saída interna de matéria-prima e produto intermediário, destinados estabelecimento fabricante classificado no código 2740-6/01 da CNAE, para fabricação de lâmpada LED (NCM 8543.70.99), luminária LED (NCM 9405.10.99), refletor LED (NCM 9405.10.93), fita LED (NCM 9405.40.90) e painel LED (NCM 8531.20.00) ou no código 2740-6/02 da CNAE, para fabricação de luminária LED (NCM 9405.40.90).",
+      "observacao": null,
+      "ncm_mencoes": [
+        "85437099",
+        "94051099",
+        "94051093",
+        "94054090",
+        "85312000"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053957",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 395-G do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro de matéria-prima e produto intermediário, quando a importação for efetuada diretamente por estabelecimento fabricante classificado no código 2740-6/01 da CNAE, para fabricação de lâmpada LED (NCM 8543.70.99), luminária LED (NCM 9405.10.99), refletor LED (NCM 9405.10.93), fita LED (NCM 9405.40.90) e painel LED (NCM 8531.20.00) ou no código 2740-6/02 da CNAE, para fabricação de luminária LED (NCM 9405.40.90).",
+      "observacao": null,
+      "ncm_mencoes": [
+        "85437099",
+        "94051099",
+        "94051093",
+        "94054090",
+        "85312000"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053958",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 395-I do RICMS",
+      "objeto": "Diferimento - Saída interna de matéria-prima e produto intermediário destinados a estabelecimento fabricante de células fotovoltaicas em módulos ou painéis, classificadas nos códigos 8541.40.31 ou 8541.40.32 da Nomenclatura Comum do Mercosul - NCM",
+      "observacao": null,
+      "ncm_mencoes": [
+        "85414031",
+        "85414032"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053959",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 395-J do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro de matéria-prima e produto intermediário, quando a importação for efetuada diretamente por estabelecimento fabricante de células fotovoltaicas em módulos ou painéis, classificadas nos códigos 8541.40.31 ou 8541.40.32 da Nomenclatura Comum do Mercosul - NCM",
+      "observacao": null,
+      "ncm_mencoes": [
+        "85414031",
+        "85414032"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053960",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 395-L do RICMS",
+      "objeto": "Diferimento - Saída interna efetuada pelo estabelecimento fabricante de resina de uréia-formaldeído, classificada nos códigos 3909.10.00 ou 3909.20.29 da Nomenclatura Comum do Mercosul - NCM, com destino a estabelecimento fabricante dos produtos relacionados no Artigo 395-L do RICMS, na proporção de 33,33% (trinta e três inteiros e trinta e três centésimos por cento) do valor da operação",
+      "observacao": null,
+      "ncm_mencoes": [
+        "39091000",
+        "39092029"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP059900",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 395-M do RICMS",
+      "objeto": "Diferimento - Saída interna de matéria-prima e outros insumos produzidos em território paulista e destinados ao processo de industrialização de biodiesel ou máquinas, equipamentos, peças, partes e acessórios destinados a integrar o ativo imobilizado de estabelecimento fabricante de biodiesel",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP059901",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 395-N do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro de matéria-prima e outros insumos produzidos em território paulista e destinados ao processo de industrialização de biodiesel ou máquinas, equipamentos, peças, partes e acessórios destinados a integrar o ativo imobilizado de estabelecimento fabricante de biodiesel",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP059902",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 395-P do RICMS",
+      "objeto": "Diferimento - Saída interna de matéria-prima e insumos exclusivamente a estabelecimento fabricante de ônibus ou carroçaria de ônibus ou máquinas e equipamentos destinados a estabelecimento fabricante de ônibus ou carroçaria de ônibus para integração ao ativo imobilizado",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP059903",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 395-Q do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro de matéria-prima e insumos importados diretamente por estabelecimento fabricante de ônibus ou carroçaria de ônibus ou máquinas e equipamentos destinados a integrar o ativo imobilizado de estabelecimento fabricante de ônibus ou carroçaria de ônibus",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP059904",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 395-V do RICMS",
+      "objeto": "Diferimento - Saída interna de máquinas e equipamentos destinados a integrar o ativo imobilizado de estabelecimento fabricante de sucos de fruta e sucos mistos",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP059905",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 395-W do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro de máquinas e equipamentos destinados a integrar o ativo imobilizado de estabelecimento fabricante de sucos de fruta e sucos mistos",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP053961",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 396-A do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro de partes, peças, componentes e matérias-primas, quando a importação for efetuada diretamente por estabelecimento fabricante de produtos da indústria de processamento eletrônico de dados, abrangido pelo artigo 4° da Lei federal n° 8.248, de 23 de outubro de 1991, para serem utiliza dos na fabricação de produto da referida indústria",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054001",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 400-D do RICMS",
+      "objeto": "Diferimento - Operações internas com alumínio em formas brutas, alumínio não ligado, ligas de alumínio, inclusive a granalha de alumínio, e quaisquer outras mercadorias classificadas na posição 7601 da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH",
+      "observacao": null,
+      "ncm_mencoes": [
+        "POS:7601"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054002",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 400-E1 do RICMS",
+      "objeto": "Diferimento - Saída interna de vergalhão de alumínio classificado na posição 7605 da Nomenclatura Comum do Mercosul - NCM, promovida pelo estabelecimento fabricante com destino a estabelecimento fabricante de fios e cabos classificados na posição 7614 ou 8544 da Nomenclatura Comum do Mercosul - NCM",
+      "observacao": null,
+      "ncm_mencoes": [
+        "POS:7605",
+        "POS:7614"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054003",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 400-F do RICMS",
+      "objeto": "Diferimento - Saída interna dos insumos relacionados no § 1º promovida pelo estabelecimento fabricante com destino a estabelecimento fabricante dos aminoácidos especificados no artigo 400-F do RICMS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054004",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 400-G do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro das mercadorias relacionadas no § 1º do artigo 400-F, quando a importação for efetuada diretamente por estabelecimento fabricante dos aminoácidos relacionados",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054005",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 400-G1 do RICMS",
+      "objeto": "Diferimento - Saída interna de lisina, classificada nos códigos 2922.41.10, 2922.41.90 e 2309.90.90 da Nomenclatura Comum do Mercosul - NCM, de triptofano, classificado nos códigos 2933.99.19, 2922.49.90 e 2309.90.90 da NCM, e de treonina, classificada nos códigos 2922.49.90, 2922.50.99 e 2309.90.90 da NCM",
+      "observacao": null,
+      "ncm_mencoes": [
+        "29224110",
+        "29224190",
+        "23099090",
+        "29339919",
+        "29224990",
+        "29225099"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054006",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 400-H do RICMS",
+      "objeto": "Diferimento -  Saída interna de mercadoria utilizada como matéria-prima ou produto intermediário na fabricação dos produtos para produção de energia eólica indicados no § 1º do Artigo 400-H do RICMS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054007",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 400-I do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro da mercadoria, sem similar produzida no país, utilizada como matéria-prima ou produto intermediário na fabricação dos produtos indicados no § 1º do artigo 400-H do RICMS, quando a importação for efetuada diretamente por estabelecimento fabricante dos referidos produtos",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054008",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 400-J do RICMS",
+      "objeto": "Diferimento - Saídas das embalagens industriais usadas indicadas no § 3º do Artigo 400-J do RICMS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054009",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 400-K do RICMS",
+      "objeto": "Diferimento - Saída interna de mercadoria utilizada como matéria-prima ou produto intermediário na fabricação de aquecedores solares de água, classificados no código 8419.19.10 da Nomenclatura Comum do MERCOSUL - NCM, fica diferido",
+      "observacao": null,
+      "ncm_mencoes": [
+        "84191910"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054010",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 400-L do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro da mercadoria, sem similar produzida no país, utilizada como matéria-prima ou produto intermediário na fabricação de aquecedor solar de água indicado no \"caput\" do artigo 400-K do RICMS, quando a importação for efetuada diretamente por estabelecimento fabricante do referido produto",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054011",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 400-M do RICMS",
+      "objeto": "Diferimento - Saída interna de mercadoria destinada a sociedade de propósito específico, localizada neste Estado, para posterior fornecimento como matéria-prima ou produto intermediário na fabricação de medicamento pela Fundação para o Remédio Popular - FURP",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054012",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 400-N do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro de mercadoria, sem similar produzida no país, destinada a sociedade de propósito específico, localizada neste Estado, para posterior fornecimento como matériaprima ou produto intermediário na fabricação de medicamento pela Fundação para o Remédio Popular - FURP, quando a importação for efetuada diretamente pela referida sociedade",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054013",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 400-O do RICMS",
+      "objeto": "Diferimento - Saídas internas de nafta para petroquímica, NCM 2710.12.41",
+      "observacao": null,
+      "ncm_mencoes": [
+        "27101241"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054014",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 400-P do RICMS",
+      "objeto": "Diferimento - Saídas internas de etileno, NCM 2901.21.00, e propeno, NCM 2901.22.00, destinadas a estabelecimento fabricante de polietileno, NCM 39.01, polipropileno, NCM 39.02, e policloreto de vinila, NCM 39.04",
+      "observacao": null,
+      "ncm_mencoes": [
+        "29012100",
+        "29012200",
+        "POS:3901",
+        "POS:3902",
+        "POS:3904"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054015",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 400-S do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro de nafta para petroquímica, NCM 2710.12.41, etileno, NCM 2901.21.00, e propeno, NCM 2901.22.00, quando a importação for efetuada diretamente por estabelecimento fabricante das referidas mercadorias ou de polietileno, NCM 39.01, polipropileno, NCM 39.02, e policloreto de vinila, NCM 39.04",
+      "observacao": null,
+      "ncm_mencoes": [
+        "27101241",
+        "29012100",
+        "29012200",
+        "POS:3901",
+        "POS:3902",
+        "POS:3904"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054016",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 400-T do RICMS",
+      "objeto": "Diferimento - Saída interna, promovida pelo estabelecimento fabricante, de mercadoria utilizada como embalagem para acondicionamento de leite esterilizado “longa vida” (UHT – Ultra High Temperature), classificada nos códigos 3920.10.99, 3923.30.00 e 4811.59.23 da NCM, com destino a estabelecimento fabricante classificado nas CNAEs 1051-1/00 e 1052-0/00",
+      "observacao": null,
+      "ncm_mencoes": [
+        "39201099",
+        "39233000",
+        "48115923"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054017",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 400-U do RICMS",
+      "objeto": "Diferimento - Saída interna de mercadoria utilizada como matéria-prima ou produto intermediário na fabricação de embarcações para esporte e lazer, classificadas na posição 8903 da Nomenclatura Comum do MERCOSUL - NCM, com destino a fabricante das referidas embarcações",
+      "observacao": null,
+      "ncm_mencoes": [
+        "POS:8903"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054018",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 400-V do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro de mercadoria, sem similar produzida no país, utilizada como matéria-prima ou produto intermediário na fabricação das embarcações indicadas no \"caput\" do artigo 400-U, quando a importação for efetuada diretamente por estabelecimento fabricante das referidas embarcações",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054019",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 400-W do RICMS",
+      "objeto": "Diferimento - Saída interna de insumos agropecuários indicados no § 1º do Artigo 400-W do RICMS, realizada por estabelecimento centralizador de aquisição de insumos que pertença a sociedade que exerça exclusivamente atividade agropecuária, com destino a estabelecimento do mesmo titular",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054021",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 400-X do RICMS",
+      "objeto": "Diferimento - Saída interna, promovida pelo estabelecimento fabricante, de “stand up pouche” para embalagens de atomatados ou vegetais (NCM 3921.90.19 e 3923.29.10), de latas próprias para serem fechadas por soldadura ou cravação - próprias para acondicionar produtos alimentícios (NCM 7310.21.10), e de embalagem do tipo caixas e cartonagens, dobráveis, de papel ou cartão, não ondulados (NCM 4819.20.00) para acondicionamento de ervilha em conserva (NCM 2005.40.00), milho em conserva (NCM 2005.80.00), ervilha e cenoura, ervilha e milho, jardineira ou seleta (NCM 2005.90.00), com destino a estabelecimento fabricante classificado nas CNAEs 1031-7/00, 1069-4/00 e 1032-5/99",
+      "observacao": null,
+      "ncm_mencoes": [
+        "39219019",
+        "39232910",
+        "73102110",
+        "48192000",
+        "20054000",
+        "20058000",
+        "20059000"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054023",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 400-Y do RICMS",
+      "objeto": "Diferimento - Saída interna promovida pelo estabelecimento fabricante de partes, peças, componentes, matérias-primas e materiais de embalagem com destino a estabelecimento fabricante beneficiado pelo Programa de Apoio ao Desenvolvimento Tecnológico da Indústria de Semicondutores e Displays – PADIS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054024",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 400-Z do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro de partes, peças, componentes e matérias-primas, quando a importação for efetuada diretamente por estabelecimento fabricante beneficiado pelo Programa de Apoio ao Desenvolvimento Tecnológico da Indústria de Semicondutores e Displays – PADIS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054022",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 400-Z1 do RICMS",
+      "objeto": "Diferimento - Saída interna de negros-de-carbono (NCM 2803.00.19) e óleos combustíveis (NCM 2710.19.22) obtidos por meio da reciclagem de pneus e de resíduos de borracha, promovida pelo estabelecimento reciclador, com destino a estabelecimento industrial",
+      "observacao": null,
+      "ncm_mencoes": [
+        "28030019",
+        "27101922"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054025",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 400-Z2 do RICMS",
+      "objeto": "Diferimento - saída interna de resina de polipropileno, classificada no código 3902.10.20 da Nomenclatura Comum do Mercosul - NCM",
+      "observacao": null,
+      "ncm_mencoes": [
+        "39021020"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054026",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 400-Z3 do RICMS",
+      "objeto": "Diferimento - Desembaraço aduaneiro e saída interna de insumos, matérias-primas, produtos intermediários e embalagens com destino a estabelecimento fabricante de máquinas e equipamentos para integração ao ativo imobilizado de fabricantes de celulose e de produtos de papel para uso doméstico e higiênico sanitário",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054027",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 400-Z4 do RICMS",
+      "objeto": "Diferimento - saída interna de cimento asfáltico de petróleo, classificado no código 2713.20.00 da Nomenclatura Comum do Mercosul - NCM, destinado a estabelecimento fabricante de cimento asfáltico de petróleo",
+      "observacao": null,
+      "ncm_mencoes": [
+        "27132000"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054028",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 400-Z5 do RICMS",
+      "objeto": "Diferimento - Saída interna de resíduo de óleo, classificado no código 2710.99.00 da Nomenclatura Comum do Mercosul - NCM, obtido por meio da reciclagem do material oleoso retirado de embarcações, promovida pelo estabelecimento reciclador",
+      "observacao": null,
+      "ncm_mencoes": [
+        "27109900"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054020",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50",
+        "51"
+      ],
+      "dispositivo": "Artigo 402 do RICMS e Portaria CAT 22/2007",
+      "objeto": "Suspensão ou diferimento - Saída de mercadoria com destino a outro estabelecimento ou a trabalhador autônomo ou avulso que prestar serviço pessoal, num e noutro caso, para industrialização por encomenda, e posterior retorno de produto industrializado",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054110",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51",
+        "53"
+      ],
+      "dispositivo": "Artigo 411 do RICMS",
+      "objeto": "Diferimento - Operações com petróleo bruto, desde a importação ou extração, desde que o contribuinte que realize tais operações seja credenciado perante a Secretaria da Fazenda conforme disciplina por ela estabelecida",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054111",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51",
+        "53"
+      ],
+      "dispositivo": "Artigo 411-A do RICMS",
+      "objeto": "Diferimento - Saída interna de óleo lubrificante básico decorrente do re-refino do óleo lubrificante usado ou contaminado, processado de acordo com a legislação em vigor por empresas devidamente autorizadas pelo órgão federal competente, quando destinado a fabricante de óleo lubrificante para utilização exclusiva como matéria-prima na sua produção",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054112",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51",
+        "53"
+      ],
+      "dispositivo": "Artigo 411-B do RICMS",
+      "objeto": "Diferimento - Saída interna de lubrificantes derivados de petróleo classificados nos códigos 2710.19.31 e 2710.19.32 da NCM, de aditivos classificados no código 3811 da NCM e de material de embalagem, quando destinados a fabricante localizado neste Estado de óleo ou graxa lubrificantes derivados de petróleo, para utilização exclusiva como matéria-prima na sua produção ou como embalagem para o seu acondicionamento",
+      "observacao": null,
+      "ncm_mencoes": [
+        "27101931",
+        "27101932"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054113",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 411-C do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro, que ocorra em território paulista, de lubrificantes derivados do petróleo classificados nos códigos 2710.19.31 e 2710.19.32 da NCM, de aditivos classificados no código 3811 da NCM e de material de embalagem, quando a importação for realizada por fabricante localizado neste Estado de óleo ou graxa lubrificantes derivados de petróleo, para utilização exclusiva como matéria-prima na sua produção ou como embalagem para o seu acondicionamento",
+      "observacao": null,
+      "ncm_mencoes": [
+        "27101931",
+        "27101932"
+      ],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054114",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 411-D do RICMS",
+      "objeto": "Diferimento - Saída interna de matéria prima, material secundário ou intermediário e material de embalagem, quando destinados a estabelecimento rerrefinador de óleo lubrificante usado e contaminado localizado nesse Estado, devidamente autorizado por órgão federal competente e classificado no código 1922-5/02 - “Rerrefino de óleos lubrificantes” da Classificação Nacional de Atividades Econômicas - CNAE",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054115",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 411-E do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro, que ocorra em território paulista, de matéria prima, material secundário ou intermediário e material de embalagem, quando a importação for realizada por estabelecimento rerrefinador de óleo lubrificante usado e contaminado localizado nesse Estado, devidamente autorizado por órgão federal competente e classificado no código 1922-5/02 - “Rerrefino de óleos lubrificantes” da Classificação Nacional de Atividades Econômicas - CNAE",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054181",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51",
+        "53"
+      ],
+      "dispositivo": "Artigo 418-B, II do RICMS",
+      "objeto": "Diferimento - Saída de etanol hidratado combustível - EHC promovida por fabricante, cooperativa de produtores ou empresa comercializadora de etanol localizado em território paulista, não credenciado nos termos do Artigo 418-A do RICMS, com destino a contribuinte credenciado",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054182",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51",
+        "53"
+      ],
+      "dispositivo": "Artigo 418-F do RICMS",
+      "objeto": "Diferimento - Saídas internas de etanol hidratado combustível - EHC, promovidas por distribuidor de combustíveis com destino a outro distribuidor de combustíveis, em ambos os casos como definido e autorizado por órgão federal competente",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054190",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51",
+        "53"
+      ],
+      "dispositivo": "Artigo 419 do RICMS",
+      "objeto": "Diferimento - Operação interna ou interestadual que destinar etanol anidro combustível - EAC a estabelecimento do distribuidor de combustíveis, como tal definido e autorizado por órgão federal competente",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054191",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51",
+        "53"
+      ],
+      "dispositivo": "Artigo 419-B do RICMS",
+      "objeto": "Diferimento - Saída interna de etanol anidro combustível - EAC com destino a estabelecimento localizado em território paulista",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054201",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51",
+        "53"
+      ],
+      "dispositivo": "Artigo 420-A do RICMS",
+      "objeto": "Diferimento - Operação interna ou interestadual que destinar biodiesel puro - B100 a estabelecimento do distribuidor de combustíveis, como tal definido e autorizado por órgão federal competente",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054210",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51",
+        "53"
+      ],
+      "dispositivo": "Artigo 421 do RICMS",
+      "objeto": "Diferimento - Operações anteriores com querosene de aviação, querosene iluminante, gasolina de aviação e óleo combustível, assim como com o petróleo bruto utilizado na sua fabricação",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054220",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51",
+        "53"
+      ],
+      "dispositivo": "Artigo 422 do RICMS",
+      "objeto": "Diferimento - Operações internas com gás natural, biogás e biometano a serem consumidos em processo de industrialização em usina geradora de energia elétrica",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054221",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51",
+        "53"
+      ],
+      "dispositivo": "Artigo 422-B do RICMS",
+      "objeto": "Diferimento - Saída interna de gás natural destinado a estabelecimento fabricante de vidro classificado nas posições 7003, 7005, 7006, 7007, 7009 e 7010 da Nomenclatura Comum do Mercosul - NCM",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054250",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 425 do RICMS",
+      "objeto": "Diferimento - Operações internas com energia elétrica, desde a sua importação ou produção",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054251",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 425-C do RICMS",
+      "objeto": "Diferimento - Imposto devido sobre o valor dos encargos de conexão e de uso da rede básica de transmissão nas operações internas com energia elétrica",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054501",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 450-B do RICMS",
+      "objeto": "Diferimento - Saída interna de matéria-prima, produto intermediário e material de embalagem, com destino a contribuinte beneficiário do Regime Especial Simplificado de Exportação para fabricação de mercadoria a ser exportada, quando o contribuinte fornecedor constar do despacho relativo ao credenciamento",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054502",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 450-C do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro de matéria-prima, produto intermediário e material de embalagem empregados na fabricação de mercadoria destinada à exportação, quando a importação seja promovida por contribuinte beneficiário do Regime Especial Simplificado de Exportação",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP054890",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50",
+        "51"
+      ],
+      "dispositivo": "Artigo 489 do RICMS",
+      "objeto": "Diferimento ou suspensão com amparo em regime especial de ofício no interesse do contribuinte ou do fisco, estabelecido nos termos do Artigo 489 do RICMS",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP058270",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 27 DDTT do RICMS",
+      "objeto": "Diferimento - Saída interna promovida pelo estabelecimento fabricante das mercadorias relacionadas no § 1° do Artigo 27 DDTT do RICMS diretamente a estabelecimento fabricante de vagão ferroviário de carga",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP058290",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50"
+      ],
+      "dispositivo": "Artigo 29 DDTT do RICMS",
+      "objeto": "Suspensão - Desembaraço aduaneiro de bens destinados à integração ao ativo imobilizado",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP058810",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Decreto 46.082/01",
+      "objeto": "Diferimento - Operações internas com insumos, materiais e equipamentos, para construção, conservação, modernização e reparo de embarcações, enquanto igual tratamento for concedido pelo Estado do Rio de Janeiro",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP058811",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Decreto 51.608/07",
+      "objeto": "Diferimento - Saídas internas de máquinas ou implementos agrícolas",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP058820",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50",
+        "51"
+      ],
+      "dispositivo": "Artigo 11 do Decreto 53.051/08",
+      "objeto": "Suspensão ou diferimento amparado por regime especial concedido nos termos do artigo 11 do Decreto 53.051/08, que instutuiu o Programa de Incentivo ao Investimento pelo Fabricante de Veículo Automotor - ProVeículo",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP058821",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50",
+        "51"
+      ],
+      "dispositivo": "Artigo 11 do Decreto 54.904/09",
+      "objeto": "Suspensão ou diferimento amparado por regime especial concedido nos termos do artigo 11 do Decreto 54.904/09, que instutuiu o Programa de Incentivo ao Investimento pelo Fabricante de Produtos da Indústria de Processamento Eletrônico de Dados - Pro-Informática",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP058822",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50",
+        "51"
+      ],
+      "dispositivo": "Decreto 55.901/10",
+      "objeto": "Suspensão ou diferimento - Programa de Incentivo ao Setor Ferroviário - Pro-Trens",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP058823",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Decreto 58.977/13",
+      "objeto": "Diferimento - Saída de etanol a ser utilizado na operacionalização de transporte dutoviário",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP058830",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "50",
+        "51"
+      ],
+      "dispositivo": "Artigo 1º-A do Decreto 63.208/18",
+      "objeto": "Diferimento ou suspensão - Operações realizadas por fabricante de bens finais ou por fabricante intermediário, devidamente habilitados no Repetro",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP059001",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 8º do Anexo XVII do RICMS",
+      "objeto": "Diferimento - Prestação de serviços de telecomunicação entre empresas sujeitas a regime especial na cessão de meios de rede, relacionadas em Ato Cotepe",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP059002",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 9º do Anexo XVII do RICMS",
+      "objeto": "Diferimento - Prestações de serviço de comunicação realizadas em território paulista para empresas de comunicações",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP059003",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 7º do Anexo XIX do RICMS",
+      "objeto": "Diferimento - Saída interna promovida por produtor ou cooperativa com destino a estabelecimento da CONAB",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP059004",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 1º do Anexo VIII do RICMS",
+      "objeto": "Diferimento - Sucessivas operações com produto primário agrícola realizadas por intermédio de Bolsa quando a mercadoria se encontra depositada em armazém geral, salvo se houver regra específica",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP019010",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "40"
+      ],
+      "dispositivo": "Artigo 2º do Anexo XXI do RICMS",
+      "objeto": "Isenção - Produto de artesanato",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP059010",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "51"
+      ],
+      "dispositivo": "Artigo 3º do Anexo XXI do RICMS",
+      "objeto": "Diferimento - Produto de artesanato",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    },
+    {
+      "codigo": "SP019090",
+      "tipo": "cbenef",
+      "aplica_simples": true,
+      "csts": [
+        "40"
+      ],
+      "dispositivo": "Artigo 37, § 4º-A do RICMS ou item 3 do § 2º do Decreto 51.597/2007",
+      "objeto": "Exclusão da gorjeta da base de cálculo de ICMS ou da receita bruta no caso de contribuintes optantes pelo regime especial para fornecimento de alimentação",
+      "observacao": null,
+      "ncm_mencoes": [],
+      "vigente": true
+    }
+  ],
+  "ncm_mencoes_exatas": {
+    "20054000": [
+      "SP054021"
+    ],
+    "20058000": [
+      "SP054021"
+    ],
+    "20059000": [
+      "SP054021"
+    ],
+    "23099090": [
+      "SP054005"
+    ],
+    "27101241": [
+      "SP054013",
+      "SP054015"
+    ],
+    "27101922": [
+      "SP054022"
+    ],
+    "27101931": [
+      "SP054112",
+      "SP054113"
+    ],
+    "27101932": [
+      "SP054112",
+      "SP054113"
+    ],
+    "27109900": [
+      "SP054028"
+    ],
+    "27132000": [
+      "SP054027"
+    ],
+    "28030019": [
+      "SP054022"
+    ],
+    "29012100": [
+      "SP054014",
+      "SP054015"
+    ],
+    "29012200": [
+      "SP054014",
+      "SP054015"
+    ],
+    "29224110": [
+      "SP054005"
+    ],
+    "29224190": [
+      "SP054005"
+    ],
+    "29224990": [
+      "SP054005"
+    ],
+    "29225099": [
+      "SP054005"
+    ],
+    "29339919": [
+      "SP054005"
+    ],
+    "39021020": [
+      "SP054025"
+    ],
+    "39091000": [
+      "SP053960"
+    ],
+    "39092029": [
+      "SP053960"
+    ],
+    "39201099": [
+      "SP054016"
+    ],
+    "39219019": [
+      "SP054021"
+    ],
+    "39232910": [
+      "SP054021"
+    ],
+    "39233000": [
+      "SP054016"
+    ],
+    "48115923": [
+      "SP054016"
+    ],
+    "48192000": [
+      "SP054021"
+    ],
+    "73102110": [
+      "SP054021"
+    ],
+    "74031100": [
+      "SP053274"
+    ],
+    "84191910": [
+      "SP054009"
+    ],
+    "85312000": [
+      "SP053956",
+      "SP053957"
+    ],
+    "85414031": [
+      "SP053958",
+      "SP053959"
+    ],
+    "85414032": [
+      "SP053958",
+      "SP053959"
+    ],
+    "85437099": [
+      "SP053956",
+      "SP053957"
+    ],
+    "94051093": [
+      "SP053956",
+      "SP053957"
+    ],
+    "94051099": [
+      "SP053956",
+      "SP053957"
+    ],
+    "94054090": [
+      "SP053956",
+      "SP053957"
+    ]
+  }
+}

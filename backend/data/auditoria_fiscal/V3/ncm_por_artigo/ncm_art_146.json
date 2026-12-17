@@ -1,0 +1,82 @@
+{
+  "schema": "reforma_ncm_artigo_v2",
+  "versao": "1.0.0-auditado",
+  "artigo": "146",
+  "status": "auditado_com_duvidas_deliberadas",
+  "plugado_no_motor": false,
+  "metadata": {
+    "tipo": "PRODUTO_SANITARIO_COM_LISTA_DINAMICA",
+    "tema": "Medicamentos e composições nutricionais — alíquota zero",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "auditado_em": "2026-08-19",
+    "plugado_no_motor": false,
+    "nota_versao": "A LC 227/2026 revogou o Anexo XIV e substituiu a lista fixa por critérios sanitários e lista conjunta periódica."
+  },
+  "regra_tributaria": {
+    "tipo": "aliquota_zero_condicionada",
+    "tributos": ["IBS", "CBS"],
+    "reducao_percentual": 100,
+    "fator": 0,
+    "objeto": "Medicamentos registrados na Anvisa nas hipóteses do caput e § 1º, e composições nutricionais do Anexo VI na hipótese do § 2º.",
+    "condicoes_cumulativas": [
+      "Confirmar a rota legal aplicável: linha de cuidado do caput, adquirente qualificado, soro/vacina ou composição do Anexo VI.",
+      "Confirmar registro sanitário e destinação conforme o registro, quando exigidos.",
+      "Para caput e soros/vacinas, confirmar presença na lista conjunta vigente divulgada a cada 120 dias.",
+      "Para aquisição pública/CEBAS-SUS, confirmar a qualidade do adquirente.",
+      "Para composição nutricional, confirmar NCM/SH do Anexo VI, destinação a erro inato do metabolismo e adquirente dos incisos I ou II do § 1º."
+    ],
+    "efeito_credito": "O adquirente não apropria crédito da operação zerada (art. 49); o fornecedor mantém os créditos das operações anteriores (art. 52).",
+    "regra_operacional": "Fator 0 somente após todos os gates da rota escolhida. NCM ou descrição isolada não bastam. O Anexo XIV revogado nunca é fonte vigente de concessão."
+  },
+  "anexos": {
+    "VI": {
+      "papel": "Lista NCM/SH de composições nutricionais especiais, condicionada ao § 2º.",
+      "arquivo": "../anexos_isolados/anexo_VI_art_146.json"
+    },
+    "XIV": {
+      "papel": "Trilha histórica revogada pela LC 227/2026; proibido usar no enquadramento vigente.",
+      "arquivo": "../anexos_isolados/anexo_XIV_art_146.json"
+    }
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Medicamento registrado e destinado a uma linha de cuidado do caput, presente na lista conjunta vigente.",
+      "Medicamento registrado adquirido por órgão público ou entidade imune com CEBAS-SUS.",
+      "Soro ou vacina conforme regulamentação sanitária e lista conjunta vigente.",
+      "Composição nutricional do Anexo VI para erro inato do metabolismo adquirida por destinatário qualificado."
+    ],
+    "duvida": [
+      "Lista conjunta ausente, vencida ou sem correspondência inequívoca.",
+      "Ato emergencial ou linha de cuidado temporária sem prova de vigência.",
+      "Descrição, registro, destinação ou adquirente insuficientemente documentado."
+    ],
+    "excluido": [
+      "Item amparado apenas pelo Anexo XIV revogado.",
+      "Medicamento ou composição fora das rotas vigentes do art. 146."
+    ]
+  },
+  "pdf": {
+    "resumo_cliente": "O art. 146 zera IBS e CBS em rotas específicas para medicamentos registrados e composições nutricionais. A lista vigente, a destinação sanitária e o adquirente podem ser requisitos decisivos.",
+    "documentos_para_confirmar": ["Registro Anvisa.", "Lista conjunta vigente.", "Documento fiscal e descrição.", "Prova do adquirente qualificado, quando aplicável.", "NCM/SH do Anexo VI e destinação clínica, quando aplicável."],
+    "alerta": "O antigo Anexo XIV foi revogado e não pode fundamentar benefício vigente."
+  },
+  "base_normativa": {
+    "principal": "LC 214/2025 compilada, art. 146, com redação da LC 227/2026.",
+    "creditos": ["LC 214/2025, art. 49.", "LC 214/2025, art. 52."],
+    "fontes_oficiais": ["https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm", "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"],
+    "data_consulta": "2026-08-19"
+  },
+  "auditoria": {
+    "decisoes": [
+      "Anexo XIV marcado como histórico revogado, sem uso operacional.",
+      "A lista conjunta quadrimestral é gate versionado para caput e soros/vacinas.",
+      "O Anexo VI permanece vigente apenas na rota condicionada do § 2º."
+    ]
+  },
+  "pendencias": [
+    "Cadastrar e versionar a lista conjunta do § 3º antes de qualquer automação.",
+    "Detalhar a regulamentação sanitária de soros e vacinas.",
+    "Mapear atos emergenciais vigentes, se houver.",
+    "Integração técnica futura somente após autorização expressa do revisor."
+  ]
+}

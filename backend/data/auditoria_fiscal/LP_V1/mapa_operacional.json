@@ -1,0 +1,370 @@
+{
+  "schema": "lucro_presumido_mapa_operacional_v1",
+  "versao": "1.0.0",
+  "status": "auditado_para_triagem_sem_decisao_automatica",
+  "unidade_decisao": "parcela_de_receita_documentada",
+  "politica": {
+    "finalidade": "Selecionar as categorias jurídicas do Lucro Presumido que precisam ser apresentadas como cenário; nunca certificar o direito ao percentual.",
+    "origem_das_atividades": "Somente atividades expressamente enumeradas nas normas referenciadas pela Base Auditada LP V1.",
+    "origem_dos_codigos": "Códigos fiscais e cadastrais são vínculos operacionais de triagem. A norma do Lucro Presumido não enumera CNAE, NBS ou item da LC 116 para estas hipóteses.",
+    "cruzamento_servicos": "Código de serviço ou item da LC 116 deve ser normalizado pela Identificação Operacional V3 e cruzado com CNAE ativo compatível quando disponível.",
+    "cnae_isolado": "CNAE cadastral isolado nunca seleciona definitivamente uma categoria.",
+    "descricao_isolada": "Texto livre da nota apenas reforça ou abre dúvida; nunca concede tratamento sozinho.",
+    "resultado_especifico": "Âncora compatível abre hipótese específica e preserva o cenário padrão.",
+    "residuais": "Mercadoria identificada sem hipótese específica usa venda_industria_rural_regra_geral; serviço identificado sem hipótese específica usa outros_servicos.",
+    "dados_insuficientes": "Natureza não identificada permanece pendente e não cai silenciosamente em categoria residual.",
+    "atividade_mista": "Cada item ou parcela de receita é triado separadamente."
+  },
+  "fontes_operacionais": [
+    {
+      "id": "IDENTIFICACAO_OPERACIONAL_V3",
+      "arquivo": "backend/data/auditoria_fiscal/V3/operacoes_servicos/codigo_servico_x_cnae_municipios.json",
+      "papel": "Normalizar código municipal e item LC 116 e relacioná-los aos CNAEs ativos compatíveis."
+    },
+    {
+      "id": "CNAE_IBGE_LOCAL",
+      "arquivo": "backend/data/auditoria_fiscal/V2/cnae_simples_completo.json",
+      "papel": "Catálogo local das descrições oficiais de CNAE; o enquadramento do Simples contido no arquivo não integra a decisão LP."
+    },
+    {
+      "id": "CAMADA_FISCAL_V3",
+      "arquivo": "backend/modulos/reforma/camada-fiscal-v3",
+      "papel": "Fornecer família documental, CFOP, NCM, NBS, item LC 116, código de serviço, descrição e valor por item."
+    }
+  ],
+  "regras": [
+    {
+      "categoria_id": "combustivel_revenda_consumo",
+      "modo": "hipotese_especifica",
+      "escopo": "receita",
+      "familias_documentais": ["mercadoria"],
+      "atividade_legal": "Revenda, para consumo, de combustível derivado de petróleo, álcool etílico carburante ou gás natural.",
+      "gatilhos": [
+        {
+          "todos_de": [
+            { "tipo": "natureza_cfop", "valores": ["revenda"] },
+            { "tipo": "produto_combustivel", "origens": ["ncm", "descricao_item"] }
+          ],
+          "papel": "propoe"
+        }
+      ],
+      "nao_confirmado_pelos_codigos": ["destinação para consumo", "produto efetivamente abrangido pelo rol legal"]
+    },
+    {
+      "categoria_id": "venda_industria_rural_regra_geral",
+      "modo": "residual_de_familia",
+      "escopo": "receita",
+      "familias_documentais": ["mercadoria"],
+      "atividade_legal": "Venda de bens por conta própria, industrialização, atividade rural e demais receitas operacionais da regra geral.",
+      "gatilhos": [
+        {
+          "qualquer_de": [
+            { "tipo": "natureza_cfop", "valores": ["revenda", "producao"] },
+            { "tipo": "familia_operacao_documental", "valores": ["mercadoria"] }
+          ],
+          "papel": "propoe"
+        }
+      ],
+      "somente_se": "A natureza mercantil, industrial ou rural estiver identificada e nenhuma hipótese específica compatível sobreviver."
+    },
+    {
+      "categoria_id": "transporte_carga",
+      "modo": "hipotese_especifica",
+      "escopo": "receita",
+      "familias_documentais": ["servico"],
+      "atividade_legal": "Prestação de serviço de transporte de carga.",
+      "gatilhos": [
+        {
+          "qualquer_de": [
+            { "tipo": "documento_fiscal", "valores": ["cte_carga"] },
+            { "tipo": "item_lc116", "valores": ["1602"] },
+            { "tipo": "cnae_operacao_identificado", "familia_semantica": "transporte_de_carga" }
+          ],
+          "papel": "propoe"
+        }
+      ],
+      "exige_desambiguacao": ["carga", "passageiros", "atividade auxiliar de transporte"],
+      "nao_confirmado_pelos_codigos": ["natureza efetiva da carga", "valores legalmente excluídos como vale-pedágio"]
+    },
+    {
+      "categoria_id": "transporte_passageiros_outros",
+      "modo": "hipotese_especifica",
+      "escopo": "receita",
+      "familias_documentais": ["servico"],
+      "atividade_legal": "Prestação de serviços de transporte, exceto transporte de carga.",
+      "gatilhos": [
+        {
+          "qualquer_de": [
+            { "tipo": "documento_fiscal", "valores": ["cte_passageiros", "documento_transporte"] },
+            { "tipo": "item_lc116", "valores": ["1601", "1602"] },
+            { "tipo": "cnae_operacao_identificado", "familia_semantica": "transporte_exceto_carga" }
+          ],
+          "papel": "propoe"
+        }
+      ],
+      "exige_desambiguacao": ["carga", "passageiros", "atividade auxiliar de transporte"]
+    },
+    {
+      "categoria_id": "hospitalar_diagnostico_terapia",
+      "modo": "hipotese_condicionada",
+      "escopo": "receita",
+      "familias_documentais": ["servico"],
+      "atividade_legal": "Serviços hospitalares e serviços de auxílio diagnóstico ou terapia expressamente enumerados na norma.",
+      "gatilhos": [
+        {
+          "qualquer_de": [
+            { "tipo": "item_lc116", "valores": ["0402", "0403", "0408", "0409"] },
+            { "tipo": "cnae_operacao_identificado", "familia_semantica": "hospitalar_diagnostico_terapia_enumerada" },
+            { "tipo": "nbs", "familia_semantica": "hospitalar_diagnostico_terapia_enumerada" }
+          ],
+          "papel": "propoe"
+        }
+      ],
+      "nao_confirmado_pelos_codigos": ["sociedade empresária", "atendimento às normas da Anvisa", "instalações e alvará sanitário", "ambiente próprio", "exclusão de home care e ambulatório não qualificado"]
+    },
+    {
+      "categoria_id": "atividade_imobiliaria",
+      "modo": "hipotese_especifica",
+      "escopo": "receita",
+      "familias_documentais": ["mercadoria", "indeterminado"],
+      "atividade_legal": "Desmembramento ou loteamento de terrenos, incorporação imobiliária, construção de prédios destinados à venda e venda de imóveis construídos ou adquiridos para revenda.",
+      "gatilhos": [
+        {
+          "qualquer_de": [
+            { "tipo": "cnae_operacao_identificado", "familia_semantica": "venda_incorporacao_loteamento_imobiliario" },
+            { "tipo": "documento_operacional", "valores": ["contrato_venda_imovel", "controle_incorporacao_loteamento"] }
+          ],
+          "papel": "propoe"
+        }
+      ],
+      "nao_confirmado_pelos_codigos": ["imóvel destinado à venda ou revenda", "distinção entre venda, locação, administração e corretagem", "receita não representada por nota fiscal"]
+    },
+    {
+      "categoria_id": "construcao_empreitada_material_integral",
+      "modo": "hipotese_condicionada",
+      "escopo": "receita",
+      "familias_documentais": ["servico"],
+      "atividade_legal": "Construção por empreitada com emprego de todos os materiais indispensáveis, incorporados à obra.",
+      "gatilhos": [
+        {
+          "qualquer_de": [
+            { "tipo": "item_lc116", "valores": ["0702"] },
+            { "tipo": "cnae_operacao_identificado", "familia_semantica": "construcao_por_empreitada" }
+          ],
+          "papel": "propoe"
+        }
+      ],
+      "nao_confirmado_pelos_codigos": ["fornecimento de todos os materiais indispensáveis", "incorporação dos materiais à obra", "forma contratual da empreitada"]
+    },
+    {
+      "categoria_id": "profissao_legalmente_regulamentada",
+      "modo": "categoria_especifica_32",
+      "escopo": "receita",
+      "familias_documentais": ["servico"],
+      "atividade_legal": "Prestação de serviços relativos ao exercício de profissão legalmente regulamentada.",
+      "gatilhos": [
+        {
+          "qualquer_de": [
+            { "tipo": "cnae_operacao_identificado", "familia_semantica": "profissao_legalmente_regulamentada" },
+            { "tipo": "item_lc116", "familia_semantica": "profissao_legalmente_regulamentada" }
+          ],
+          "papel": "propoe"
+        }
+      ],
+      "efeito_adicional": "Afasta a hipótese de IRPJ a 16% para serviços gerais de até R$ 120 mil.",
+      "nao_confirmado_pelos_codigos": ["exercício efetivo da profissão regulamentada na parcela de receita"]
+    },
+    {
+      "categoria_id": "intermediacao_negocios",
+      "modo": "categoria_especifica_32",
+      "escopo": "receita",
+      "familias_documentais": ["servico"],
+      "atividade_legal": "Intermediação de negócios.",
+      "gatilhos": [
+        {
+          "qualquer_de": [
+            { "tipo": "item_lc116", "prefixos": ["10"] },
+            { "tipo": "cnae_operacao_identificado", "familia_semantica": "intermediacao_de_negocios" }
+          ],
+          "papel": "propoe"
+        }
+      ],
+      "nao_confirmado_pelos_codigos": ["intermediação efetivamente remunerada na operação"]
+    },
+    {
+      "categoria_id": "administracao_locacao_cessao",
+      "modo": "categoria_especifica_32",
+      "escopo": "receita",
+      "familias_documentais": ["servico", "indeterminado"],
+      "atividade_legal": "Administração, locação ou cessão de bens imóveis, móveis e direitos de qualquer natureza.",
+      "gatilhos": [
+        {
+          "qualquer_de": [
+            { "tipo": "item_lc116", "prefixos": ["03"], "valores_adicionais": ["1712"] },
+            { "tipo": "cnae_operacao_identificado", "familia_semantica": "administracao_locacao_cessao" },
+            { "tipo": "documento_operacional", "valores": ["contrato_locacao", "contrato_cessao", "contrato_administracao"] }
+          ],
+          "papel": "propoe"
+        }
+      ],
+      "nao_confirmado_pelos_codigos": ["atividade integrante do objeto social", "distinção de locação eventual adicionada integralmente"]
+    },
+    {
+      "categoria_id": "construcao_administracao_mao_obra_parcial",
+      "modo": "categoria_especifica_32",
+      "escopo": "receita",
+      "familias_documentais": ["servico"],
+      "atividade_legal": "Construção por administração, empreitada unicamente de mão de obra ou com emprego parcial de materiais.",
+      "gatilhos": [
+        {
+          "qualquer_de": [
+            { "tipo": "item_lc116", "valores": ["0702"] },
+            { "tipo": "cnae_operacao_identificado", "familia_semantica": "construcao_por_administracao_ou_empreitada" }
+          ],
+          "papel": "propoe"
+        }
+      ],
+      "nao_confirmado_pelos_codigos": ["administração da obra", "mão de obra exclusiva", "emprego apenas parcial de materiais"]
+    },
+    {
+      "categoria_id": "infraestrutura_concessao_publica",
+      "modo": "categoria_especifica_32",
+      "escopo": "receita",
+      "familias_documentais": ["servico"],
+      "atividade_legal": "Construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura vinculada a contrato de concessão de serviço público.",
+      "gatilhos": [
+        {
+          "todos_de": [
+            { "tipo": "item_lc116", "valores": ["0702", "0705"] },
+            { "tipo": "documento_operacional", "valores": ["contrato_concessao_servico_publico"] }
+          ],
+          "papel": "propoe"
+        }
+      ],
+      "nao_confirmado_pelos_codigos": ["vínculo da receita à fase e ao contrato de concessão", "contrapartida em ativo financeiro ou intangível"]
+    },
+    {
+      "categoria_id": "coleta_transporte_residuos",
+      "modo": "categoria_especifica_32",
+      "escopo": "receita",
+      "familias_documentais": ["servico"],
+      "atividade_legal": "Coleta e transporte de resíduos até aterro sanitário ou local de descarte.",
+      "gatilhos": [
+        {
+          "qualquer_de": [
+            { "tipo": "item_lc116", "valores": ["0709"] },
+            { "tipo": "cnae_operacao_identificado", "familia_semantica": "coleta_e_transporte_de_residuos" }
+          ],
+          "papel": "propoe"
+        }
+      ],
+      "nao_confirmado_pelos_codigos": ["transporte efetivo até aterro ou local de descarte"]
+    },
+    {
+      "categoria_id": "rodovia_concedida",
+      "modo": "categoria_especifica_32",
+      "escopo": "receita",
+      "familias_documentais": ["servico"],
+      "atividade_legal": "Exploração de rodovia mediante cobrança dos usuários por concessionária ou subconcessionária.",
+      "gatilhos": [
+        {
+          "qualquer_de": [
+            { "tipo": "item_lc116", "valores": ["2201"] },
+            { "tipo": "cnae_operacao_identificado", "valores": ["5221400"] }
+          ],
+          "papel": "propoe"
+        }
+      ],
+      "nao_confirmado_pelos_codigos": ["existência e escopo da concessão ou permissão"]
+    },
+    {
+      "categoria_id": "agua_esgoto_concedidos",
+      "modo": "categoria_especifica_32",
+      "escopo": "receita",
+      "familias_documentais": ["servico", "indeterminado"],
+      "atividade_legal": "Suprimento de água tratada e coleta e tratamento de esgotos cobrados diretamente dos usuários por concessionária ou subconcessionária.",
+      "gatilhos": [
+        {
+          "todos_de": [
+            { "tipo": "cnae_operacao_identificado", "familia_semantica": "abastecimento_agua_coleta_tratamento_esgoto" },
+            { "tipo": "documento_operacional", "valores": ["contrato_concessao_servico_publico"] }
+          ],
+          "papel": "propoe"
+        }
+      ],
+      "nao_confirmado_pelos_codigos": ["cobrança direta dos usuários", "condição de concessionária ou subconcessionária"]
+    },
+    {
+      "categoria_id": "outros_servicos",
+      "modo": "residual_de_familia",
+      "escopo": "receita",
+      "familias_documentais": ["servico"],
+      "atividade_legal": "Qualquer outra prestação de serviço não enquadrada em categoria específica.",
+      "gatilhos": [
+        {
+          "qualquer_de": [
+            { "tipo": "familia_operacao_documental", "valores": ["servico"] },
+            { "tipo": "identificacao_operacional_aplicada", "valores": [true] }
+          ],
+          "papel": "propoe_residual"
+        }
+      ],
+      "somente_se": "A natureza de serviço estiver identificada e nenhuma categoria específica compatível sobreviver.",
+      "observacao": "Inclui, por exemplo, serviços de software quando a operação identificada não alcançar hipótese específica de presunção."
+    },
+    {
+      "categoria_id": "factoring",
+      "modo": "alerta_impedimento",
+      "escopo": "empresa_e_receita",
+      "familias_documentais": ["servico"],
+      "atividade_legal": "Factoring e prestação cumulativa e contínua dos serviços enumerados na norma.",
+      "gatilhos": [
+        {
+          "qualquer_de": [
+            { "tipo": "item_lc116", "valores": ["1723"] },
+            { "tipo": "cnae_operacao_identificado", "valores": ["6491300"] }
+          ],
+          "papel": "propoe_impedimento"
+        }
+      ],
+      "resultado": "Exibir impedimento de opção pelo Lucro Presumido; não calcular cenário como optante.",
+      "nao_confirmado_pelos_codigos": ["exploração efetiva e cumulativa da atividade de factoring"]
+    },
+    {
+      "categoria_id": "empresa_simples_credito",
+      "modo": "hipotese_especifica",
+      "escopo": "empresa_e_receita",
+      "familias_documentais": ["servico", "indeterminado"],
+      "atividade_legal": "Empresa Simples de Crédito constituída e operando conforme sua legislação própria.",
+      "gatilhos": [
+        {
+          "qualquer_de": [
+            { "tipo": "tipo_entidade", "valores": ["empresa_simples_credito"] },
+            { "tipo": "documento_operacional", "valores": ["ato_constitutivo_esc", "registro_esc"] }
+          ],
+          "papel": "propoe"
+        }
+      ],
+      "nao_confirmado_pelos_codigos": ["constituição válida como ESC", "operações limitadas ao objeto legal"]
+    },
+    {
+      "categoria_id": "instituicoes_financeiras_estimativa",
+      "modo": "alerta_impedimento",
+      "escopo": "empresa",
+      "familias_documentais": ["servico", "indeterminado"],
+      "atividade_legal": "Instituições financeiras e entidades equiparadas enumeradas na norma.",
+      "gatilhos": [
+        {
+          "qualquer_de": [
+            { "tipo": "tipo_entidade", "familia_semantica": "instituicao_financeira_equiparada" },
+            { "tipo": "cnae_estabelecimento", "familia_semantica": "instituicao_financeira_equiparada" },
+            { "tipo": "registro_regulatorio", "valores": ["banco_central", "susep", "previdencia_aberta"] }
+          ],
+          "papel": "propoe_impedimento"
+        }
+      ],
+      "resultado": "Exibir impedimento de opção pelo Lucro Presumido; não transformar percentual de estimativa em cenário de Lucro Presumido.",
+      "nao_confirmado_pelos_codigos": ["enquadramento regulatório efetivo da entidade"]
+    }
+  ]
+}

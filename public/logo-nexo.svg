@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 32 928 148" role="img" aria-labelledby="title desc">
+  <title id="title">Nexo Vigente</title>
+  <desc id="desc">Logo tipográfico Nexo Vigente em petróleo com ponto de conexão cobre.</desc>
+  <g fill="#174A4E" font-family="Inter, Arial, sans-serif">
+    <text x="26" y="148" font-size="116" font-weight="300" letter-spacing="1">NEXO</text>
+    <text x="440" y="148" font-size="116" font-weight="600" letter-spacing="0">VIGENTE</text>
+  </g>
+  <line x1="362" y1="110" x2="438" y2="110" stroke="#174A4E" stroke-width="8"/>
+  <circle cx="400" cy="110" r="18" fill="#C06B3E"/>
+</svg>
+

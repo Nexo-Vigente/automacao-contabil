@@ -1,0 +1,101 @@
+/* Faturamento — modo Hub (embedded). Ver documentacao-sistema/DESIGN.md */
+
+.fat-page--hub {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+.fat-page--hub .fis-page {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  max-width: none;
+  width: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.fat-page--hub .fis-header {
+  display: none;
+}
+
+.fat-hub-layout {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.fat-page--hub .fat-work-panel--hub {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  border: none;
+  background: transparent;
+  overflow: hidden;
+}
+
+.fat-hub-head {
+  /* estende .hub-module-head (EmpresaHub.css) */
+}
+
+.fat-hub-head .fat-header-actions {
+  margin-bottom: 0;
+}
+
+.fat-hub-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: var(--body-pad);
+}
+
+/* SIEG: zero padding — pedido encosta na .eh-l3-strip */
+.fat-hub-body--flush {
+  padding: 0 !important;
+}
+
+/* SIEG: o body NÃO rola — só a tabela interna (header do lote fica fixo) */
+.fat-hub-body--sieg {
+  overflow: hidden !important;
+  display: flex;
+  flex-direction: column;
+}
+
+.fat-erro-card {
+  border-color: var(--error-border);
+  color: var(--error);
+  background: var(--error-soft);
+  font-size: var(--fs-sm);
+  margin-bottom: 8px;
+}
+
+.fat-page--hub .fat-action-btn {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  border: none;
+}
+
+.fat-page--hub .fat-action-btn:hover:not(:disabled) {
+  background: var(--btn-primary-hover-bg);
+}
+
+.fat-page--hub .fis-sectiontitle {
+  color: var(--accent-text);
+}
+
+.fat-page--hub .fis-card {
+  border-color: var(--border);
+  background: var(--bg-card);
+}

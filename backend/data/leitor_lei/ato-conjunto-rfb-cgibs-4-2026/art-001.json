@@ -1,0 +1,249 @@
+{
+  "tema": "Cronograma de documentos fiscais",
+  "resumo": "Define as datas de início da obrigatoriedade de cada documento fiscal eletrônico do IBS/CBS. Vale conforme o tipo de documento, operação e contribuinte.",
+  "pontos": [
+    {
+      "marcador": "Caput",
+      "texto": "A emissão obrigatória dos documentos fiscais eletrônicos (notas e declarações digitais) do art. 112 dos regulamentos do IBS (Imposto sobre Bens e Serviços) e da CBS (Contribuição sobre Bens e Serviços), RIBS (Regulamento do IBS) e RCBS (Regulamento da CBS), começa para fatos geradores (evento que cria a obrigação tributária) nas datas abaixo."
+    },
+    {
+      "marcador": "I",
+      "texto": "Nota Fiscal Eletrônica – NF-e (documento fiscal eletrônico de mercadorias), modelo 55: 3 de agosto de 2026."
+    },
+    {
+      "marcador": "II",
+      "texto": "Nota Fiscal de Consumidor Eletrônica – NFC-e (cupom fiscal eletrônico para consumidor final), modelo 65: 3 de agosto de 2026."
+    },
+    {
+      "marcador": "III",
+      "texto": "Nota Fiscal de Serviços Eletrônica – NFS-e (documento fiscal eletrônico de serviços): datas conforme as alíneas a h."
+    },
+    {
+      "marcador": "III-a",
+      "texto": "Serviços fornecidos por plataformas digitais (aplicativos e sites que intermediam serviços), do § 1º do art. 22 da LC 214/2025, e serviços por elas intermediados nas hipóteses dos §§ 12 a 14 do mesmo artigo: 1º de dezembro de 2026. Remete ao art. 22 da LC 214/2025."
+    },
+    {
+      "marcador": "III-b",
+      "texto": "Serviços também sujeitos ao ISS (Imposto Sobre Serviços), nos subitens 1.03, 1.05 e 1.09 da lista da LC 116/2003: 1º de dezembro de 2026. Remete à LC 116/2003."
+    },
+    {
+      "marcador": "III-c",
+      "texto": "Serviços também sujeitos ao ISS, no subitem 16.01 da lista da LC 116/2003: 1º de dezembro de 2026. Remete à LC 116/2003."
+    },
+    {
+      "marcador": "III-d",
+      "texto": "Demais serviços também sujeitos ao ISS, listados na LC 116/2003, não incluídos nas alíneas a, b e c: 1º de outubro de 2026. Remete à LC 116/2003."
+    },
+    {
+      "marcador": "III-e",
+      "texto": "Fornecimentos de bens imateriais (bens intangíveis, como licenças e direitos) não enquadrados na lista da LC 116/2003 e não sujeitos ao ICMS (Imposto sobre Circulação de Mercadorias e Serviços), ainda que alcançados pelas alíneas d e e do inciso VI do art. 150 da Constituição Federal: 1º de dezembro de 2026. Remete à CF/1988 e à LC 116/2003."
+    },
+    {
+      "marcador": "III-f",
+      "texto": "Cobrança de taxas e demais valores condominiais pelo condomínio edilício (condomínio de prédio), e outras receitas do condomínio: 1º de dezembro de 2026."
+    },
+    {
+      "marcador": "III-g",
+      "texto": "Ligações de bens móveis e locações, cessões onerosas (cessão com pagamento) e arrendamentos (aluguel com condições específicas) de bens imóveis, exceto os fornecimentos da alínea d: 1º de dezembro de 2026."
+    },
+    {
+      "marcador": "III-h",
+      "texto": "Demais serviços não enquadrados nas alíneas anteriores do inciso III: 1º de dezembro de 2026."
+    },
+    {
+      "marcador": "IV",
+      "texto": "Conhecimento de Transporte Eletrônico – CT-e (documento eletrônico de transporte de cargas), modelo 57: 3 de agosto de 2026."
+    },
+    {
+      "marcador": "V",
+      "texto": "Conhecimento de Transporte Eletrônico para Outros Serviços – CT-e OS (documento eletrônico para serviços de transporte não padronizados), modelo 67: 3 de agosto de 2026."
+    },
+    {
+      "marcador": "VI",
+      "texto": "Bilhete de Passagem Eletrônico – BP-e (documento eletrônico para transporte de passageiros), modelo 63: datas conforme as alíneas a c."
+    },
+    {
+      "marcador": "VI-a",
+      "texto": "Transporte semiurbano ou metropolitano de passageiros: 1º de dezembro de 2026."
+    },
+    {
+      "marcador": "VI-b",
+      "texto": "Transporte aéreo de passageiros: 1º de dezembro de 2026."
+    },
+    {
+      "marcador": "VI-c",
+      "texto": "Transporte não enquadrado nas alíneas a ou b: 3 de agosto de 2026."
+    },
+    {
+      "marcador": "VII",
+      "texto": "Manifesto Eletrônico de Documentos Fiscais – MDF-e (manifesto de cargas eletrônico), modelo 58: 3 de agosto de 2026."
+    },
+    {
+      "marcador": "VIII",
+      "texto": "Guia de Transporte de Valores Eletrônica – GTV-e (documento eletrônico para transporte de valores), modelo 64: 3 de agosto de 2026."
+    },
+    {
+      "marcador": "IX",
+      "texto": "Nota Fiscal de Energia Elétrica Eletrônica – NF3e (documento eletrônico para energia elétrica), modelo 66: 3 de agosto de 2026."
+    },
+    {
+      "marcador": "X",
+      "texto": "Nota Fiscal Fatura de Serviços de Comunicação Eletrônica – NFCom (documento eletrônico para telecomunicações), modelo 62: 1º de outubro de 2026."
+    },
+    {
+      "marcador": "XI",
+      "texto": "Nota Fiscal Eletrônica do Gás – NFGas (documento eletrônico para gás canalizado), modelo 76: 1º de dezembro de 2026."
+    },
+    {
+      "marcador": "XII",
+      "texto": "Declaração de Conteúdo eletrônica – DC-e (documento eletrônico que descreve o conteúdo transportado), modelo 99: 3 de agosto de 2026."
+    },
+    {
+      "marcador": "XIII",
+      "texto": "Nota Fiscal de Serviço eletrônica de Exploração de Via – NFS-e Via (documento eletrônico para exploração de infraestrutura viária): 3 de agosto de 2026."
+    },
+    {
+      "marcador": "XIV",
+      "texto": "Declaração Única de Importação – Duimp (declaração eletrônica unificada de importação): 1º de janeiro de 2027."
+    },
+    {
+      "marcador": "XV",
+      "texto": "Declaração de Importação de Remessa – DIR (declaração eletrônica de remessas internacionais): 1º de outubro de 2026."
+    },
+    {
+      "marcador": "XVI",
+      "texto": "Nota Fiscal de Água e Saneamento Eletrônica – NFAg (documento eletrônico para água e esgoto), modelo 75: 1º de dezembro de 2026."
+    },
+    {
+      "marcador": "XVII",
+      "texto": "Declaração de Regimes Específicos – DeRE (declaração eletrônica de regimes tributários específicos), conforme documentação técnica (manuais oficiais): prazos nas alíneas a c."
+    },
+    {
+      "marcador": "XVII-a",
+      "texto": "Eventos de Tabela do Contribuinte (cadastros e parâmetros da empresa): 1º de outubro de 2026."
+    },
+    {
+      "marcador": "XVII-b",
+      "texto": "Eventos Periódicos Mensais: 15 de novembro de 2026, abrangendo D-1101 Balancete Mensal, D-1106 Identificação de Aplicações Financeiras, D-1121 Relação de Deduções Utilizadas na Apuração, D-2101 Débito em Operações com Títulos de Dívida com Oferta Pública, D-1198 Reabertura de Período de Apuração e D-1199 Fechamento Mensal."
+    },
+    {
+      "marcador": "XVII-c",
+      "texto": "Eventos não enquadrados nas alíneas anteriores: 1º de janeiro de 2027."
+    },
+    {
+      "marcador": "XVIII",
+      "texto": "Nota Fiscal Eletrônica de Alienação de Bens Imóveis – NF-e ABI (documento eletrônico para venda de imóveis), modelo 77: 1º de dezembro de 2026."
+    },
+    {
+      "marcador": "§ 1º",
+      "texto": "Para contribuintes do Simples Nacional (regime tributário simplificado), todos os documentos dos incisos do caput passam a ser obrigatórios a partir de 1º de janeiro de 2027."
+    },
+    {
+      "marcador": "§ 2º",
+      "texto": "A NF-e do inciso I que registre fornecimentos sujeitos à tributação monofásica (cobrança concentrada no fabricante ou importador) passa a ser obrigatória a partir de 1º de janeiro de 2027."
+    },
+    {
+      "marcador": "§ 3º",
+      "texto": "Na importação de bens materiais, em vez do prazo do inciso I (NF-e), aplica-se o prazo do inciso XIV (Duimp): 1º de janeiro de 2027."
+    },
+    {
+      "marcador": "§ 4º",
+      "texto": "Para o sujeito passivo (quem deve emitir/pagar) do IBS e da CBS, não contribuinte do ICMS (sem inscrição/obrigação no ICMS), que realizar fornecimentos sujeitos ao IBS e à CBS, movimentações de bens materiais ou devoluções de operações: a NF-e do inciso I torna-se obrigatória em 1º de dezembro de 2026."
+    },
+    {
+      "marcador": "§ 5º",
+      "texto": "Os Eventos Periódicos Mensais da alínea XVII-b devem ser entregues até o dia 15 do mês seguinte ao período de apuração (mês de referência). A primeira entrega deve conter as informações de outubro de 2026."
+    },
+    {
+      "marcador": "§ 6º",
+      "texto": "Os documentos dos incisos IX, X, XI e XVI devem acobertar (documentar e respaldar) todos os fornecimentos objeto das cobranças neles consignadas, observando os prazos de cada inciso."
+    }
+  ],
+  "naPratica": "Monte o calendário de início por documento para cada cliente. Ajuste NFS-e conforme o tipo de serviço e o enquadramento na LC 116/2003 ou como bem imaterial. Se o cliente for do Simples, todos os prazos mudam para 1/1/2027. Para importação de bens, use Duimp a partir de 1/1/2027 no lugar da NF-e. Entregue a DeRE mensal até dia 15, iniciando em 15/11/2026 com a competência de outubro/2026.",
+  "exemplo": "Comercial Mix Ltda. (fora do Simples) vende mercadorias no atacado e no varejo e importa bens. Em 03/08/2026, começa a emitir NF-e (modelo 55) para vendas B2B e NFC-e (modelo 65) no caixa das lojas; nessa data emite 45 NF-e (R$ 320.000) e 900 NFC-e (R$ 75.000). Em 10/10/2026, presta um serviço também sujeito ao ISS (enquadrado na lista da LC 116/2003 fora das alíneas III-b e III-c) e emite NFS-e pela primeira vez, pois a data aplicável é 01/10/2026 (alínea III-d). Em 20/12/2026, aluga equipamentos (locação de bem móvel) e emite NFS-e pela regra da alínea III-g (data 01/12/2026). Para energia elétrica consumida pelas lojas, as faturas passam a ser NF3e a partir de 03/08/2026. Em 05/01/2027, desembaraça 1 contêiner importado e utiliza a Duimp (prazo do inciso XIV em 01/01/2027), não a NF-e do inciso I. A contabilidade envia a DeRE: eventos de tabela em 01/10/2026; os eventos periódicos de outubro/2026 até 15/11/2026; e segue entregando todo dia 15 do mês seguinte.",
+  "palavras": [
+    {
+      "termo": "fato gerador",
+      "definicao": "evento que cria a obrigação de pagar tributo e emitir documento"
+    },
+    {
+      "termo": "IBS",
+      "definicao": "Imposto sobre Bens e Serviços da reforma tributária"
+    },
+    {
+      "termo": "CBS",
+      "definicao": "Contribuição sobre Bens e Serviços da reforma tributária"
+    },
+    {
+      "termo": "RIBS/RCBS",
+      "definicao": "regulamentos que detalham as regras do IBS e da CBS"
+    },
+    {
+      "termo": "ISS",
+      "definicao": "Imposto Sobre Serviços de competência municipal"
+    },
+    {
+      "termo": "ICMS",
+      "definicao": "Imposto sobre Circulação de Mercadorias e Serviços de competência estadual"
+    },
+    {
+      "termo": "tributação monofásica",
+      "definicao": "cobrança concentrada em um elo da cadeia (indústria/importador)"
+    },
+    {
+      "termo": "Simples Nacional",
+      "definicao": "regime unificado e simplificado para micro e pequenas empresas"
+    },
+    {
+      "termo": "bens imateriais",
+      "definicao": "bens intangíveis, como licenças, softwares e direitos"
+    },
+    {
+      "termo": "plataformas digitais",
+      "definicao": "aplicativos ou sites que ofertam ou intermediam serviços"
+    },
+    {
+      "termo": "sujeito passivo",
+      "definicao": "quem tem obrigação tributária e deve emitir o documento"
+    },
+    {
+      "termo": "período de apuração",
+      "definicao": "intervalo (normalmente mensal) usado para calcular e informar tributos"
+    }
+  ],
+  "referencias": [
+    {
+      "norma": "Art. 112 do RIBS",
+      "explicacao": "define os documentos fiscais eletrônicos do IBS citados no caput"
+    },
+    {
+      "norma": "Art. 112 do RCBS",
+      "explicacao": "define os documentos fiscais eletrônicos da CBS citados no caput"
+    },
+    {
+      "norma": "§ 1º e §§ 12 a 14 do Art. 22 da LC 214/2025",
+      "explicacao": "trata de plataformas digitais e sua responsabilidade na emissão de NFS-e"
+    },
+    {
+      "norma": "LC 116/2003, lista de serviços, subitens 1.03, 1.05, 1.09 e 16.01",
+      "explicacao": "classificação de serviços sujeitos ao ISS usada nas alíneas III-b, III-c e III-d"
+    },
+    {
+      "norma": "Art. 150, VI, d e e da CF/1988",
+      "explicacao": "alíneas constitucionais citadas para enquadramento de bens imateriais na alínea III-e"
+    },
+    {
+      "norma": "Documentação técnica do DeRE",
+      "explicacao": "manual técnico que detalha eventos, leiautes e prazos do DeRE, citado no inciso XVII"
+    }
+  ],
+  "artigo": "1",
+  "rotulo": "Art. 1º",
+  "gerado": {
+    "em": "2026-08-29T15:26:35.140Z",
+    "modelo": "gpt-5",
+    "versao": 1,
+    "tokensEntrada": 2259,
+    "tokensSaida": 8143
+  }
+}

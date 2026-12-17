@@ -1,0 +1,81 @@
+/* Situação fiscal — modo Hub */
+
+.sitfis-page--hub {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.sitfis-hub-head {
+  /* estende .hub-module-head (EmpresaHub.css) */
+}
+
+.sitfis-hub-head.hub-module-head .sitfis-hub-head__info {
+  flex-direction: row;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.sitfis-hub-head.hub-module-head form {
+  margin-left: auto;
+  flex: 0 1 auto;
+}
+
+.sitfis-hub-head__info {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.sitfis-hub-head__label {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--accent-text);
+}
+
+.sitfis-hub-head__meta {
+  font-size: var(--fs-xs);
+  color: var(--text-secondary);
+}
+
+.sitfis-hub-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 8px 10px 10px;
+}
+
+.sitfis-page--hub .fis-btn {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+}
+
+.sitfis-page--hub .fis-btn:hover:not(:disabled) {
+  background: var(--btn-primary-hover-bg);
+}
+
+.sitfis-erro {
+  border-color: var(--error-border);
+  color: var(--error);
+  background: var(--error-soft);
+  margin-bottom: 12px;
+}
+
+/* Estado vazio com ação e ação de nova emissão */
+.sitfis-vazio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.sitfis-vazio p {
+  margin: 0;
+}
+
+.sitfis-acoes {
+  margin-top: 12px;
+}

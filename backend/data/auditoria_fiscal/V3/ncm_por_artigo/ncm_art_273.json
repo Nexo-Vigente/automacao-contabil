@@ -1,0 +1,131 @@
+{
+  "schema": "ncm_art_v1",
+  "versao": "1.0.0-interpretacao",
+  "artigo": "273",
+  "tipo": "EXCLUSAO",
+  "status": "auditado_interpretacao_categoria",
+  "plugado_no_motor": false,
+  "gerado_em": "2026-08-21",
+  "gerado_como": "Interpretação do art. 273, § 2º, III. A LC 214/2025 NÃO cita NCM neste artigo — usa a categoria \"bebidas alcoólicas\". A lista abaixo é a tradução dessa categoria pelas posições 2203, 2204, 2205, 2206 e 2208 da NCM/SH. Excluído o 2207 (álcool etílico industrial, não é bebida fornecida por bar). Códigos transcritos da nomenclatura oficial.",
+  "fonte_decisoes": "validação interna — 19/08/2026",
+  "ideia": {
+    "o_que": "O que SAI do regime específico de bares e restaurantes",
+    "porque_arquivo_separado": "Interpretação de categoria, não transcrição de anexo. Separado do serv_art_273.json para não misturar o que a lei escreveu com o que se deduziu dela.",
+    "camada": "OPERAÇÃO — exclui do art. 273; NÃO concede redutor próprio ao produto.",
+    "nao_confundir": [
+      "§2º I é NBS (1.0301.31/32/39) + CNAE 5620-1/01 — está em artigos_isolados",
+      "§2º II é fato da operação (\"sem preparo\"), não tem código",
+      "2202.91 é cerveja SEM álcool — não entra na exclusão"
+    ]
+  },
+  "metadata": {
+    "tema": "Bares e restaurantes — exclusão de bebidas alcoólicas",
+    "status_auditoria": "auditado_interpretacao_categoria",
+    "natureza": "interpretacao_de_categoria_legal",
+    "validado_por": "revisão interna",
+    "fonte_ncm": "RFB/Siscomex — Classif (Nomenclatura Comum do Mercosul)",
+    "fonte_ncm_url": "https://portalunico.siscomex.gov.br/classif/api/publico/nomenclatura/download/json",
+    "vigencia_tabela": "Vigente em 08/08/2026",
+    "ato_tabela": "Resolução Gecex nº 926/2026"
+  },
+  "regra_tributaria": {
+    "tipo": "regime_especifico_fornecimento_alimentacao",
+    "fator": 0.6,
+    "rotulo": "−40%",
+    "objeto": "Exclusão do regime específico: bebidas alcoólicas, ainda que preparadas no estabelecimento."
+  },
+  "base_normativa": {
+    "principal": "LC 214/2025, art. 273, § 2º, III",
+    "texto": "Não está sujeito ao regime específico de que trata esta Seção o fornecimento de: III - bebidas alcoólicas, ainda que preparadas no estabelecimento.",
+    "nomenclatura": "Resolução Gecex nº 926/2026 — Vigente em 08/08/2026"
+  },
+  "anexos": [
+    {
+      "anexo": null,
+      "fator": 0.6,
+      "redutor": "exclusao_do_regime",
+      "itens": [
+        {
+          "item": 1,
+          "descricao": "Bebidas alcoólicas — posições 2203, 2204, 2205, 2206 e 2208 da NCM/SH",
+          "artigo_efeito": "273",
+          "fator": 0.6,
+          "condicao": "Sai do regime específico ainda que preparada no estabelecimento (§ 2º, III).",
+          "ncm_sh_lei": [],
+          "ncm_universo_expandidos": [],
+          "ncm_excluidos_lei": [
+            "22030000",
+            "22041010",
+            "22041090",
+            "22042100",
+            "22042211",
+            "22042219",
+            "22042220",
+            "22042910",
+            "22042920",
+            "22043000",
+            "22051000",
+            "22059000",
+            "22060010",
+            "22060090",
+            "22082000",
+            "22083010",
+            "22083020",
+            "22083090",
+            "22084000",
+            "22085000",
+            "22086000",
+            "22087000",
+            "22089000"
+          ],
+          "totais": {
+            "excluidos": 23,
+            "posicoes": 5
+          },
+          "amostra_ncms": [
+            "22030000 — Cervejas de malte.",
+            "22041010 — Tipo champanha (champagne)",
+            "22041090 — Outros",
+            "22042100 — Em recipientes de capacidade não superior a 2 l",
+            "22042211 — Em recipientes de capacidade não superior a 5 l",
+            "22042219 — Outros"
+          ]
+        }
+      ]
+    }
+  ],
+  "auditoria": {
+    "revisao": "lista derivada da nomenclatura oficial, posição a posição",
+    "posicoes_incluidas": [
+      "2203",
+      "2204",
+      "2205",
+      "2206",
+      "2208"
+    ],
+    "posicoes_avaliadas_e_excluidas": {
+      "2201": "águas e gelo — não alcoólica",
+      "2202": "refrigerantes e não alcoólicas, inclui 22029100 cerveja SEM álcool",
+      "2207": "álcool etílico industrial — não é bebida fornecida por bar",
+      "2209": "vinagre — não é bebida"
+    },
+    "total_ncm": 23
+  },
+  "pendencias": [
+    {
+      "id": "natureza_interpretativa",
+      "status": "ciente",
+      "descricao": "Esta lista NÃO é citação da lei. Se sair ato normativo definindo os NCM do art. 273, substituir e mudar a natureza para transcrição."
+    }
+  ],
+  "pdf": {
+    "resumo_cliente": "Bebidas alcoólicas ficam fora do regime específico de bares e restaurantes.",
+    "mostrar": [
+      "artigo e exclusão legal",
+      "produto/NCM e descrição",
+      "natureza interpretativa da classificação",
+      "documento fiscal usado na segregação"
+    ],
+    "alerta": "A LC 214/2025 descreve a categoria bebidas alcoólicas sem listar NCM; os códigos são tradução operacional auditada da nomenclatura oficial e devem ser revistos se houver ato específico."
+  }
+}

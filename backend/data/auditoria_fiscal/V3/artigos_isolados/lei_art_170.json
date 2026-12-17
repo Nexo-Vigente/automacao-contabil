@@ -1,0 +1,110 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "170",
+  "metadata": {
+    "bloco_normativo": "creditos_presumidos",
+    "tema": "Não contribuintes e créditos presumidos",
+    "papel": "ancora",
+    "camada": "credito_presumido",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "credito_presumido",
+    "reducao_percentual": null,
+    "fator": null,
+    "objeto": "Aquisição de resíduos sólidos de coletores incentivados para destinação final ambientalmente adequada.",
+    "efeito_credito": "utilizacao_conforme_limites_e_destinacao_previstos_no_artigo",
+    "producao_efeitos": "A partir de 1º de janeiro de 2027, conforme art. 544, III, na redação da LC 227/2026; o crédito de IBS tem percentuais a partir de 2029.",
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Crédito presumido sobre resíduos sólidos de coletores incentivados destinados a processo ambientalmente adequado. A lei fixa CBS em 7% e IBS escalonado de 2029 a 2033; há exclusões materiais expressas.",
+    "percentuais": {
+      "IBS": {
+        "2029": 1.3,
+        "2030": 2.6,
+        "2031": 3.9,
+        "2032": 5.2,
+        "2033_em_diante": 13
+      },
+      "CBS": 7
+    }
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "170",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 170.\nO contribuinte de IBS e de CBS sujeito ao regime regular poderá\napropriar créditos presumidos dos referidos tributos relativos às\naquisições de resíduos sólidos de coletores incentivados para utilização\nem processo de destinação final ambientalmente adequada.\nProdução\nde efeitos\n§ 1º Para\nfins do caput deste artigo, consideram-se:\nI - resíduos\nsólidos: material, substância, objeto ou bem descartado resultante de\natividades humanas em sociedade, a cuja destinação final se procede, se\npropõe proceder ou se está obrigado a proceder, nos estados\nsólido ou semissólido, bem como gases contidos em recipientes e líquidos\ncujas particularidades tornem inviável o seu lançamento na rede pública\nde esgotos ou em corpos dágua ou exijam para isso soluções técnica ou\neconomicamente inviáveis em face da melhor tecnologia disponível;\nII -\ncoletores incentivados:\na) pessoa\nfísica que executa a coleta ou a triagem de resíduos sólidos e a venda\npara contribuinte do IBS e da CBS que lhes confere destinação final\nambientalmente adequada;\nb) associação\nou cooperativa de pessoas físicas que executa exclusivamente a atividade\nmencionada na alínea a deste inciso; e\nc) associação\nou cooperativa que congrega exclusivamente as pessoas de que trata a\nalínea b deste inciso;\nIII -\ndestinação final ambientalmente adequada: destinação de resíduos sólidos\npara reutilização, reciclagem, compostagem e recuperação, bem como, na\nforma do regulamento, outras destinações admitidas pelos órgãos\ncompetentes, entre elas a disposição final.\n§ 2º Os\ncréditos presumidos de que trata o caput deste artigo\nsomente poderão ser utilizados para dedução, respectivamente, do valor\ndo IBS e da CBS devidos pelo contribuinte e serão calculados mediante\naplicação dos seguintes percentuais sobre o valor da aquisição\nregistrado em documento admitido pela administração tributária na forma\ndo regulamento:\nI - para o\ncrédito presumido de IBS:\na) em 2029,\n1,3% (um inteiro e três décimos por cento);\nb) em 2030,\n2,6% (dois inteiros e seis décimos por cento);\nc) em 2031,\n3,9% (três inteiros e nove décimos por cento);\nd) em 2032,\n5,2% (cinco inteiros e dois décimos por cento);\ne) a partir\nde 2033, 13% (treze por cento); e\nII - para o\ncrédito presumido de CBS, 7% (sete por cento).\n§ 3º Os\ncréditos presumidos de IBS e de CBS de que trata o caput\ndeste artigo não serão concedidos às aquisições de:\nI -\nagrotóxicos, seus resíduos e embalagens;\nII -\nmedicamentos domiciliares, de uso humano, industrializados e manipulados\ne, observados critérios estabelecidos no regulamento, de suas\nembalagens;\nIII - pilhas\ne baterias;\nIV - pneus;\nV - produtos\neletroeletrônicos e seus componentes de uso doméstico;\nVI - óleos\nlubrificantes, seus resíduos e embalagens;\nVII -\nlâmpadas fluorescentes, de vapor de sódio e mercúrio e de luz mista; e\nVIII - sucata\nde cobre.\n§ 4º Não se\naplica o disposto no inciso VI do § 3º deste artigo às aquisições de\nóleo lubrificante usado ou contaminado por rerrefinador ou coletor\nautorizado pela Agência Nacional do Petróleo, Gás Natural e\nBiocombustíveis (ANP) a realizar a coleta, ficando permitida a concessão\nde créditos presumidos de IBS e de CBS conforme o disposto neste\nCapítulo.\nCAPÍTULO X\nDOS BENS MÓVEIS USADOS ADQUIRIDOS DE PESSOA FÍSICA NÃO CONTRIBUINTE PARA\nREVENDA"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Resíduo sólido adquirido de coletor incentivado e usado em processo de destinação final ambientalmente adequada."
+    ],
+    "duvida": [
+      "Outras destinações admitidas dependem de regulamento e do órgão competente."
+    ],
+    "excluido": [
+      "Agrotóxicos, medicamentos e embalagens nas condições legais, pilhas/baterias, pneus, eletroeletrônicos domésticos, lubrificantes e embalagens, lâmpadas listadas e sucata de cobre, ressalvada a exceção do § 4º."
+    ],
+    "gates": [
+      "Confirmar as definições legais de resíduo, coletor incentivado e destinação final.",
+      "Manter documento da aquisição, fornecedor e uso no processo elegível."
+    ],
+    "estado": "auditado_com_percentuais_legais_e_gates"
+  },
+  "pdf": {
+    "resumo_curto": "Autoriza crédito presumido na compra de resíduos de coletores incentivados destinados a processo ambiental elegível.",
+    "explicacao_cliente": "A aquisição elegível gera crédito conforme o ano, mas exige fornecedor qualificado, destinação ambiental comprovada, documento admitido e ausência das exclusões legais.",
+    "documentos_para_confirmar": [
+      "Documento admitido com valor da aquisição",
+      "Prova de enquadramento do coletor incentivado",
+      "Rastreabilidade da destinação final ambientalmente adequada",
+      "Autorização ANP para óleo usado ou contaminado, quando aplicável"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada, art. 170",
+      "LC 227/2026, conferência das alterações"
+    ],
+    "decisoes": [
+      "IBS: 1,3% em 2029; 2,6% em 2030; 3,9% em 2031; 5,2% em 2032; 13% a partir de 2033",
+      "CBS: 7%",
+      "Créditos somente para dedução do IBS/CBS devidos",
+      "Exclusões dos incisos I a VIII do § 3º; exceção para óleo usado/contaminado adquirido por rerrefinador ou coletor autorizado pela ANP"
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Validar definição regulamentar de outras destinações e documento admitido.",
+    "Integração ao motor bloqueada até autorização expressa."
+  ]
+}

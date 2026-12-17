@@ -1,0 +1,110 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "295",
+  "metadata": {
+    "bloco_normativo": "saf",
+    "tema": "Sociedades anônimas do futebol",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "importacao_direitos_desportivos",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Submete a importação de direitos desportivos de atletas às mesmas alíquotas domésticas e às regras de importação de intangíveis, direitos e serviços."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "295",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 295. A\nimportação de direitos desportivos de atletas fica sujeita à incidência\ndo IBS e da CBS pelas mesmas alíquotas aplicáveis às operações\nrealizadas no País, aplicando-se as regras das importações de bens\nimateriais, inclusive direitos, e de serviços previstas na Seção II do\nCapítulo IV do Título I deste Livro."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra cumulativamente os requisitos materiais do art. 295."
+    ],
+    "duvida": [
+      "Operação sem prova documental suficiente, conflito entre regimes ou dependência de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo material ou que descumpra gate expresso do art. 295."
+    ],
+    "gates": [
+      "Confirmar que o objeto importado é direito desportivo de atleta.",
+      "Aplicar as alíquotas do TEF vigentes no período e as regras da Seção II do Capítulo IV do Título I."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Submete a importação de direitos desportivos de atletas às mesmas alíquotas domésticas e às regras de importação de intangíveis, direitos e serviços.",
+    "explicacao_cliente": "Submete a importação de direitos desportivos de atletas às mesmas alíquotas domésticas e às regras de importação de intangíveis, direitos e serviços. A aplicação exige validar os requisitos e documentos do caso concreto.",
+    "documentos_para_confirmar": [
+      "Ato societário e memória do regime específico da SAF"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e sanções"
+    ],
+    "decisoes": [
+      "Não há imunidade ou alíquota própria neste artigo; há equiparação às operações internas."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar documentação da importação, titularidade e valor dos direitos.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Submete a importação de direitos desportivos de atletas às regras e alíquotas aplicáveis no País.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "Confirmar que o objeto importado é direito desportivo de atleta.",
+      "Aplicar as alíquotas do TEF vigentes no período e as regras da Seção II do Capítulo IV do Título I."
+    ],
+    "remissoes_expressas": [],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

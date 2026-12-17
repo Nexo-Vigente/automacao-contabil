@@ -1,0 +1,83 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "131",
+  "metadata": {
+    "bloco_normativo": "regimes_diferenciados",
+    "tema": "Dispositivos médicos — redução de 60%",
+    "papel": "ancora",
+    "camada": "beneficio_setorial",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "reducao",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "objeto": "Fornecimento dos dispositivos médicos relacionados no Anexo IV.",
+    "efeito_credito": "O art. 131 não cria estorno, vedação ou crédito presumido próprio; preserva-se a disciplina geral de créditos dos arts. 47 a 56, sujeita à validação da operação concreta.",
+    "producao_efeitos": "Segue o cronograma geral de produção de efeitos da LC 214/2025; confirmar a competência analisada.",
+    "anexos": [
+      "IV"
+    ],
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "O benefício exige cumulativamente enquadramento literal no Anexo IV e regularização Anvisa. Se também comprovada hipótese de alíquota zero do art. 144, o zero prevalece sobre a redução de 60%."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "131",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 131.\nFicam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da\nCBS incidentes sobre o fornecimento dos dispositivos médicos\nrelacionados no Anexo IV desta Lei Complementar, com a especificação das\nrespectivas classificações da NCM/SH.\n§ 1º A\nredução de alíquotas prevista no caput deste artigo\nsomente se aplica aos dispositivos listados no Anexo IV desta Lei\nComplementar regularizados perante a Agência Nacional de Vigilância\nSanitária (Anvisa).\n§ 2º Sem\nprejuízo da avaliação quinquenal de que trata o Capítulo I do Título III\ndo Livro III desta Lei Complementar, o Ministro de Estado da Fazenda e o\nComitê Gestor do IBS, ouvido o Ministério da Saúde, revisarão, a cada\n120 (cento e vinte) dias, por meio de ato conjunto, a lista de que trata\no Anexo IV desta Lei Complementar, tão somente para inclusão de\ndispositivos médicos inexistentes na data de publicação da revisão\nanterior que atendam às mesmas finalidades daqueles já constantes do\nreferido anexo.\nSeção V\nDos Dispositivos de Acessibilidade Próprios para Pessoas com Deficiência"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {"artigo": "126", "papel": "regras gerais dos regimes diferenciados e importação"},
+      {"artigo": "128", "papel": "âncora geral da redução de 60%"},
+      {"artigo": "144", "papel": "alíquota zero para Anexo XII e, sob gate de adquirente, Anexo IV"}
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": ["Ver catálogo literal do Anexo IV em anexos_isolados/anexo_IV_art_131.json e ncm_por_artigo/ncm_art_131.json"],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Dispositivo médico classificado no Anexo IV e regularizado perante a Anvisa."],
+    "duvida": ["Código residual, descrição comercial ambígua ou ausência de prova vigente da regularização Anvisa.", "Dispositivo incluído por ato conjunto posterior ao texto-base local."],
+    "excluido": ["Produto fora do Anexo IV.", "Dispositivo do Anexo IV sem regularização Anvisa comprovada.", "Operação que cumpra o art. 144 deve ser tratada pela regra prioritária de alíquota zero, sem acumular benefícios."],
+    "gates": ["Confirmar NCM/SH literal no Anexo IV.", "Confirmar produto, finalidade e regularização vigente perante a Anvisa.", "Testar primeiro o art. 144: zero prevalece sobre fator 0,4.", "Considerar somente inclusões formalizadas em ato conjunto válido; a revisão de 120 dias não autoriza inferência automática."],
+    "estado": "documentado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Reduz em 60% IBS e CBS de dispositivos médicos do Anexo IV regularizados na Anvisa.",
+    "explicacao_cliente": "O fornecimento pode usar 40% da alíquota-padrão de IBS e CBS quando o dispositivo estiver expressamente no Anexo IV e regularizado na Anvisa. A classificação fiscal e a regularização precisam ser comprovadas; eventual alíquota zero do art. 144 deve ser verificada antes.",
+    "documentos_para_confirmar": ["NF-e e descrição do item", "NCM/SH", "registro ou regularização Anvisa vigente", "identificação do adquirente para testar o art. 144"],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material documental"],
+    "evidencias": ["LC 214/2025 compilada, art. 131 e Anexo IV", "LC 227/2026, conferida na redação compilada local"],
+    "decisoes": ["fator 0,4 somente após NCM + Anvisa", "zero do art. 144 tem prioridade", "revisão periódica não expande catálogo sem ato válido"],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar atos conjuntos posteriores que tenham alterado o Anexo IV.",
+    "Validar, na operação real, registro/regularização Anvisa e correspondência entre produto e NCM.",
+    "Confirmar a disciplina geral de créditos e a competência de produção de efeitos antes de plugar."
+  ]
+}

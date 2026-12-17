@@ -1,0 +1,74 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "140",
+  "metadata": {
+    "bloco_normativo": "regimes_diferenciados",
+    "tema": "Regimes diferenciados e alíquota zero",
+    "papel": "ancora",
+    "camada": "beneficio_setorial",
+    "prioridade": "P0",
+    "status_auditoria": "auditado",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "reducao",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "objeto": "Serviços de comunicação institucional expressamente descritos quando fornecidos à administração pública direta, autarquias e fundações públicas.",
+    "efeito_credito": "sem_regra_especial_no_artigo_aplicar_regras_gerais",
+    "producao_efeitos": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Redutor confirmado sem código fiscal expresso. Serviço e adquirente são gates cumulativos; adquirente fora do rol aplica alíquota-padrão."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "140",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 140.\nFicam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da\nCBS incidentes sobre o fornecimento dos seguintes serviços de\ncomunicação institucional à administração pública direta, autarquias e\nfundações públicas:\nI - serviços\ndirecionados ao planejamento, criação, programação e manutenção de\npáginas eletrônicas da administração pública, ao monitoramento e gestão\nde suas redes sociais e à otimização de páginas e canais digitais para\nmecanismos de buscas e produção de mensagens, infográficos, painéis\ninterativos e conteúdo institucional;\nII - serviços\nde relações com a imprensa, que reúnem estratégias organizacionais para\npromover e reforçar a comunicação dos órgãos e das entidades\ncontratantes com seus públicos de interesse, por meio da interação com\nprofissionais da imprensa; e\nIII -\nserviços de relações públicas, que compreendem o esforço de comunicação\nplanejado, coeso e contínuo que tem por objetivo estabelecer adequada\npercepção da atuação e dos objetivos institucionais, a partir do\nestímulo à compreensão mútua e da manutenção de padrões de\nrelacionamento e fluxos de informação entre os órgãos e as entidades\ncontratantes e seus públicos de interesse, no País e no exterior.\nParágrafo\núnico. Os fornecedores dos serviços de comunicação institucional ficam\nsujeitos à alíquota-padrão em relação aos serviços fornecidos a\nadquirentes não mencionados no caput deste artigo.\nSeção XIII\nDas Atividades Desportivas"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Serviços digitais institucionais, relações com a imprensa ou relações públicas descritos nos incisos, fornecidos aos destinatários públicos previstos."],
+    "duvida": [],
+    "excluido": ["Serviço prestado a destinatário diverso da administração pública direta, autarquia ou fundação pública, ou fora das descrições legais."],
+    "gates": ["Confirmar o destinatário público.", "Confirmar correspondência material do serviço com um dos incisos do artigo."],
+    "estado": "aguarda_interpretacao_e_mapeamento"
+  },
+  "pdf": {
+    "resumo_curto": "Reduz em 60% IBS e CBS de serviços institucionais específicos prestados diretamente a órgãos, autarquias e fundações públicas.",
+    "explicacao_cliente": "A redução de 60% alcança somente os serviços institucionais descritos quando fornecidos à administração direta, autarquia ou fundação pública.",
+    "documentos_para_confirmar": ["Nota e escopo contratual", "Identificação do adquirente", "Contrato ou empenho público"],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material por artigo"],
+    "evidencias": ["LC 214/2025 compilada local, art. 140", "LC 227/2026 oficial/local"],
+    "decisoes": ["Confirmado fator 0,4.", "Sem NBS/NCM/anexo expresso.", "Alíquota-padrão para adquirente fora do caput."],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Não inferir CNAE/NBS para os três serviços descritos."
+  ]
+}

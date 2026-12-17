@@ -1,0 +1,22 @@
+# Endpoints WebService e-Social (referência)
+# Fonte: gov.br/eSocial — Ambiente de Produção Restrita
+# Atualizado: script fetch-esocial-docs.js
+
+## Produção Restrita (homologação)
+EnviarLoteEventos:
+  https://webservices.producaorestrita.esocial.gov.br/servicos/empregador/enviarloteeventos/WsEnviarLoteEventos.svc
+
+ConsultarLoteEventos:
+  https://webservices.producaorestrita.esocial.gov.br/servicos/empregador/consultarloteeventos/WsConsultarLoteEventos.svc
+
+## Produção
+EnviarLoteEventos:
+  https://webservices.esocial.gov.br/servicos/empregador/enviarloteeventos/WsEnviarLoteEventos.svc
+
+ConsultarLoteEventos:
+  https://webservices.esocial.gov.br/servicos/empregador/consultarloteeventos/WsConsultarLoteEventos.svc
+
+## Autenticação
+- Certificado digital A1/A3 (e-CNPJ ou e-CPF com procuração)
+- TLS mútuo (mTLS) — ver MOD v1.15
+- 2026+: cadeia Sectigo no servidor cliente (CERTIFICADO_SECTIGO_2026.txt)

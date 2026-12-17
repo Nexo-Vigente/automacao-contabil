@@ -1,0 +1,1262 @@
+/**
+ * Import XML embutido — espelho SIEG (DESIGN §0.5).
+ * Tipografia única: corpo/meta/passos/botões = --fs-sm · só legenda fraca = --fs-xs.
+ */
+
+.fatxml-view {
+  --fatxml-fs: var(--fs-sm);
+  --fatxml-fs-muted: var(--fs-xs);
+  --fatxml-pad-x: var(--strip-pad-x);
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  min-height: 0;
+  flex: 1;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 78% 8%, color-mix(in srgb, var(--accent) 4%, transparent), transparent 32rem),
+    var(--bg-card);
+  font-size: var(--fatxml-fs);
+  color: var(--text-primary);
+}
+
+.fatxml-view__titulo {
+  flex: 0 0 auto;
+  font-size: var(--fs-lg);
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: 0.02em;
+}
+
+.fatxml-view__icone {
+  flex: 0 0 auto;
+  display: inline-grid;
+  place-items: center;
+  width: var(--ctrl-h);
+  height: var(--ctrl-h);
+  color: var(--text-primary);
+}
+
+.fatxml-view__icone svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.fatxml-view__meta {
+  font-size: var(--fatxml-fs);
+  font-weight: 500;
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: min(32vw, 24rem);
+}
+
+.fatxml-view__resumo {
+  min-width: 0;
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  gap: var(--strip-gap);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+}
+
+.fatxml-view__resumo::-webkit-scrollbar {
+  display: none;
+}
+
+.fatxml-view__chip {
+  flex: 0 0 auto;
+  min-height: var(--ctrl-h);
+  display: inline-flex;
+  align-items: center;
+  padding: var(--ctrl-pad);
+  border: 1px solid var(--border-solid);
+  border-radius: var(--chip-radius);
+  color: var(--text-secondary);
+  background: transparent;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.fatxml-view__main {
+  min-height: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Status / pasta — mesma pad-x da faixa ③ (--strip-pad-x) */
+.fatxml-view .fatsieg-chrome,
+.fatxml-view .fatsieg-chrome--nav {
+  min-height: var(--strip-min-h);
+  height: var(--strip-min-h);
+  padding: var(--strip-pad);
+  box-sizing: border-box;
+}
+
+.fatxml-view .fatsieg-sub {
+  width: 100%;
+  min-width: 0;
+  flex-wrap: nowrap;
+}
+
+.fatxml-view .fatsieg-sub__spacer {
+  flex: 0 0 0;
+  min-width: 0;
+}
+
+.fatxml-view .fatxml-flow__status,
+.fatxml-view .fat-modal__header--import {
+  flex-shrink: 0;
+  margin: 0;
+  padding: 12px var(--fatxml-pad-x);
+  border-bottom: 1px solid var(--border-subtle);
+  background: color-mix(in srgb, var(--bg-elevated) 82%, transparent);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  box-sizing: border-box;
+}
+
+/* A view embutida tem uma única régua: o header acima. */
+.fatxml-view .fatxml-flow__status {
+  display: none;
+}
+
+.fatxml-view .fat-modal__title {
+  display: none;
+}
+
+.fatxml-view .fat-import-meta-line,
+.fatxml-view .fat-import-meta-line--sec,
+.fatxml-view .fat-modal__hint,
+.fatxml-view__hint {
+  margin: 0;
+  font-size: var(--fatxml-fs) !important;
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+.fatxml-view .fat-import-meta-line--sec,
+.fatxml-view .fat-modal__hint {
+  color: var(--text-tertiary);
+}
+
+.fatxml-view .fatxml-flow__status .fatxml-view__hint,
+.fatxml-view .fat-modal__header--import .fatxml-view__hint {
+  margin: 0;
+}
+
+.fatxml-view .fat-modal__body > .fatxml-view__hint {
+  margin: 0 0 12px;
+}
+
+/* Corpo rolável */
+.fatxml-view .fat-modal__body {
+  flex: 1 1 auto;
+  min-height: 0;
+  max-height: none !important;
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding: 14px var(--fatxml-pad-x) 24px;
+  box-sizing: border-box;
+  font-size: var(--fatxml-fs);
+}
+
+/* Confirmação pasta — texto simples, sem caixa grande */
+.fatxml-view .fat-pasta-confirm--slim {
+  gap: 8px;
+  max-width: 40rem;
+}
+
+.fatxml-view .fat-pasta-confirm--decision {
+  width: min(100%, 58rem);
+  gap: 10px;
+  margin: 2px auto 0;
+  padding: 14px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius-lg);
+  background: var(--bg-elevated);
+  box-sizing: border-box;
+}
+
+.fat-pasta-confirm__decision-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.fat-pasta-confirm__decision-head > span:last-child {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.fat-pasta-confirm__decision-head strong {
+  color: var(--text-primary);
+  font-size: var(--fs-lg);
+  line-height: 1.25;
+}
+
+.fat-pasta-confirm__decision-head small {
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+}
+
+.fat-pasta-confirm__decision-icon {
+  flex: 0 0 auto;
+  width: 32px;
+  height: 32px;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-md);
+  color: var(--accent-text, var(--accent));
+  background: var(--accent-soft);
+}
+
+.fat-pasta-confirm__facts {
+  display: grid;
+  grid-template-columns: minmax(170px, 1.4fr) repeat(3, minmax(96px, 0.7fr));
+  gap: 6px;
+}
+
+.fat-pasta-confirm__facts > span {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 10px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+}
+
+.fat-pasta-confirm__facts small {
+  overflow: hidden;
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fat-pasta-confirm__facts strong {
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.fat-pasta-confirm__facts .fat-pasta-confirm__fact--warning {
+  border-color: var(--warning-border);
+  background: var(--warning-soft);
+}
+
+.fat-pasta-confirm__facts .fat-pasta-confirm__fact--warning strong {
+  color: var(--warning);
+}
+
+.fat-pasta-confirm__key-help {
+  margin: 0;
+  padding: 7px 9px;
+  border-left: 2px solid var(--warning);
+  color: var(--text-secondary);
+  background: var(--warning-soft);
+  font-size: var(--fs-xs);
+  line-height: 1.4;
+}
+
+.fat-pasta-confirm__key-help strong {
+  color: var(--text-primary);
+}
+
+.fat-pasta-confirm__modes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.fatxml-view .fat-pasta-auto--choice {
+  max-width: none;
+  margin: 0;
+  padding: 8px 10px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius-md);
+  background: transparent;
+}
+
+.fatxml-view .fat-pasta-auto--choice > span {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.fatxml-view .fat-pasta-auto--choice strong {
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+}
+
+.fatxml-view .fat-pasta-auto--choice small {
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+  line-height: 1.3;
+}
+
+.fatxml-view .fat-pasta-auto--selected {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+}
+
+.fat-pasta-confirm__decision-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding-top: 2px;
+}
+
+.fatxml-view .fat-pasta-confirm__info {
+  margin: 0;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+}
+
+.fatxml-view .fat-pasta-confirm__info p,
+.fatxml-view .fat-pasta-confirm__hint--lead {
+  margin: 0;
+  font-size: var(--fatxml-fs);
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--text-primary);
+}
+
+.fatxml-view .fat-pasta-confirm__risco-ack {
+  margin-top: 8px;
+  font-size: var(--fatxml-fs);
+  color: var(--text-secondary);
+}
+
+/* —— Progresso / análise: linha fina, tipografia unificada —— */
+
+.fatxml-view .fat-import-gravando {
+  margin: 0 0 12px;
+  padding: 10px 0 8px;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.fatxml-view .fat-import-gravando__linha {
+  margin-bottom: 6px;
+  font-size: var(--fatxml-fs);
+}
+
+.fatxml-view .fat-import-gravando__linha strong {
+  font-size: var(--fatxml-fs);
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.fatxml-view .fat-import-gravando__pct {
+  font-size: var(--fatxml-fs);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent-text, var(--accent));
+}
+
+.fatxml-view .fat-import-gravando__file {
+  margin: 0 0 8px;
+  font-size: var(--fatxml-fs-muted);
+  line-height: 1.35;
+  color: var(--text-tertiary);
+}
+
+.fatxml-view .fat-progress__track,
+.fatxml-view .fat-import-gravando__track {
+  height: 2px;
+  border-radius: 1px;
+  background: var(--border-subtle);
+  overflow: hidden;
+}
+
+.fatxml-view .fat-progress__bar {
+  height: 100%;
+  border-radius: 1px;
+  background: var(--accent);
+  transition: width 0.2s ease;
+}
+
+.fatxml-view .fat-bloco-banner,
+.fatxml-view .fat-bloco-banner--compact,
+.fatxml-view .fat-bloco-banner--compact strong,
+.fatxml-view .fat-bloco-banner--compact span {
+  font-size: var(--fatxml-fs) !important;
+}
+
+.fatxml-view .fat-bloco-banner--compact {
+  padding: 8px 0;
+  border: none;
+  border-radius: 0;
+  border-bottom: 1px solid var(--border-subtle);
+  background: transparent;
+  margin-bottom: 10px;
+}
+
+/* Pausa automática é uma solicitação de revisão, não um erro destrutivo. */
+.fatxml-view .fat-import-pausa {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin: 0 0 14px;
+  padding: 16px 18px;
+  border: 1px solid color-mix(in srgb, #d49f32 58%, var(--border-solid));
+  border-radius: 10px;
+  background: color-mix(in srgb, #d49f32 8%, var(--bg-card));
+}
+
+.fat-import-pausa__icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  color: #111827;
+  background: #d6aa4b;
+  font-weight: 900;
+}
+
+.fat-import-pausa__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.fat-import-pausa__copy strong {
+  margin-bottom: 2px;
+  color: var(--accent-text, #e5bd58);
+  font-size: var(--fs-md);
+}
+
+.fatxml-view .fis-label,
+.fatxml-view .fat-preview-erro-grupo__titulo,
+.fatxml-view .fat-preview-erro-grupo__texto,
+.fatxml-view .fat-preview-erro-grupo__veredito {
+  font-size: var(--fatxml-fs);
+}
+
+/* Pipeline + ações — pad inferior */
+.fatxml-view .fat-import-pipeline {
+  flex-shrink: 0;
+  margin: 0;
+  padding: 14px var(--fatxml-pad-x);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  gap: 0;
+  box-sizing: border-box;
+}
+
+.fatxml-view .fat-pasta-confirm__step {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1 1 0;
+  gap: 8px;
+  min-width: 0;
+  font-size: var(--fatxml-fs);
+  font-weight: 600;
+  padding: 0 12px 0 0;
+  color: var(--text-tertiary);
+  background: transparent;
+  border: none;
+}
+
+.fatxml-view .fat-pasta-confirm__step:not(:last-child)::after {
+  content: '';
+  height: 1px;
+  flex: 1 1 auto;
+  min-width: 16px;
+  margin-left: 4px;
+  background: var(--border-solid);
+}
+
+.fatxml-view .fat-pasta-confirm__step i {
+  display: grid;
+  place-items: center;
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--border-solid);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--text-tertiary) 10%, var(--bg-card));
+  color: inherit;
+  font-style: normal;
+  font-weight: 800;
+}
+
+.fatxml-view .fat-pasta-confirm__step b {
+  color: inherit;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.fatxml-view .fat-pasta-confirm__step--on {
+  color: var(--text-primary);
+  background: transparent;
+  font-weight: 700;
+}
+
+.fatxml-view .fat-pasta-confirm__step--on i {
+  border-color: var(--accent);
+  color: #111827;
+  background: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+.fatxml-view .fat-pasta-confirm__step--done {
+  color: var(--text-primary);
+}
+
+.fatxml-view .fat-pasta-confirm__step--done i {
+  border-color: color-mix(in srgb, #52b66a 70%, var(--border-solid));
+  color: #d9f8df;
+  background: color-mix(in srgb, #318446 55%, var(--bg-card));
+  font-size: 0;
+}
+
+.fatxml-view .fat-pasta-confirm__step--done i::after {
+  content: '✓';
+  font-size: 0.9rem;
+}
+
+.fatxml-view .fat-pasta-confirm__step--done::after {
+  background: color-mix(in srgb, #52b66a 65%, var(--border-solid));
+}
+
+.fatxml-view .fat-modal__footer,
+.fatxml-view .fat-preview-actions {
+  flex-shrink: 0;
+  margin: 0;
+  padding: 14px var(--fatxml-pad-x);
+  border-top: 1px solid var(--border);
+  background: color-mix(in srgb, var(--bg-card) 94%, black);
+  box-shadow: 0 -10px 24px rgba(0, 0, 0, 0.12);
+  gap: 8px 10px;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.fatxml-view .fat-pasta-auto--footer,
+.fatxml-view .fat-pasta-auto--footer span {
+  font-size: var(--fatxml-fs);
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.fatxml-view .fat-pasta-auto-group {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 8px;
+  margin-right: auto;
+}
+
+.fatxml-view .fat-pasta-auto-group .fat-pasta-auto--footer {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-content: center;
+  column-gap: 8px;
+  row-gap: 1px;
+  margin: 0;
+  padding: 8px 10px;
+  border: 1px solid var(--border-solid);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--bg-elevated) 55%, transparent);
+  cursor: pointer;
+}
+
+.fatxml-view .fat-pasta-auto-group .fat-pasta-auto--full {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border-solid));
+}
+
+.fatxml-view .fat-pasta-auto-group input {
+  grid-row: 1 / 3;
+  align-self: center;
+}
+
+.fatxml-view .fat-pasta-auto-group small {
+  grid-column: 2;
+  color: var(--text-tertiary);
+  font-size: var(--fs-2xs, 0.68rem);
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.fatxml-view .fis-btn {
+  font-size: var(--fatxml-fs);
+  min-height: 38px;
+  padding-inline: 18px;
+}
+
+.fatxml-view .fat-preview-actions > .fis-btn:not(.fis-btn--ghost) {
+  min-height: 42px;
+  padding-inline: 22px;
+  font-weight: 800;
+  border-radius: 9px;
+}
+
+/* Resumo com superfícies neutras e cor reservada ao significado do valor. */
+.fatxml-view .fat-preview-totais__row--unica {
+  gap: 12px;
+}
+
+.fatxml-view .fat-preview-totais__card {
+  min-height: 82px;
+  justify-content: center;
+  padding: 14px 16px;
+  border-color: var(--border-solid) !important;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--bg-elevated) 68%, transparent) !important;
+}
+
+.fatxml-view .fat-preview-totais__label {
+  color: var(--text-secondary);
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.fatxml-view .fat-preview-totais__card strong {
+  font-size: var(--fs-lg);
+}
+
+.fatxml-view .fat-preview-secao > .fis-label {
+  margin: 6px 0 2px;
+  color: var(--text-primary);
+  font-size: var(--fs-md);
+  font-weight: 800;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.fatxml-view .fat-preview-comp-wrap {
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--bg-elevated) 35%, transparent);
+}
+
+.fatxml-view .fat-preview-comp-table th,
+.fatxml-view .fat-preview-comp-table td {
+  padding: 11px 14px;
+}
+
+.fatxml-view .fat-preview-comp-table tbody tr:hover {
+  background: color-mix(in srgb, var(--accent) 4%, transparent);
+}
+
+/* —— 3 opções alinhadas (compactas) —— */
+
+.fatxml-ops__intro {
+  display: flex;
+  align-items: baseline;
+  gap: var(--strip-gap);
+  margin-bottom: 8px;
+}
+
+.fatxml-ops__intro strong {
+  font-size: var(--fs-md);
+  color: var(--text-primary);
+}
+
+.fatxml-ops__intro span,
+.fatxml-ops__nota {
+  font-size: var(--fatxml-fs-muted);
+  color: var(--text-tertiary);
+}
+
+.fatxml-ops__nota {
+  margin: 7px 0 0;
+}
+
+.fatxml-ops {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+  max-width: none;
+}
+
+.fatxml-op {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2px;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 10px 12px;
+  box-sizing: border-box;
+  text-align: left;
+  cursor: pointer;
+  border: 1px solid var(--accent-border);
+  border-radius: var(--chip-radius, 6px);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font: inherit;
+  transition: border-color 0.12s, background 0.12s;
+}
+
+.fatxml-op:hover:not(:disabled),
+.fatxml-op--on {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 8%, var(--bg-card));
+}
+
+.fatxml-op:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.fatxml-op > input[type='file'] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.fatxml-op__titulo {
+  font-size: var(--fatxml-fs);
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.3;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  pointer-events: none;
+}
+
+.fatxml-op__hint {
+  font-size: var(--fatxml-fs-muted);
+  font-weight: 500;
+  color: var(--text-secondary);
+  line-height: 1.35;
+  pointer-events: none;
+}
+
+.fatxml-op__pasta-wrap {
+  position: relative;
+  min-width: 0;
+  display: flex;
+}
+
+.fatxml-op__pasta-wrap > .fatxml-op {
+  flex: 1;
+  width: 100%;
+}
+
+.fatxml-op__pasta-wrap .fat-drop__hidden-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* A importação XML usa a mesma faixa do Hub; as etapas ficam dentro do fluxo. */
+.fat-xml-stage__steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  flex: 0 0 auto;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 10px var(--strip-pad-x);
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+}
+
+.fat-xml-stage__steps li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 6px;
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.fat-xml-stage__steps li span {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  border: 1px solid var(--border-solid);
+  border-radius: 50%;
+  font-variant-numeric: tabular-nums;
+}
+
+.fat-xml-stage__steps li[data-done='true'] span,
+.fat-xml-stage__steps li[aria-current='step'] {
+  color: var(--accent-text, var(--accent));
+  background: var(--accent-soft);
+}
+
+.fat-xml-stage__steps li[aria-current='step'] span {
+  border-color: var(--accent-border);
+}
+
+.fat-xml-stage__title {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: var(--fs-lg);
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.fat-xml-stage__body > .fat-import-resultado,
+.fat-xml-stage__review,
+.fat-xml-stage__selection {
+  padding: 14px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius-lg);
+  background: var(--bg-elevated);
+}
+
+.fat-xml-stage__body > .fat-import-gravando,
+.fatxml-view .fat-xml-stage__body > .fat-import-gravando {
+  padding: 14px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius-lg);
+  background: var(--bg-elevated);
+}
+
+.fat-xml-stage__body > .fat-import-resultado--erro-total {
+  border-color: var(--error-border);
+}
+
+.fat-xml-stage__body > .fat-import-gravando > .fat-xml-stage__title,
+.fat-xml-stage__body > .fat-import-resultado > .fat-xml-stage__title {
+  margin-bottom: 10px;
+}
+
+.fat-xml-stage__review,
+.fat-xml-stage__selection {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+}
+
+.fat-xml-stage__review {
+  margin-bottom: 10px;
+}
+
+.fat-xml-stage__selection > span,
+.fat-xml-stage__review-total {
+  display: grid;
+  min-width: 0;
+  gap: 2px;
+}
+
+.fat-xml-stage__selection > span {
+  flex: 1 1 12rem;
+}
+
+.fat-xml-stage__selection strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fat-xml-stage__review span,
+.fat-xml-stage__selection small {
+  color: var(--text-secondary);
+}
+
+.fat-xml-stage__review-total strong {
+  color: var(--accent-text, var(--accent));
+  font-size: var(--fs-lg);
+  font-variant-numeric: tabular-nums;
+}
+
+.fat-xml-stage__details {
+  min-width: 0;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+}
+
+.fat-xml-stage__details > summary {
+  padding: 8px 12px;
+  cursor: pointer;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.fat-xml-stage__details-body {
+  min-width: 0;
+  padding: 8px 12px 12px;
+}
+
+.fat-xml-stage__details-body > .fat-pasta-confirm__key-help,
+.fat-xml-stage__records {
+  margin-top: 8px;
+}
+
+.fat-xml-stage__pagination {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.fat-preview-actions > .fat-xml-stage__details {
+  margin-inline-end: auto;
+  max-width: 100%;
+}
+
+@media (max-width: 720px) {
+  .fatxml-ops {
+    grid-template-columns: 1fr;
+    max-width: none;
+  }
+
+  .fatxml-view .fat-import-pipeline {
+    overflow-x: auto;
+  }
+
+  .fatxml-view .fat-pasta-confirm__step {
+    flex: 0 0 auto;
+  }
+
+  .fatxml-view .fat-pasta-confirm__step::after {
+    width: 24px;
+  }
+
+  .fatxml-view .fat-pasta-auto-group {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .fatxml-view .fat-pasta-confirm--decision {
+    margin: 0;
+    padding: 10px;
+  }
+
+  .fat-pasta-confirm__facts,
+  .fat-pasta-confirm__modes {
+    grid-template-columns: 1fr;
+  }
+
+  .fat-pasta-confirm__decision-actions {
+    align-items: stretch;
+    flex-direction: column-reverse;
+  }
+
+  .fat-pasta-confirm__decision-actions .fis-btn {
+    width: 100%;
+  }
+
+  .fatxml-view .fat-pasta-auto-group small {
+    white-space: normal;
+  }
+
+  .fat-xml-stage__steps li {
+    flex-direction: column;
+    gap: 4px;
+    padding-inline: 0;
+    font-size: var(--fs-xs);
+  }
+}
+
+/* Revisão XML.
+   Cor dos valores com significado: verde receita · azul tomada/aviso ·
+   vermelho cancelada/erro · laranja precisa de você · neutro sem receita. */
+.fat-xml-review {
+  display: grid;
+  gap: 14px;
+  color: var(--text-primary);
+}
+
+.fat-xml-review h3 {
+  margin: 0;
+  font-size: var(--fs-md, 15px);
+  line-height: 1.3;
+}
+
+.fat-xml-review p {
+  margin: 4px 0 0;
+  color: var(--text-secondary);
+}
+
+.fat-xml-review__card {
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius-lg);
+  background: var(--bg-card);
+  overflow-wrap: anywhere;
+}
+
+.fat-xml-review__card--aviso { border-color: var(--warning-border); }
+.fat-xml-review__card--erro { border-color: var(--error-border); }
+.fat-xml-review__card ul { margin: 6px 0 0; padding-inline-start: 18px; }
+
+.fat-xml-review__kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.fat-xml-review__kpis > div {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+}
+
+.fat-xml-review__kpis small,
+.fat-xml-review__conta small {
+  color: var(--text-secondary);
+}
+
+.fat-xml-review__kpis strong,
+.fat-xml-review__conta strong {
+  color: var(--text-primary);
+  font-size: var(--fs-lg);
+  font-variant-numeric: tabular-nums;
+}
+
+.fat-xml-review__conta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.fat-xml-review__conta > div,
+.fat-xml-review__conta > button {
+  display: grid;
+  gap: 2px;
+  min-width: 120px;
+  padding: 8px 12px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  color: inherit;
+  font: inherit;
+  text-align: start;
+}
+
+.fat-xml-review__conta > button { cursor: pointer; }
+.fat-xml-review__conta > button:hover:not(:disabled) { border-color: var(--accent-border); }
+.fat-xml-review__conta > button:disabled { cursor: default; }
+.fat-xml-review__conta > span { align-self: center; color: var(--text-tertiary); font-weight: 700; }
+.fat-xml-review__diferenca { color: var(--error) !important; }
+
+.fat-xml-review__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.fat-xml-review__tabs button {
+  min-height: var(--ctrl-h, 32px);
+  padding: 4px 12px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--chip-radius, 999px);
+  background: transparent;
+  color: var(--text-secondary);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fat-xml-review__tabs button.is-on {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--accent-text, var(--accent));
+}
+
+.fat-xml-review__search {
+  display: block;
+  max-width: 28rem;
+  margin-top: 10px;
+}
+
+.fat-xml-review .ui-scroll-x { margin-top: 10px; }
+.fat-xml-review__num { text-align: end; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fat-xml-review td small { color: var(--text-tertiary); }
+.fat-xml-review__vazio { margin-top: 10px !important; }
+
+.fat-xml-review__tag {
+  display: inline-block;
+  padding: 1px 8px;
+  border: 1px solid var(--border-solid);
+  border-radius: 999px;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.fat-xml-review__tag--ok { border-color: var(--success-border); background: var(--success-soft); color: var(--success); }
+.fat-xml-review__tag--warn { border-color: var(--warning-border); background: var(--warning-soft); color: var(--warning); }
+.fat-xml-review__tag--neutral { color: var(--text-secondary); }
+
+.fat-xml-review input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent);
+}
+
+.fat-xml-review__decisions {
+  margin: 8px 0 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.fat-xml-review__pending-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 10px 16px;
+  padding: 10px 0;
+  border-top: 1px solid var(--border-solid);
+}
+
+.fat-xml-review__pending-row small { color: var(--text-tertiary); }
+
+.fat-xml-review__decision {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+}
+
+.fat-xml-review__consequencia { color: var(--text-secondary) !important; }
+
+.fat-xml-review__check {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.fat-xml-review__acoes-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px !important;
+}
+
+.fat-xml-review__abertas {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.fat-xml-review__subpastas ul {
+  display: grid;
+  gap: 2px;
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fat-xml-review__subpastas li {
+  display: flex;
+  justify-content: space-between;
+  max-width: 24rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.fat-xml-review__fases {
+  display: grid;
+  gap: 4px;
+  margin: 12px 0 0;
+  padding-inline-start: 20px;
+  color: var(--text-tertiary);
+}
+
+.fat-xml-review__fases li[data-estado="atual"] { color: var(--text-primary); font-weight: 600; }
+.fat-xml-review__fases li[data-estado="feito"] { color: var(--text-secondary); }
+.fat-xml-review__fases li[data-estado="feito"]::marker { content: "✓  "; }
+
+/* Rodapé fixo: resumo à esquerda, ação principal à direita, largura estável no loading. */
+.fat-preview-actions.fat-xml-review__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 10px;
+}
+
+.fat-xml-review__actions > span { color: var(--text-secondary); }
+.fat-xml-review__actions > .fat-xml-review__spacer { flex: 1; }
+.fat-xml-review__actions > .fis-btn:last-of-type { min-inline-size: 14rem; }
+
+.fat-xml-review__event-files {
+  margin: 8px 0 0;
+  padding-inline-start: 20px;
+  overflow-wrap: anywhere;
+}
+
+/* Aviso de competência parcial na lista de lançamentos (fora do fatxml-view). */
+.fat-xml-review__parcial {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+
+[data-cor="receita"] > strong, strong[data-cor="receita"], td[data-cor="receita"] { color: var(--success) !important; }
+[data-cor="tomada"] > strong, td[data-cor="tomada"] { color: var(--info) !important; }
+[data-cor="cancelada"] > strong, td[data-cor="cancelada"] { color: var(--error) !important; }
+[data-cor="pendente"] > strong, td[data-cor="pendente"] { color: var(--warning) !important; }
+.fat-xml-review__kpis > [data-cor="receita"] { border-color: var(--success-border); }
+.fat-xml-review__kpis > [data-cor="pendente"] { border-color: var(--warning-border); }
+
+@media (max-width: 720px) {
+  .fat-xml-review__pending-row { grid-template-columns: 1fr; }
+  .fat-xml-review__actions > .fis-btn:last-of-type { inline-size: 100%; }
+}

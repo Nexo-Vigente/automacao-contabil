@@ -1,0 +1,135 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "444",
+  "metadata": {
+    "bloco_normativo": "zona_franca_manaus",
+    "tema": "Zona Franca de Manaus",
+    "papel": "complementar_gate",
+    "camada": "territorial",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "credito_presumido_importacao_revenda_zfm",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Crédito presumido de IBS de 50% da alíquota de importação, deduzido do IBS devido, para revenda presencial na ZFM."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "444",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 444.\nFica concedido ao contribuinte habilitado na forma do art. 442 e sujeito\nao regime regular ou ao Simples Nacional crédito presumido de IBS\nrelativo à importação de bem material para revenda presencial na Zona\nFranca de Manaus.\nProdução\nde efeitos\n§\n1º O crédito presumido de que trata o caput será calculado\nmediante aplicação de percentual correspondente 50% (cinquenta por\ncento) da alíquota do IBS aplicável na importação.\n§\n2º O crédito presumido de que trata este artigo deverá ser deduzido do\nvalor do IBS devido na importação.\n§\n3º Ao importador dos bens de que trata o caput sujeito ao\nregime regular do IBS, é garantida a apropriação e a utilização dos\ncréditos integrais de IBS pelo valor do tributo incidente na importação,\nobservadas as regras previstas nos arts. 47 a 56 desta Lei Complementar.\n§\n4º O importador deverá recolher IBS corresponde ao valor do crédito\npresumido deduzido do valor devido na importação com os acréscimos\nlegais cabíveis, na forma do § 2º do art. 29, desde a data da\nimportação, caso:\nI\n- a revenda não cumpra a exigência disposta no caput;\nII\n- não se comprove o ingresso do bem no estabelecimento de destino na\nZona Franca de Manaus nos prazos estabelecidos em regulamento; e\nII\n- o bem seja revendido para fora da Zona Franca de Manaus ou transferido\npara fora da Zona Franca de Manaus.\n§\n5º\n(VETADO)."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "artigo": "442",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "47",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "29",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra os requisitos materiais, territoriais e documentais do art. 444."
+    ],
+    "duvida": [
+      "Operação sem prova territorial/documental suficiente ou dependente de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo ou que descumpra gate expresso do art. 444."
+    ],
+    "gates": [
+      "Exigir habilitação art. 442, ingresso comprovado e revenda presencial na ZFM."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Crédito presumido de IBS de 50% da alíquota de importação, deduzido do IBS devido, para revenda presencial na ZFM.",
+    "explicacao_cliente": "Crédito presumido de IBS de 50% da alíquota de importação, deduzido do IBS devido, para revenda presencial na ZFM. A aplicação exige confirmar operação, território, habilitação e documentos.",
+    "documentos_para_confirmar": [
+      "Habilitação",
+      "Importação e ingresso",
+      "Revenda e destino"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e recaptura"
+    ],
+    "decisoes": [
+      "Crédito presumido de IBS de 50% da alíquota de importação, deduzido do IBS devido, para revenda presencial na ZFM.",
+      "Exigir habilitação art. 442, ingresso comprovado e revenda presencial na ZFM.",
+      "Descumprimento recaptura o crédito com acréscimos; regular preserva crédito integral do IBS incidente.",
+      "CNAE, NCM, descrição ou localização isolada não substituem enquadramento material e documental."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar documentação, habilitação, território e atos regulamentares no caso concreto.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Crédito presumido de IBS de 50% da alíquota de importação, deduzido do IBS devido, para revenda presencial na ZFM.",
+    "papel_no_bloco": "regra territorial específica",
+    "condicoes_e_gates": [
+      "Exigir habilitação art. 442, ingresso comprovado e revenda presencial na ZFM."
+    ],
+    "remissoes_expressas": [
+      "442",
+      "47–56",
+      "29 §2º"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": true,
+      "trechos": [
+        "Descumprimento recaptura o crédito com acréscimos; regular preserva crédito integral do IBS incidente."
+      ],
+      "nota": "Descumprimento recaptura o crédito com acréscimos; regular preserva crédito integral do IBS incidente."
+    },
+    "producao_de_efeitos": {
+      "expressa": true,
+      "nota": "Validar a data operacional no bloco de vigência da norma."
+    }
+  }
+}

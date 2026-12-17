@@ -1,0 +1,108 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "274",
+  "metadata": {
+    "bloco_normativo": "bares_restaurantes",
+    "tema": "Bares e restaurantes",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "base_calculo_com_exclusoes",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Base é o valor da alimentação e das bebidas não alcoólicas preparadas. Excluem-se gorjeta integralmente repassada, limitada a 15%, e valores retidos pela plataforma de entrega/intermediação."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "274",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 274.\nA base de cálculo do IBS e da CBS é o valor da operação de\nfornecimento de alimentação e das bebidas de que trata o § 1º do art.\n273 desta Lei Complementar.\nParágrafo\núnico. Ficam excluídos da base de cálculo:\nI - a gorjeta\nincidente no fornecimento de alimentação, desde que:\na) seja\nrepassada integralmente ao empregado, sem prejuízo dos valores da\ngorjeta que forem retidos pelo empregador em virtude de determinação\nlegal; e\nb) seu valor\nnão exceda a 15% (quinze por cento) do valor total do fornecimento de\nalimento e bebidas;\nII - os\nvalores não repassados aos bares e restaurantes pelo serviço de entrega\ne intermediação de pedidos de alimentação e bebidas por plataforma\ndigital."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "273",
+        "origem": "remissao_expressa_no_texto"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "I - a gorjeta incidente no fornecimento de alimentação, desde que: a) seja repassada integralmente ao empregado, sem prejuízo dos valores da gorjeta que forem retidos pelo empregador em virtude de determinação legal; e b) seu valor não exceda a 15% (quinze por cento) do valor total do fornecimento de alimento e bebidas;"
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Define a base de cálculo de bares e restaurantes e as parcelas dedutíveis.",
+    "explicacao_cliente": "Define a base de cálculo de bares e restaurantes e as parcelas dedutíveis. A aplicação depende da leitura conjunta das condições e remissões expressas, com validação do contador responsável.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e memória de cálculo da operação"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex - reauditoria material"
+    ],
+    "evidencias": [
+      "Texto compilado local preservado integralmente",
+      "Resumo, gates e remissões derivados do próprio artigo"
+    ],
+    "decisoes": [
+      "Exigir prova do repasse da gorjeta e testar o teto de 15%.",
+      "Deduzir somente valor efetivamente não repassado pela plataforma, sem transformar a dedução em crédito."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Integração técnica futura; validar repasse e teto da gorjeta em documentos."
+  ],
+  "leitura_operacional": {
+    "objeto": "Define a base de cálculo de bares e restaurantes e as parcelas dedutíveis.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "I - a gorjeta incidente no fornecimento de alimentação, desde que: a) seja repassada integralmente ao empregado, sem prejuízo dos valores da gorjeta que forem retidos pelo empregador em virtude de determinação legal; e b) seu valor não exceda a 15% (quinze por cento) do valor total do fornecimento de alimento e bebidas;"
+    ],
+    "remissoes_expressas": [
+      "273"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

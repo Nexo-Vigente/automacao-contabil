@@ -1,0 +1,96 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "212",
+  "metadata": {
+    "bloco_normativo": "servicos_financeiros",
+    "tema": "Regime específico de serviços financeiros",
+    "papel": "incidencia",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "regime_especifico",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Adotada a redação da LC 227/2026: FGTS não é contribuinte; agente operador tem alíquota zero. Agentes financeiros e demais bancos seguem soma legal escalonada: 1,0% em 2027/2028; 1,2% em 2029; 1,4% em 2030; 1,6% em 2031; 1,8% em 2032; 3,0% desde 2033. A divisão IBS/CBS respeita art. 189, §2º; base exclui IBS/CBS e ISS, com remissões aos arts. 233 e à Seção III."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "212",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 212.\nAs operações relacionadas ao Fundo de Garantia do Tempo de Serviço\n(FGTS) ficam sujeitas à incidência do IBS e da CBS, por alíquota\nnacionalmente uniforme, a ser fixada de modo a manter a carga tributária\nincidente sobre essas operações.",
+      "Art. 212. As operações relacionadas ao Fundo\nde Garantia do Tempo de Serviço (FGTS) são sujeitas à incidência do IBS e da CBS, por\nalíquotas nacionalmente uniformes, calculadas nos termos do\ninciso\nII do § 1º do art. 10 da Emenda Constitucional nº 132, de 20 de\ndezembro de 2023.\n(Redação dada pela Lei Complementar nº\n227, de 2026)\n§ 1º O FGTS\nnão é contribuinte do IBS e da CBS.\n§ 2º As\noperações relacionadas ao FGTS são aquelas necessárias à aplicação da\nLei nº 8.036, de 11 de maio de 1990, realizadas:\nI - pelo\nagente operador do FGTS;\nII - pelos\nagentes financeiros do FGTS; e\nIII - pelos\ndemais estabelecimentos bancários.\n§ 3º Ficam\nsujeitas:\nI - à\nalíquota zero do IBS e da CBS, as operações previstas no inciso I do §\n2º deste artigo;\nI - no caso das operações previstas no inciso I do § 2º deste\nartigo, à alíquota zero do IBS e da CBS;\n(Redação dada pela Lei Complementar nº\n227, de 2026)\nII - às\nalíquotas necessárias para manter a carga tributária, as operações\nprevistas nos incisos II e III do § 2º deste artigo.\nII - no caso das operações previstas nos incisos II e III do § 2º\ndeste artigo, às alíquotas do IBS e da CBS que serão fixadas de modo\nque a soma das alíquotas corresponda:\n(Redação dada pela Lei Complementar nº\n227, de 2026)\na) em 2027 a 1,0% (um inteiro por cento);\n(Incluída pela Lei Complementar nº\n227, de 2026)\nb) em 2028 a 1,0% (um inteiro por cento);\n(Incluída pela Lei Complementar nº\n227, de 2026)\nc) em 2029 a 1,2% (um inteiro e dois décimos por cento);\n(Incluída pela Lei Complementar nº\n227, de 2026)\nd) em 2030 a 1,4% (um inteiro e quatro décimos por cento);\n(Incluída pela Lei Complementar nº\n227, de 2026)\ne) em 2031 a 1,6% (um inteiro e seis décimos por cento);\n(Incluída pela Lei Complementar nº\n227, de 2026)\nf) em 2032 a 1,8% (um inteiro e oito décimos por cento); e\n(Incluída pela Lei Complementar nº\n227, de 2026)\ng) a partir de 2033, a 3,0% (três inteiros por cento).\n(Incluída pela Lei Complementar nº\n227, de 2026)\n§ 4º Observada, a cada ano, a proporção entre as alíquotas da CBS e\ndo IBS nos termos do § 2º do art. 189 desta Lei Complementar, as\nalíquotas da CBS e do IBS serão fixadas de modo que a soma das\nalíquotas corresponda ao percentual fixado nas alíneas do inciso II\ndo § 3º deste artigo.\n(Incluído pela Lei Complementar nº\n227, de 2026)\n§ 5º Aplicam-se às operações de que tratam os incisos II e III do\n§ 2º deste artigo, naquilo que não lhes for contrário, as\ndisposições da Seção III deste Capítulo II.\n(Incluído pela Lei Complementar nº\n227, de 2026)\n§ 6º Aplica-se o disposto no § 6º do art. 233 às alíquotas de que\ntrata o inciso II do § 3º deste artigo.\n(Incluído pela Lei Complementar nº\n227, de 2026)\n§ 7º As alíquotas de que trata o inciso II do § 3º deste artigo\nincidirão sobre o valor dos serviços financeiros relacionados ao\nFGTS, excluídos:\n(Incluído pela Lei Complementar nº\n227, de 2026)\nI - o IBS e a CBS; e\n(Incluído pela Lei Complementar nº\n227, de 2026)\nII - o imposto a que se refere o\nart. 156, inciso III, da\nConstituição Federal.\n(Incluído pela Lei Complementar nº\n227, de 2026)"
+    ],
+    "alerta_consolidacao": "Redação vigente consolidada auditada em 2026-08-19; preservar histórico, mas aplicar as alterações expressas da LC 227/2026.",
+    "correlacionada": [
+      "Remissão expressa ao art. 10; confirmar diploma e contexto na auditoria sistemática.",
+      "Remissão expressa ao art. 189; confirmar diploma e contexto na auditoria sistemática.",
+      "Remissão expressa ao art. 233; confirmar diploma e contexto na auditoria sistemática.",
+      "Remissão expressa ao art. 156; confirmar diploma e contexto na auditoria sistemática."
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "As operações relacionadas ao Fundo de Garantia do Tempo de Serviço (FGTS) ficam sujeitas à incidência do IBS e da CBS, por alíquota nacionalmente uniforme, a ser fixada de modo a manter a carga tributária incidente sobre essas operações."
+    ],
+    "duvida": [
+      "Validar atos de divisão IBS/CBS e remissões por ano."
+    ],
+    "excluido": [],
+    "gates": [
+      "Validar atos de divisão IBS/CBS e remissões por ano."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Adotada a redação da LC 227/2026: FGTS não é contribuinte; agente operador tem alíquota zero.",
+    "explicacao_cliente": "Art. 212: Adotada a redação da LC 227/2026: FGTS não é contribuinte; agente operador tem alíquota zero. Agentes financeiros e demais bancos seguem soma legal escalonada: 1,0% em 2027/2028; 1,2% em 2029; 1,4% em 2030; 1,6% em 2031; 1,8% em 2032; 3,0% desde 2033. A aplicação depende da confirmação dos documentos e gates indicados.",
+    "documentos_para_confirmar": [
+      "Validar atos de divisão IBS/CBS e remissões por ano."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada localmente, confrontada com alterações da LC 227/2026.",
+      "Fontes oficiais do Planalto em base_normativa, consultadas em 2026-08-19."
+    ],
+    "decisoes": [
+      "Adotada a redação da LC 227/2026: FGTS não é contribuinte; agente operador tem alíquota zero.",
+      "Agentes financeiros e demais bancos seguem soma legal escalonada: 1,0% em 2027/2028; 1,2% em 2029; 1,4% em 2030; 1,6% em 2031; 1,8% em 2032; 3,0% desde 2033.",
+      "A divisão IBS/CBS respeita art. 189, §2º; base exclui IBS/CBS e ISS, com remissões aos arts. 233 e à Seção III."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Validar atos de divisão IBS/CBS e remissões por ano.",
+    "Manter fora do motor até revisão humana e autorização expressa."
+  ]
+}

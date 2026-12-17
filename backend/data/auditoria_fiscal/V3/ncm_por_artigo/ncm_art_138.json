@@ -1,0 +1,3035 @@
+{
+  "schema": "ncm_art_v1",
+  "versao": "1.0.0-pre-auditoria",
+  "artigo": "138",
+  "tipo": "LISTA",
+  "status": "pronto_para_auditoria_humana",
+  "plugado_no_motor": false,
+  "gerado_em": "2026-08-12",
+  "gerado_como": "gerar-ncm-art-por-artigo.js — LC_214 + helpers reforma-gerar-ncm-redutor-v2 + universo Siscomex + cruzamento ncm_redutor_v2 — SEM OpenAI",
+  "fonte_decisoes": "decisoes_estudo_enquadramento.md § 0-NCM-ART",
+  "ideia": {
+    "o_que": "Insumos agropecuários/aquícolas — Anexo IX (NCM; NBS documentado fora)",
+    "porque_arquivo_separado": "Um JSON por artigo de produto para auditar e, depois, plugar sem misturar com atividade/CNAE.",
+    "camada": "PRODUTO (NCM) — CNAE não concede o redutor.",
+    "nao_confundir": [
+      "137 in natura",
+      "NBS 22–34 não são produto neste arquivo"
+    ]
+  },
+  "lei": {
+    "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+    "caput": "Art. 138 — redução de 60% sobre insumos agropecuários/aquícolas do Anexo IX.",
+    "paragrafos": [],
+    "artigos_relacionados": [
+      {
+        "artigo": "137",
+        "papel": "Produto in natura (condição) ≠ insumo 138."
+      }
+    ]
+  },
+  "regra_operacional": {
+    "entra": "NCM no lookup IX (item com NCM) → 0,4 + destinação se exigida.",
+    "duvida": "Gaps de tag / destinação MAPA → dúvida.",
+    "excluido": "Itens só NBS; comércio geral sem NCM do anexo.",
+    "prioridade": "Lista IX; não inventar NCM."
+  },
+  "anexos": [
+    {
+      "anexo": "IX",
+      "titulo": "Insumos agro −60% (Anexo IX · só itens com NCM)",
+      "artigo_caput": "138",
+      "redutor": "reducao_60",
+      "fator": 0.4,
+      "itens": [
+        {
+          "item": 1,
+          "descricao": "Biofertilizantes, em conformidade com as definições e demais requisitos da legislação específica 3101.00.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "31010000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "31010000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "31010000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "31010000",
+              "descricao": "Adubos (fertilizantes) de origem animal ou vegetal, mesmo misturados entre si ou tratados quimicamente; adubos (fertilizantes) resultantes da mistura ou do tratamento químico de produtos de origem animal ou vegetal."
+            }
+          ]
+        },
+        {
+          "item": 2,
+          "descricao": "Fertilizantes (adubos), em conformidade com as definições e demais requisitos da legislação específica Capítulo 31 3824.99.77 3824.99.79 3824.99.89",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "31",
+            "38249977",
+            "38249979",
+            "38249989"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "31010000",
+            "31021010",
+            "31021090",
+            "31022100",
+            "31022910",
+            "31022990",
+            "31023000",
+            "31024000",
+            "31025011",
+            "31025019",
+            "31025090",
+            "31026000",
+            "31028000",
+            "31029000",
+            "31031100",
+            "31031900",
+            "31039011",
+            "31039019",
+            "31039090",
+            "31042010",
+            "31042090",
+            "31043010",
+            "31043090",
+            "31049010",
+            "31049090",
+            "31051000",
+            "31052000",
+            "31053000",
+            "31054000",
+            "31055100",
+            "31055900",
+            "31056000",
+            "31059011",
+            "31059019",
+            "31059090",
+            "38249977",
+            "38249979",
+            "38249989"
+          ],
+          "totais": {
+            "prefixos_lei": 4,
+            "ncms_8dig": 38,
+            "no_redutor_v2": 4
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "31",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "38249977",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "38249979",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "38249989",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "31010000",
+              "descricao": "Adubos (fertilizantes) de origem animal ou vegetal, mesmo misturados entre si ou tratados quimicamente; adubos (fertilizantes) resultantes da mistura ou do tratamento químico de produtos de origem animal ou vegetal."
+            },
+            {
+              "ncm": "31021010",
+              "descricao": "Que contenha, em peso, mais de 45 % de nitrogênio (azoto), calculado sobre o produto anidro no estado seco"
+            },
+            {
+              "ncm": "31021090",
+              "descricao": "Outra"
+            },
+            {
+              "ncm": "31022100",
+              "descricao": "-- Sulfato de amônio"
+            },
+            {
+              "ncm": "31022910",
+              "descricao": "Sulfonitrato de amônio"
+            },
+            {
+              "ncm": "31022990",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "31023000",
+              "descricao": "- Nitrato de amônio, mesmo em solução aquosa"
+            },
+            {
+              "ncm": "31024000",
+              "descricao": "- Misturas de nitrato de amônio com carbonato de cálcio ou com outras matérias inorgânicas desprovidas de poder fertilizante"
+            }
+          ]
+        },
+        {
+          "item": 3,
+          "descricao": "Corretivos de solo (inclusive condicionadores), remineralizadores e substratos para plantas; em conformidade com as definições e demais requisitos da legislação específica Capítulo 25",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "25"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "25010011",
+            "25010019",
+            "25010020",
+            "25010090",
+            "25020000",
+            "25030010",
+            "25030090",
+            "25041000",
+            "25049000",
+            "25051000",
+            "25059000",
+            "25061000",
+            "25062000",
+            "25070010",
+            "25070090",
+            "25081000",
+            "25083000",
+            "25084010",
+            "25084090",
+            "25085000",
+            "25086000",
+            "25087000",
+            "25090000",
+            "25101010",
+            "25101090",
+            "25102010",
+            "25102090",
+            "25111000",
+            "25112000",
+            "25120000",
+            "25131000",
+            "25132000",
+            "25140000",
+            "25151100",
+            "25151210",
+            "25151220",
+            "25152000",
+            "25161100",
+            "25161200",
+            "25162000",
+            "25169000",
+            "25171000",
+            "25172000",
+            "25173000",
+            "25174100",
+            "25174900",
+            "25181000",
+            "25182000",
+            "25191000",
+            "25199010",
+            "25199090",
+            "25201011",
+            "25201019",
+            "25201020",
+            "25202010",
+            "25202090",
+            "25210000",
+            "25221000",
+            "25222000",
+            "25223000",
+            "25231000",
+            "25232100",
+            "25232910",
+            "25232990",
+            "25233000",
+            "25239000",
+            "25241000",
+            "25249000",
+            "25251000",
+            "25252000",
+            "25253000",
+            "25261000",
+            "25262000",
+            "25280000",
+            "25291000",
+            "25292100",
+            "25292200",
+            "25293000",
+            "25301010",
+            "25301090",
+            "25302000",
+            "25309010",
+            "25309020",
+            "25309030",
+            "25309040",
+            "25309090"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 86,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "25",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "25010011",
+              "descricao": "Sal marinho"
+            },
+            {
+              "ncm": "25010019",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "25010020",
+              "descricao": "Sal de mesa"
+            },
+            {
+              "ncm": "25010090",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "25020000",
+              "descricao": "Piritas de ferro não ustuladas."
+            },
+            {
+              "ncm": "25030010",
+              "descricao": "A granel"
+            },
+            {
+              "ncm": "25030090",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "25041000",
+              "descricao": "- Em pó ou em escamas"
+            }
+          ]
+        },
+        {
+          "item": 4,
+          "descricao": "Inoculantes, meios de cultura e outros microorganismos para uso agrícola; em conformidade com as definições e demais requisitos da legislação específica 3002.49 3002.90.00 3821.00.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "300249",
+            "30029000",
+            "38210000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "30024910",
+            "30024920",
+            "30024991",
+            "30024992",
+            "30024994",
+            "30024999",
+            "30029000",
+            "38210000"
+          ],
+          "totais": {
+            "prefixos_lei": 3,
+            "ncms_8dig": 8,
+            "no_redutor_v2": 3
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "300249",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "30029000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "38210000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "30024910",
+              "descricao": "Antitoxinas de origem microbiana"
+            },
+            {
+              "ncm": "30024920",
+              "descricao": "Tuberculinas"
+            },
+            {
+              "ncm": "30024991",
+              "descricao": "Para a saúde animal"
+            },
+            {
+              "ncm": "30024992",
+              "descricao": "Para a saúde humana"
+            },
+            {
+              "ncm": "30024994",
+              "descricao": "Ricina"
+            },
+            {
+              "ncm": "30024999",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "30029000",
+              "descricao": "- Outros"
+            },
+            {
+              "ncm": "38210000",
+              "descricao": "Meios de cultura preparados para o desenvolvimento e a manutenção de microrganismos (incluindo os vírus e os organismos similares) ou de células vegetais, humanas ou animais."
+            }
+          ]
+        },
+        {
+          "item": 5,
+          "descricao": "Bioestimulantes e bioinsumos para controle fitossanitário, em conformidade com as definições e demais requisitos da legislação específica 38.24 3807.00.00 12.11 38.08",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "1211",
+            "38070000",
+            "3808",
+            "3824"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "12112000",
+            "12113000",
+            "12114000",
+            "12115000",
+            "12116000",
+            "12119010",
+            "12119090",
+            "38070000",
+            "38085200",
+            "38085910",
+            "38085921",
+            "38085922",
+            "38085923",
+            "38085924",
+            "38085925",
+            "38085926",
+            "38085929",
+            "38086100",
+            "38086210",
+            "38086290",
+            "38086910",
+            "38086990",
+            "38089111",
+            "38089119",
+            "38089120",
+            "38089191",
+            "38089192",
+            "38089193",
+            "38089194",
+            "38089195",
+            "38089196",
+            "38089197",
+            "38089199",
+            "38089211",
+            "38089219",
+            "38089220",
+            "38089291",
+            "38089292",
+            "38089293",
+            "38089294",
+            "38089295",
+            "38089296",
+            "38089297",
+            "38089299",
+            "38089311",
+            "38089319",
+            "38089321",
+            "38089322",
+            "38089323",
+            "38089324",
+            "38089325",
+            "38089326",
+            "38089327",
+            "38089328",
+            "38089329",
+            "38089331",
+            "38089332",
+            "38089333",
+            "38089341",
+            "38089349",
+            "38089351",
+            "38089352",
+            "38089359",
+            "38089411",
+            "38089419",
+            "38089421",
+            "38089422",
+            "38089429",
+            "38089911",
+            "38089919",
+            "38089920",
+            "38089991",
+            "38089992",
+            "38089993",
+            "38089994",
+            "38089995",
+            "38089996",
+            "38089999",
+            "38241000",
+            "38243000",
+            "38244000",
+            "38245000",
+            "38246000",
+            "38248110",
+            "38248190",
+            "38248210",
+            "38248290",
+            "38248300",
+            "38248400",
+            "38248500",
+            "38248600",
+            "38248700",
+            "38248810",
+            "38248820",
+            "38248900",
+            "38249100",
+            "38249200",
+            "38249911",
+            "38249912",
+            "38249913",
+            "38249914",
+            "38249915",
+            "38249919",
+            "38249921",
+            "38249922",
+            "38249923",
+            "38249924",
+            "38249925",
+            "38249929",
+            "38249931",
+            "38249932",
+            "38249933",
+            "38249934",
+            "38249935",
+            "38249936",
+            "38249939",
+            "38249941",
+            "38249942",
+            "38249943",
+            "38249949",
+            "38249951",
+            "38249952",
+            "38249953",
+            "38249954",
+            "38249959",
+            "38249961",
+            "38249962",
+            "38249969",
+            "38249971",
+            "38249972",
+            "38249973",
+            "38249974",
+            "38249975",
+            "38249976",
+            "38249977",
+            "38249978",
+            "38249979",
+            "38249981",
+            "38249982",
+            "38249983",
+            "38249984",
+            "38249985",
+            "38249986",
+            "38249987",
+            "38249988",
+            "38249989"
+          ],
+          "totais": {
+            "prefixos_lei": 4,
+            "ncms_8dig": 146,
+            "no_redutor_v2": 4
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "1211",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "3808",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "3824",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "38070000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "12112000",
+              "descricao": "- Raízes de ginseng"
+            },
+            {
+              "ncm": "12113000",
+              "descricao": "- Coca (folha de)"
+            },
+            {
+              "ncm": "12114000",
+              "descricao": "- Palha de dormideira (papoula)"
+            },
+            {
+              "ncm": "12115000",
+              "descricao": "- Éfedra"
+            },
+            {
+              "ncm": "12116000",
+              "descricao": "- Casca de cerejeira africana (<i>Prunus africana</i>)"
+            },
+            {
+              "ncm": "12119010",
+              "descricao": "Orégano (<i>Origanum vulgare</i>)"
+            },
+            {
+              "ncm": "12119090",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "38070000",
+              "descricao": "Alcatrões de madeira; óleos de alcatrão de madeira; creosoto de madeira; metileno; breu (pez) vegetal; breu (pez) para a indústria da cerveja e preparações semelhantes à base de colofônias, de ácidos resínicos ou de breu (pez) vegetal."
+            }
+          ]
+        },
+        {
+          "item": 6,
+          "descricao": "Inseticidas, fungicidas, formicidas, herbicidas, parasiticidas, germicidas, acaricidas, nematicidas, raticidas, desfolhantes, dessecantes, espalhantes adesivos, estimuladores e inibidores de cresci…",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "3808",
+            "38249989"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "38085200",
+            "38085910",
+            "38085921",
+            "38085922",
+            "38085923",
+            "38085924",
+            "38085925",
+            "38085926",
+            "38085929",
+            "38086100",
+            "38086210",
+            "38086290",
+            "38086910",
+            "38086990",
+            "38089111",
+            "38089119",
+            "38089120",
+            "38089191",
+            "38089192",
+            "38089193",
+            "38089194",
+            "38089195",
+            "38089196",
+            "38089197",
+            "38089199",
+            "38089211",
+            "38089219",
+            "38089220",
+            "38089291",
+            "38089292",
+            "38089293",
+            "38089294",
+            "38089295",
+            "38089296",
+            "38089297",
+            "38089299",
+            "38089311",
+            "38089319",
+            "38089321",
+            "38089322",
+            "38089323",
+            "38089324",
+            "38089325",
+            "38089326",
+            "38089327",
+            "38089328",
+            "38089329",
+            "38089331",
+            "38089332",
+            "38089333",
+            "38089341",
+            "38089349",
+            "38089351",
+            "38089352",
+            "38089359",
+            "38089411",
+            "38089419",
+            "38089421",
+            "38089422",
+            "38089429",
+            "38089911",
+            "38089919",
+            "38089920",
+            "38089991",
+            "38089992",
+            "38089993",
+            "38089994",
+            "38089995",
+            "38089996",
+            "38089999",
+            "38249989"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 71,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "38085200",
+              "descricao": "-- DDT (ISO) (clofenotano (DCI)), acondicionado em embalagens com um conteúdo de peso líquido não superior a 300 g"
+            },
+            {
+              "ncm": "38085910",
+              "descricao": "Apresentadas em formas ou embalagens exclusivamente para uso direto em aplicações domissanitárias"
+            },
+            {
+              "ncm": "38085921",
+              "descricao": "À base de metamidofós (ISO) ou de monocrotofós (ISO)"
+            },
+            {
+              "ncm": "38085922",
+              "descricao": "À base de endossulfan (ISO)"
+            },
+            {
+              "ncm": "38085923",
+              "descricao": "À base de alaclor (ISO)"
+            },
+            {
+              "ncm": "38085924",
+              "descricao": "À base de 1,2,3,4,5,6-hexaclorocicloexano (HCH (ISO)), incluindo o lindano (ISO, DCI)"
+            },
+            {
+              "ncm": "38085925",
+              "descricao": "À base de triclorfom (ISO)"
+            },
+            {
+              "ncm": "38085926",
+              "descricao": "À base de N-etilperfluoroctano sulfonamida"
+            }
+          ]
+        },
+        {
+          "item": 7,
+          "descricao": "Calcário, casca de coco triturada, turfa; tortas, bagaços e demais resíduos e desperdícios vegetais das indústrias alimentares; cascas, serragens e demais resíduos e desperdícios de madeira; resídu…",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "0506",
+            "12011000",
+            "12130000",
+            "13019090",
+            "1302199",
+            "14019000",
+            "14049090",
+            "21022000",
+            "2302",
+            "2303",
+            "230400",
+            "23050000",
+            "2306",
+            "23080000",
+            "27030000",
+            "28399010",
+            "28399050",
+            "29224",
+            "293040",
+            "3301",
+            "38029040",
+            "380400",
+            "38249971",
+            "44013900",
+            "44014",
+            "44029000",
+            "47010000",
+            "53050090",
+            "68062000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "05061000",
+            "05069000",
+            "12011000",
+            "12130000",
+            "13019090",
+            "13021991",
+            "13021999",
+            "14019000",
+            "14049090",
+            "21022000",
+            "23021000",
+            "23023010",
+            "23023090",
+            "23024000",
+            "23025000",
+            "23031000",
+            "23032000",
+            "23033000",
+            "23040010",
+            "23040090",
+            "23050000",
+            "23061000",
+            "23062000",
+            "23063010",
+            "23063090",
+            "23064100",
+            "23064900",
+            "23065000",
+            "23066000",
+            "23069010",
+            "23069090",
+            "23080000",
+            "27030000",
+            "28399010",
+            "28399050",
+            "29224110",
+            "29224190",
+            "29224210",
+            "29224220",
+            "29224300",
+            "29224410",
+            "29224420",
+            "29224910",
+            "29224920",
+            "29224931",
+            "29224932",
+            "29224940",
+            "29224951",
+            "29224952",
+            "29224959",
+            "29224961",
+            "29224962",
+            "29224963",
+            "29224964",
+            "29224969",
+            "29224990",
+            "29304010",
+            "29304090",
+            "33011210",
+            "33011290",
+            "33011300",
+            "33011910",
+            "33011990",
+            "33012400",
+            "33012510",
+            "33012520",
+            "33012590",
+            "33012911",
+            "33012912",
+            "33012913",
+            "33012914",
+            "33012915",
+            "33012916",
+            "33012917",
+            "33012918",
+            "33012919",
+            "33012921",
+            "33012922",
+            "33012990",
+            "33013000",
+            "33019010",
+            "33019020",
+            "33019030",
+            "33019040",
+            "38029040",
+            "38040011",
+            "38040012",
+            "38040020",
+            "38249971",
+            "44013900",
+            "44014100",
+            "44014900",
+            "44029000",
+            "47010000",
+            "53050090",
+            "68062000"
+          ],
+          "totais": {
+            "prefixos_lei": 29,
+            "ncms_8dig": 96,
+            "no_redutor_v2": 29
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "2302",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "2303",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "2306",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "3301",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "29224",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "44014",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "230400",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "293040",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "380400",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "1302199",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "12011000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "12130000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "13019090",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "14019000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "14049090",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "21022000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "23050000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "23080000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "27030000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "28399010",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "28399050",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "38029040",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "38249971",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "44013900",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "44029000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "47010000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "53050090",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "68062000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "0506",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "05061000",
+              "descricao": "- Osseína e ossos acidulados"
+            },
+            {
+              "ncm": "05069000",
+              "descricao": "- Outros"
+            },
+            {
+              "ncm": "12011000",
+              "descricao": "- Para semeadura (sementeira)"
+            },
+            {
+              "ncm": "12130000",
+              "descricao": "Palhas e cascas de cereais, em bruto, mesmo picadas, moídas, prensadas ou em <i>pellets</i>."
+            },
+            {
+              "ncm": "13019090",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "13021991",
+              "descricao": "De píretro ou de raízes de plantas que contenham rotenona"
+            },
+            {
+              "ncm": "13021999",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "14019000",
+              "descricao": "- Outras"
+            }
+          ]
+        },
+        {
+          "item": 8,
+          "descricao": "Ácido nítrico, ácido sulfúrico, ácido fosfórico, fosfatos de cálcio naturais, enxofre, ácido clorídrico, ácido fosforoso, ácido acético, hidróxido de sódio e carbonato dissódico; todos destinados d…",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "25030010",
+            "25030090",
+            "25101010",
+            "25101090",
+            "25102010",
+            "25102090",
+            "28020000",
+            "28061020",
+            "28070010",
+            "28080010",
+            "28092011",
+            "28092019",
+            "28111920",
+            "28151100",
+            "28151200",
+            "28362010",
+            "28362090",
+            "29152100"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "25030010",
+            "25030090",
+            "25101010",
+            "25101090",
+            "25102010",
+            "25102090",
+            "28020000",
+            "28061020",
+            "28070010",
+            "28080010",
+            "28092011",
+            "28092019",
+            "28111920",
+            "28151100",
+            "28151200",
+            "28362010",
+            "28362090",
+            "29152100"
+          ],
+          "totais": {
+            "prefixos_lei": 18,
+            "ncms_8dig": 18,
+            "no_redutor_v2": 18
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "25030010",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "25030090",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "25101010",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "25101090",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "25102010",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "25102090",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "28020000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "28061020",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "28070010",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "28080010",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "28092011",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "28092019",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "28111920",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "28151100",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "28151200",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "28362010",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "28362090",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "29152100",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "25030010",
+              "descricao": "A granel"
+            },
+            {
+              "ncm": "25030090",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "25101010",
+              "descricao": "Fosfatos de cálcio naturais"
+            },
+            {
+              "ncm": "25101090",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "25102010",
+              "descricao": "Fosfatos de cálcio naturais"
+            },
+            {
+              "ncm": "25102090",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "28020000",
+              "descricao": "Enxofre sublimado ou precipitado; enxofre coloidal."
+            },
+            {
+              "ncm": "28061020",
+              "descricao": "Em solução aquosa"
+            }
+          ]
+        },
+        {
+          "item": 9,
+          "descricao": "Enzimas preparadas para decomposição de matéria orgânica animal e vegetal 3507.90.4",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "3507904"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "35079041",
+            "35079042",
+            "35079049"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 3,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "3507904",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "35079041",
+              "descricao": "À base de celulases"
+            },
+            {
+              "ncm": "35079042",
+              "descricao": "À base de transglutaminase"
+            },
+            {
+              "ncm": "35079049",
+              "descricao": "Outras"
+            }
+          ]
+        },
+        {
+          "item": 10,
+          "descricao": "Semente genética, semente básica, semente nativa in natura, semente certificada de primeira geração (C1), semente certificada de segunda geração (C2), semente não certificada de primeira geração (S…",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "07",
+            "10",
+            "12"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "07011000",
+            "07019000",
+            "07020000",
+            "07031011",
+            "07031019",
+            "07031021",
+            "07031029",
+            "07032010",
+            "07032090",
+            "07039010",
+            "07039090",
+            "07041000",
+            "07042000",
+            "07049000",
+            "07051100",
+            "07051900",
+            "07052100",
+            "07052900",
+            "07061000",
+            "07069000",
+            "07070000",
+            "07081000",
+            "07082000",
+            "07089000",
+            "07092000",
+            "07093000",
+            "07094000",
+            "07095100",
+            "07095200",
+            "07095300",
+            "07095400",
+            "07095500",
+            "07095600",
+            "07095900",
+            "07096000",
+            "07097000",
+            "07099100",
+            "07099200",
+            "07099300",
+            "07099911",
+            "07099919",
+            "07099990",
+            "07101000",
+            "07102100",
+            "07102200",
+            "07102900",
+            "07103000",
+            "07104000",
+            "07108000",
+            "07109000",
+            "07112010",
+            "07112020",
+            "07112090",
+            "07114000",
+            "07115100",
+            "07115900",
+            "07119000",
+            "07122000",
+            "07123100",
+            "07123200",
+            "07123300",
+            "07123400",
+            "07123900",
+            "07129020",
+            "07129090",
+            "07131010",
+            "07131090",
+            "07132010",
+            "07132090",
+            "07133110",
+            "07133190",
+            "07133210",
+            "07133290",
+            "07133311",
+            "07133319",
+            "07133321",
+            "07133329",
+            "07133391",
+            "07133399",
+            "07133410",
+            "07133490",
+            "07133510",
+            "07133590",
+            "07133910",
+            "07133990",
+            "07134010",
+            "07134090",
+            "07135010",
+            "07135090",
+            "07136010",
+            "07136090",
+            "07139010",
+            "07139090",
+            "07141000",
+            "07142000",
+            "07143000",
+            "07144000",
+            "07145000",
+            "07149000",
+            "10011100",
+            "10011900",
+            "10019100",
+            "10019900",
+            "10021000",
+            "10029000",
+            "10031000",
+            "10039010",
+            "10039080",
+            "10039090",
+            "10041000",
+            "10049000",
+            "10051000",
+            "10059010",
+            "10059090",
+            "10061010",
+            "10061091",
+            "10061092",
+            "10062010",
+            "10062020",
+            "10063011",
+            "10063019",
+            "10063021",
+            "10063029",
+            "10064000",
+            "10071000",
+            "10079000",
+            "10081010",
+            "10081090",
+            "10082110",
+            "10082190",
+            "10082910",
+            "10082990",
+            "10083010",
+            "10083090",
+            "10084010",
+            "10084090",
+            "10085010",
+            "10085090",
+            "10086010",
+            "10086090",
+            "10089010",
+            "10089090",
+            "12011000",
+            "12019000",
+            "12023000",
+            "12024100",
+            "12024200",
+            "12030000",
+            "12040010",
+            "12040090",
+            "12051010",
+            "12051090",
+            "12059010",
+            "12059090",
+            "12060010",
+            "12060090",
+            "12071010",
+            "12071090",
+            "12072100",
+            "12072900",
+            "12073010",
+            "12073090",
+            "12074010",
+            "12074090",
+            "12075010",
+            "12075090",
+            "12076010",
+            "12076090",
+            "12077010",
+            "12077090",
+            "12079110",
+            "12079190",
+            "12079910",
+            "12079990",
+            "12081000",
+            "12089000",
+            "12091000",
+            "12092100",
+            "12092200",
+            "12092300",
+            "12092400",
+            "12092500",
+            "12092900",
+            "12093000",
+            "12099100",
+            "12099900",
+            "12101000",
+            "12102010",
+            "12102020",
+            "12112000",
+            "12113000",
+            "12114000",
+            "12115000",
+            "12116000",
+            "12119010",
+            "12119090",
+            "12122100",
+            "12122900",
+            "12129100",
+            "12129200",
+            "12129300",
+            "12129400",
+            "12129910",
+            "12129990",
+            "12130000",
+            "12141000",
+            "12149000"
+          ],
+          "totais": {
+            "prefixos_lei": 3,
+            "ncms_8dig": 207,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "07011000",
+              "descricao": "- Batata-semente"
+            },
+            {
+              "ncm": "07019000",
+              "descricao": "- Outras"
+            },
+            {
+              "ncm": "07020000",
+              "descricao": "Tomates, frescos ou refrigerados."
+            },
+            {
+              "ncm": "07031011",
+              "descricao": "Para semeadura (sementeira)"
+            },
+            {
+              "ncm": "07031019",
+              "descricao": "Outras"
+            },
+            {
+              "ncm": "07031021",
+              "descricao": "Para semeadura (sementeira)"
+            },
+            {
+              "ncm": "07031029",
+              "descricao": "Outras"
+            },
+            {
+              "ncm": "07032010",
+              "descricao": "Para semeadura (sementeira)"
+            }
+          ]
+        },
+        {
+          "item": 11,
+          "descricao": "Mudas de plantas e demais materiais propagativos de plantas e fungos, inclusive plantas e fungos nativos de espécies florestais; em conformidade com as definições e demais requisitos da legislação …",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "0601",
+            "0602"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "06011000",
+            "06012000",
+            "06021000",
+            "06022000",
+            "06023000",
+            "06024000",
+            "06029010",
+            "06029021",
+            "06029029",
+            "06029081",
+            "06029082",
+            "06029083",
+            "06029089",
+            "06029090"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 14,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "0601",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "0602",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "06011000",
+              "descricao": "- Bulbos, tubérculos, raízes tuberosas, cormos, coroas e rizomas, em repouso vegetativo"
+            },
+            {
+              "ncm": "06012000",
+              "descricao": "- Bulbos, tubérculos, raízes tuberosas, cormos, coroas e rizomas, em vegetação ou em flor; mudas, plantas e raízes de chicória"
+            },
+            {
+              "ncm": "06021000",
+              "descricao": "- Estacas não enraizadas e enxertos"
+            },
+            {
+              "ncm": "06022000",
+              "descricao": "- Árvores, arbustos e silvados, de fruta, enxertados ou não"
+            },
+            {
+              "ncm": "06023000",
+              "descricao": "- Rododendros e azaleias, enxertados ou não"
+            },
+            {
+              "ncm": "06024000",
+              "descricao": "- Roseiras, enxertadas ou não"
+            },
+            {
+              "ncm": "06029010",
+              "descricao": "Micélios de cogumelos"
+            },
+            {
+              "ncm": "06029021",
+              "descricao": "De orquídea"
+            }
+          ]
+        },
+        {
+          "item": 12,
+          "descricao": "Vacinas, soros e medicamentos, de uso veterinário, exceto de animais domésticos 3002.12 3002.15 3002.42 3002.90.00 30.04",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "300212",
+            "300215",
+            "300242",
+            "30029000",
+            "3004"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "30021211",
+            "30021212",
+            "30021213",
+            "30021214",
+            "30021215",
+            "30021216",
+            "30021219",
+            "30021221",
+            "30021222",
+            "30021223",
+            "30021224",
+            "30021229",
+            "30021231",
+            "30021232",
+            "30021233",
+            "30021234",
+            "30021235",
+            "30021236",
+            "30021239",
+            "30021510",
+            "30021520",
+            "30021590",
+            "30024210",
+            "30024220",
+            "30024230",
+            "30024240",
+            "30024250",
+            "30024260",
+            "30024270",
+            "30024280",
+            "30024290",
+            "30029000",
+            "30041011",
+            "30041012",
+            "30041013",
+            "30041014",
+            "30041015",
+            "30041019",
+            "30041020",
+            "30042011",
+            "30042019",
+            "30042021",
+            "30042029",
+            "30042031",
+            "30042032",
+            "30042039",
+            "30042041",
+            "30042049",
+            "30042051",
+            "30042052",
+            "30042059",
+            "30042061",
+            "30042062",
+            "30042063",
+            "30042069",
+            "30042071",
+            "30042072",
+            "30042073",
+            "30042079",
+            "30042091",
+            "30042092",
+            "30042093",
+            "30042094",
+            "30042095",
+            "30042099",
+            "30043100",
+            "30043210",
+            "30043220",
+            "30043290",
+            "30043911",
+            "30043912",
+            "30043913",
+            "30043914",
+            "30043915",
+            "30043916",
+            "30043917",
+            "30043918",
+            "30043919",
+            "30043921",
+            "30043922",
+            "30043923",
+            "30043924",
+            "30043925",
+            "30043926",
+            "30043927",
+            "30043928",
+            "30043929",
+            "30043931",
+            "30043932",
+            "30043933",
+            "30043934",
+            "30043935",
+            "30043936",
+            "30043937",
+            "30043939",
+            "30043981",
+            "30043982",
+            "30043991",
+            "30043992",
+            "30043994",
+            "30043999",
+            "30044100",
+            "30044200",
+            "30044300",
+            "30044910",
+            "30044920",
+            "30044930",
+            "30044940",
+            "30044950",
+            "30044990",
+            "30045010",
+            "30045020",
+            "30045030",
+            "30045040",
+            "30045050",
+            "30045060",
+            "30045090",
+            "30046000",
+            "30049011",
+            "30049012",
+            "30049013",
+            "30049014",
+            "30049015",
+            "30049019",
+            "30049021",
+            "30049022",
+            "30049023",
+            "30049024",
+            "30049025",
+            "30049026",
+            "30049027",
+            "30049028",
+            "30049029",
+            "30049031",
+            "30049032",
+            "30049033",
+            "30049034",
+            "30049035",
+            "30049036",
+            "30049037",
+            "30049038",
+            "30049039",
+            "30049041",
+            "30049042",
+            "30049043",
+            "30049044",
+            "30049045",
+            "30049046",
+            "30049047",
+            "30049048",
+            "30049049",
+            "30049051",
+            "30049052",
+            "30049053",
+            "30049054",
+            "30049055",
+            "30049057",
+            "30049058",
+            "30049059",
+            "30049061",
+            "30049062",
+            "30049063",
+            "30049064",
+            "30049065",
+            "30049066",
+            "30049067",
+            "30049068",
+            "30049069",
+            "30049071",
+            "30049072",
+            "30049073",
+            "30049074",
+            "30049075",
+            "30049076",
+            "30049077",
+            "30049078",
+            "30049079",
+            "30049091",
+            "30049092",
+            "30049093",
+            "30049094",
+            "30049095",
+            "30049096",
+            "30049097",
+            "30049098",
+            "30049099"
+          ],
+          "totais": {
+            "prefixos_lei": 5,
+            "ncms_8dig": 186,
+            "no_redutor_v2": 4
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "3004",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "300212",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "300215",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "300242",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "30021211",
+              "descricao": "Antiofídicos e outros antivenenosos"
+            },
+            {
+              "ncm": "30021212",
+              "descricao": "Antitetânico"
+            },
+            {
+              "ncm": "30021213",
+              "descricao": "Anticatarral"
+            },
+            {
+              "ncm": "30021214",
+              "descricao": "Antipiogênico"
+            },
+            {
+              "ncm": "30021215",
+              "descricao": "Antidiftérico"
+            },
+            {
+              "ncm": "30021216",
+              "descricao": "Polivalentes"
+            },
+            {
+              "ncm": "30021219",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "30021221",
+              "descricao": "Imunoglobulina anti-Rh"
+            }
+          ]
+        },
+        {
+          "item": 13,
+          "descricao": "Aves de um dia, exceto as ornamentais 0105.1",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "01051"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "01051110",
+            "01051190",
+            "01051200",
+            "01051300",
+            "01051400",
+            "01051500"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 6,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "01051",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "01051110",
+              "descricao": "De linhas puras ou híbridas, para reprodução"
+            },
+            {
+              "ncm": "01051190",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "01051200",
+              "descricao": "-- Peruas e perus"
+            },
+            {
+              "ncm": "01051300",
+              "descricao": "-- Patos"
+            },
+            {
+              "ncm": "01051400",
+              "descricao": "-- Gansos"
+            },
+            {
+              "ncm": "01051500",
+              "descricao": "-- Galinhas-d'angola (pintadas)"
+            }
+          ]
+        },
+        {
+          "item": 14,
+          "descricao": "Embriões e sêmen, congelado ou resfriado 0511.10.00 0511.9",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "05111000",
+            "05119"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "05111000",
+            "05119110",
+            "05119190",
+            "05119910",
+            "05119920",
+            "05119930",
+            "05119991",
+            "05119999"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 8,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "05111000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "05119",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "05111000",
+              "descricao": "- Sêmen de bovino"
+            },
+            {
+              "ncm": "05119110",
+              "descricao": "Ovas de peixe fecundadas, para reprodução"
+            },
+            {
+              "ncm": "05119190",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "05119910",
+              "descricao": "Embriões de animais"
+            },
+            {
+              "ncm": "05119920",
+              "descricao": "Sêmen animal"
+            },
+            {
+              "ncm": "05119930",
+              "descricao": "Ovos de bicho-da-seda"
+            },
+            {
+              "ncm": "05119991",
+              "descricao": "Crinas e seus desperdícios, mesmo em mantas, mesmo com suporte"
+            },
+            {
+              "ncm": "05119999",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 15,
+          "descricao": "Reprodutores de raça pura, inclusive matrizes de animais puros de origem com registro genealógico; em conformidade com as definições e demais requisitos da legislação específica 01.02 01.03 01.04",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "0102",
+            "0103",
+            "0104"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "01022110",
+            "01022190",
+            "01022911",
+            "01022919",
+            "01022990",
+            "01023110",
+            "01023190",
+            "01023911",
+            "01023919",
+            "01023990",
+            "01029000",
+            "01031000",
+            "01039100",
+            "01039200",
+            "01041011",
+            "01041019",
+            "01041090",
+            "01042010",
+            "01042090"
+          ],
+          "totais": {
+            "prefixos_lei": 3,
+            "ncms_8dig": 19,
+            "no_redutor_v2": 3
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "0102",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "0103",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "0104",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "01022110",
+              "descricao": "Prenhes ou com cria ao pé"
+            },
+            {
+              "ncm": "01022190",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "01022911",
+              "descricao": "Prenhes ou com cria ao pé"
+            },
+            {
+              "ncm": "01022919",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "01022990",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "01023110",
+              "descricao": "Prenhes ou com cria ao pé"
+            },
+            {
+              "ncm": "01023190",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "01023911",
+              "descricao": "Prenhes ou com cria ao pé"
+            }
+          ]
+        },
+        {
+          "item": 16,
+          "descricao": "Ovos fertilizados 0407.1",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "04071"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "04071100",
+            "04071900"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "04071",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "04071100",
+              "descricao": "-- De aves da espécie <i>Gallus domesticus</i>"
+            },
+            {
+              "ncm": "04071900",
+              "descricao": "-- Outros"
+            }
+          ]
+        },
+        {
+          "item": 17,
+          "descricao": "Girinos e alevinos 0106.90.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "01069000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "01069000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "01069000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "01069000",
+              "descricao": "- Outros"
+            }
+          ]
+        },
+        {
+          "item": 18,
+          "descricao": "Rações para animais, concentrados, suplementos, aditivos, premix ou núcleo, exceto para animais domésticos 2309.90",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "230990"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "23099010",
+            "23099020",
+            "23099030",
+            "23099040",
+            "23099050",
+            "23099060",
+            "23099070",
+            "23099090"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 8,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "230990",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "23099010",
+              "descricao": "Preparações destinadas a fornecer ao animal a totalidade dos elementos nutritivos necessários para uma alimentação diária racional e equilibrada (alimentos compostos completos)"
+            },
+            {
+              "ncm": "23099020",
+              "descricao": "Preparações à base de sal iodado, farinha de ossos, farinha de concha, cobre e cobalto"
+            },
+            {
+              "ncm": "23099030",
+              "descricao": "Bolachas e biscoitos"
+            },
+            {
+              "ncm": "23099040",
+              "descricao": "Preparações que contenham diclazuril"
+            },
+            {
+              "ncm": "23099050",
+              "descricao": "Preparações com um teor de cloridrato de ractopamina igual ou superior a 2 %, em peso, com suporte de farelo de soja"
+            },
+            {
+              "ncm": "23099060",
+              "descricao": "Preparações que contenham xilanase e betagluconase, com suporte de farinha de trigo"
+            },
+            {
+              "ncm": "23099070",
+              "descricao": "Preparações com um teor de vitamina B<sub>12</sub> igual ou superior a 0,1 %, mas não superior a 1 %, em peso, com suporte à base de carbonato de cálcio"
+            },
+            {
+              "ncm": "23099090",
+              "descricao": "Outras"
+            }
+          ]
+        },
+        {
+          "item": 19,
+          "descricao": "Sementes e cereais, mesmo triturados, em grãos esmagados ou trabalhados de outro modo; todos destinados diretamente à fabricação de ração para animais ou diretamente à alimentação animal, exceto de…",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "10",
+            "11",
+            "12"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "10011100",
+            "10011900",
+            "10019100",
+            "10019900",
+            "10021000",
+            "10029000",
+            "10031000",
+            "10039010",
+            "10039080",
+            "10039090",
+            "10041000",
+            "10049000",
+            "10051000",
+            "10059010",
+            "10059090",
+            "10061010",
+            "10061091",
+            "10061092",
+            "10062010",
+            "10062020",
+            "10063011",
+            "10063019",
+            "10063021",
+            "10063029",
+            "10064000",
+            "10071000",
+            "10079000",
+            "10081010",
+            "10081090",
+            "10082110",
+            "10082190",
+            "10082910",
+            "10082990",
+            "10083010",
+            "10083090",
+            "10084010",
+            "10084090",
+            "10085010",
+            "10085090",
+            "10086010",
+            "10086090",
+            "10089010",
+            "10089090",
+            "11010010",
+            "11010020",
+            "11022000",
+            "11029000",
+            "11031100",
+            "11031300",
+            "11031900",
+            "11032000",
+            "11041200",
+            "11041900",
+            "11042200",
+            "11042300",
+            "11042900",
+            "11043000",
+            "11051000",
+            "11052000",
+            "11061000",
+            "11062000",
+            "11063000",
+            "11071010",
+            "11071020",
+            "11072010",
+            "11072020",
+            "11081100",
+            "11081200",
+            "11081300",
+            "11081400",
+            "11081900",
+            "11082000",
+            "11090000",
+            "12011000",
+            "12019000",
+            "12023000",
+            "12024100",
+            "12024200",
+            "12030000",
+            "12040010",
+            "12040090",
+            "12051010",
+            "12051090",
+            "12059010",
+            "12059090",
+            "12060010",
+            "12060090",
+            "12071010",
+            "12071090",
+            "12072100",
+            "12072900",
+            "12073010",
+            "12073090",
+            "12074010",
+            "12074090",
+            "12075010",
+            "12075090",
+            "12076010",
+            "12076090",
+            "12077010",
+            "12077090",
+            "12079110",
+            "12079190",
+            "12079910",
+            "12079990",
+            "12081000",
+            "12089000",
+            "12091000",
+            "12092100",
+            "12092200",
+            "12092300",
+            "12092400",
+            "12092500",
+            "12092900",
+            "12093000",
+            "12099100",
+            "12099900",
+            "12101000",
+            "12102010",
+            "12102020",
+            "12112000",
+            "12113000",
+            "12114000",
+            "12115000",
+            "12116000",
+            "12119010",
+            "12119090",
+            "12122100",
+            "12122900",
+            "12129100",
+            "12129200",
+            "12129300",
+            "12129400",
+            "12129910",
+            "12129990",
+            "12130000",
+            "12141000",
+            "12149000"
+          ],
+          "totais": {
+            "prefixos_lei": 3,
+            "ncms_8dig": 138,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "11",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "10011100",
+              "descricao": "-- Para semeadura (sementeira)"
+            },
+            {
+              "ncm": "10011900",
+              "descricao": "-- Outros"
+            },
+            {
+              "ncm": "10019100",
+              "descricao": "-- Para semeadura (sementeira)"
+            },
+            {
+              "ncm": "10019900",
+              "descricao": "-- Outros"
+            },
+            {
+              "ncm": "10021000",
+              "descricao": "- Para semeadura (sementeira)"
+            },
+            {
+              "ncm": "10029000",
+              "descricao": "- Outros"
+            },
+            {
+              "ncm": "10031000",
+              "descricao": "- Para semeadura (sementeira)"
+            },
+            {
+              "ncm": "10039010",
+              "descricao": "Cervejeira"
+            }
+          ]
+        },
+        {
+          "item": 20,
+          "descricao": "Farelos e tortas de produtos vegetais e demais resíduos e desperdícios das indústrias alimentares; todos destinados diretamente à fabricação de ração para animais ou diretamente à alimentação anima…",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "2301",
+            "2302",
+            "2303",
+            "230400",
+            "23050000",
+            "2306",
+            "23080000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "23011010",
+            "23011090",
+            "23012010",
+            "23012090",
+            "23021000",
+            "23023010",
+            "23023090",
+            "23024000",
+            "23025000",
+            "23031000",
+            "23032000",
+            "23033000",
+            "23040010",
+            "23040090",
+            "23050000",
+            "23061000",
+            "23062000",
+            "23063010",
+            "23063090",
+            "23064100",
+            "23064900",
+            "23065000",
+            "23066000",
+            "23069010",
+            "23069090",
+            "23080000"
+          ],
+          "totais": {
+            "prefixos_lei": 7,
+            "ncms_8dig": 26,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "2301",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "23011010",
+              "descricao": "De carne"
+            },
+            {
+              "ncm": "23011090",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "23012010",
+              "descricao": "De peixes"
+            },
+            {
+              "ncm": "23012090",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "23021000",
+              "descricao": "- De milho"
+            },
+            {
+              "ncm": "23023010",
+              "descricao": "Farelo"
+            },
+            {
+              "ncm": "23023090",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "23024000",
+              "descricao": "- De outros cereais"
+            }
+          ]
+        },
+        {
+          "item": 21,
+          "descricao": "Alho em pó, sal mineralizado, farinhas de peixe, de ostra, de carne, de osso, de pena, de sangue e de víscera, calcário calcítico, gorduras e óleos animais, resíduos de óleo e de gordura de origem …",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "0210",
+            "0309",
+            "07129010",
+            "15",
+            "250100",
+            "25210000",
+            "293040"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "02101100",
+            "02101200",
+            "02101900",
+            "02102000",
+            "02109100",
+            "02109200",
+            "02109300",
+            "02109911",
+            "02109919",
+            "02109920",
+            "02109930",
+            "02109940",
+            "02109990",
+            "03091000",
+            "03099000",
+            "07129010",
+            "15011000",
+            "15012000",
+            "15019000",
+            "15021011",
+            "15021012",
+            "15021019",
+            "15021090",
+            "15029000",
+            "15030000",
+            "15041011",
+            "15041019",
+            "15041090",
+            "15042000",
+            "15043000",
+            "15050010",
+            "15050090",
+            "15060000",
+            "15071000",
+            "15079011",
+            "15079019",
+            "15079090",
+            "15081000",
+            "15089000",
+            "15092000",
+            "15093000",
+            "15094000",
+            "15099010",
+            "15099090",
+            "15101000",
+            "15109000",
+            "15111000",
+            "15119000",
+            "15121110",
+            "15121120",
+            "15121911",
+            "15121919",
+            "15121920",
+            "15122100",
+            "15122910",
+            "15122990",
+            "15131100",
+            "15131900",
+            "15132111",
+            "15132119",
+            "15132120",
+            "15132911",
+            "15132919",
+            "15132920",
+            "15141100",
+            "15141910",
+            "15141990",
+            "15149100",
+            "15149910",
+            "15149990",
+            "15151100",
+            "15151900",
+            "15152100",
+            "15152910",
+            "15152990",
+            "15153000",
+            "15155000",
+            "15156000",
+            "15159010",
+            "15159021",
+            "15159022",
+            "15159090",
+            "15161000",
+            "15162000",
+            "15163000",
+            "15171000",
+            "15179010",
+            "15179090",
+            "15180010",
+            "15180090",
+            "15200010",
+            "15200020",
+            "15211000",
+            "15219011",
+            "15219019",
+            "15219090",
+            "15220000",
+            "25010011",
+            "25010019",
+            "25010020",
+            "25010090",
+            "25210000",
+            "29304010",
+            "29304090"
+          ],
+          "totais": {
+            "prefixos_lei": 7,
+            "ncms_8dig": 104,
+            "no_redutor_v2": 6
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "15",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "250100",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "25210000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "0210",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "0309",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "07129010",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "02101100",
+              "descricao": "-- Pernas, pás e respectivos pedaços, não desossados"
+            },
+            {
+              "ncm": "02101200",
+              "descricao": "-- Toucinhos entremeados (Barrigas (entremeadas)*) e seus pedaços"
+            },
+            {
+              "ncm": "02101900",
+              "descricao": "-- Outras"
+            },
+            {
+              "ncm": "02102000",
+              "descricao": "- Carnes da espécie bovina"
+            },
+            {
+              "ncm": "02109100",
+              "descricao": "-- De primatas"
+            },
+            {
+              "ncm": "02109200",
+              "descricao": "-- De baleias, golfinhos e botos (mamíferos da ordem Cetacea); de peixes-boi (manatins) e dugongos (mamíferos da ordem Sirenia); de otárias e focas, leões-marinhos e morsas (mamíferos da subordem Pinnipedia)"
+            },
+            {
+              "ncm": "02109300",
+              "descricao": "-- De répteis (incluindo as serpentes e as tartarugas marinhas)"
+            },
+            {
+              "ncm": "02109911",
+              "descricao": "De galos e de galinhas"
+            }
+          ]
+        },
+        {
+          "item": 35,
+          "descricao": "Vinhaça 2303.30.00 2303.20.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "138",
+          "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM.",
+          "ncm_sh_lei": [
+            "23032000",
+            "23033000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "23032000",
+            "23033000"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "23032000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "23033000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "23032000",
+              "descricao": "- Polpas de beterraba, bagaços de cana-de-açúcar e outros desperdícios da indústria do açúcar"
+            },
+            {
+              "ncm": "23033000",
+              "descricao": "- Borras e desperdícios da indústria da cerveja e das destilarias"
+            }
+          ]
+        }
+      ],
+      "totais": {
+        "itens_lei": 22,
+        "ncms_8dig_unicos": 957,
+        "prefixos_redutor_v2": 86
+      }
+    }
+  ],
+  "totais_artigo": {
+    "prefixos_no_redutor_v2_tag": 86,
+    "ncms_8dig_unicos": 957,
+    "anexos": [
+      {
+        "anexo": "IX",
+        "itens": 22,
+        "ncms": 957
+      }
+    ]
+  },
+  "metadata": {
+    "tipo": "PRODUTO_NCM_LISTA_LEGAL",
+    "tema": "Insumos agropecuários/aquícolas — Anexo IX (NCM; NBS documentado fora)",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "origem_migracao": "Envelope auditável aplicado sobre extração determinística preexistente; itens e cruzamentos preservados."
+  },
+  "regra_tributaria": {
+    "tipo": "reducao",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "objeto": "Insumos agropecuários/aquícolas — Anexo IX (NCM; NBS documentado fora)",
+    "condicoes": [
+      {
+        "anexo": "IX",
+        "artigo_efeito": "138",
+        "condicao": "Anexo IX + destinação agro quando a lei exigir. Itens só NBS (22–34) fora do mapa produto. misturado_nbs: só grava item com sinal NCM."
+      }
+    ],
+    "regra_operacional": {
+      "entra": "NCM no lookup IX (item com NCM) → 0,4 + destinação se exigida.",
+      "duvida": "Gaps de tag / destinação MAPA → dúvida.",
+      "excluido": "Itens só NBS; comércio geral sem NCM do anexo.",
+      "prioridade": "Lista IX; não inventar NCM."
+    }
+  },
+  "base_normativa": {
+    "principal": {
+      "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+      "caput": "Art. 138 — redução de 60% sobre insumos agropecuários/aquícolas do Anexo IX.",
+      "paragrafos": [],
+      "artigos_relacionados": [
+        {
+          "artigo": "137",
+          "papel": "Produto in natura (condição) ≠ insumo 138."
+        }
+      ]
+    },
+    "fontes_oficiais": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    ],
+    "data_consulta": "2026-08-19",
+    "correlacionada": [
+      {
+        "artigo": "137",
+        "papel": "Produto in natura (condição) ≠ insumo 138."
+      }
+    ],
+    "anexos": [
+      "IX"
+    ]
+  },
+  "pdf": {
+    "resumo_cliente": "Insumos agropecuários/aquícolas — Anexo IX (NCM; NBS documentado fora)",
+    "mostrar": [
+      "artigo e percentual",
+      "produto/NCM e descrição",
+      "anexo legal",
+      "condições e documentos de confirmação"
+    ],
+    "alerta": "NCM é evidência do produto; descrição, destinação, regularização e demais gates legais devem ser confirmados."
+  },
+  "auditoria": {
+    "status": "codigos_literais_conferidos_expansoes_e_diferimento_a_validar",
+    "data_consulta_fontes": "2026-08-19",
+    "fontes_oficiais": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    ],
+    "limites": [
+      "Expansão de prefixo para NCM de 8 dígitos deve ser amostrada.",
+      "O Anexo IX contém NCM e NBS; esta camada NCM não representa sozinha o universo legal.",
+      "Código não substitui registro no MAPA, destinação, condição das partes ou regras de diferimento.",
+      "Exceções relativas a animais domésticos e demais ressalvas devem ser preservadas."
+    ]
+  },
+  "pendencias": [
+    {
+      "id": "legado_1",
+      "status": "pendente",
+      "descricao": "Validar amostra de itens × TXT do anexo."
+    },
+    {
+      "id": "legado_2",
+      "status": "pendente",
+      "descricao": "Ainda NÃO plugado no motor / catálogo / PDF."
+    }
+  ]
+}

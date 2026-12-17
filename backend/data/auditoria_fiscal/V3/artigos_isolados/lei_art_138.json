@@ -1,0 +1,79 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "138",
+  "metadata": {
+    "bloco_normativo": "regimes_diferenciados",
+    "tema": "Regimes diferenciados e alíquota zero",
+    "papel": "ancora",
+    "camada": "beneficio_setorial",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "reducao",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "objeto": "Fornecimento dos insumos agropecuários e aquícolas relacionados no Anexo IX, inclusive as regras de diferimento aplicáveis.",
+    "efeito_credito": "Combina redução e diferimento. Para produtor rural não contribuinte, o encerramento se articula com créditos presumidos do art. 168; nas hipóteses do § 5º, observar recolhimento e possível dispensa do § 8º quando houver crédito permitido pelos arts. 47 a 56.",
+    "producao_efeitos": null,
+    "anexos": [
+      "IX"
+    ],
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Fator 0,4. O tratamento exige separar redução de alíquota e diferimento. O item deve constar no Anexo IX por NCM/SH ou NBS e, quando exigido, estar registrado no MAPA. O diferimento depende das partes, destinação, documento fiscal e encerramento dos §§ 2º a 9º."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "138",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 138.\nFicam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da\nCBS incidentes sobre o fornecimento dos insumos agropecuários e\naquícolas relacionados no Anexo IX desta Lei Complementar, com a\nespecificação das respectivas classificações da NCM/SH e da NBS.\n§ 1º A\nredução de alíquotas prevista no caput deste artigo\nsomente se aplica aos produtos de que trata o Anexo IX desta\nComplementar que, quando exigido, estejam registrados como insumos\nagropecuários ou aquícolas no órgão competente do Ministério da\nAgricultura e Pecuária.\n§ 2º Fica\ndiferido o recolhimento do IBS e da CBS incidentes nas seguintes\noperações com insumos agropecuários e aquícolas de que trata o caput:\nI -\nfornecimento realizado por contribuinte sujeito ao regime regular do IBS\ne da CBS para:\na)\ncontribuinte sujeito ao regime regular do IBS e da CBS; e\nb) produtor\nrural não contribuinte do IBS e da CBS que utilize os insumos na\nprodução de bem vendido para adquirentes que têm direito à apropriação\ndos créditos presumidos estabelecidos pelo art. 168 desta Lei\nComplementar; e\nII -\nimportação realizada por:\na)\ncontribuinte sujeito ao regime regular do IBS e da CBS; e\nb) produtor\nrural não contribuinte do IBS e da CBS que utilize os insumos na\nprodução de bem vendido para adquirentes que têm direito à apropriação\ndos créditos presumidos estabelecidos pelo art. 168 desta Lei\nComplementar.\n§ 3º O\ndiferimento de que tratam a alínea b do inciso I e a alínea b do\ninciso II, ambos do § 2º, somente será aplicado sobre a parcela de\ninsumos utilizada pelo produtor rural não contribuinte do IBS e da CBS\nna produção de bem vendido para adquirentes que têm direito à\napropriação dos créditos presumidos estabelecidos pelo art. 168 desta\nLei Complementar.\n§ 4º\n(VETADO).\n§ 5º Nas\nhipóteses previstas na alínea a do inciso I e na alínea a do inciso\nII, ambas do § 2º deste artigo, o diferimento será encerrado caso:\nI - o\nfornecimento do insumo agropecuário e aquícola, ou do produto deles\nresultante:\na) não esteja\nalcançado pelo diferimento; ou\nb) seja\nisento, não tributado, inclusive em razão de suspensão do pagamento, ou\nsujeito à alíquota zero; ou\nII - a\noperação seja realizada sem emissão do documento fiscal.\n§ 6º O\nrecolhimento do IBS e da CBS relativos ao diferimento será efetuado pelo\ncontribuinte que promover a operação que encerrar a fase do diferimento,\nainda que não tributada, na forma prevista nos §§ 7º e 8º deste artigo.\n§ 7º Na\nhipótese a que se refere a alínea a do inciso I do § 5º deste artigo,\na incidência do IBS e da CBS observará as regras aplicáveis à operação\ntributada.\n§ 8º Na\nhipótese a que se refere a alínea b do inciso I do § 5º deste artigo,\nfica dispensado o recolhimento do IBS e da CBS caso seja permitida a\napropriação de crédito, nos termos previstos nos arts. 47 a 56.\n§ 9º Nas\nhipóteses previstas na alínea b do inciso I e na alínea b do inciso\nII, ambos do § 2º deste artigo, o diferimento será encerrado mediante:\nI - a redução\ndo valor dos créditos presumidos de IBS e de CBS estabelecidos pelo art.\n168, na forma do § 3º do referido artigo; ou\nII -\n(VETADO).\n§ 10. Sem\nprejuízo da avaliação quinquenal de que trata o Capítulo I do Título III\ndo Livro III desta Lei Complementar, o Ministro de Estado da Fazenda e o\nComitê Gestor do IBS, ouvido o Ministério da Agricultura e Pecuária,\nrevisarão, a cada 120 (cento e vinte) dias, por meio de ato conjunto, a\nlista de que trata o Anexo IX, tão somente para inclusão de insumos de\nque trata o caput deste artigo que sirvam às mesmas finalidades\ndaquelas já contempladas e de produtos destinados ao uso exclusivo para\na fabricação de defensivos agropecuários.\nSeção XI\nDas Produções Nacionais Artísticas, Culturais, de Eventos, Jornalísticas\ne Audiovisuais"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Insumo agropecuário ou aquícola relacionado no Anexo IX.", "Operação de fornecimento sujeita ao diferimento quando enquadrada nos destinatários e condições dos §§ 2º a 9º."],
+    "duvida": ["Confirmar se registro no MAPA é exigido.", "Confirmar a parcela efetivamente usada pelo produtor rural não contribuinte na hipótese do art. 168.", "Determinar o evento de encerramento e responsável pelo recolhimento em cadeias não tributadas ou com alíquota zero."],
+    "excluido": ["Item fora do Anexo IX.", "Item sem registro no MAPA quando exigido.", "Diferimento fora dos destinatários, importadores ou destinações dos §§ 2º e 3º.", "Operação sem documento fiscal, que encerra o diferimento nas hipóteses do § 5º."],
+    "gates": ["Confirmar descrição e classificação literal NCM/SH ou NBS do Anexo IX.", "Confirmar registro no MAPA quando exigido.", "Separar redução (fator 0,4) da decisão de diferimento.", "Identificar fornecedor/importador, adquirente, regime e destinação.", "Limitar ao produtor não contribuinte a parcela do § 3º.", "Monitorar encerramento, emissão fiscal, § 8º e art. 168.", "Confrontar saídas isentas, não tributadas, suspensas ou com alíquota zero, inclusive arts. 125, 147 e 148.", "Aceitar apenas revisões oficiais do Anexo IX nos termos do § 10."],
+    "estado": "auditado_com_duvidas_deliberadas"
+  },
+  "pdf": {
+    "resumo_curto": "Reduz em 60% IBS e CBS dos insumos do Anexo IX e disciplina diferimento conforme produto, registro e destinatário.",
+    "explicacao_cliente": "Os insumos do Anexo IX usam 40% da alíquota padrão. Algumas operações também têm recolhimento diferido, condicionado às partes, uso produtivo, registro exigido e encerramento correto da cadeia.",
+    "documentos_para_confirmar": ["XML/NF com NCM ou NBS", "registro no MAPA quando exigido", "regime das partes", "destinação do insumo", "documentos fiscais da cadeia", "memória do crédito presumido do art. 168"],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material assistida"],
+    "evidencias": ["LC 214/2025 compilada local, art. 138 e Anexo IX", "LC 227/2026, redação incorporada à compilação local"],
+    "decisoes": ["Fator confirmado em 0,4.", "Anexo IX cobre conjuntamente NCM e NBS.", "Redução e diferimento são decisões distintas.", "CNAE não substitui item, registro, destinação ou condição das partes.", "Alíquota zero pode encerrar o diferimento; não é simples sobreposição de benefício."],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Auditar periodicamente atos conjuntos de revisão do Anexo IX previstos no § 10.",
+    "Deliberar regras executáveis de rateio do § 3º e encerramento antes de integrar ao motor.",
+    "Manter os trechos vetados dos §§ 4º e 9º, II, sem preenchimento por inferência."
+  ]
+}

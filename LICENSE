@@ -1,0 +1,198 @@
+Nexo Automação Contábil
+
+Copyright (c) 2026 Nexo Vigente Tecnologia Ltda.
+CNPJ 70.574.930/0001-34
+
+Licença de uso, versão 2 — dezembro de 2026
+
+O código-fonte é publicado para cada interessado obter a própria cópia direto
+da Nexo Vigente Tecnologia Ltda. ("Nexo"). A licença autoriza você a usar a
+sua cópia na sua própria atividade. Não autoriza vender, dar, emprestar, ceder
+nem passar o sistema a outra pessoa ou empresa.
+
+Esta licença é gratuita. O código é aberto para leitura, mas não é "software
+livre" nem "código aberto" no sentido das licenças que permitem redistribuir.
+
+Quem é você
+
+"Você" é quem obtém a cópia: uma pessoa, identificada pelo CPF, ou uma
+empresa, identificada pelo CNPJ, incluídas a matriz e as filiais desse CNPJ.
+Pode ser escritório contábil, empresa, profissional autônomo, estudante ou
+qualquer interessado. Quem baixa em nome de uma empresa aceita esta licença
+por ela, e "você" passa a ser a empresa.
+
+"Sua equipe" é quem trabalha para você: sócios, empregados, estagiários e
+prestadores de serviço, enquanto trabalham para você.
+
+Permissão
+
+A quem obtém a própria cópia direto da publicação da Nexo é permitido:
+
+1. ler e estudar o código-fonte;
+2. usar o software na sua própria atividade, por você e pela sua equipe;
+3. manter os dados na sua máquina ou num servidor que você controla;
+4. adaptar o software para a sua própria atividade, sem passar essa
+   adaptação a outra pessoa ou empresa;
+5. cobrar dos seus clientes pelos seus próprios serviços, como serviços
+   contábeis, jurídicos ou de consultoria, feitos com a ajuda do software;
+6. dizer a outra pessoa onde está a fonte, para que ela baixe a própria cópia.
+
+Condição
+
+A fonte deve ser citada em toda cópia, adaptação ou uso: Nexo Automação
+Contábil, da Nexo Vigente Tecnologia Ltda.
+
+Esta nota de copyright e esta licença devem acompanhar toda cópia ou parte
+substancial do software. Se o software for adaptado, a citação deve informar
+que se trata de uma adaptação desta fonte. Tirar o copyright, a marca ou
+esta licença não cria direito de passar o sistema adiante.
+
+Restrições
+
+A cópia fica com quem a obteve. Outra pessoa ou empresa baixa a própria cópia
+na fonte publicada pela Nexo. Receber de quem já tem não vale como licença. A
+sua equipe usa a cópia trabalhando para você. Levar a cópia para outra pessoa
+ou empresa, mesmo ao sair, é passar.
+
+Não é permitido, cobrando ou de graça, no todo ou em parte, original ou
+adaptado:
+
+1. vender, revender, alugar, locar ou cobrar por uma cópia do software;
+2. cobrar para entregar, enviar, instalar, configurar, implantar, treinar ou
+   hospedar o sistema para outra pessoa ou empresa;
+3. dar, doar, ceder, transferir, emprestar ou passar o código, o instalador,
+   um arquivo, um zip, um pendrive, um link, um acesso ou uma cópia;
+4. enviar por mensagem, e-mail, nuvem ou qualquer outro meio;
+5. instalar na máquina de outra pessoa ou empresa;
+6. sublicenciar, franquear ou incluir o sistema num combo, num pacote ou
+   noutro produto;
+7. publicar de novo o código, um fork ou um espelho para terceiro baixar de
+   quem recebeu;
+8. entregar o sistema como produto próprio, de terceiro, sem marca ou sem a
+   citação da fonte;
+9. intermediar a entrega, ainda que quem receba diga que vai baixar depois;
+10. dar acesso ao sistema a pessoas de fora da sua equipe;
+11. oferecer o sistema, ou parte relevante das funções dele, como serviço
+    online ou hospedado para outra pessoa ou empresa.
+
+Dizer onde baixar é permitido. Enviar o sistema não é.
+
+Licença comercial
+
+Quem quiser vender, revender, implantar para outra pessoa ou empresa ou passar
+o sistema entra em contato com a Nexo, pelo e-mail contato@nexovigente.com.br.
+
+A Nexo pode ceder, por escrito, uma licença comercial. Só esse documento
+autoriza a venda. O contato, sozinho, não autoriza. Até a cessão assinada,
+as restrições deste arquivo continuam valendo. A licença comercial diz o que
+foi cedido, para quem e por quanto tempo. O que ela não ceder permanece
+proibido.
+
+A licença comercial é onerosa. Quem vende, revende, implanta para outra pessoa
+ou empresa ou passa o sistema paga royalties à Nexo. O percentual, a base de
+cálculo e os vencimentos ficam na cessão escrita. Sem o pagamento combinado, a
+licença comercial cai e as restrições deste arquivo voltam a valer. O que você
+cobra dos seus clientes pelos seus próprios serviços não é royalty.
+
+Titularidade e marca
+
+O código e a documentação pertencem à Nexo Vigente Tecnologia Ltda. A marca
+Nexo Vigente pertence ao seu titular e é usada pela Nexo com autorização dele.
+Esta licença autoriza o uso descrito acima; não transfere a propriedade do
+código nem da marca. Ela não dá direito de usar o nome ou a marca Nexo,
+salvo para citar a fonte como pede a Condição acima: uma adaptação não pode
+se chamar Nexo nem parecer um produto da Nexo. As adaptações que você fizer
+continuam sujeitas a esta licença. Quando um contrato assinado com a Nexo
+tratar do mesmo ponto, o contrato prevalece.
+
+Responsabilidade de quem usa
+
+O software é uma ferramenta de apoio. Ele não substitui o contador, o advogado
+nem a análise do profissional responsável.
+
+Cabe a você:
+
+1. conferir cálculos, guias, declarações, relatórios e documentos antes de
+   usar, enviar, transmitir ou entregar;
+2. decidir, com o profissional habilitado quando a lei exigir, o
+   enquadramento, a classificação e o tratamento de cada caso;
+3. responder perante clientes, o fisco e os órgãos profissionais pelo que for
+   transmitido, pago ou entregue, inclusive multas, juros e retificações;
+4. contratar e pagar os serviços de terceiros que ligar ao sistema, como
+   Serpro, certificados digitais, provedores de IA e e-mail, e responder pelo
+   uso dessas credenciais;
+5. manter o sistema, o computador, as senhas e os backups em segurança.
+
+Sem garantia
+
+O software é fornecido como está, gratuitamente, sem garantia de que atenda a
+uma finalidade específica, de que funcione sem erro ou interrupção, nem de que
+acompanhe toda mudança da legislação, das regras dos órgãos públicos ou dos
+serviços de terceiros.
+
+Na máxima extensão permitida pela lei brasileira, a Nexo não responde por
+lucros cessantes, perda de dados, multas, autuações, perda de prazo ou danos
+indiretos decorrentes do uso ou da impossibilidade de uso do software. Esta
+cláusula não exclui a responsabilidade que a lei não permite excluir, como a
+decorrente de dolo.
+
+Dados e LGPD
+
+O software roda na sua máquina ou no seu servidor. Os seus dados, os da sua
+equipe e os dos seus clientes ficam lá. A Nexo não recebe, não acessa e não
+guarda esses dados por causa desta licença.
+
+Para a Lei Geral de Proteção de Dados (Lei 13.709/2018), você é o controlador
+dos dados que trata com o software e responde por coletá-los, usá-los,
+guardá-los e apagá-los conforme a lei. Quando você ligar o sistema a serviços
+de terceiros (Serpro, provedores de IA, e-mail e outros), os dados enviados
+seguem as regras desses serviços.
+
+Se você contratar da Nexo suporte, implantação ou hospedagem e der à Nexo
+acesso aos dados, o contrato desse serviço trata do assunto.
+
+Sem outros direitos
+
+Esta licença dá só o que está escrito nela. Nada aqui dá, por dedução, outro
+direito sobre o código, a marca ou os serviços da Nexo. A licença é pessoal de
+quem obteve a cópia e não pode ser transferida nem sublicenciada. A Nexo
+continua livre para licenciar o software a outros, nestes ou noutros termos.
+
+Esta licença não limita os direitos que a lei garante a quem usa um programa
+de computador, como os previstos na Lei 9.609/1998 e na Lei 9.610/1998.
+
+Componentes de terceiros
+
+O software usa bibliotecas e componentes de terceiros. Cada um mantém a própria
+licença, que vale para aquele componente. Esta licença vale para o código da
+Nexo.
+
+Fim da licença
+
+Se você descumprir esta licença pela primeira vez, a Nexo avisa por escrito,
+inclusive por e-mail. Se em até 30 dias do aviso você parar o descumprimento e
+desfizer o que puder (por exemplo, apagar as cópias que passou adiante), a
+licença continua. Se não fizer, a licença acaba ao fim do prazo. Um novo
+descumprimento depois disso acaba com a licença na hora, sem novo aviso.
+
+Quando a licença acaba, você deve parar de usar o software e apagar todas as
+cópias, inclusive as adaptadas, sem prejuízo das demais medidas cabíveis.
+
+Você pode encerrar a licença quando quiser, parando de usar o software e
+apagando as cópias. Os seus dados continuam sendo seus.
+
+Versões futuras
+
+A Nexo pode mudar esta licença nas próximas versões do software. Cada cópia
+segue a licença da versão obtida. Ao obter uma versão nova, você aceita a
+licença que vem com ela.
+
+Lei e foro
+
+Esta licença segue a lei brasileira. Fica eleito o foro da comarca de São
+Paulo/SP para resolver as questões dela, salvo quando a lei determinar outro.
+
+Aceite
+
+Baixar, instalar ou usar o software significa aceitar esta licença. Quem não
+concorda não deve baixar, instalar nem usar.

@@ -1,0 +1,103 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "285",
+  "metadata": {
+    "bloco_normativo": "transporte_passageiros",
+    "tema": "Transporte coletivo de passageiros",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "reducao_aliquota_e_vedacoes_credito",
+    "reducao_percentual": 100,
+    "fator": 0,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Transporte público coletivo ferroviário/hidroviário urbano, semiurbano e metropolitano tem alíquotas reduzidas em 100% (fator 0), sem crédito para fornecedor nem adquirente."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "285",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 285. Em\nrelação aos serviços de transporte público coletivo de passageiros\nferroviário e hidroviário de caráter urbano, semiurbano e metropolitano:\nI - ficam\nreduzidas em 100% (cem por cento) as alíquotas do IBS e da CBS\nincidentes sobre o fornecimento desses serviços;\nII - fica\nvedada a apropriação de créditos de IBS e de CBS nas aquisições pelo\nfornecedor do serviço de transporte; e\nIII - fica\nvedada a apropriação de créditos de IBS e de CBS pelo adquirente dos\nserviços de transporte."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "II - fica vedada a apropriação de créditos de IBS e de CBS nas aquisições pelo fornecedor do serviço de transporte; e III - fica vedada a apropriação de créditos de IBS e de CBS pelo adquirente dos serviços de transporte."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Reduz em 100% ferrovia e hidrovia urbana, semiurbana e metropolitana e veda créditos.",
+    "explicacao_cliente": "Reduz em 100% ferrovia e hidrovia urbana, semiurbana e metropolitana e veda créditos. A aplicação depende da leitura conjunta das condições e remissões expressas, com validação do contador responsável.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e memória de cálculo da operação",
+      "Título de autorização, permissão ou concessão e identificação da rota/modal"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex - reauditoria material"
+    ],
+    "evidencias": [
+      "Texto compilado local preservado integralmente",
+      "Resumo, gates e remissões derivados do próprio artigo"
+    ],
+    "decisoes": [
+      "Aplicar fator 0 apenas às modalidades e ao caráter urbano/semiurbano/metropolitano expressos.",
+      "Bloquear crédito tanto do fornecedor quanto do adquirente."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar modalidade, território e outorga pública antes do fator zero.",
+    "Integração técnica futura."
+  ],
+  "leitura_operacional": {
+    "objeto": "Reduz em 100% ferrovia e hidrovia urbana, semiurbana e metropolitana e veda créditos.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "II - fica vedada a apropriação de créditos de IBS e de CBS nas aquisições pelo fornecedor do serviço de transporte; e III - fica vedada a apropriação de créditos de IBS e de CBS pelo adquirente dos serviços de transporte."
+    ],
+    "remissoes_expressas": [],
+    "efeito_sobre_creditos": {
+      "expresso": true,
+      "trechos": [
+        "II - fica vedada a apropriação de créditos de IBS e de CBS nas aquisições pelo fornecedor do serviço de transporte; e III - fica vedada a apropriação de créditos de IBS e de CBS pelo adquirente dos serviços de transporte."
+      ]
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

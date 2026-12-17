@@ -1,0 +1,103 @@
+/* Modal de validação PGDAS-D antes de transmitir — compacto */
+.confirm-modal.pgdas-envio {
+  max-width: 440px;
+  width: 100%;
+  text-align: left;
+}
+
+.pgdas-envio__empresa {
+  margin: 4px 0 12px;
+  font-size: var(--fs-lg);
+  color: var(--text-secondary);
+}
+
+.pgdas-envio__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  background: var(--surface-2, var(--surface));
+}
+
+.pgdas-envio__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: var(--fs-lg);
+}
+
+.pgdas-envio__row > span {
+  color: var(--text-secondary);
+}
+
+.pgdas-envio__row--block {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+.pgdas-envio__row--sub > span,
+.pgdas-envio__row--sub > strong {
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.pgdas-envio__atividade {
+  font-size: var(--fs-md);
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+.pgdas-envio__tributos {
+  margin-top: 12px;
+}
+
+.pgdas-envio__trib-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pgdas-envio__trib-list li {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--fs-lg);
+}
+
+.pgdas-envio__trib-list li > span:first-child {
+  color: var(--text-secondary);
+}
+
+.pgdas-envio__semtributo {
+  margin: 0;
+  font-size: var(--fs-lg);
+  color: var(--text-secondary);
+}
+
+.pgdas-envio__total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 2px solid var(--border);
+  font-size: var(--fs-xl);
+}
+
+.pgdas-envio__total > strong {
+  color: var(--primary, var(--text-primary));
+  font-size: var(--fs-xl);
+}
+
+.pgdas-envio__aviso {
+  margin: 12px 0 0;
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+}

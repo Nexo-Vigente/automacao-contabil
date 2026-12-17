@@ -1,0 +1,48 @@
+{
+  "tema": "Vigência e prazo de efeitos",
+  "resumo": "Define quando o ato começa a valer e até quando produz efeitos. A vigência inicia na publicação no DOU e no site do Comitê e vai até 31/12/2028.",
+  "pontos": [
+    {
+      "marcador": "Caput",
+      "texto": "Este Ato Conjunto (norma assinada por mais de um órgão) entra em vigor (passa a valer) na data de sua publicação (dia em que sai oficialmente) no Diário Oficial da União (jornal oficial do governo federal) e no sítio eletrônico (site oficial na internet) do Comitê Gestor do Imposto sobre Bens e Serviços (órgão que administra o IBS), produzindo efeitos até 31 de dezembro de 2028 (vale até essa data)."
+    }
+  ],
+  "naPratica": "Aplique o ato a partir do dia em que sair no DOU e no site do Comitê. Pare de aplicar após 31/12/2028, pois ele não produz efeitos depois disso.",
+  "exemplo": "O Ato é publicado no DOU e no site do Comitê em 10/10/2026. A Padaria Pão Quente começa a seguir as regras em 10/10/2026. Em 01/01/2029, esse ato não produz mais efeitos para a padaria.",
+  "palavras": [
+    {
+      "termo": "Ato Conjunto",
+      "definicao": "norma assinada por mais de um órgão público"
+    },
+    {
+      "termo": "entrar em vigor",
+      "definicao": "passar a valer e poder ser exigido"
+    },
+    {
+      "termo": "Diário Oficial da União",
+      "definicao": "jornal oficial do governo federal onde se publicam atos normativos"
+    },
+    {
+      "termo": "sítio eletrônico",
+      "definicao": "site oficial na internet de um órgão público"
+    },
+    {
+      "termo": "Comitê Gestor do Imposto sobre Bens e Serviços",
+      "definicao": "órgão que administra o IBS"
+    },
+    {
+      "termo": "produzir efeitos",
+      "definicao": "ter validade prática e gerar obrigações"
+    }
+  ],
+  "referencias": [],
+  "artigo": "3",
+  "rotulo": "Art. 3º",
+  "gerado": {
+    "em": "2026-08-30T15:20:17.043Z",
+    "modelo": "gpt-5",
+    "versao": 1,
+    "tokensEntrada": 732,
+    "tokensSaida": 2963
+  }
+}

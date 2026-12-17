@@ -1,0 +1,25 @@
+{
+  "atualizado_em": "2026-03-10",
+  "instrucoes": "Mapeamento das declarações da aba Declarações (planilha Receita) para regimes tributários. A descrição da declaração é comparada (contém, case insensitive) com cada 'descricao_contem'; regimes é a lista de regime_tributario (snake_case). Ordem: primeiro match wins.",
+  "mapeamento": [
+    { "descricao_contem": "PGDAS-D", "regimes": ["simples_nacional", "mei"] },
+    { "descricao_contem": "DEFIS", "regimes": ["simples_nacional"] },
+    { "descricao_contem": "Defis", "regimes": ["simples_nacional"] },
+    { "descricao_contem": "DCTFWeb", "regimes": ["simples_nacional", "lucro_presumido", "lucro_real"] },
+    { "descricao_contem": "EFD-Contribuições", "regimes": ["lucro_presumido", "lucro_real"] },
+    { "descricao_contem": "EFD-Reinf", "regimes": ["simples_nacional", "lucro_presumido", "lucro_real"] },
+    { "descricao_contem": "Dirbi", "regimes": ["lucro_presumido", "lucro_real"] },
+    { "descricao_contem": "DIRBI", "regimes": ["lucro_presumido", "lucro_real"] },
+    { "descricao_contem": "DME", "regimes": ["simples_nacional", "lucro_presumido", "lucro_real"] },
+    { "descricao_contem": "DOI", "regimes": ["simples_nacional", "lucro_presumido", "lucro_real"] },
+    { "descricao_contem": "DTTA", "regimes": ["lucro_presumido", "lucro_real"] },
+    { "descricao_contem": "Decred", "regimes": ["lucro_presumido", "lucro_real"] },
+    { "descricao_contem": "Derc", "regimes": ["lucro_presumido", "lucro_real"] },
+    { "descricao_contem": "Dimob", "regimes": ["lucro_presumido", "lucro_real"] },
+    { "descricao_contem": "Dmed", "regimes": ["lucro_presumido", "lucro_real"] },
+    { "descricao_contem": "e-Financeira", "regimes": ["lucro_presumido", "lucro_real"] },
+    { "descricao_contem": "DCP", "regimes": ["lucro_presumido", "lucro_real"] },
+    { "descricao_contem": "DBF", "regimes": ["lucro_presumido", "lucro_real"] },
+    { "descricao_contem": "SisObraPrefWeb", "regimes": ["simples_nacional", "lucro_presumido", "lucro_real"] }
+  ]
+}

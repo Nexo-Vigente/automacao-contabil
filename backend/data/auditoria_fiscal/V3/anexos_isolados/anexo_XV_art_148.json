@@ -1,0 +1,83 @@
+{
+  "schema": "reforma_anexo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "anexo": "XV",
+  "artigo": "148",
+  "metadata": {
+    "diploma": "Lei Complementar 214/2025 compilada com alterações da LC 227/2026",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "auditado_em": "2026-08-19",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "tratamento": {
+    "tipo": "aliquota_zero",
+    "reducao_percentual": 100,
+    "fator": 0,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ]
+  },
+  "objeto": "Produtos hortícolas, frutas e ovos",
+  "gates": [
+    "Confirmar referência NCM/SH no Anexo XV e forma de apresentação admitida."
+  ],
+  "parametros_especificos": null,
+  "codigos_expressos": {
+    "ncm_referencias_expressas": [
+      "0407.2",
+      "07.01",
+      "07.02.00.00",
+      "07.03",
+      "07.04",
+      "07.05",
+      "07.06",
+      "0707.00.00",
+      "07.08",
+      "07.09",
+      "07.10",
+      "0709.5",
+      "0710.80.00",
+      "08.03",
+      "08.04",
+      "08.05",
+      "08.06",
+      "08.07",
+      "08.08",
+      "08.09",
+      "08.10",
+      "08.11",
+      "07.14",
+      "0801.1"
+    ],
+    "nbs_referencias_expressas": [],
+    "capitulos_ncm_expressos": [
+      "6"
+    ]
+  },
+  "linhas_com_referencias": [
+    "Ovos da subposição",
+    "0407.2 da NCM/SH",
+    "posições 07.01, 07.02.00.00, 07.03, 07.04, 07.05, 07.06, 0707.00.00,",
+    "07.08, 07.09 e 07.10, exceto os cogumelos e trufas classificados na",
+    "subposição 0709.5 e no código 0710.80.00 da NCM/SH",
+    "edulcorantes classificadas nas posições 08.03, 08.04, 08.05, 08.06,",
+    "08.07, 08.08, 08.09, 08.10 e 08.11 da NCM/SH",
+    "alimentares, ornamentais ou medicinais classificados no Capítulo 6",
+    "da NCM/SH",
+    "posição 07.14 da NCM/SH",
+    "Cocos da subposição",
+    "0801.1 da NCM/SH"
+  ],
+  "linhas_com_excecoes_ou_ressalvas": [
+    "07.08, 07.09 e 07.10, exceto os cogumelos e trufas classificados na"
+  ],
+  "fonte": {
+    "local": "data/base_legal/federal/LC_214_2025.txt",
+    "oficial_lc214": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+    "oficial_lc227": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
+    "sha256_trecho": "9f1cd0e81fa8a653f8a680b29b3f453948431aa143ac5fa32f51cb4fad9d02a1"
+  },
+  "alerta": "Referências são literais e não foram expandidas para códigos-filhos; exige auditoria humana do anexo e da operação."
+}

@@ -1,0 +1,122 @@
+/* Card de fórmulas — lateral direito */
+.calc-formulas-card {
+  background: var(--bg-card);
+  border-radius: 14px;
+  padding: 24px 28px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  height: fit-content;
+  position: sticky;
+  top: 24px;
+}
+
+.calc-formulas-card-title {
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  margin: 0 0 16px 0;
+  color: var(--accent);
+}
+
+.calc-formulas-body {
+  font-size: var(--fs-md);
+}
+
+.calc-formulas-placeholder {
+  color: var(--text-secondary);
+  font-size: var(--fs-md);
+  margin: 0;
+  padding: 16px 0;
+}
+
+.calc-formulas-ref {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  margin: 0 0 14px 0;
+  opacity: 0.85;
+}
+
+.calc-formulas-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.calc-formulas-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.calc-formulas-item:last-child {
+  border-bottom: none;
+}
+
+.calc-formulas-item--destaque .calc-formulas-aplicada {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.calc-formulas-original {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.calc-formulas-aplicada {
+  font-size: var(--fs-md);
+  font-family: 'Consolas', 'Monaco', 'Ubuntu Mono', monospace;
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.04);
+  padding: 8px 10px;
+  border-radius: 6px;
+  border-left: 3px solid var(--accent);
+  word-break: break-word;
+}
+
+/* ——— APENAS MOBILE ——— */
+@media (max-width: 768px) {
+  .calc-formulas-card {
+    padding: 18px 16px;
+    border-radius: 10px;
+    top: 16px;
+  }
+
+  .calc-formulas-card-title {
+    font-size: var(--fs-lg);
+    margin-bottom: 12px;
+  }
+
+  .calc-formulas-body {
+    font-size: var(--fs-md);
+  }
+
+  .calc-formulas-placeholder {
+    font-size: var(--fs-sm);
+    padding: 12px 0;
+  }
+
+  .calc-formulas-ref {
+    font-size: var(--fs-sm);
+    margin-bottom: 10px;
+  }
+
+  .calc-formulas-list {
+    gap: 10px;
+  }
+
+  .calc-formulas-item {
+    padding-bottom: 10px;
+    gap: 4px;
+  }
+
+  .calc-formulas-original {
+    font-size: var(--fs-sm);
+  }
+
+  .calc-formulas-aplicada {
+    font-size: var(--fs-sm);
+    padding: 6px 8px;
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "cnpj_tecnico_parametros_v1",
+  "versao": "1.0.0",
+  "atualizado_em": "2026-12-01",
+  "limites_receita_anual": {
+    "mei": { "2026": 81000, "2027": 110000, "2028": 140000 },
+    "nanoempreendedor": { "2026": 40500, "2027": 55000, "2028": 70000 }
+  },
+  "mei_das_2026": {
+    "salario_minimo": 1621,
+    "inss_percentual": 5,
+    "icms_fixo": 1,
+    "iss_fixo": 5
+  },
+  "irpf_mensal_2026": {
+    "deducao_dependente": 189.59,
+    "desconto_simplificado_limite": 607.2,
+    "faixas": [
+      { "ate": 2428.8, "aliquota": 0, "deducao": 0 },
+      { "ate": 2826.65, "aliquota": 7.5, "deducao": 182.16 },
+      { "ate": 3751.05, "aliquota": 15, "deducao": 394.16 },
+      { "ate": 4664.68, "aliquota": 22.5, "deducao": 675.49 },
+      { "ate": null, "aliquota": 27.5, "deducao": 908.73 }
+    ],
+    "reducao": { "isento_ate": 5000, "decrescente_ate": 7350, "formula_a": 978.62, "formula_b": 0.133145 }
+  },
+  "inss_contribuinte_individual_2026": {
+    "salario_minimo": 1621,
+    "teto": 8475.55,
+    "plano_simplificado_percentual": 11,
+    "plano_normal_percentual": 20
+  },
+  "profissoes_regulamentadas_reducao_30_art_127": [
+    "administrador", "advogado", "arquiteto_urbanista", "assistente_social", "bibliotecario",
+    "biologo", "contador", "economista", "economista_domestico", "profissional_educacao_fisica",
+    "engenheiro_agronomo", "estatistico", "veterinario_zootecnista", "museologo", "quimico",
+    "relacoes_publicas", "tecnico_industrial", "tecnico_agricola"
+  ],
+  "fontes": [
+    { "tema": "CNPJ da pessoa física", "fonte": "Receita Federal, Guia em Perguntas e Respostas v1.0, nov/2026", "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica/cnpj_para_pessoas_fisicas_guia_perguntas_respostas_1.0.pdf/@@download/file" },
+    { "tema": "MEI", "fonte": "Resolução CGSN 140/2018, Anexo XI; LC 238/2026", "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/Anexo_XI.pdf" },
+    { "tema": "IRPF", "fonte": "Receita Federal — tabelas 2026", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026" },
+    { "tema": "INSS", "fonte": "INSS — tabela de contribuição mensal 2026", "url": "https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal/" },
+    { "tema": "IBS/CBS", "fonte": "LC 214/2025, inclusive art. 127", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm" }
+  ]
+}

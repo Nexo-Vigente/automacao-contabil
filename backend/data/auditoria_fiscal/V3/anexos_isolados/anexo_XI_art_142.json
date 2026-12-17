@@ -1,0 +1,136 @@
+{
+  "schema": "reforma_anexo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "anexo": "XI",
+  "artigo": "142",
+  "metadata": {
+    "diploma": "Lei Complementar 214/2025 compilada com alterações da LC 227/2026",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "tratamento": {
+    "tipo": "reducao",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ]
+  },
+  "objeto": "Soberania, segurança nacional, da informação e cibernética",
+  "gates": [
+    "Inciso I: bem ou serviço literal do Anexo XI e adquirente administração pública direta, autarquia ou fundação pública.",
+    "Inciso II vigente: somente serviço de segurança da informação/cibernética com NBS do Anexo XI, fornecido por sociedade com sócio brasileiro titular de no mínimo 20% do capital social.",
+    "Bens/NCM não podem usar o gate societário do inciso II após a LC 227/2026.",
+    "Excluir itens vetados e não inferir código para itens pendentes de classificação."
+  ],
+  "parametros_especificos": {
+    "itens_servicos": 13,
+    "itens_bens": 30,
+    "servicos_vetados": ["1.4", "1.5", "1.8", "1.9"],
+    "servicos_nao_vetados_com_classificacao_pendente": ["1.6", "1.7", "1.10", "1.11", "1.12"],
+    "nbs_literais_validos": ["1.1501.20.00", "1.1502.90.00", "1.1510.00.00", "1.2001.35.00", "1.2001.83.00"],
+    "decisao": "NBS dos itens vetados não é elegível; serviços sem classificação permanecem sem código automático."
+  },
+  "codigos_expressos": {
+    "ncm_referencias_expressas": [
+      "8710.00.00",
+      "9031.80.99",
+      "8526.10.00",
+      "9301.20.00",
+      "3602.00.00",
+      "8525.89.29",
+      "2106.90.30",
+      "9306.2",
+      "8802.60.00",
+      "8804.00.00",
+      "8805.10.00",
+      "8805.21.00",
+      "9014.20",
+      "8901.20.00",
+      "8906.10.00",
+      "8517.62.59",
+      "8523.52",
+      "8471.90.14",
+      "8471.50.90",
+      "8471.49.00",
+      "8517.62.34",
+      "8517.62",
+      "8523.51",
+      "8709",
+      "8701",
+      "9306",
+      "8805"
+    ],
+    "nbs_referencias_expressas": [
+      "1.1501.20.00",
+      "1.1502.90.00",
+      "1.1510.00.00",
+      "1.1802.90.00",
+      "1.1802.30.00",
+      "1.2001.35.00",
+      "1.2001.83.00"
+    ],
+    "capitulos_ncm_expressos": []
+  },
+  "linhas_com_referencias": [
+    "NBS / NCM/SH",
+    "1.1501.20.00",
+    "1.1502.90.00",
+    "1.1510.00.00",
+    "1.1802.90.00",
+    "1.1802.30.00",
+    "1.2001.35.00",
+    "1.2001.83.00",
+    "8710.00.00",
+    "9031.80.99",
+    "8526.10.00",
+    "9301.20.00",
+    "3602.00.00",
+    "8525.89.29",
+    "2106.90.30",
+    "9306.2",
+    "8802.60.00",
+    "8804.00.00",
+    "8805.10.00",
+    "8805.21.00",
+    "9014.20",
+    "8901.20.00",
+    "8906.10.00",
+    "8517.62.59",
+    "8517.62.59",
+    "8523.52",
+    "8471.90.14",
+    "8471.50.90",
+    "8517.62.59",
+    "8471.49.00",
+    "8517.62.34 8517.62.4",
+    "8517.62.7",
+    "8523.51",
+    "8523.51"
+  ],
+  "linhas_com_excecoes_ou_ressalvas": [
+    "(VETADO)",
+    "(VETADO)",
+    "(VETADO)",
+    "(VETADO)"
+  ],
+  "fonte": {
+    "local": "data/base_legal/federal/LC_214_2025.txt",
+    "oficial_lc214": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+    "oficial_lc227": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
+    "sha256_trecho": "696037fe3ce547808349ceaafb35c5a3f946fd7f4f142fac16bd25088325e901"
+  },
+  "auditoria": {
+    "ultima_revisao": "2026-08-19",
+    "decisoes": [
+      "Aplicada a redação do inciso II dada pela LC 227/2026.",
+      "Somente cinco NBS publicadas e não vetadas foram consideradas válidas.",
+      "NCM do grupo 2.x exige adquirente público do inciso I.",
+      "Prefixos NCM são literais; descrição e destinação do item continuam obrigatórias."
+    ]
+  },
+  "pendencias": ["Deliberar exibição dos cinco serviços não vetados ainda pendentes de classificação."],
+  "alerta": "Referências são literais. Itens vetados estão excluídos, itens pendentes não recebem código e classificação isolada não concede o tratamento."
+}

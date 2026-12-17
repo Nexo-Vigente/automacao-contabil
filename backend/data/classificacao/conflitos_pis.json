@@ -1,0 +1,27 @@
+{
+ "gerado_por": "backend/scripts/build-conflitos-pis.js",
+ "regra": "NCM em que o CST de PIS do SPED (pis_cofins_especial.json / Lei 10.925 etc.) diverge do CST lançado à mão no gabarito. O motor SEGUE o SPED e só registra alerta divergencia_gabarito_manual — não zera a célula.",
+ "fontes": [
+  "gabarito_manual_sintetico"
+ ],
+ "conflitos": [
+  {
+   "ncm": "19021100",
+   "sped": "06",
+   "sped_cofins": "06",
+   "gabarito": "01",
+   "gabarito_cofins": "01",
+   "fonte": "gabarito_manual_sintetico",
+   "origem_sped": "sped_4_3"
+  },
+  {
+   "ncm": "19022000",
+   "sped": "06",
+   "sped_cofins": "06",
+   "gabarito": "01",
+   "gabarito_cofins": "01",
+   "fonte": "gabarito_manual_sintetico",
+   "origem_sped": "sped_4_3"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "211",
+  "metadata": {
+    "bloco_normativo": "servicos_financeiros",
+    "tema": "Regime específico de serviços financeiros",
+    "papel": "vedacao_credito",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "vedacao_credito",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Gestão/administração prestada diretamente ao investidor, inclusive carteira administrada, usa alíquotas do art. 189. O adquirente não tem crédito; não confundir com serviço prestado ao fundo."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "211",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 211.\nOs serviços de gestão e de administração de recursos prestados ao\ninvestidor e não ao fundo de investimento, como na gestão de carteiras\nadministradas, ficam sujeitos ao IBS e à CBS pelas alíquotas previstas\nno art. 189 desta Lei Complementar, vedado o crédito do IBS e da CBS\npara o adquirente dos serviços.\nSeção VII\nDo Fundo de Garantia do Tempo de Serviço (FGTS) e dos demais Fundos\nGarantidores e Executores de Políticas Públicas"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      "Remissão expressa ao art. 189; confirmar diploma e contexto na auditoria sistemática."
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Os serviços de gestão e de administração de recursos prestados ao investidor e não ao fundo de investimento, como na gestão de carteiras administradas, ficam sujeitos ao IBS e à CBS pelas alíquotas previstas no art. 189 desta Lei Complementar, vedado o crédito do IBS e da CBS para o adquirente dos…"
+    ],
+    "duvida": [
+      "Comprovar serviço ao investidor, não ao fundo."
+    ],
+    "excluido": [
+      "Os serviços de gestão e de administração de recursos prestados ao investidor e não ao fundo de investimento, como na gestão de carteiras administradas, ficam sujeitos ao IBS e à CBS pelas alíquotas previstas no art. 189 desta Lei Complementar, vedado o crédito do IBS e da CBS para o adquirente dos serviços."
+    ],
+    "gates": [
+      "Comprovar serviço ao investidor, não ao fundo."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Gestão/administração prestada diretamente ao investidor, inclusive carteira administrada, usa alíquotas do art. 189.",
+    "explicacao_cliente": "Art. 211: Gestão/administração prestada diretamente ao investidor, inclusive carteira administrada, usa alíquotas do art. 189. O adquirente não tem crédito; não confundir com serviço prestado ao fundo. A aplicação depende da confirmação dos documentos e gates indicados.",
+    "documentos_para_confirmar": [
+      "Comprovar serviço ao investidor, não ao fundo."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada localmente, confrontada com alterações da LC 227/2026.",
+      "Fontes oficiais do Planalto em base_normativa, consultadas em 2026-08-19."
+    ],
+    "decisoes": [
+      "Gestão/administração prestada diretamente ao investidor, inclusive carteira administrada, usa alíquotas do art. 189.",
+      "O adquirente não tem crédito; não confundir com serviço prestado ao fundo."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Comprovar serviço ao investidor, não ao fundo.",
+    "Manter fora do motor até revisão humana e autorização expressa."
+  ]
+}

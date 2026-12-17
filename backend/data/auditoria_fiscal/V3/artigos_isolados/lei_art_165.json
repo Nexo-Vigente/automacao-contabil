@@ -1,0 +1,94 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "165",
+  "metadata": {
+    "bloco_normativo": "creditos_presumidos",
+    "tema": "Não contribuintes e créditos presumidos",
+    "papel": "complementar_gate",
+    "camada": "credito_presumido",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "opcao_pelo_regime_regular",
+    "reducao_percentual": null,
+    "fator": null,
+    "objeto": "Opção do produtor rural ou integrado por inscrição como contribuinte no regime regular.",
+    "efeito_credito": "passa_a_regras_do_regime_regular",
+    "producao_efeitos": "A opção produz efeitos no primeiro dia do mês seguinte e é irretratável no ano-calendário.",
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "A opção voluntária pelo regime regular produz efeitos no primeiro dia do mês seguinte, é irretratável no ano e persiste nos anos seguintes até renúncia válida."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "165",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 165.\nO produtor rural ou o produtor rural integrado poderão optar, a\nqualquer tempo, por se inscrever como contribuinte do IBS e da CBS no\nregime regular.\n§ 1º Os\nefeitos da opção prevista no caput deste artigo\niniciar-se-ão a partir do primeiro dia do mês subsequente àquele em que\nrealizada a solicitação.\n§ 2º A opção\npela inscrição nos termos do caput deste artigo será\nirretratável para todo o ano-calendário e aplicar-se-á aos\nanos-calendário subsequentes, observado o disposto no art. 166 desta Lei\nComplementar.\n§ 3º O\nprodutor rural que tenha auferido receita igual ou superior a R$\n3.600.000,00 (três milhões e seiscentos mil reais) no ano-calendário\nanterior àquele da entrada em vigor desta Lei Complementar será\nconsiderado contribuinte a partir do início da produção de efeitos desta\nLei Complementar, independentemente de qualquer providência."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Produtor rural ou integrado que formalize opção pelo regime regular."
+    ],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "Registrar data da solicitação e irretratabilidade anual.",
+      "Aplicar a regra inicial para produtor acima do limite no ano anterior."
+    ],
+    "estado": "auditado_com_gate_de_opcao"
+  },
+  "pdf": {
+    "resumo_curto": "Permite ao produtor optar pelo regime regular, com efeito no mês seguinte e vinculação anual.",
+    "explicacao_cliente": "Mesmo abaixo do limite, o produtor pode escolher ser contribuinte; a data da solicitação controla o início e a opção vincula o ano inteiro.",
+    "documentos_para_confirmar": [
+      "Solicitação formal da opção",
+      "Comprovante de inscrição como contribuinte",
+      "Receita do ano anterior à entrada em produção de efeitos"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada, art. 165",
+      "LC 227/2026, conferência das alterações"
+    ],
+    "decisoes": [
+      "Efeito a partir do primeiro dia do mês seguinte à solicitação",
+      "Irretratabilidade no ano-calendário e continuidade nos anos seguintes",
+      "Produtor acima do limite no ano anterior é contribuinte desde o início da produção de efeitos"
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar formalização, data e vigência da opção.",
+    "Integração ao motor bloqueada até autorização expressa."
+  ]
+}

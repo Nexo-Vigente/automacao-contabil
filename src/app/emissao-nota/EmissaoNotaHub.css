@@ -1,0 +1,26 @@
+/* Emissor NFS-e — modo Hub */
+
+.nfse-page--hub {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 14px 16px 16px;
+}
+
+.nfse-page--hub .fis-header {
+  display: none;
+}
+
+.nfse-page--hub .fis-card {
+  border-color: var(--border);
+  background: var(--bg-card);
+}
+
+.nfse-page--hub .nfse-section__title {
+  color: var(--accent-text);
+}
+
+.nfse-page--hub .fis-btn:not(:disabled) {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+}

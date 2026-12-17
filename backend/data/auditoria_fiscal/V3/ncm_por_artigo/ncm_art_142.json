@@ -1,0 +1,1553 @@
+{
+  "schema": "ncm_art_v1",
+  "versao": "1.0.2-auditado-expansao-estrita",
+  "artigo": "142",
+  "tipo": "LISTA",
+  "status": "auditado_com_duvidas_deliberadas",
+  "plugado_no_motor": false,
+  "gerado_em": "2026-08-12",
+  "gerado_como": "gerar-ncm-art-por-artigo.js — LC_214 + helpers reforma-gerar-ncm-redutor-v2 + universo Siscomex + cruzamento ncm_redutor_v2 — SEM OpenAI",
+  "fonte_decisoes": "decisoes_estudo_enquadramento.md § 0-NCM-ART",
+  "ideia": {
+    "o_que": "Soberania / segurança — Anexo XI (folhas 2.x bens NCM)",
+    "porque_arquivo_separado": "Um JSON por artigo de produto para auditar e, depois, plugar sem misturar com atividade/CNAE.",
+    "camada": "PRODUTO (NCM) — CNAE não concede o redutor.",
+    "nao_confundir": [
+      "Overlay NBS soberania ≠ este mapa NCM"
+    ]
+  },
+  "lei": {
+    "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+    "caput": "Art. 142 — redução de 60% ligada ao Anexo XI (soberania / produções estratégicas — bens NCM nas folhas 2.x).",
+    "paragrafos": [],
+    "artigos_relacionados": []
+  },
+  "regra_operacional": {
+    "entra": "NCM/SH literal de item 2.x do Anexo XI + descrição/destinação correspondente + fornecimento à administração pública direta, autarquia ou fundação pública (art. 142, I) → fator 0,4.",
+    "duvida": "Classificação limítrofe / pendente → dúvida.",
+    "excluido": "Só NBS / fora das folhas 2.x.",
+    "prioridade": "Inciso I e descrição legal prevalecem. A rota societária do inciso II não alcança bens após a LC 227/2026."
+  },
+  "anexos": [
+    {
+      "anexo": "XI",
+      "titulo": "Soberania −60% (Anexo XI · itens 2.x NCM)",
+      "artigo_caput": "142",
+      "redutor": "reducao_60",
+      "fator": 0.4,
+      "itens": [
+        {
+          "item": "2.1",
+          "descricao": "Viatura operacional militar e também suas partes e peças 8709",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "8709"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "87091100",
+            "87091900",
+            "87099000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 3,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "8709",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "87091100",
+              "descricao": "-- Elétricos"
+            },
+            {
+              "ncm": "87091900",
+              "descricao": "-- Outros"
+            },
+            {
+              "ncm": "87099000",
+              "descricao": "- Partes"
+            }
+          ]
+        },
+        {
+          "item": "2.2",
+          "descricao": "Carro blindado e carro de combate, terrestre ou anfíbio, sobre lagartas ou rodas, com ou sem armamento e também suas partes e peças 8710.00.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "87100000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "87100000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "87100000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "87100000",
+              "descricao": "Tanques e outros veículos blindados de combate, armados ou não, e suas partes."
+            }
+          ]
+        },
+        {
+          "item": "2.3",
+          "descricao": "Outros veículos de qualquer tipo, para uso pelos órgãos de Segurança Pública e das Forças Armadas, com especificação própria dos Órgãos Militares e de Segurança Pública e também suas partes e peças…",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "8709"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "87091100",
+            "87091900",
+            "87099000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 3,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "8709",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "87091100",
+              "descricao": "-- Elétricos"
+            },
+            {
+              "ncm": "87091900",
+              "descricao": "-- Outros"
+            },
+            {
+              "ncm": "87099000",
+              "descricao": "- Partes"
+            }
+          ]
+        },
+        {
+          "item": "2.4",
+          "descricao": "Simuladores de veículos militares 9031.80.99",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "90318099"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90318099"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90318099",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90318099",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": "2.5",
+          "descricao": "Tratores de baixa ou de alta velocidades, para uso pelos órgãos de Segurança Pública e das Forças Armadas, sobre lagartas ou rodas, destinados às unidades de engenharia ou de artilharia, para obras…",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "8701"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "87011000",
+            "87012100",
+            "87012200",
+            "87012300",
+            "87012400",
+            "87012900",
+            "87013000",
+            "87019100",
+            "87019200",
+            "87019300",
+            "87019410",
+            "87019490",
+            "87019510",
+            "87019590"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 14,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "8701",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "87011000",
+              "descricao": "- Tratores de eixo único"
+            },
+            {
+              "ncm": "87012100",
+              "descricao": "-- Unicamente com motor de pistão de ignição por compressão (diesel ou semidiesel)"
+            },
+            {
+              "ncm": "87012200",
+              "descricao": "-- Equipados para propulsão, simultaneamente, com motor de pistão de ignição por compressão (diesel ou semidiesel) e motor elétrico"
+            },
+            {
+              "ncm": "87012300",
+              "descricao": "-- Equipados para propulsão, simultaneamente, com motor de pistão de ignição por centelha (faísca) e motor elétrico"
+            },
+            {
+              "ncm": "87012400",
+              "descricao": "-- Unicamente com motor elétrico para propulsão"
+            },
+            {
+              "ncm": "87012900",
+              "descricao": "-- Outros"
+            },
+            {
+              "ncm": "87013000",
+              "descricao": "- Tratores de lagartas (esteiras)"
+            },
+            {
+              "ncm": "87019100",
+              "descricao": "-- Não superior a 18 kW"
+            }
+          ]
+        },
+        {
+          "item": "2.6",
+          "descricao": "Radares para uso militar 8526.10.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "85261000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "85261000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "85261000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "85261000",
+              "descricao": "- Aparelhos de radiodetecção e de radiossondagem (radar)"
+            }
+          ]
+        },
+        {
+          "item": "2.7",
+          "descricao": "Foguetes para uso militar 9301.20.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "93012000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "93012000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "93012000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "93012000",
+              "descricao": "- Lança-mísseis; lança-chamas; lança-granadas; lança-torpedos e lançadores semelhantes"
+            }
+          ]
+        },
+        {
+          "item": "2.8",
+          "descricao": "Explosivos de emprego militar 3602.00.00 9306",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "36020000",
+            "9306"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "36020000",
+            "93062110",
+            "93062120",
+            "93062130",
+            "93062190",
+            "93062900",
+            "93063000",
+            "93069010",
+            "93069020",
+            "93069090"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 10,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "36020000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "9306",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "36020000",
+              "descricao": "Explosivos preparados, exceto pólvoras propulsivas."
+            },
+            {
+              "ncm": "93062110",
+              "descricao": "Que contenham produtos químicos ou oleorresina de <i>Capsicum</i>, com fins irritantes"
+            },
+            {
+              "ncm": "93062120",
+              "descricao": "Outros, que produzem efeitos fumígenos, de iluminação, de som ou de identificação mediante tintas ou corantes"
+            },
+            {
+              "ncm": "93062130",
+              "descricao": "Outros, com um ou mais projéteis de elastômeros"
+            },
+            {
+              "ncm": "93062190",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "93062900",
+              "descricao": "-- Outros"
+            },
+            {
+              "ncm": "93063000",
+              "descricao": "- Outros cartuchos e suas partes"
+            },
+            {
+              "ncm": "93069010",
+              "descricao": "Granadas que contenham produtos químicos ou oleorresina de <i>Capsicum</i>, com fins irritantes"
+            }
+          ]
+        },
+        {
+          "item": "2.9",
+          "descricao": "Optrônicos 8525.89.29",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "85258929"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "85258929"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "85258929",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "85258929",
+              "descricao": "Outras"
+            }
+          ]
+        },
+        {
+          "item": "2.10",
+          "descricao": "Rações operacionais 2106.90.30",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "21069030"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "21069030"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "21069030",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "21069030",
+              "descricao": "Suplementos alimentares"
+            }
+          ]
+        },
+        {
+          "item": "2.11",
+          "descricao": "Minas marítimas 9306",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "9306"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "93062110",
+            "93062120",
+            "93062130",
+            "93062190",
+            "93062900",
+            "93063000",
+            "93069010",
+            "93069020",
+            "93069090"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 9,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "9306",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "93062110",
+              "descricao": "Que contenham produtos químicos ou oleorresina de <i>Capsicum</i>, com fins irritantes"
+            },
+            {
+              "ncm": "93062120",
+              "descricao": "Outros, que produzem efeitos fumígenos, de iluminação, de som ou de identificação mediante tintas ou corantes"
+            },
+            {
+              "ncm": "93062130",
+              "descricao": "Outros, com um ou mais projéteis de elastômeros"
+            },
+            {
+              "ncm": "93062190",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "93062900",
+              "descricao": "-- Outros"
+            },
+            {
+              "ncm": "93063000",
+              "descricao": "- Outros cartuchos e suas partes"
+            },
+            {
+              "ncm": "93069010",
+              "descricao": "Granadas que contenham produtos químicos ou oleorresina de <i>Capsicum</i>, com fins irritantes"
+            },
+            {
+              "ncm": "93069020",
+              "descricao": "Outras granadas, que produzem efeitos fumígenos, de iluminação, de som ou de identificação mediante tintas ou corantes"
+            }
+          ]
+        },
+        {
+          "item": "2.12",
+          "descricao": "Cartuchos de munição naval e de artilharia e seus componentes (projétil, estojo, estopilha, espoleta, traçador, pólvora e alto-explosivo), de calibre igual ou superior a 40 mm de diâmetro interno d…",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "93062"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "93062110",
+            "93062120",
+            "93062130",
+            "93062190",
+            "93062900"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 5,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "93062",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "93062110",
+              "descricao": "Que contenham produtos químicos ou oleorresina de <i>Capsicum</i>, com fins irritantes"
+            },
+            {
+              "ncm": "93062120",
+              "descricao": "Outros, que produzem efeitos fumígenos, de iluminação, de som ou de identificação mediante tintas ou corantes"
+            },
+            {
+              "ncm": "93062130",
+              "descricao": "Outros, com um ou mais projéteis de elastômeros"
+            },
+            {
+              "ncm": "93062190",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "93062900",
+              "descricao": "-- Outros"
+            }
+          ]
+        },
+        {
+          "item": "2.13",
+          "descricao": "Bombas, torpedos, minas, mísseis, foguetes e seus componentes 9306",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "9306"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "93062110",
+            "93062120",
+            "93062130",
+            "93062190",
+            "93062900",
+            "93063000",
+            "93069010",
+            "93069020",
+            "93069090"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 9,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "9306",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "93062110",
+              "descricao": "Que contenham produtos químicos ou oleorresina de <i>Capsicum</i>, com fins irritantes"
+            },
+            {
+              "ncm": "93062120",
+              "descricao": "Outros, que produzem efeitos fumígenos, de iluminação, de som ou de identificação mediante tintas ou corantes"
+            },
+            {
+              "ncm": "93062130",
+              "descricao": "Outros, com um ou mais projéteis de elastômeros"
+            },
+            {
+              "ncm": "93062190",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "93062900",
+              "descricao": "-- Outros"
+            },
+            {
+              "ncm": "93063000",
+              "descricao": "- Outros cartuchos e suas partes"
+            },
+            {
+              "ncm": "93069010",
+              "descricao": "Granadas que contenham produtos químicos ou oleorresina de <i>Capsicum</i>, com fins irritantes"
+            },
+            {
+              "ncm": "93069020",
+              "descricao": "Outras granadas, que produzem efeitos fumígenos, de iluminação, de som ou de identificação mediante tintas ou corantes"
+            }
+          ]
+        },
+        {
+          "item": "2.14",
+          "descricao": "Aeronaves, inclusive Veículo Aéreo Não Tripulado (VANT) para uso pela segurança nacional e também suas partes e peças 8802 e 8806",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "8802",
+            "8806"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "88021100",
+            "88021210",
+            "88021290",
+            "88022010",
+            "88022021",
+            "88022022",
+            "88022090",
+            "88023010",
+            "88023021",
+            "88023029",
+            "88023031",
+            "88023039",
+            "88023090",
+            "88024010",
+            "88024090",
+            "88026000",
+            "88061000",
+            "88062100",
+            "88062200",
+            "88062300",
+            "88062400",
+            "88062900",
+            "88069100",
+            "88069200",
+            "88069300",
+            "88069400",
+            "88069900"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 27,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "8802",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "8806",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "88021100",
+              "descricao": "-- De peso não superior a 2.000 kg, vazios (sem carga)"
+            },
+            {
+              "ncm": "88021210",
+              "descricao": "De peso não superior a 3.500 kg"
+            },
+            {
+              "ncm": "88021290",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "88022010",
+              "descricao": "A hélice"
+            },
+            {
+              "ncm": "88022021",
+              "descricao": "Monomotores"
+            },
+            {
+              "ncm": "88022022",
+              "descricao": "Multimotores"
+            },
+            {
+              "ncm": "88022090",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "88023010",
+              "descricao": "A hélice"
+            }
+          ]
+        },
+        {
+          "item": "2.15",
+          "descricao": "Veículos espaciais para uso pela segurança nacional 8802.60.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "88026000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "88026000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "88026000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "88026000",
+              "descricao": "- Veículos espaciais (incluindo os satélites) e seus veículos de lançamento, e veículos suborbitais"
+            }
+          ]
+        },
+        {
+          "item": "2.16",
+          "descricao": "Paraquedas para uso pela segurança nacional 8804.00.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "88040000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "88040000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "88040000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "88040000",
+              "descricao": "Paraquedas (incluindo os paraquedas dirigíveis e os parapentes) e os paraquedas giratórios; suas partes e acessórios."
+            }
+          ]
+        },
+        {
+          "item": "2.17",
+          "descricao": "Aparelhos e dispositivos para lançamento e aterrissagem de veículos aéreos e espaciais para uso pela segurança nacional 8805.10.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "88051000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "88051000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "88051000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "88051000",
+              "descricao": "- Aparelhos e dispositivos para lançamento de veículos aéreos, e suas partes; aparelhos e dispositivos para aterrissagem (aterragem) de veículos aéreos em porta-aviões e aparelhos e dispositivos semelhantes, e suas partes"
+            }
+          ]
+        },
+        {
+          "item": "2.18",
+          "descricao": "Simuladores de voo e similares para uso pela segurança nacional 8805.21.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "88052100"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "88052100"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "88052100",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "88052100",
+              "descricao": "-- Simuladores de combate aéreo e suas partes"
+            }
+          ]
+        },
+        {
+          "item": "2.19",
+          "descricao": "Equipamentos de apoio no solo para uso pela segurança nacional 8805",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "8805"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "88051000",
+            "88052100",
+            "88052900"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 3,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "8805",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "88051000",
+              "descricao": "- Aparelhos e dispositivos para lançamento de veículos aéreos, e suas partes; aparelhos e dispositivos para aterrissagem (aterragem) de veículos aéreos em porta-aviões e aparelhos e dispositivos semelhantes, e suas partes"
+            },
+            {
+              "ncm": "88052100",
+              "descricao": "-- Simuladores de combate aéreo e suas partes"
+            },
+            {
+              "ncm": "88052900",
+              "descricao": "-- Outros"
+            }
+          ]
+        },
+        {
+          "item": "2.20",
+          "descricao": "Equipamentos de auxílio à comunicação, navegação e controle de tráfego aéreo para uso pela segurança nacional 9014.20",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "901420"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90142010",
+            "90142020",
+            "90142030",
+            "90142090"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 4,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "901420",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90142010",
+              "descricao": "Altímetros"
+            },
+            {
+              "ncm": "90142020",
+              "descricao": "Pilotos automáticos"
+            },
+            {
+              "ncm": "90142030",
+              "descricao": "Inclinômetros"
+            },
+            {
+              "ncm": "90142090",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": "2.21",
+          "descricao": "Embarcações construídas no País suas peças, partes e componentes utilizados no reparo, conserto e reconstrução de embarcações 8901.20.00 8906.10.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "89012000",
+            "89061000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "89012000",
+            "89061000"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "89012000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "89061000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "89012000",
+              "descricao": "- Navios-tanque"
+            },
+            {
+              "ncm": "89061000",
+              "descricao": "- Navios de guerra"
+            }
+          ]
+        },
+        {
+          "item": "2.22",
+          "descricao": "Dispositivos destinados a prover a segurança da informação do tipo Prevenção de Intrusão (IPS) 8517.62.59",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "85176259"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "85176259"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "85176259",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "85176259",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": "2.23",
+          "descricao": "Dispositivos destinados a prover a segurança da informação do tipo de Detecção de Intrusão (IDS) 8517.62.59",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "85176259"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "85176259"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "85176259",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "85176259",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": "2.24",
+          "descricao": "Dispositivos de Autenticação (tokens, leitores biométricos) que garantam a segurança da informação/cibernética 8523.52 8471.90.14",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "852352",
+            "84719014"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "84719014",
+            "85235210",
+            "85235290"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 3,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "852352",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "84719014",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "84719014",
+              "descricao": "Digitalizadores de imagens (<i>scanners</i>)"
+            },
+            {
+              "ncm": "85235210",
+              "descricao": "Cartões e etiquetas de acionamento por aproximação"
+            },
+            {
+              "ncm": "85235290",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": "2.25",
+          "descricao": "Equipamentos para criptografia para a segurança da informação/cibernética 8471.50.90",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "84715090"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "84715090"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "84715090",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "84715090",
+              "descricao": "Outras"
+            }
+          ]
+        },
+        {
+          "item": "2.26",
+          "descricao": "Firewalls para a segurança da informação/cibernética 8517.62.59 8471.49.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "85176259",
+            "84714900"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "84714900",
+            "85176259"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "85176259",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "84714900",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "84714900",
+              "descricao": "-- Outras, apresentadas sob a forma de sistemas"
+            },
+            {
+              "ncm": "85176259",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": "2.27",
+          "descricao": "Switches e roteadores seguros para a segurança da informação/cibernética 8517.62.34 8517.62.4",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "85176234",
+            "8517624"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "85176234",
+            "85176241",
+            "85176249"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 3,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "85176234",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "8517624",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "85176234",
+              "descricao": "Aparelhos para comutação de pacotes de dados (<i>switches</i>)"
+            },
+            {
+              "ncm": "85176241",
+              "descricao": "Com capacidade de conexão sem fio"
+            },
+            {
+              "ncm": "85176249",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": "2.28",
+          "descricao": "Dispositivos de comunicação criptografada para a segurança da informação/cibernética 8517.62.7",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "8517627"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "85176272",
+            "85176273",
+            "85176277",
+            "85176278",
+            "85176279"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 5,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "8517627",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "85176272",
+              "descricao": "De frequência inferior a 15 GHz e de taxa de transmissão inferior ou igual a 34 Mbit/s, exceto os interfones"
+            },
+            {
+              "ncm": "85176273",
+              "descricao": "Interfones"
+            },
+            {
+              "ncm": "85176277",
+              "descricao": "Outros, de frequência inferior a 15 GHz"
+            },
+            {
+              "ncm": "85176278",
+              "descricao": "De frequência igual ou superior a 15 GHz, mas inferior ou igual a 23 GHz e taxa de transmissão inferior ou igual a 8 Mbit/s"
+            },
+            {
+              "ncm": "85176279",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": "2.29",
+          "descricao": "Unidades de armazenamento criptografadas para a segurança da informação/cibernética 8523.51",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "852351"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "85235110",
+            "85235190"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "852351",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "85235110",
+              "descricao": "Cartões de memória (<i>memory cards</i>)"
+            },
+            {
+              "ncm": "85235190",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": "2.30",
+          "descricao": "Servidores de armazenamento seguro para a segurança da informação/cibernética 8523.51",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "142",
+          "condicao": "Somente folhas 2.x com NCM de bem. Modo anexo_xi_ncm.",
+          "ncm_sh_lei": [
+            "852351"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "85235110",
+            "85235190"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "852351",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "85235110",
+              "descricao": "Cartões de memória (<i>memory cards</i>)"
+            },
+            {
+              "ncm": "85235190",
+              "descricao": "Outros"
+            }
+          ]
+        }
+      ],
+      "totais": {
+        "itens_lei": 30,
+        "ncms_8dig_unicos": 86,
+        "prefixos_redutor_v2": 30
+      }
+    }
+  ],
+  "totais_artigo": {
+    "prefixos_no_redutor_v2_tag": 30,
+    "ncms_8dig_unicos": 86,
+    "anexos": [
+      {
+        "anexo": "XI",
+        "itens": 30,
+        "ncms": 86
+      }
+    ]
+  },
+  "metadata": {
+    "tipo": "PRODUTO_NCM_LISTA_LEGAL",
+    "tema": "Soberania / segurança — Anexo XI (folhas 2.x bens NCM)",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-09-01",
+    "origem_migracao": "Expansão estrita regenerada do texto literal do Anexo XI; sobreposições internas removidas."
+  },
+  "regra_tributaria": {
+    "tipo": "reducao",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "objeto": "Soberania / segurança — Anexo XI (folhas 2.x bens NCM)",
+    "condicoes": [
+      {
+        "anexo": "XI",
+        "artigo_efeito": "142",
+        "condicao": "Item 2.x literal do Anexo XI, descrição/destinação compatível e adquirente público do inciso I. A LC 227/2026 excluiu bens/NCM da rota societária do inciso II."
+      }
+    ],
+    "regra_operacional": {
+      "entra": "NCM/SH literal + descrição/destinação legal + adquirente público do inciso I → 0,4.",
+      "duvida": "Classificação limítrofe / pendente → dúvida.",
+      "excluido": "Só NBS / fora das folhas 2.x.",
+      "prioridade": "Art. 142, I. Nunca aplicar a bens pela rota societária do inciso II."
+    }
+  },
+  "base_normativa": {
+    "principal": {
+      "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+      "caput": "Art. 142, I — redução de 60% para bens do Anexo XI fornecidos à administração pública direta, autarquias e fundações públicas.",
+      "paragrafos": [],
+      "artigos_relacionados": []
+    },
+    "fontes_oficiais": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    ],
+    "data_consulta": "2026-08-19",
+    "correlacionada": [],
+    "anexos": [
+      "XI"
+    ]
+  },
+  "pdf": {
+    "resumo_cliente": "Soberania / segurança — Anexo XI (folhas 2.x bens NCM)",
+    "mostrar": [
+      "artigo e percentual",
+      "produto/NCM e descrição",
+      "anexo legal",
+      "condições e documentos de confirmação"
+    ],
+    "alerta": "NCM é evidência do produto. Para bens, o adquirente público do inciso I é obrigatório; a rota societária do inciso II vigente só alcança serviços."
+  },
+  "auditoria": {
+    "status": "auditado_com_expansao_estrita",
+    "data_consulta_fontes": "2026-08-19",
+    "fontes_oficiais": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    ],
+    "limites": [
+      "A presença do NCM não substitui descrição, destinação nem o adquirente público do art. 142, I.",
+      "Prefixos somente são expandidos quando publicados como token autônomo no Anexo XI."
+    ],
+    "decisoes": [
+      "Confirmado fator 0,4.",
+      "Após a LC 227/2026, bens/NCM somente entram pelo inciso I.",
+      "Expansão anterior de 225 NCM rejeitada e substituída pela leitura estrita dos 30 itens.",
+      "Código pontuado é capturado uma única vez na granularidade integral publicada."
+    ],
+    "ultima_revisao": "2026-09-01"
+  },
+  "pendencias": []
+}

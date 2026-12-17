@@ -1,0 +1,93 @@
+{
+  "tema": "IBS em bares e restaurantes",
+  "resumo": "Define que o fornecimento de alimentos e bebidas não alcoólicas feitos no local por certos estabelecimentos entra em regime específico do IBS. Exclui desse tratamento as bebidas não alcoólicas industrializadas.",
+  "pontos": [
+    {
+      "marcador": "Caput",
+      "texto": "Submete ao regime específico de incidência (regras próprias do IBS para este caso) do IBS (Imposto sobre Bens e Serviços) as operações de fornecimento de alimentação e de bebidas não alcoólicas preparados e manipulados no próprio local (feitos, montados ou finalizados dentro do estabelecimento), quando feitas pelos estabelecimentos listados nos incisos I a IX, conforme esta Seção (regras desta parte do regulamento)."
+    },
+    {
+      "marcador": "I",
+      "texto": "Bares e restaurantes, inclusive lanchonetes."
+    },
+    {
+      "marcador": "II",
+      "texto": "Pastelarias."
+    },
+    {
+      "marcador": "III",
+      "texto": "Padarias."
+    },
+    {
+      "marcador": "IV",
+      "texto": "Casas de chá."
+    },
+    {
+      "marcador": "V",
+      "texto": "Casas de sucos."
+    },
+    {
+      "marcador": "VI",
+      "texto": "Casas de doces e salgados."
+    },
+    {
+      "marcador": "VII",
+      "texto": "Cafeterias."
+    },
+    {
+      "marcador": "VIII",
+      "texto": "Sorveterias."
+    },
+    {
+      "marcador": "IX",
+      "texto": "Estabelecimentos similares aos referidos nos incisos anteriores (outros negócios com atividade igual ou muito próxima aos listados)."
+    },
+    {
+      "marcador": "Parágrafo único",
+      "texto": "O tratamento do caput (regra principal do artigo) não se aplica às bebidas não alcoólicas industrializadas (fabricadas pela indústria e vendidas prontas), ainda que preparadas ou manipuladas em conjunto com outras dentro do estabelecimento (combinadas ou servidas junto com outros itens no local)."
+    }
+  ],
+  "naPratica": "Classifique as vendas de alimentos e bebidas não alcoólicas feitos no local como sujeitas ao regime específico desta Seção. Separe no cadastro e na nota as bebidas não alcoólicas industrializadas, pois ficam fora do regime específico do caput. Garanta que os itens preparados no local estejam identificados como tais para aplicar o tratamento correto.",
+  "exemplo": "Padaria Pão Quente Ltda. vende no dia: 120 sanduíches prensados feitos na hora e 80 sucos naturais batidos (preparados no local) e, além disso, 60 refrigerantes em lata e 40 águas minerais (industrializadas). Os sanduíches e os sucos entram no regime específico do art. 396. Os refrigerantes e as águas ficam fora do regime específico do caput. A empresa emite a nota com linhas separadas para aplicar o tratamento adequado a cada item.",
+  "palavras": [
+    {
+      "termo": "IBS",
+      "definicao": "Imposto sobre Bens e Serviços previsto na LC 214/2025"
+    },
+    {
+      "termo": "regime específico de incidência",
+      "definicao": "conjunto de regras próprias de aplicação do imposto, diferentes do padrão"
+    },
+    {
+      "termo": "preparados e manipulados no próprio local",
+      "definicao": "feitos, montados ou finalizados dentro do estabelecimento"
+    },
+    {
+      "termo": "bebidas não alcoólicas industrializadas",
+      "definicao": "fabricadas pela indústria e vendidas prontas para consumo, com marca e rótulo"
+    },
+    {
+      "termo": "estabelecimentos similares",
+      "definicao": "negócios do mesmo ramo com operação equivalente às atividades listadas"
+    },
+    {
+      "termo": "caput",
+      "definicao": "parte inicial do artigo que traz a regra principal"
+    }
+  ],
+  "referencias": [
+    {
+      "norma": "Art. 273 da LC 214/2025",
+      "explicacao": "dispositivo da Lei Complementar que fundamenta este regime específico e ao qual o artigo remete"
+    }
+  ],
+  "artigo": "396",
+  "rotulo": "Art. 396",
+  "gerado": {
+    "em": "2026-08-13T00:27:13.484Z",
+    "modelo": "gpt-5",
+    "versao": 1,
+    "tokensEntrada": 897,
+    "tokensSaida": 4821
+  }
+}

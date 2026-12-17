@@ -1,0 +1,225 @@
+{
+  "schema": "ncm_art_v1",
+  "versao": "1.0.1-reauditado",
+  "artigo": "147",
+  "metadata": {
+    "tipo": "PRODUTO_NCM_COM_CONDICOES",
+    "tema": "Produtos de cuidados básicos à saúde menstrual — alíquota zero",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "escopo_auditado": "LC 214/2025 art. 147; Resolução CGIBS nº 6/2026 art. 223; Decreto nº 12.955/2026 art. 223; NCM 9619.00.00 e fronteira com o art. 136, item 7 do Anexo VIII.",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-12",
+    "auditado_em": "2026-08-19",
+    "origem_migracao": "gerar-ncm-art-por-artigo.js — LC 214 + helpers reforma-gerar-ncm-redutor-v2 + universo Siscomex + cruzamento ncm_redutor_v2 — SEM OpenAI",
+    "fonte_decisoes": "backend/data/auditoria_fiscal/decisoes_estudo_enquadramento.md",
+    "nota_arquitetura": "Fonte unitária futura do motor e do PDF. O catálogo v2 continua sendo consumido até autorização expressa para integração."
+  },
+  "regra_tributaria": {
+    "tipo": "aliquota_zero_produto_condicionado",
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "rotulo": "Zero",
+    "fator": 0,
+    "reducao_percentual": 100,
+    "cClassTrib": "200013",
+    "objeto": "Fornecimento de produtos de cuidados básicos à saúde menstrual expressamente listados no art. 147.",
+    "condicoes_cumulativas": [
+      "Classificação no código 9619.00.00 da NCM/SH.",
+      "Natureza material de tampão higiênico, absorvente higiênico interno ou externo, descartável ou reutilizável, calcinha absorvente ou coletor menstrual.",
+      "Atendimento aos requisitos previstos em norma da Anvisa."
+    ],
+    "regra_operacional": "Aplicar fator 0 somente quando os três gates forem verdadeiros. NCM, CNAE, NBS, código de serviço ou cClassTrib isolados não concedem o benefício."
+  },
+  "base_normativa": {
+    "principal": [
+      {
+        "norma": "LC 214/2025",
+        "artigo": "147",
+        "funcao": "Institui alíquota zero de IBS e CBS para os produtos menstruais listados e condiciona o benefício aos requisitos previstos em norma da Anvisa.",
+        "texto": {
+          "caput": "Ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre o fornecimento dos produtos de cuidados básicos à saúde menstrual enumerados nos incisos I a III.",
+          "inciso_i": "Tampões higiênicos classificados no código 9619.00.00 da NCM/SH.",
+          "inciso_ii": "Absorventes higiênicos internos ou externos, descartáveis ou reutilizáveis, e calcinhas absorventes classificados no código 9619.00.00 da NCM/SH.",
+          "inciso_iii": "Coletores menstruais classificados no código 9619.00.00 da NCM/SH.",
+          "paragrafo_unico": "A redução somente se aplica aos produtos de cuidados básicos à saúde menstrual que atendam aos requisitos previstos em norma da Anvisa."
+        },
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt"
+      }
+    ],
+    "correlacionada": [
+      {
+        "norma": "Resolução CGIBS nº 6/2026",
+        "tributo": "IBS",
+        "artigo": "223",
+        "funcao": "Reproduz para o IBS a lista, o NCM e a condição sanitária do art. 147.",
+        "acrescenta_condicao": false,
+        "fonte": "backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_6_2026.txt"
+      },
+      {
+        "norma": "Decreto nº 12.955/2026",
+        "tributo": "CBS",
+        "artigo": "223",
+        "funcao": "Reproduz para a CBS a lista, o NCM e a condição sanitária do art. 147.",
+        "acrescenta_condicao": false,
+        "fonte": "backend/data/base_legal/infralegais/DECRETO_12955_2026.txt"
+      },
+      {
+        "norma": "LC 214/2025",
+        "artigo": "136",
+        "anexo": "VIII",
+        "item": "7",
+        "funcao": "Rota correlacionada para fraldas e outros artigos higiênicos abrangidos pela descrição legal do item, com redução de 60%, sem ingresso automático no art. 147.",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt"
+      }
+    ]
+  },
+  "codigos_expressos": {
+    "tipo_classificacao": "NCM/SH",
+    "ncm_lei": [
+      "96190000"
+    ],
+    "ncm_formatado": "9619.00.00",
+    "descricao_universo": "Absorventes (pensos) e tampões higiênicos, cueiros, fraldas e artigos higiênicos semelhantes, de qualquer matéria.",
+    "alerta": "O código abrange produtos menstruais e não menstruais. A classificação fiscal, sozinha, não determina o tratamento do art. 147.",
+    "produtos_listados": [
+      "tampões higiênicos",
+      "absorventes higiênicos internos descartáveis",
+      "absorventes higiênicos internos reutilizáveis",
+      "absorventes higiênicos externos descartáveis",
+      "absorventes higiênicos externos reutilizáveis",
+      "calcinhas absorventes",
+      "coletores menstruais"
+    ],
+    "dados_preservados": {
+      "prefixos_lei": 1,
+      "ncms_8dig": 1,
+      "no_redutor_v2": 1,
+      "cruzamento_redutor_v2": [
+        {
+          "prefixo": "96190000",
+          "redutor": "zero",
+          "fator": 0,
+          "excluido": false,
+          "nota": "Ponteiro técnico sujeito aos gates materiais deste arquivo."
+        }
+      ]
+    }
+  },
+  "gates": [
+    {
+      "id": "ncm_96190000",
+      "pergunta": "O produto está classificado no NCM/SH 9619.00.00?",
+      "tipo": "boolean",
+      "obrigatorio": true,
+      "se_falso": "fora_art_147"
+    },
+    {
+      "id": "natureza_menstrual_listada",
+      "pergunta": "A mercadoria é tampão higiênico, absorvente higiênico interno ou externo, descartável ou reutilizável, calcinha absorvente ou coletor menstrual?",
+      "tipo": "boolean",
+      "obrigatorio": true,
+      "nao_inferir_por": [
+        "CNAE da empresa",
+        "NCM isolado",
+        "NBS",
+        "código de serviço",
+        "cClassTrib isolado"
+      ],
+      "se_desconhecido": "duvida",
+      "se_falso": "fora_art_147"
+    },
+    {
+      "id": "requisitos_anvisa",
+      "pergunta": "O produto atende aos requisitos previstos em norma da Anvisa?",
+      "tipo": "boolean",
+      "obrigatorio": true,
+      "se_desconhecido": "duvida",
+      "se_falso": "fora_art_147"
+    }
+  ],
+  "decisao_operacional": {
+    "entra": [
+      {
+        "id": "produto_menstrual_art147_confirmado",
+        "resultado": "fator_0",
+        "quando": "ncm_96190000 = true E natureza_menstrual_listada = true E requisitos_anvisa = true",
+        "porque": "Cumpre cumulativamente o código, a natureza material e a condição sanitária exigidos pelo art. 147."
+      }
+    ],
+    "duvida": [
+      {
+        "id": "natureza_produto_nao_confirmada",
+        "vira_flag": true,
+        "flag_texto_contador": "NCM 9619.00.00 com natureza material não confirmada: identificar o produto antes de aplicar art. 147 ou art. 136.",
+        "simular": [
+          "art. 147 — fator 0, se produto menstrual listado e requisitos da Anvisa atendidos",
+          "art. 136 — fator 0,4, se fralda ou artigo abrangido pelo item 7 do Anexo VIII",
+          "tratamento próprio, nos demais casos"
+        ]
+      },
+      {
+        "id": "requisitos_anvisa_nao_confirmados",
+        "vira_flag": true,
+        "flag_texto_contador": "Produto menstrual do NCM 9619.00.00 sem confirmação dos requisitos previstos em norma da Anvisa: não aplicar zero automaticamente."
+      }
+    ],
+    "excluido": [
+      {
+        "id": "fralda_ou_cueiro",
+        "fora_de": "art. 147",
+        "rota_candidata": "art. 136, item 7 do Anexo VIII",
+        "cClassTrib_candidato": "200035",
+        "condicao_rota": "Aplicar a redução de 60% somente quando o produto estiver abrangido pela descrição legal do item 7; o compartilhamento do NCM não basta."
+      },
+      {
+        "id": "outro_produto_nao_menstrual",
+        "fora_de": "art. 147",
+        "rota_candidata": "tratamento tributário próprio",
+        "condicao_rota": "Não presumir art. 136 nem alíquota cheia sem identificar a mercadoria e a hipótese legal correspondente."
+      }
+    ],
+    "prioridade": "Quando todos os requisitos do art. 147 estiverem provados, a alíquota zero prevalece para o produto menstrual. A prioridade não transforma o NCM 9619.00.00 em zero automático."
+  },
+  "tese": {
+    "aprovada": "A alíquota zero do art. 147 não decorre isoladamente do NCM 9619.00.00, pois esse código também compreende fraldas e outros artigos higiênicos. O benefício exige cumulativamente que o produto seja tampão higiênico, absorvente interno ou externo, calcinha absorvente ou coletor menstrual e que atenda aos requisitos previstos em norma da Anvisa. Produto não menstrual deve ser encaminhado ao tratamento correspondente, inclusive ao art. 136 quando abrangido pelo item 7 do Anexo VIII. Na ausência de identificação suficiente da natureza do produto ou da condição sanitária, o enquadramento permanece em dúvida.",
+    "limite_cnae_nbs": "CNAE caracteriza a atividade econômica da empresa e NBS classifica serviços; nenhum deles resolve a natureza desta mercadoria nem concede o benefício do art. 147.",
+    "limite_documental": "NCM e cClassTrib são elementos de classificação e emissão. A decisão tributária permanece condicionada à operação real e aos requisitos legais cumulativos."
+  },
+  "pdf": {
+    "titulo": "Produtos de cuidados básicos à saúde menstrual — alíquota zero",
+    "resumo": "O art. 147 prevê alíquota zero de IBS e CBS para tampões, absorventes, calcinhas absorventes e coletores menstruais classificados no NCM 9619.00.00, desde que atendidos os requisitos previstos em norma da Anvisa.",
+    "alerta": "O NCM 9619.00.00 também abrange fraldas, cueiros e outros artigos higiênicos. Confirme a natureza do produto e a condição sanitária antes de aplicar a alíquota zero.",
+    "orientacao_duvida": "Sem prova suficiente, apresentar o cenário como dúvida e não conceder automaticamente o benefício."
+  },
+  "auditoria": {
+    "preservado_do_arquivo_anterior": [
+      "NCM 96190000",
+      "descrição ampla do universo NCM",
+      "fator 0",
+      "ponte com ncm_redutor_v2",
+      "fronteira com o art. 136",
+      "plugado_no_motor = false"
+    ],
+    "correcoes": [
+      "Substituída a expressão 'Anvisa quando couber' pela exigência obrigatória do parágrafo único.",
+      "Removida a suficiência de NCM + natureza menstrual; o atendimento aos requisitos da Anvisa passou a ser terceiro gate cumulativo.",
+      "Separada a rota de fraldas/cueiros da rota residual de outros produtos não menstruais.",
+      "Explicitado que CNAE, NBS e cClassTrib não concedem o benefício isoladamente.",
+      "Reauditoria confirmou: adquirente não toma crédito da operação zerada (art. 49) e fornecedor mantém créditos anteriores (art. 52)."
+    ],
+    "fontes_conferidas": [
+      "backend/data/base_legal/federal/LC_214_2025.txt",
+      "backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_6_2026.txt",
+      "backend/data/base_legal/infralegais/DECRETO_12955_2026.txt",
+      "backend/data/auditoria_fiscal/V3/ncm_redutor_v2.json",
+      "backend/data/auditoria_fiscal/V3/catalogo_enquadramento_v2.json"
+    ]
+  },
+  "pendencias": [
+    "Integração técnica futura com motor e PDF somente após autorização expressa do revisor.",
+    "A norma sanitária aplicável e a evidência operacional de seu atendimento deverão ser detalhadas antes da integração automática.",
+    "O art. 136 será auditado em arquivo próprio; esta fonte registra apenas a fronteira necessária para impedir zero indevido."
+  ]
+}

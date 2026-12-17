@@ -1,0 +1,186 @@
+{
+  "schema": "lucro_presumido_regras_uso_tributos_documentais_v1",
+  "versao": "1.0.0",
+  "entrada_schema": "tributos_documentais_v1",
+  "estados_saida": [
+    "confirmado_por_apuracao",
+    "estimativa_documental",
+    "pendente_fonte_fiscal",
+    "nao_aplicavel_confirmado"
+  ],
+  "politica": {
+    "proibido": [
+      "calcular imposto ausente apenas pela receita",
+      "tratar ausência documental como alíquota zero ou imposto zero",
+      "somar débito de documento como se fosse saldo mensal a recolher",
+      "declarar não incidência apenas porque o documento não trouxe o tributo"
+    ],
+    "ordem_fontes": [
+      "apuração ou guia oficial da competência",
+      "escrituração fiscal conciliada",
+      "valor documental com cobertura mensurada",
+      "pendência explícita"
+    ]
+  },
+  "regras": [
+    {
+      "id": "iss",
+      "tributo": "ISS",
+      "unidade_documental": "documento_de_servico",
+      "caminho_entrada": "porSentido.saida.iss",
+      "significado_valor_documental": "ISS informado nas NFS-e de saída da competência.",
+      "fundamentos": [
+        { "fonte": "LC_116_2003", "dispositivo": "arts. 1º e 7º", "efeito": "incidência sobre serviço da lista e base no preço do serviço" },
+        { "fonte": "LC_116_2003", "dispositivo": "arts. 3º, 5º e 6º", "efeito": "Município competente, contribuinte e responsabilidade ou retenção" },
+        { "fonte": "LC_116_2003", "dispositivo": "arts. 8º e 8º-A", "efeito": "limites nacionais; alíquota concreta depende da legislação local" }
+      ],
+      "confirmado_por_apuracao": {
+        "fontes_aceitas": ["guia_iss", "apuracao_municipal"],
+        "condicoes": [
+          "competência da guia ou apuração coincide com a simulação",
+          "Município de incidência confirmado",
+          "retenções e responsabilidade do tomador segregadas",
+          "deduções, tributação fixa, imunidade, isenção e exportação tratadas quando existentes"
+        ]
+      },
+      "estimativa_documental": {
+        "condicoes_maquina": [
+          "registrosElegiveis > 0",
+          "registrosComValor = registrosElegiveis"
+        ],
+        "rotulo_obrigatorio": "ISS informado nas notas; não substitui a apuração municipal",
+        "bloqueios": [
+          "registro elegível sem valor",
+          "retenção sem segregação suficiente",
+          "Município de incidência indeterminado quando altera o tratamento",
+          "indício de regime fixo, benefício, dedução ou exportação não confirmado"
+        ]
+      },
+      "transicao_reforma": {
+        "fundamentos": [
+          { "fonte": "LC_116_2003", "dispositivo": "art. 8º-B, incluído pelo art. 508 da LC 214/2025" },
+          { "fonte": "EC_132_2023", "dispositivo": "ADCT, arts. 128 e 129" }
+        ],
+        "base_referencia": "alíquota municipal vigente em 31/12/2028",
+        "fatores_remanescentes_bp": { "2026": 10000, "2027": 10000, "2028": 10000, "2029": 9000, "2030": 8000, "2031": 7000, "2032": 6000, "2033": 0 },
+        "condicao": "somente projetar após confirmar a alíquota e o tratamento municipal de referência"
+      }
+    },
+    {
+      "id": "icms",
+      "tributo": "ICMS",
+      "unidade_documental": "item_de_mercadoria",
+      "caminho_entrada": "porSentido.saida.icms",
+      "significado_valor_documental": "Débitos de ICMS informados nos itens dos documentos de saída; não representam o saldo mensal.",
+      "fundamentos": [
+        { "fonte": "LC_87_1996", "dispositivo": "arts. 2º e 11 a 13", "efeito": "incidência, local, fato gerador e base" },
+        { "fonte": "LC_87_1996", "dispositivo": "arts. 19, 20 e 23", "efeito": "não cumulatividade, créditos e documentação idônea" },
+        { "fonte": "LC_87_1996", "dispositivo": "arts. 24 e 25", "efeito": "saldo do período depende de débitos, créditos e apuração por estabelecimento" }
+      ],
+      "confirmado_por_apuracao": {
+        "fontes_aceitas": ["efd_icms_ipi", "apuracao_estadual", "guia_icms"],
+        "condicoes": [
+          "competência e estabelecimento conciliados",
+          "débitos, créditos, estornos, ajustes e saldo anterior incluídos",
+          "ICMS próprio, substituição tributária e DIFAL segregados",
+          "benefícios e regimes especiais estaduais confirmados"
+        ]
+      },
+      "estimativa_documental": {
+        "condicoes_maquina": [
+          "registrosElegiveis > 0",
+          "registrosComValor = registrosElegiveis"
+        ],
+        "rotulo_obrigatorio": "Débito de ICMS informado nas saídas; não é saldo mensal a recolher",
+        "bloqueios": [
+          "item elegível sem valor",
+          "entradas e créditos não apurados",
+          "ST, DIFAL, monofasia, benefício ou regime especial não resolvido",
+          "CST ou CSOSN incompatível ou ausente quando necessário"
+        ]
+      },
+      "transicao_reforma": {
+        "fundamentos": [
+          { "fonte": "LC_87_1996", "dispositivo": "art. 31-A, incluído pelo art. 501 da LC 214/2025" },
+          { "fonte": "EC_132_2023", "dispositivo": "ADCT, arts. 128 e 129" }
+        ],
+        "base_referencia": "alíquota estadual ou distrital vigente em 31/12/2028",
+        "fatores_remanescentes_bp": { "2026": 10000, "2027": 10000, "2028": 10000, "2029": 9000, "2030": 8000, "2031": 7000, "2032": 6000, "2033": 0 },
+        "condicao": "somente projetar após confirmar a apuração e o tratamento estadual de referência"
+      }
+    },
+    {
+      "id": "ipi",
+      "tributo": "IPI",
+      "unidade_documental": "item_de_produto",
+      "caminho_entrada": "porSentido.saida.ipi",
+      "significado_valor_documental": "Débitos de IPI informados nos itens dos documentos de saída; não representam o saldo do período.",
+      "fundamentos": [
+        { "fonte": "CTN_LEI_5172_1966", "dispositivo": "arts. 46, 47 e 51", "efeito": "fato gerador, base e contribuinte" },
+        { "fonte": "CTN_LEI_5172_1966", "dispositivo": "art. 49", "efeito": "não cumulatividade e saldo por diferença entre saídas e entradas" }
+      ],
+      "confirmado_por_apuracao": {
+        "fontes_aceitas": ["efd_icms_ipi", "apuracao_ipi", "guia_ipi"],
+        "condicoes": [
+          "contribuinte industrial, equiparado ou importador confirmado",
+          "NCM e enquadramento na TIPI confirmados",
+          "débitos, créditos, estornos, ajustes e saldo anterior incluídos",
+          "competência e estabelecimento conciliados"
+        ]
+      },
+      "estimativa_documental": {
+        "condicoes_maquina": [
+          "registrosElegiveis > 0",
+          "registrosComValor = registrosElegiveis"
+        ],
+        "rotulo_obrigatorio": "Débito de IPI informado nas saídas; não é saldo do período a recolher",
+        "bloqueios": [
+          "item elegível sem valor",
+          "entradas e créditos não apurados",
+          "NCM, TIPI, industrialização ou equiparação não confirmados",
+          "suspensão, isenção ou alíquota zero não confirmada"
+        ]
+      },
+      "transicao_reforma": {
+        "fundamentos": [
+          { "fonte": "EC_132_2023", "dispositivo": "ADCT, art. 126, III" },
+          { "fonte": "LC_214_2025", "dispositivo": "art. 454" }
+        ],
+        "a_partir_de": 2027,
+        "regra": "não projetar o IPI atual automaticamente; a redução a zero possui exceções ligadas à Zona Franca de Manaus e exige a lista aplicável ao produto",
+        "condicao": "NCM, TIPI, local de industrialização e regra da Zona Franca confirmados"
+      }
+    },
+    {
+      "id": "cpp",
+      "tributo": "CPP",
+      "unidade_documental": "folha_e_apuracao_previdenciaria",
+      "caminho_entrada": null,
+      "significado_valor_documental": "A nota de venda ou serviço não contém a CPP patronal própria calculada sobre a folha.",
+      "fundamentos": [
+        { "fonte": "LEI_8212_1991", "dispositivo": "art. 22, I e III", "efeito": "contribuição patronal sobre remunerações" },
+        { "fonte": "LEI_8212_1991", "dispositivo": "art. 22, II", "efeito": "RAT conforme o risco da atividade" },
+        { "fonte": "LEI_8212_1991", "dispositivo": "arts. 22-A e 22-B", "efeito": "hipóteses substitutivas específicas" },
+        { "fonte": "LEI_8212_1991", "dispositivo": "art. 30", "efeito": "arrecadação e recolhimento" }
+      ],
+      "confirmado_por_apuracao": {
+        "fontes_aceitas": ["folha", "esocial", "dctfweb", "guia_previdenciaria"],
+        "condicoes": [
+          "remunerações de empregados, avulsos e contribuintes individuais conciliadas",
+          "RAT, FAP, terceiros, retenções e compensações tratados quando aplicáveis",
+          "regime substitutivo ou contribuição sobre receita confirmados quando existentes",
+          "competência conciliada"
+        ]
+      },
+      "estimativa_documental": null,
+      "bloqueios": [
+        "ausência de folha e apuração previdenciária",
+        "uso de faturamento ou nota como substituto da folha sem hipótese legal confirmada"
+      ],
+      "transicao_reforma": {
+        "regra": "não reduzir ou extinguir automaticamente por causa da substituição dos tributos sobre consumo",
+        "condicao": "manter como parcela separada conforme a apuração previdenciária aplicável à competência"
+      }
+    }
+  ]
+}

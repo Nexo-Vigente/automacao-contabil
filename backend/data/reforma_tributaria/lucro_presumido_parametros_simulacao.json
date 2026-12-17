@@ -1,0 +1,41 @@
+{
+  "schema": "lucro_presumido_parametros_simulacao_v1",
+  "versao": "1.0.0",
+  "unidade_percentual": "pontos_base_10000_igual_100_porcento",
+  "situacao_atual": {
+    "aliquotas_bp": {
+      "irpj": 1500,
+      "adicional_irpj": 1000,
+      "csll": 900,
+      "pis_cumulativo": 65,
+      "cofins_cumulativa": 300
+    },
+    "limite_adicional_irpj_por_mes_centavos": 2000000
+  },
+  "reforma_consumo": {
+    "status_aliquotas_referencia": "estimativa_substituivel_quando_publicada",
+    "fonte_cbs": "TCU Acordao 2933/2026 (CBS 2027 = 11,3%; LC 214 art. 349 §1 e art. 353). Resolucao do Senado pendente. 2028-2033 projetados com 11,3% (Senado fixa ano a ano). IBS 18,7% = premissa do CGIBS (Res. CGIBS 14/2026, Anexo, Quadro 2: 17,70 x 27,91/26,50); LC 214 art. 475 §11 nao reduz automaticamente.",
+    "atualizado_em": "2026-11-25",
+    "referencia_plena_bp": {
+      "cbs": 1130,
+      "ibs": 1870,
+      "total": 3000
+    },
+    "cronograma": [
+      { "ano": 2026, "cbs_bp": 90, "ibs_bp": 10, "calcular_custo": false, "fase": "teste_informativo" },
+      { "ano": 2027, "cbs_bp": 1120, "ibs_bp": 10, "calcular_custo": true, "fase": "cbs_plena_ibs_teste" },
+      { "ano": 2028, "cbs_bp": 1120, "ibs_bp": 10, "calcular_custo": true, "fase": "cbs_plena_ibs_teste" },
+      { "ano": 2029, "cbs_bp": 1130, "ibs_bp": 187, "calcular_custo": true, "fase": "ibs_10_porcento_da_referencia" },
+      { "ano": 2030, "cbs_bp": 1130, "ibs_bp": 374, "calcular_custo": true, "fase": "ibs_20_porcento_da_referencia" },
+      { "ano": 2031, "cbs_bp": 1130, "ibs_bp": 561, "calcular_custo": true, "fase": "ibs_30_porcento_da_referencia" },
+      { "ano": 2032, "cbs_bp": 1130, "ibs_bp": 748, "calcular_custo": true, "fase": "ibs_40_porcento_da_referencia" },
+      { "ano": 2033, "cbs_bp": 1130, "ibs_bp": 1870, "calcular_custo": true, "fase": "regime_pleno" }
+    ]
+  },
+  "politica": {
+    "presuncoes": "vindas_exclusivamente_da_base_auditada_lp_v1",
+    "redutores_lc214": "vindos_exclusivamente_do_motor_v3",
+    "creditos": "vindos_exclusivamente_do_contexto_v3",
+    "alteracao_futura": "atualizar_este_arquivo_sem_mudar_as_formulas_da_calculadora"
+  }
+}

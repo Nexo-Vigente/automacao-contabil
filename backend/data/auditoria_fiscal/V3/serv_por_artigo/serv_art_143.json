@@ -1,0 +1,97 @@
+{
+  "schema": "serv_art_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "143",
+  "metadata": {
+    "tipo": "SERVICO_ISOLADO_LEI",
+    "tema": "Grupo de redução a zero",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "auditado_em": "2026-08-19",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "fonte_metodo": "LC 214/2025 compilada local + fontes oficiais registradas; sem inferência CNAE"
+  },
+  "regra_tributaria": {
+    "tipo": "grupo_aliquota_zero",
+    "rotulo": "alíquota zero",
+    "reducao_percentual": 100,
+    "fator": 0,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "condicoes": [
+      "Observar as definições e demais disposições do Capítulo IV.",
+      "Confirmar o artigo setorial aplicável antes de reconhecer alíquota zero."
+    ],
+    "excecoes": [],
+    "regra_operacional": "NBS, descrição ou grupo são evidência de escopo, nunca concessão automática; validar operação, destinatário, prestador e documentação."
+  },
+  "base_normativa": {
+    "principal": [
+      {
+        "norma": "LC 214/2025, compilada com alterações posteriores",
+        "artigo": "143",
+        "texto": "Art. 143.\nDesde que observadas as definições e demais disposições deste\nCapítulo, ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes\nsobre operações com os seguintes bens e serviços:\nI -\ndispositivos médicos;\nII -\ndispositivos de acessibilidade próprios para pessoas com deficiência;\nIII -\nmedicamentos;\nIV - produtos\nde cuidados básicos à saúde menstrual;\nV - produtos\nhortícolas, frutas e ovos;\nVI -\nautomóveis de passageiros adquiridos por pessoas com deficiência ou com\ntranstorno do espectro autista;\nVII -\nautomóveis de passageiros adquiridos por motoristas profissionais que\ndestinem o automóvel à utilização na categoria de aluguel (táxi); e\nVIII -\nserviços prestados por Instituição Científica, Tecnológica e de Inovação\n(ICT) sem fins lucrativos.\nSeção II\nDos Dispositivos Médicos",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+        "fontes_oficiais": [
+          "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+        ]
+      }
+    ],
+    "correlacionada": [
+      {
+        "norma": "LC 214/2025",
+        "artigo": "144 a 156",
+        "funcao": "remissão expressa ou bloco necessário ao tratamento"
+      }
+    ],
+    "anexos": []
+  },
+  "mapa_operacional": {
+    "modelo": "lei_operacao_primeiro",
+    "entra": [
+      "Nenhuma operação entra apenas pelo art. 143; ele exige o enquadramento no artigo setorial aplicável entre os arts. 144 e 156."
+    ],
+    "duvida": [
+      "Descrição fiscal genérica, classificação incompleta, ausência de prova do destinatário/prestador ou conflito entre regimes."
+    ],
+    "excluido": [],
+    "gates": [
+      "Observar as definições e demais disposições do Capítulo IV.",
+      "Confirmar o artigo setorial aplicável antes de reconhecer alíquota zero."
+    ],
+    "prioridade": "Operação e lei prevalecem; NBS é prova de escopo; CNAE não foi inferido."
+  },
+  "codigos_expressos": {
+    "nbs": [],
+    "cnae": []
+  },
+  "pdf": {
+    "resumo_curto": "Grupo de redução a zero",
+    "explicacao_cliente": "O art. 143 trata de grupo de redução a zero. O enquadramento depende dos requisitos legais e da documentação da operação.",
+    "documentos_para_confirmar": [
+      "Nota fiscal e descrição do serviço.",
+      "Contrato e identificação de prestador e adquirente.",
+      "Prova do gate setorial aplicável."
+    ],
+    "disclaimer": "Material tecnológico e informativo; a aplicação deve ser validada pelo contador responsável com base na operação e na legislação vigente."
+  },
+  "teses": [],
+  "auditoria": {
+    "revisado_por": [],
+    "evidencias": [
+      "backend/data/base_legal/federal/LC_214_2025.txt"
+    ],
+    "decisoes": [
+      "Art. 143 tratado como guarda-chuva, sem ponte autônoma de NBS/CNAE e sem concessão direta.",
+      "Adquirente sem crédito da operação zerada (art. 49); fornecedor mantém créditos anteriores (art. 52)."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Manter desligado do motor até auditoria dos artigos setoriais e deliberação expressa.",
+    "Não criar ponte CNAE/NBS autônoma para o art. 143."
+  ]
+}

@@ -1,0 +1,79 @@
+# PGDASD + PAGTOWEB — parâmetros de entrada (referência implementação)
+# Fonte: documentação Serpro Integra Contador + CATALOGO_SERVICOS.txt
+# Atualizado: 2026-06-11
+# Fluxo operacional DAS (com/sem movimento): ../../../documentacao-sistema/simples-nacional/SISTEMA_DAS_SIMPLES_NACIONAL.md
+
+## CONSDECLARACAO13 — Consultar declarações transmitidas (Consultar)
+idSistema: PGDASD | versaoSistema: 1.0
+dados por ano-calendário: { "anoCalendario": "2025" }
+dados por período:         { "periodoApuracao": "202501" }
+Retorno: DeclaracoesEntregues — anoCalendario, periodos[] (periodoApuracao, operacoes[])
+  operacoes[].tipoOperacao — ex.: "Declaração Original", "Geração de DAS"
+  operacoes[].indiceDeclaracao — { numeroDeclaracao, dataHoraTransmissao (AAAAMMDDHHmmSS) }
+  operacoes[].indiceDas — { numeroDas, dasPago, dataHoraEmissaoDas }
+
+## CONSDECREC15 — Declaração/recibo de um período (Consultar)
+dados: { "periodoApuracao": "202501" }
+Retorno: numeroDeclaracao, recibo (PDF), declaracao (PDF), maed
+
+## CONSEXTRATO16 — Extrato do DAS (Consultar)
+dados: { "numeroDas": "99999999999999999" }
+
+## GERARDAS12 — Emitir guia DAS (Emitir) ✅ implementado
+dados: { "periodoApuracao": "202501", "dataConsolidacao": "20250608" }  // dataConsolidacao opcional
+
+## PAGAMENTOS71 — Pagamentos RFB (Consultar)
+idSistema: PAGTOWEB | versaoSistema: 1.0
+dados: {
+  "intervaloDataArrecadacao": { "dataInicial": "2025-01-01", "dataFinal": "2025-12-31" },
+  "codigoTipoDocumentoLista": [2],
+  "primeiroDaPagina": 0,
+  "tamanhoDaPagina": 100
+}
+Retorno: documentos com numeroDocumento, tipo (DAS), periodoApuracao, dataArrecadacao, valorTotal
+
+## Procuração e-CAC
+PGDASD serviços: código 00146 — PGDAS-D a partir de 01/2018
+PAGTOWEB: código 00004 — Pagamentos
+
+## CASO RESOLVIDO — "Pago: Não" falso quando o PA tem guia duplicada
+Um PA exibia "Pago: Não" e a 2ª via falhava em todas as rotas. O extrato
+(CONSEXTRATO16) mostrou DUAS guias geradas no mesmo minuto. A primeira foi paga.
+O débito estava quitado; a segunda guia ficou "em aberto" órfã. A MSG_ISN_070
+era literal: não há débito. O mesmo padrão aparece quando a via original fica
+em aberto e uma segunda via é que foi paga.
+LIÇÕES NO CÓDIGO (integra-contador.service.js):
+1. dasPagoAlgum: PA quitado se QUALQUER DAS do índice consta pago (não só o "atual").
+2. pickIndiceDas prioriza a guia PAGA (documento que vale) quando não há retificadora.
+3. Com retificadora + guia paga + guia aberta → status "conferir" (pode haver complemento).
+4. PAGTOWEB filtrava arrecadação só no ano-calendário — pagamento atrasado (e todo DAS
+   de dezembro) caía fora; janela agora vai até hoje. (Obs.: PAGTOWEB volta
+   vazio quando a procuração não tem o código 00004; o painel não pode depender só dele.)
+REGRA DE OURO: antes de mandar pagar "débito em aberto" do painel, conferir o EXTRATO
+de TODAS as guias do PA (a paga aparece em "6.2 Informações da Arrecadação do DAS").
+
+## GAP CONHECIDO — 2ª via de DAS genuinamente vencido (API)
+Quando o PA tem débito REAL em aberto (nenhuma guia paga no índice) e já venceu,
+pode haver janela em que o débito ainda não entrou no sistema de Cobrança da RFB.
+Nessa fase a API pode recusar todas as rotas:
+- GERARDAS12 (débito quitado/sem valor) → MSG_E0139 = "não há valor devido" (Manual PGDAS-D p.132)
+- GERARDAS12 (DAS em aberto no prazo) → gera **nova** guia + PDF a cada Emitir (igual Portal)
+- GERARDAS12 + dataConsolidacao    → idem — cada Emitir bem-sucedido = novo número DAS
+- GERARDASCOBRANCA17               → MSG_ISN_070 "Não foram encontrados débitos…"
+- GERARDASAVULSO19                 → NÃO é 2ª via comum; removido da UI em 10/06/2026
+
+Solução enquanto cobrança API não liberar: Portal Simples Nacional (Débitos).
+UI /geracao-das → aba Débitos mostra atalho ao portal quando cobrança recusa.
+
+⚠️ FALSO POSITIVO (não confundir com o gap acima):
+O falso "Pago: Não" com cobrança vazia era guia duplicada órfã
+(ver seção "CASO RESOLVIDO"). O PA estava quitado; MSG_ISN_070 era literal.
+Após a correção do painel (dasPagoAlgum + pickIndiceDas), o PA passa a Pago.
+
+Antes de orientar pagamento: CONSEXTRATO16 em TODAS as guias do PA (seção 6.2
+"Informações da Arrecadação" no PDF = comprovante de pagamento).
+
+## PENDÊNCIA OPERACIONAL — evitar guias duplicadas na geração
+Causa da guia duplicada: duas chamadas GERARDAS12 em 1 minuto (duplo clique/retry).
+Sugestão futura: debounce + idempotência no botão «Gerar DAS»; chip para varrer carteira
+e listar PAs com mais de uma guia no índice (ainda não implementado).

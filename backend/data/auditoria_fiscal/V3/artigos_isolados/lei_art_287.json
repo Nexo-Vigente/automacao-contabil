@@ -1,0 +1,96 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "287",
+  "metadata": {
+    "bloco_normativo": "transporte_passageiros",
+    "tema": "Transporte coletivo de passageiros",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "reducao_aliquota",
+    "reducao_percentual": 40,
+    "fator": 0.6,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Transporte aéreo regional coletivo de passageiros ou carga tem redução de 40% (fator 0,60), condicionado ao conceito e às rotas do art. 284."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "287",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 287.\nFicam reduzidas em 40% (quarenta por cento) as alíquotas do IBS e da\nCBS incidentes sobre o fornecimento do serviço de transporte aéreo\nregional coletivo de passageiros ou de carga.\nSeção IV\nDas Agências de Turismo"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [],
+    "duvida": [],
+    "excluido": [],
+    "gates": [],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Reduz em 40% o transporte aéreo regional coletivo de passageiros ou carga.",
+    "explicacao_cliente": "Reduz em 40% o transporte aéreo regional coletivo de passageiros ou carga. A aplicação depende da leitura conjunta das condições e remissões expressas, com validação do contador responsável.",
+    "documentos_para_confirmar": [
+      "Título de autorização, permissão ou concessão e identificação da rota/modal"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex - reauditoria material"
+    ],
+    "evidencias": [
+      "Texto compilado local preservado integralmente",
+      "Resumo, gates e remissões derivados do próprio artigo"
+    ],
+    "decisoes": [
+      "Aplicar fator 0,60 somente a rota aérea regional qualificada, para passageiros ou carga."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Incorporar lista oficial de rotas e confirmar enquadramento regional.",
+    "Integração técnica futura."
+  ],
+  "leitura_operacional": {
+    "objeto": "Reduz em 40% o transporte aéreo regional coletivo de passageiros ou carga.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [],
+    "remissoes_expressas": [],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

@@ -1,0 +1,271 @@
+PL nº 5889/2026 — IRPF sobre lucros e dividendos
+Fonte: inteiro teor oficial
+URL: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3197768
+Página oficial: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654838
+Data: 2026-11-17
+
+Apresentação: 17/11/2026 18:44:12.880 - Mesa
+PL n.5889/2026
+PROJETO DE LEI Nº ___, DE 2026
+Dispõe sobre a incidência do
+Imposto sobre a Renda das Pessoas
+Físicas sobre lucros e dividendos
+distribuídos por pessoas jurídicas, altera
+as Leis nº 9.249, de 26 de dezembro de
+1995, e nº 9.250, de 26 de dezembro de
+1995, e dá outras providências.
+O CONGRESSO NACIONAL decreta:
+Art. 1º Esta Lei estabelece a incidência do Imposto sobre a Renda das Pessoas Físicas
+sobre os lucros e dividendos distribuídos por pessoas jurídicas a pessoas físicas,
+residentes ou domiciliadas no País, mediante retenção na fonte, com o objetivo de
+ampliar a progressividade do sistema tributário nacional e promover maior equidade na
+tributação das diferentes fontes de renda.
+Art. 2º O art. 10 da Lei nº 9.249, de 26 de dezembro de 1995, passa a vigorar com a
+seguinte redação:
+"Art. 10. Os lucros ou dividendos calculados com base nos resultados apurados
+pelas pessoas jurídicas tributadas com base no lucro real, presumido ou
+arbitrado, quando pagos, creditados, entregues ou empregados em benefício de
+pessoa física residente ou domiciliada no País, ficam sujeitos à incidência do
+Imposto sobre a Renda das Pessoas Físicas, observadas as seguintes regras:
+I – para o montante mensal de até R$ 5.000,00 (cinco mil reais), será aplicada
+alíquota de 0% (zero por cento);
+II – para o montante mensal superior a R$ 5.000,00 (cinco mil reais) e até R$
+7.350,00 (sete mil trezentos e cinquenta reais), será aplicada alíquota efetiva
+crescente linearmente, conforme a seguinte fórmula:
+AE = 0,10 × [(R − 5.000) / 2.350], onde AE corresponde à alíquota
+efetiva a ser aplicada sobre R, o montante total dos lucros e
+dividendos recebidos pelo beneficiário no mês.
+III – para o montante mensal superior a R$ 7.350,00 (sete mil trezentos e
+cinquenta reais) e até R$ 20.000,00 (vinte mil reais), será aplicada alíquota de
+10% (dez por cento);
+IV – para o montante mensal superior a R$ 20.000,00 (vinte mil reais) e até R$
+50.000,00 (cinquenta mil reais), será aplicada alíquota de 15% (quinze por
+cento);
+Para verificar as assinaturas, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD269247163900
+Assinado por chancela eletrônica do(a) Dep. Pedro Uczai e outros
+Apresentação: 17/11/2026 18:44:12.880 - Mesa
+PL n.5889/2026
+V – para o montante mensal superior a R$ 50.000,00 (cinquenta mil reais) e até
+R$ 150.000,00 (cento e cinquenta mil reais), será aplicada alíquota de 20%
+(vinte por cento);
+VI – para o montante mensal superior a R$ 150.000,00 (cento e cinquenta mil
+reais), será aplicada alíquota de 25% (vinte e cinco por cento).
+§ 1º A incidência prevista no caput aplica-se independentemente:
+I – da quantidade de pagamentos realizados no período de apuração;
+II – da participação societária do beneficiário na pessoa jurídica;
+III – da forma de distribuição dos lucros ou dividendos, inclusive mediante
+pagamento, crédito, entrega, emprego, capitalização ou qualquer outra
+modalidade que represente disponibilização econômica ou jurídica ao
+beneficiário.
+§ 2º A base de cálculo do imposto será o valor total dos lucros ou dividendos
+pagos, creditados, entregues ou empregados em benefício do beneficiário,
+vedadas deduções.
+§ 3º O imposto retido na fonte será considerado antecipação do imposto devido
+pelo beneficiário, devendo ser compensado na apuração anual do Imposto sobre
+a Renda das Pessoas Físicas, na forma da legislação aplicável.
+§ 4º Os lucros ou dividendos pagos, creditados, entregues, empregados ou
+remetidos ao exterior ficam sujeitos à incidência do imposto de renda na fonte às
+alíquotas de que trata o caput, ressalvadas as hipóteses de aplicação de tratados
+internacionais destinados a evitar a dupla tributação.
+§ 5º A incidência prevista neste artigo aplica-se a todas as pessoas jurídicas,
+independentemente de seu regime de tributação, observado o disposto na
+legislação específica quanto às obrigações de retenção e recolhimento.
+§ 6º O disposto neste artigo não se aplica aos lucros ou dividendos distribuídos
+entre pessoas jurídicas domiciliadas no País, desde que os valores recebidos não
+sejam destinados, direta ou indiretamente, a pessoa física por meio de estrutura
+destinada a evitar a incidência do imposto.
+§ 7º A Secretaria Especial da Receita Federal do Brasil regulamentará os
+procedimentos de retenção, recolhimento e prestação de informações relativos
+ao imposto de que trata este artigo." (NR)
+Art. 3º O art. 6º-A da Lei nº 9.250, de 26 de dezembro de 1995, passa a vigorar com a
+seguinte redação:
+"Art. 6º-A. Os lucros e dividendos recebidos por pessoas físicas residentes ou
+domiciliadas no Brasil ficam sujeitos à retenção na fonte do Imposto sobre a
+Renda das Pessoas Físicas, observadas as seguintes regras:
+Para verificar as assinaturas, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD269247163900
+Assinado por chancela eletrônica do(a) Dep. Pedro Uczai e outros
+Apresentação: 17/11/2026 18:44:12.880 - Mesa
+PL n.5889/2026
+I – para o montante mensal de até R$ 5.000,00 (cinco mil reais), será aplicada
+alíquota de 0% (zero por cento);
+II – para o montante mensal superior a R$ 5.000,00 (cinco mil reais) e até R$
+7.350,00 (sete mil trezentos e cinquenta reais), será aplicada alíquota efetiva
+crescente linearmente, conforme a seguinte fórmula:
+AE = 0,10 × [(R − 5.000) / 2.350], onde AE corresponde à alíquota
+efetiva a ser aplicada sobre R, o montante total dos lucros e
+dividendos recebidos pelo beneficiário no mês.
+III – para o montante mensal superior a R$ 7.350,00 (sete mil trezentos e
+cinquenta reais) e até R$ 20.000,00 (vinte mil reais), será aplicada alíquota de
+10% (dez por cento);
+IV – para o montante mensal superior a R$ 20.000,00 (vinte mil reais) e até R$
+50.000,00 (cinquenta mil reais), será aplicada alíquota de 15% (quinze por
+cento);
+V – para o montante mensal superior a R$ 50.000,00 (cinquenta mil reais) e até
+R$ 150.000,00 (cento e cinquenta mil reais), será aplicada alíquota de 20%
+(vinte por cento);
+VI – para o montante mensal superior a R$ 150.000,00 (cento e cinquenta mil
+reais), será aplicada alíquota de 25% (vinte e cinco por cento).
+§ 1º O imposto retido na fonte nos termos deste artigo será compensado com o
+imposto devido na declaração de ajuste anual.
+§ 2º Caso haja mais de 1 (um) pagamento, crédito, emprego ou entrega de lucros
+e dividendos no mesmo mês, realizado por uma mesma pessoa jurídica a uma
+mesma pessoa física residente no Brasil, o valor retido na fonte referente ao
+Imposto sobre a Renda das Pessoas Físicas deve ser recalculado de modo a
+considerar o total dos valores pagos, creditados, empregados ou entregues no
+mês.
+§ 3º É vedada a utilização de mecanismos de fracionamento de pagamentos,
+interposição de pessoas ou quaisquer outros expedientes destinados a reduzir ou
+afastar a incidência do imposto.
+§ 4º O disposto neste artigo aplica-se independentemente do regime de
+tributação da pessoa jurídica distribuidora.
+§ 5º A incidência prevista neste artigo não afasta a aplicação das regras de
+tributação mínima anual das pessoas físicas de altas rendas previstas no art. 16-A
+desta Lei, assegurada a compensação dos valores efetivamente recolhidos." (NR)
+Art.4ºA distribuição de lucros ou dividendos entre pessoas jurídicas não estará sujeita à
+incidência prevista nesta Lei, desde que observados os requisitos estabelecidos no § 6º
+do art. 10 da Lei nº 9.249, de 26 de dezembro de 1995.
+Para verificar as assinaturas, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD269247163900
+Assinado por chancela eletrônica do(a) Dep. Pedro Uczai e outros
+Apresentação: 17/11/2026 18:44:12.880 - Mesa
+PL n.5889/2026
+Art. 5º A pessoa jurídica responsável pela distribuição deverá:
+I – efetuar a retenção do imposto no momento do pagamento, crédito, entrega ou
+emprego dos lucros ou dividendos;
+II – recolher o imposto retido nos prazos estabelecidos pela legislação tributária;
+III – fornecer ao beneficiário comprovante dos valores distribuídos e do imposto retido;
+IV – informar à Secretaria Especial da Receita Federal do Brasil os valores distribuídos
+e os respectivos beneficiários.
+Art. 6º Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partir de
+1º de janeiro do ano subsequente ao de sua publicação, observado o disposto no art. 150,
+inciso III, da Constituição Federal.
+JUSTIFICAÇÃO
+A presente proposição aprimora o PL 5.854/2026, que institui a tributação sobre lucros e
+dividendos buscando corrigir uma das principais distorções do sistema tributário
+brasileiro: a isenção desse tipo de rendimento quando comparada à tributação incidente
+sobre os rendimentos do trabalho, assimetria que contraria o princípio da capacidade
+contributiva, previsto no art. 145, § 1º, da Constituição Federal, pelo qual os impostos
+devem, sempre que possível, ter caráter pessoal e ser graduados de acordo com a
+capacidade econômica do contribuinte.
+Com esse objetivo, este projeto propõe uma tributação progressiva sobre os lucros e
+dividendos distribuídos às pessoas físicas que isenta os rendimentos mais baixos, mas
+que, em compensação, tributa mais intensamente as rendas elevadas, com alíquota de
+25% sobre aquelas superiores a R$ 150.000. Assim, os montantes de até R$ 5.000
+mensais permanecem totalmente isentos, e aplica-se aos lucros e dividendos distribuídos
+entre esse valor e R$ 7.350 uma alíquota linearmente crescente de até 10%, que passam
+a incidir sobre montantes entre esse valor e R$ 20.000. Criam-se, a partir daí, alíquotas
+progressivas de 15% para lucros e dividendos entre R$ 20.000 e R$ 50.000, 20% entre
+R$ 50.000 e R$ 150.000, e 25% para distribuições mensais acima de R$ 150.000.
+Busca-se com isso conciliar a ampliação da justiça fiscal com a preservação da renda
+disponível dos contribuintes de menor capacidade econômica, protegendo os pequenos
+investidores e sócios de empresas de menor porte.
+O projeto promove assim justiça tributária, ao aproximar o tratamento tributário
+conferido aos rendimentos do capital daquele aplicado às demais fontes de renda,
+reduzindo privilégios fiscais historicamente concedidos aos detentores de patrimônio e
+participações societárias e reduzindo distorções entre trabalho e capital. Trata-se,
+portanto, de uma medida necessária para construir um sistema tributário mais justo, no
+qual a contribuição para o financiamento do Estado seja distribuída de maneira mais
+equilibrada entre aqueles que vivem do trabalho e aqueles que concentram renda e
+Para verificar as assinaturas, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD269247163900
+Assinado por chancela eletrônica do(a) Dep. Pedro Uczai e outros
+Apresentação: 17/11/2026 18:44:12.880 - Mesa
+PL n.5889/2026
+patrimônio. Diante do exposto, contamos com o apoio dos nobres Parlamentares para a
+aprovação desta proposição.
+Sala das Sessões, em 17 de novembro de 2026
+Para verificar as assinaturas, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD269247163900
+Assinado por chancela eletrônica do(a) Dep. Pedro Uczai e outros
+Apresentação: 17/11/2026 18:44:12.880 - Mesa
+PL n.5889/2026
+CÂMARA DOS DEPUTADOS
+Infoleg - Autenticador
+Projeto de Lei
+Deputado(s)
+1 Dep. Pedro Uczai (PT/SC) - Fdr PT-PCdoB-PV
+2 Dep. Marcon (PT/RS)
+3 Dep. Jack Rocha (PT/ES)
+4 Dep. Juliana Cardoso (PT/SP)
+5 Dep. Alencar Santana (PT/SP)
+6 Dep. Maria do Rosário (PT/RS)
+7 Dep. Reimont (PT/RJ)
+8 Dep. Nilto Tatto (PT/SP)
+9 Dep. Kiko Celeguim (PT/SP)
+10 Dep. Waldenor Pereira (PT/BA)
+11 Dep. Rui Falcão (PT/SP)
+12 Dep. Welter (PT/PR)
+13 Dep. Denise Pessôa (PT/RS)
+14 Dep. Paulo Teixeira (PT/SP)
+15 Dep. Carlos Zarattini (PT/SP)
+16 Dep. Camila Jara (PT/MS)
+17 Dep. Márcio Jerry (PCdoB/MA)
+18 Dep. João Daniel (PT/SE)
+19 Dep. Tadeu Veneri (PT/PR)
+20 Dep. Orlando Silva (PCdoB/SP)
+21 Dep. Gilmar Machado (PT/MG)
+22 Dep. Gleisi Hoffmann (PT/PR)
+23 Dep. Merlong Solano (PT/PI)
+24 Dep. Erika Kokay (PT/DF)
+25 Dep. Alice Portugal (PCdoB/BA)
+26 Dep. Luiz Couto (PT/PB)
+27 Dep. Paulão (PT/AL)
+28 Dep. Padre João (PT/MG)
+29 Dep. Valmir Assunção (PT/BA)
+30 Dep. Lindbergh Farias (PT/RJ)
+31 Dep. Fernando Mineiro (PT/RN)
+32 Dep. Daniel Almeida (PCdoB/BA)
+Para verificar as assinaturas, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD269247163900
+Assinado por chancela eletrônica do(a) Dep. Pedro Uczai e outros
+Apresentação: 17/11/2026 18:44:12.880 - Mesa
+PL n.5889/2026
+33 Dep. Jandira Feghali (PCdoB/RJ)
+34 Dep. Vander Loubet (PT/MS)
+35 Dep. Leonardo Monteiro (PT/MG)
+36 Dep. Ana Paula Lima (PT/SC)
+37 Dep. Miguel Ângelo (PT/MG)
+38 Dep. Airton Faleiro (PT/PA)
+39 Dep. Patrus Ananias (PT/MG)
+40 Dep. Rubens Otoni (PT/GO)
+41 Dep. Bohn Gass (PT/RS)
+42 Dep. José Airton Félix Cirilo (PT/CE)
+43 Dep. Ivoneide Caetano (PT/BA)
+44 Dep. Delegada Adriana Accorsi (PT/GO)
+45 Dep. Natália Bonavides (PT/RN)
+46 Dep. Joseildo Ramos (PT/BA)
+47 Dep. Rogério Correia (PT/MG)
+48 Dep. Professora Marcivania (PCdoB/AP)
+49 Dep. Paulo Lemos (PT/AP)
+50 Dep. Afonso Florence (PT/BA)
+51 Dep. Benedita da Silva (PT/RJ)
+52 Dep. Alfredinho (PT/SP)
+53 Dep. Dandara (PT/MG)
+54 Dep. Paulo Guedes (PT/MG)
+55 Dep. Helder Salomão (PT/ES)
+56 Dep. Inácio Arruda (PCdoB/CE)
+57 Dep. Carlos Veras (PT/PE)
+58 Dep. Jorge Solla (PT/BA)
+59 Dep. Zé Neto (PT/BA)
+60 Dep. Alexandre Lindenmeyer (PT/RS)
+61 Dep. Florentino Neto (PT/PI)
+62 Dep. Ana Pimentel (PT/MG)
+63 Dep. Carol Dartora (PT/PR)
+64 Dep. Arlindo Chinaglia (PT/SP)
+65 Dep. Dilvanda Faro (PT/PA)
+66 Dep. Dr. Francisco (PT/PI)
+67 Dep. Renildo Calheiros (PCdoB/PE)
+68 Dep. Sônia Guajajara (PSOL/SP)
+69 Dep. Jilmar Tatto (PT/SP)
+70 Dep. Chico Alencar (PSOL/RJ)
+Para verificar as assinaturas, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD269247163900
+Assinado por chancela eletrônica do(a) Dep. Pedro Uczai e outros
+Apresentação: 17/11/2026 18:44:12.880 - Mesa
+PL n.5889/2026
+71 Dep. Fernanda Melchionna (PSOL/RS)
+72 Dep. Sâmia Bomfim (PSOL/SP)
+73 Dep. Pastor Henrique Vieira (PSOL/RJ)
+74 Dep. Tarcísio Motta (PSOL/RJ)
+75 Dep. Luiza Erundina (PSOL/SP)
+76 Dep. Célia Xakriabá (PSOL/MG)
+77 Dep. Duda Salabert (PSOL/MG)
+78 Dep. Talíria Petrone (PSOL/RJ)
+79 Dep. Erika Hilton (PSOL/SP)
+Para verificar as assinaturas, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD269247163900
+Assinado por chancela eletrônica do(a) Dep. Pedro Uczai e outros

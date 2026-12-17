@@ -1,0 +1,84 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "383",
+  "metadata": {
+    "bloco_normativo": "estoque_abertura",
+    "tema": "Transição e estoque de abertura",
+    "papel": "complementar_gate",
+    "camada": "transicao",
+    "prioridade": "P2",
+    "status_auditoria": "auditado",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19", "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "prazo_extincao_creditos_transicao",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "O direito de utilizar os créditos dos arts. 379 a 381 extingue-se após cinco anos, contados do último dia do período de apuração da apropriação."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "383",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 383. O\ndireito de utilização dos créditos de que tratam os arts. 379 a 381\ndesta Lei Complementar extinguir-se-á após o prazo de 5 (cinco) anos,\ncontado do último dia do período de apuração em que tiver ocorrido a\napropriação do crédito.\nCAPÍTULO VI\nDOS CRITÉRIOS, LIMITES E PROCEDIMENTOS RELATIVOS À COMPENSAÇÃO DE\nBENEFÍCIOS FISCAIS OU FINANCEIRO-FISCAIS DO ICMS\nSeção I\nDisposições Gerais"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "artigo": "379",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Créditos apropriados com fundamento nos arts. 379 a 381."],
+    "duvida": [],
+    "excluido": ["Créditos com fundamento legal diverso."],
+    "gates": ["Registrar o período de apuração da apropriação e calcular cinco anos a partir do último dia desse período."],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Fixa prazo de cinco anos para utilizar os créditos transitórios dos arts. 379 a 381.",
+    "explicacao_cliente": "O prazo é contado do último dia do período de apuração em que o crédito foi apropriado; depois de cinco anos, o direito de uso se extingue.",
+    "documentos_para_confirmar": ["Livro/controle de apuração", "Data e memória da apropriação do crédito"],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material artigo a artigo"],
+    "evidencias": [
+      {
+        "tipo": "texto_legal_local_versionado",
+        "artigo": "383",
+        "total_ocorrencias": 1
+      }
+    ],
+    "decisoes": ["Preservar a data-base legal do período de apropriação; não contar da aquisição nem da primeira compensação."],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Manter desligado do motor até teste de contagem por período de apuração."
+  ],
+  "leitura_operacional": {"objeto":"Extinção temporal dos créditos dos arts. 379 a 381.","papel_no_bloco":"prazo decadencial de utilização","condicoes_e_gates":["Data de apropriação comprovada.","Contagem desde o último dia do respectivo período de apuração."],"remissoes_expressas":["379","380","381"],"efeito_sobre_creditos":{"expresso":true,"nota":"Extingue o direito de uso após cinco anos."},"producao_de_efeitos":{"expressa":false,"nota":"Aplicável aos créditos transitórios apropriados; a data concreta depende da apropriação."}}
+}

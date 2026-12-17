@@ -1,0 +1,55 @@
+{
+  "cenario": "CONSDECLARACAO13",
+  "metodo": "Consultar",
+  "httpStatus": 200,
+  "body": {
+    "contratante": {
+      "numero": "00000000000000",
+      "tipo": 2
+    },
+    "autorPedidoDados": {
+      "numero": "00000000000000",
+      "tipo": 2
+    },
+    "contribuinte": {
+      "numero": "00000000000000",
+      "tipo": 2
+    },
+    "pedidoDados": {
+      "idSistema": "PGDASD",
+      "idServico": "CONSDECLARACAO13",
+      "versaoSistema": "1.0",
+      "dados": "{\"anoCalendario\":\"2018\"}"
+    }
+  },
+  "response": {
+    "contratante": {
+      "numero": "00000000000000",
+      "tipo": 2
+    },
+    "autorPedidoDados": {
+      "numero": "00000000000000",
+      "tipo": 2
+    },
+    "contribuinte": {
+      "numero": "00000000000000",
+      "tipo": 2
+    },
+    "pedidoDados": {
+      "idSistema": "PGDASD",
+      "idServico": "CONSDECLARACAO13",
+      "versaoSistema": "1.0",
+      "dados": "{ \"anoCalendario\": \"2018\" }"
+    },
+    "status": 200,
+    "dados": "{\"anocalendario\":2018,\"periodos\":[{\"periodoApuracao\":201801,\"operacoes\":[{\"tipoOperacao\":\"Original\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201801001\",\"dataHoraTransmissao\":\"20220331152512\",\"malha\":\"\"},\"indiceDas\":null},{\"tipoOperacao\":\"Geração de DAS\",\"indiceDeclaracao\":null,\"indiceDas\":{\"numeroDas\":\"07202215764027873\",\"datahoraEmissaoDas\":\"20220606153456\",\"dasPago\":false}}]},{\"periodoApuracao\":201802,\"operacoes\":[{\"tipoOperacao\":\"Original\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201802001\",\"dataHoraTransmissao\":\"20220331152533\",\"malha\":\"\"},\"indiceDas\":null},{\"tipoOperacao\":\"Retificadora\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201802002\",\"dataHoraTransmissao\":\"20220606153046\",\"malha\":\"\"},\"indiceDas\":null},{\"tipoOperacao\":\"Geração de DAS\",\"indiceDeclaracao\":null,\"indiceDas\":{\"numeroDas\":\"07202215964030940\",\"datahoraEmissaoDas\":\"20220608111510\",\"dasPago\":false}},{\"tipoOperacao\":\"Geração de DAS\",\"indiceDeclaracao\":null,\"indiceDas\":{\"numeroDas\":\"07202215964031106\",\"datahoraEmissaoDas\":\"20220608112922\",\"dasPago\":false}}]},{\"periodoApuracao\":201803,\"operacoes\":[{\"tipoOperacao\":\"Original\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201803001\",\"dataHoraTransmissao\":\"20220331152551\",\"malha\":\"\"},\"indiceDas\":null},{\"tipoOperacao\":\"Retificadora\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201803002\",\"dataHoraTransmissao\":\"20220606153107\",\"malha\":\"\"},\"indiceDas\":null}]},{\"periodoApuracao\":201804,\"operacoes\":[{\"tipoOperacao\":\"Original\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201804001\",\"dataHoraTransmissao\":\"20220331152613\",\"malha\":\"\"},\"indiceDas\":null},{\"tipoOperacao\":\"Retificadora\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201804002\",\"dataHoraTransmissao\":\"20220606153124\",\"malha\":\"\"},\"indiceDas\":null}]},{\"periodoApuracao\":201805,\"operacoes\":[{\"tipoOperacao\":\"Original\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201805001\",\"dataHoraTransmissao\":\"20220331153215\",\"malha\":\"\"},\"indiceDas\":null},{\"tipoOperacao\":\"Retificadora\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201805002\",\"dataHoraTransmissao\":\"20220606153145\",\"malha\":\"\"},\"indiceDas\":null}]},{\"periodoApuracao\":201806,\"operacoes\":[{\"tipoOperacao\":\"Original\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201806001\",\"dataHoraTransmissao\":\"20220331153333\",\"malha\":\"\"},\"indiceDas\":null},{\"tipoOperacao\":\"Retificadora\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201806002\",\"dataHoraTransmissao\":\"20220606153206\",\"malha\":\"\"},\"indiceDas\":null},{\"tipoOperacao\":\"Geração de DAS\",\"indiceDeclaracao\":null,\"indiceDas\":{\"numeroDas\":\"07202215964032307\",\"datahoraEmissaoDas\":\"20220608140457\",\"dasPago\":false}}]},{\"periodoApuracao\":201807,\"operacoes\":[{\"tipoOperacao\":\"Original\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201807001\",\"dataHoraTransmissao\":\"20220331153354\",\"malha\":\"\"},\"indiceDas\":null},{\"tipoOperacao\":\"Retificadora\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201807002\",\"dataHoraTransmissao\":\"20220606153230\",\"malha\":\"\"},\"indiceDas\":null}]},{\"periodoApuracao\":201808,\"operacoes\":[{\"tipoOperacao\":\"Original\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201808001\",\"dataHoraTransmissao\":\"20220331153413\",\"malha\":\"\"},\"indiceDas\":null},{\"tipoOperacao\":\"Retificadora\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201808002\",\"dataHoraTransmissao\":\"20220606153248\",\"malha\":\"\"},\"indiceDas\":null}]},{\"periodoApuracao\":201809,\"operacoes\":[{\"tipoOperacao\":\"Original\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201809001\",\"dataHoraTransmissao\":\"20220331153430\",\"malha\":\"\"},\"indiceDas\":null},{\"tipoOperacao\":\"Retificadora\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201809002\",\"dataHoraTransmissao\":\"20220606153305\",\"malha\":\"\"},\"indiceDas\":null}]},{\"periodoApuracao\":201810,\"operacoes\":[{\"tipoOperacao\":\"Original\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201810001\",\"dataHoraTransmissao\":\"20220331153444\",\"malha\":\"\"},\"indiceDas\":null},{\"tipoOperacao\":\"Retificadora\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201810002\",\"dataHoraTransmissao\":\"20220606153329\",\"malha\":\"\"},\"indiceDas\":null}]},{\"periodoApuracao\":201811,\"operacoes\":[{\"tipoOperacao\":\"Original\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201811001\",\"dataHoraTransmissao\":\"20220331153458\",\"malha\":\"\"},\"indiceDas\":null},{\"tipoOperacao\":\"Retificadora\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201811002\",\"dataHoraTransmissao\":\"20220606153349\",\"malha\":\"\"},\"indiceDas\":null},{\"tipoOperacao\":\"Geração de DAS\",\"indiceDeclaracao\":null,\"indiceDas\":{\"numeroDas\":\"07202215964032170\",\"datahoraEmissaoDas\":\"20220608140204\",\"dasPago\":false}}]},{\"periodoApuracao\":201812,\"operacoes\":[{\"tipoOperacao\":\"Original\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201812001\",\"dataHoraTransmissao\":\"20220331153515\",\"malha\":\"\"},\"indiceDas\":null},{\"tipoOperacao\":\"Retificadora\",\"indiceDeclaracao\":{\"numeroDeclaracao\":\"00000000201812002\",\"dataHoraTransmissao\":\"20220606153407\",\"malha\":\"\"},\"indiceDas\":null}]}]}",
+    "mensagens": [
+      {
+        "codigo": "[Sucesso-PGDASD]",
+        "texto": "Requisição efetuada com sucesso."
+      }
+    ]
+  },
+  "gravadoEm": "2026-07-16T13:07:18.997Z",
+  "gateway": "https://gateway.apiserpro.serpro.gov.br/integra-contador-trial/v1"
+}

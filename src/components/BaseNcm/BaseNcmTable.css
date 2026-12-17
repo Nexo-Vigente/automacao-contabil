@@ -1,0 +1,122 @@
+/* Tabela NCM — tokens only. Scroll = .ui-scroll-y / .ui-scroll-x no wrap (DESIGN). */
+
+.ncm-base {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+  height: 100%;
+  gap: 0;
+}
+
+.ncm-base__error {
+  margin: 0;
+  flex: 0 0 auto;
+  padding: 4px 10px;
+  font-size: var(--fs-sm);
+  color: var(--error);
+}
+
+.ncm-base__meta--inline {
+  margin: 0;
+  flex: 0 0 auto;
+  padding: 0 10px 4px;
+  font-size: var(--fs-xs);
+  color: var(--text-secondary);
+}
+
+.ncm-table-wrap {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  border: none;
+  border-radius: 0;
+  background: var(--bg-card);
+}
+
+.ncm-table {
+  width: max-content;
+  min-width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-sm);
+  color: var(--text-primary);
+}
+
+.ncm-table th,
+.ncm-table td {
+  padding: 7px 10px;
+  text-align: left;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--border-strong);
+  border-right: 1px solid var(--border-strong);
+  background: var(--bg-card);
+}
+
+.ncm-table th:last-child,
+.ncm-table td:last-child {
+  border-right: none;
+}
+
+.ncm-table th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  /* Opaco: --accent-soft é rgba e deixa o corpo atravessar no scroll. */
+  background: color-mix(in srgb, var(--accent) 16%, var(--bg-card));
+  color: var(--accent-text);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid var(--accent-border);
+  border-right: 1px solid var(--accent-border);
+  white-space: nowrap;
+}
+
+.ncm-table__col-ncm {
+  width: 110px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.ncm-table__col-desc {
+  min-width: 220px;
+  max-width: 320px;
+}
+
+.ncm-table__col-code {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.ncm-table__col-legal {
+  min-width: 200px;
+  max-width: 280px;
+  color: var(--text-secondary);
+}
+
+.ncm-table__col-auditoria {
+  min-width: 260px;
+  max-width: 420px;
+  color: var(--text-secondary);
+  white-space: normal;
+}
+
+.ncm-table tbody tr:hover td {
+  background: var(--bg-elevated);
+}
+
+.ncm-base__foot {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  flex: 0 0 auto;
+  padding: 4px 10px 6px;
+  border-top: var(--strip-border);
+}
+
+.ncm-base__count {
+  font-size: var(--fs-xs);
+  color: var(--text-secondary);
+}

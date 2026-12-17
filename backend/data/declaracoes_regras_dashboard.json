@@ -1,0 +1,23 @@
+{
+  "atualizado_em": "2026-06-12",
+  "instrucoes": "Casar descricao_contem (case-insensitive). Múltiplas regras p/ mesma descrição: escolher a que contém o regime da empresa. exibir_dashboard_mes=false NÃO vira coluna. tipo_rastreio define o status que alimenta a célula.",
+  "regras": [
+    { "descricao_contem": "PGDAS-D", "regimes": ["simples_nacional"], "tipo_rastreio": "das", "periodicidade": "mensal", "exibir_dashboard_mes": true, "sem_movimento_obrigatorio": true, "nota": "MEI NÃO faz PGDAS-D (DAS-SIMEI fixo)." },
+    { "descricao_contem": "DCTFWeb", "regimes": ["simples_nacional"], "tipo_rastreio": "esocial", "periodicidade": "mensal", "exibir_dashboard_mes": true, "sem_movimento_obrigatorio": "primeira_competencia", "condicao": "Só se folha, pró-labore (e-Social), Anexo IV ou retenções", "nota": "Sem movimento → não entrega. Disparada pelo fechamento do e-Social (S-1299)." },
+    { "descricao_contem": "DCTFWeb", "regimes": ["lucro_presumido", "lucro_real"], "tipo_rastreio": "mit", "periodicidade": "mensal", "exibir_dashboard_mes": true, "sem_movimento_obrigatorio": true, "nota": "DCTFWeb = saída do MIT (encerramento)." },
+    { "descricao_contem": "Encerramento", "regimes": ["lucro_presumido", "lucro_real"], "tipo_rastreio": "mit", "periodicidade": "mensal", "exibir_dashboard_mes": true },
+    { "descricao_contem": "EFD-Contribuições", "regimes": ["lucro_presumido", "lucro_real"], "tipo_rastreio": "efd", "periodicidade": "mensal", "exibir_dashboard_mes": true, "sem_movimento_obrigatorio": true },
+    { "descricao_contem": "EFD-Reinf", "regimes": ["simples_nacional", "lucro_presumido", "lucro_real"], "tipo_rastreio": "efd_reinf", "periodicidade": "mensal", "exibir_dashboard_mes": false, "condicao": "retenções, CPRB, espetáculo ou distribuição de lucros", "nota": "Condicional — manual/fase 2." },
+    { "descricao_contem": "e-Social", "regimes": ["simples_nacional", "mei", "lucro_presumido", "lucro_real"], "tipo_rastreio": "esocial", "periodicidade": "mensal", "exibir_dashboard_mes": true, "condicao": "empregados/pró-labore/cooperados/estagiários" },
+    { "descricao_contem": "eSocial", "regimes": ["simples_nacional", "mei", "lucro_presumido", "lucro_real"], "tipo_rastreio": "esocial", "periodicidade": "mensal", "exibir_dashboard_mes": true, "condicao": "empregados/pró-labore/cooperados/estagiários" },
+    { "descricao_contem": "SisObraPrefWeb", "regimes": ["lucro_presumido", "lucro_real", "simples_nacional"], "tipo_rastreio": "na", "periodicidade": "mensal", "exibir_dashboard_mes": false, "condicao": "CNAE construção civil com obra ativa", "nota": "Declaração da prefeitura." },
+    { "descricao_contem": "Dirbi", "regimes": ["simples_nacional", "lucro_presumido", "lucro_real"], "tipo_rastreio": "manual", "periodicidade": "mensal", "exibir_dashboard_mes": false, "condicao": "usufrui benefício fiscal federal" },
+    { "descricao_contem": "DIRBI", "regimes": ["simples_nacional", "lucro_presumido", "lucro_real"], "tipo_rastreio": "manual", "periodicidade": "mensal", "exibir_dashboard_mes": false, "condicao": "usufrui benefício fiscal federal" },
+    { "descricao_contem": "DME", "regimes": ["simples_nacional", "lucro_presumido", "lucro_real"], "tipo_rastreio": "manual", "periodicidade": "eventual", "exibir_dashboard_mes": false, "condicao": "recebeu >= R$ 30.000 em espécie no mês" },
+    { "descricao_contem": "DOI", "regimes": [], "tipo_rastreio": "na", "periodicidade": "mensal", "exibir_dashboard_mes": false, "condicao": "obrigação de cartório" },
+    { "descricao_contem": "DEFIS", "regimes": ["simples_nacional"], "tipo_rastreio": "manual", "periodicidade": "anual", "exibir_dashboard_mes": false },
+    { "descricao_contem": "Defis", "regimes": ["simples_nacional"], "tipo_rastreio": "manual", "periodicidade": "anual", "exibir_dashboard_mes": false },
+    { "descricao_contem": "ECD", "regimes": ["lucro_presumido", "lucro_real"], "tipo_rastreio": "manual", "periodicidade": "anual", "exibir_dashboard_mes": false },
+    { "descricao_contem": "ECF", "regimes": ["lucro_presumido", "lucro_real"], "tipo_rastreio": "manual", "periodicidade": "anual", "exibir_dashboard_mes": false }
+  ]
+}

@@ -1,0 +1,5785 @@
+/* Contabilidade — layout fixo (carteira + chrome parados; painel rola) */
+.ctb-page.fis-page--wide.fis-page {
+  max-width: none;
+  width: 100%;
+  margin: 0;
+  padding: 8px 0 0;
+}
+
+.ctb-pipeline {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2, 8px);
+  margin-bottom: 16px;
+}
+
+.ctb-pipeline__mes {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius);
+  font-size: var(--fs-md);
+}
+
+.ctb-pipeline__mes--ref {
+  border-color: rgba(191, 161, 74, 0.45);
+  background: rgba(191, 161, 74, 0.06);
+}
+
+.ctb-pipeline__etapas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  flex: 1;
+}
+
+.ctb-etapa {
+  font-size: var(--fs-sm);
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--border-solid);
+  color: var(--text-secondary);
+}
+
+.ctb-etapa--ok {
+  border-color: rgba(34, 197, 94, 0.5);
+  color: var(--success);
+  background: rgba(34, 197, 94, 0.1);
+}
+
+.ctb-etapa--pend {
+  border-color: rgba(245, 158, 11, 0.4);
+  color: var(--warning);
+}
+
+.ctb-lanc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-sm);
+}
+
+.ctb-lanc-table th,
+.ctb-lanc-table td {
+  padding: 8px 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-solid);
+}
+
+.ctb-lanc-table th {
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: var(--fs-xs);
+  text-transform: uppercase;
+}
+
+.ctb-lanc-table td:last-child {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.ctb-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.ctb-kpi {
+  padding: 12px 14px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius);
+}
+
+.ctb-kpi__label {
+  font-size: var(--fs-xs);
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.ctb-kpi__valor {
+  font-size: var(--fs-lg);
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.ctb-visao-resumo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--card-head-gap);
+  padding: var(--card-head-pad);
+  margin-bottom: var(--body-gap);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+}
+
+.ctb-visao-resumo__eyebrow {
+  display: block;
+  margin-bottom: var(--strip-gap);
+  color: var(--accent-text);
+  font-size: var(--fs-xs);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+
+.ctb-visao-resumo__titulo {
+  display: block;
+  color: var(--text-primary);
+  font-size: var(--fs-lg);
+}
+
+.ctb-visao-resumo__texto {
+  margin: var(--strip-gap) 0 0;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.ctb-kpi-row--executivo {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.ctb-kpi-row--executivo .ctb-kpi {
+  min-width: 0;
+}
+
+.ctb-kpi-row--executivo .ctb-kpi__valor {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ctb-kpi--receita .ctb-kpi__valor,
+.ctb-kpi--resultado .ctb-kpi__valor {
+  color: var(--success);
+}
+
+.ctb-kpi--despesa .ctb-kpi__valor {
+  color: var(--warning);
+}
+
+.ctb-kpi--negativo .ctb-kpi__valor {
+  color: var(--danger);
+}
+
+.ctb-kpi__meta {
+  margin-top: var(--strip-gap);
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+}
+
+@media (max-width: 1100px) {
+  .ctb-kpi-row--executivo {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .ctb-visao-resumo {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .ctb-kpi-row--executivo {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.ctb-mock-tag {
+  font-size: var(--fs-xs);
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(107, 114, 128, 0.35);
+  color: var(--text-secondary);
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+/* Espaçamento geral — alertas, painéis e ações */
+.ctb-page .sn-tabs {
+  margin-bottom: 20px;
+}
+
+.ctb-alerts {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.ctb-alerts .ctr-alerta {
+  margin-bottom: 0;
+}
+
+.ctb-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.ctb-panel__title {
+  margin: 0;
+}
+
+.ctb-panel__lead {
+  margin: 0;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  font-size: var(--fs-md);
+}
+
+.ctb-panel__lead + .ctb-panel__actions {
+  margin-top: 2px;
+}
+
+.ctb-panel__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.ctb-panel__hint {
+  margin: 0;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.ctb-panel__section-title {
+  margin: 8px 0 0;
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* Barra de ações do importador de extrato */
+.ctb-extrato-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius);
+}
+
+.ctb-extrato-bar--actions {
+  align-items: stretch;
+  gap: 12px;
+  margin-top: 2px;
+}
+
+.ctb-panel--extratos .ctb-extrato-bar--actions {
+  margin-top: 0;
+}
+
+/* ── Progresso da classificação: uma linha, não um cartão ─────
+   O painel anterior empilhava título, contador, botão, trilho e dois
+   chips num bloco que só dizia «estou classificando». O resultado já
+   está nos contadores da faixa e nos três blocos abaixo. */
+.ctb-classif-linha {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  font-size: var(--fs-xs);
+  color: var(--text-secondary);
+}
+
+.ctb-classif-linha--err { color: var(--error); }
+
+.ctb-classif-linha__txt {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.ctb-classif-linha__track {
+  flex: 1 1 auto;
+  max-width: 260px;
+  height: 3px;
+  border-radius: 999px;
+  background: var(--border-solid);
+  overflow: hidden;
+}
+
+.ctb-classif-linha__bar {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.4s ease;
+}
+
+/* Colunas da planilha viva de movimentos */
+.ctb-mov-conta { font-size: var(--fs-xs, 11px); }
+.ctb-mov-conta--vazio { opacity: 0.4; }
+.ctb-mov-ia {
+  margin-left: 6px;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--accent, #6c8cff) 18%, transparent);
+  color: var(--accent, #6c8cff);
+  vertical-align: middle;
+}
+.ctb-mov-status {
+  font-size: var(--fs-xs, 11px);
+  font-weight: 600;
+  text-transform: capitalize;
+}
+.ctb-mov-status--classificado { color: var(--success, #22a06b); }
+.ctb-mov-status--sugerido { color: var(--warning, #d9a441); }
+.ctb-mov-status--pendente { opacity: 0.55; }
+.ctb-mov-status--conciliado { color: var(--accent, #6c8cff); }
+.ctb-mov-row--pendente { opacity: 0.72; }
+
+.ctb-extrato-bar__hint {
+  align-self: center;
+  font-size: var(--fs-sm);
+  color: var(--success);
+}
+
+.ctb-extrato-proxima {
+  display: grid;
+  grid-template-columns: minmax(260px, 1fr) minmax(460px, 1.35fr) auto;
+  align-items: center;
+  gap: var(--space-5, 20px);
+  margin: var(--space-5, 20px);
+  padding: var(--space-5, 20px);
+  border: 1px solid var(--success);
+  border-left-width: 4px;
+  border-radius: var(--radius-lg, 12px);
+  background: color-mix(in srgb, var(--success) 5%, var(--bg-card));
+}
+
+.ctb-extrato-proxima__texto {
+  min-width: 0;
+}
+
+.ctb-extrato-proxima--concluida {
+  border-color: var(--success);
+  background: color-mix(in srgb, var(--success) 8%, var(--bg-card));
+}
+
+.ctb-extrato-proxima__rotulo {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--success);
+  font-size: var(--fs-xs);
+  font-weight: 800;
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+
+.ctb-extrato-proxima h3 {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: var(--fs-lg);
+}
+
+.ctb-extrato-proxima p {
+  margin: 5px 0 0;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.ctb-extrato-fluxo {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ctb-extrato-fluxo__passo {
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  align-items: center;
+  gap: 6px;
+  min-height: 42px;
+  padding: 8px 10px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius-md, 8px);
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+}
+
+.ctb-extrato-fluxo__passo > span {
+  color: var(--success);
+  font-weight: 800;
+}
+
+.ctb-extrato-fluxo__passo > b {
+  color: var(--text-primary);
+}
+
+.ctb-extrato-fluxo__passo--feito {
+  border-color: color-mix(in srgb, var(--success) 45%, var(--border-solid));
+  background: color-mix(in srgb, var(--success) 7%, transparent);
+}
+
+.ctb-extrato-fluxo__passo--atual {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.ctb-extrato-fluxo__passo--atual > span {
+  color: var(--accent-text);
+}
+
+.ctb-extrato-proxima__acoes {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1180px) {
+  .ctb-extrato-proxima {
+    grid-template-columns: 1fr auto;
+  }
+
+  .ctb-extrato-fluxo {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
+
+@media (max-width: 720px) {
+  .ctb-extrato-proxima {
+    grid-template-columns: 1fr;
+    margin: var(--space-3, 12px);
+  }
+
+  .ctb-extrato-fluxo {
+    grid-column: 1;
+    grid-row: auto;
+    grid-template-columns: 1fr;
+  }
+
+  .ctb-extrato-proxima .ctb-extrato-btn {
+    width: 100%;
+    max-width: none;
+  }
+
+  .ctb-extrato-proxima__acoes {
+    justify-content: stretch;
+  }
+
+  .ctb-extrato-proxima__acoes .fis-btn {
+    flex: 1 1 100%;
+  }
+}
+
+.ctb-extrato-bar-err {
+  margin: 6px 0 0;
+  font-size: var(--fs-sm);
+  color: var(--error);
+}
+
+.ctb-extrato-btn {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  min-width: 220px;
+  max-width: 360px;
+  min-height: 42px;
+  padding: 8px 14px 10px !important;
+  text-align: left;
+  overflow: hidden;
+}
+
+.ctb-extrato-btn__label {
+  font-size: var(--fs-sm);
+  line-height: 1.35;
+  white-space: normal;
+}
+
+.ctb-extrato-btn__track {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.ctb-extrato-btn__bar {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), var(--accent-text));
+  border-radius: 0 2px 2px 0;
+  transition: width 0.2s ease;
+}
+
+.ctb-extrato-btn--busy {
+  cursor: wait;
+}
+
+.ctb-extrato-btn--done.ctb-extrato-btn--done {
+  border-color: rgba(34, 197, 94, 0.45);
+  color: var(--success);
+}
+
+.ctb-extrato-btn--done.fis-btn--primary {
+  background: rgba(34, 197, 94, 0.12);
+  border-color: rgba(34, 197, 94, 0.45);
+  color: var(--success);
+}
+
+.ctb-extrato-bar .fis-btn--done {
+  opacity: 0.45;
+  cursor: default;
+  pointer-events: none;
+  border-color: var(--border-solid);
+  background: transparent;
+  color: var(--text-secondary);
+}
+
+.ctb-extrato-feedback {
+  flex: 1;
+  min-width: 180px;
+  font-size: var(--fs-sm);
+  line-height: 1.4;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.ctb-extrato-feedback--ok {
+  color: var(--success);
+  background: rgba(34, 197, 94, 0.12);
+  border: 1px solid rgba(34, 197, 94, 0.35);
+}
+
+.ctb-extrato-feedback--err {
+  color: var(--error);
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+.ctb-extrato-feedback--load {
+  color: var(--text-secondary);
+}
+
+
+.ctb-panel--extratos .ctb-panel__title {
+  margin-bottom: 2px;
+}
+
+.ctb-extrato-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(108px, 1fr));
+  gap: 10px;
+  margin: 14px 0 16px;
+}
+
+.ctb-extrato-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 12px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+  min-width: 0;
+}
+
+.ctb-extrato-stat__valor {
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.ctb-extrato-stat__label {
+  font-size: var(--fs-xs);
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  line-height: 1.25;
+}
+
+.ctb-extrato-stat--alert {
+  border-color: rgba(251, 191, 36, 0.45);
+  background: rgba(251, 191, 36, 0.06);
+}
+
+.ctb-extrato-stat--alert .ctb-extrato-stat__valor {
+  color: var(--warning);
+}
+
+.ctb-extrato-stat--ano .ctb-extrato-stat__valor {
+  font-size: var(--fs-lg);
+  color: var(--text-primary);
+}
+
+.ctb-mes-comp-label {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  align-self: center;
+  margin-right: 4px;
+}
+
+.ctb-extrato-meses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 14px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border-solid);
+  align-items: center;
+}
+
+.ctb-extrato-mes-chip {
+  font-size: var(--fs-sm);
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border-solid);
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.ctb-extrato-mes-chip--ativo {
+  border-color: rgba(191, 161, 74, 0.5);
+  color: var(--accent);
+  background: rgba(191, 161, 74, 0.08);
+}
+
+.ctb-extrato-mes-chip--fechado {
+  border-color: rgba(34, 197, 94, 0.35);
+}
+
+.ctb-extrato-bar .fis-btn:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+/* Demonstrativos */
+.ctb-relatorios__chrome,
+/* O chrome só embrulha: quem desenha padding e borda é a faixa dentro dele
+   (`.ui-strip`). Padding aqui somava ao da faixa e criava a linha solta que
+   parecia desconectada do header de cima. */
+.ctb-view-panel__chrome {
+  flex-shrink: 0;
+  padding: 0;
+  margin: 0;
+}
+
+/* Faixa dentro do chrome sangra até as bordas do painel — é o «flush» do
+   DESIGN §0.5, o mesmo que o Faturamento usa no sub-modo do SIEG. */
+.ctb-view-panel__chrome > .ui-strip {
+  border-radius: 0;
+}
+
+/* Faixa ④ e card: espaço entre chrome e corpo (card solto, não colado).
+   Antes gap:0 colava a faixa no conteúdo; com `.sn-view-card` o vão volta. */
+.ctb-view-panel.ctb-panel,
+.ctb-view-panel {
+  gap: 0;
+}
+
+.ctb-view-panel__chrome + .ctb-view-panel__body,
+.ctb-view-panel__chrome + .sn-view-card {
+  margin-top: 12px;
+}
+
+/* Tabela / relatórios: sem margem (filete da faixa cola no corpo) */
+.ctb-view-panel__chrome + .ctb-view-panel__body--table,
+.ctb-view-panel__chrome + .ctb-relatorios__body {
+  margin-top: 0;
+  border-top: 0;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+/* Relatórios: faixa canônica .ui-strip (DESIGN.md §0.5). O chrome só embrulha —
+   a faixa cuida de padding, borda e quebra de linha; nada de scroll horizontal. */
+/* Relatórios segue o PADRÃO DOCUMENTO (.doc-* em globals.css): o painel tem
+   scroll próprio, então o header nunca é ultrapassado pelo conteúdo. Aqui só
+   ficam os ajustes específicos do módulo. */
+.ctb-relatorios__sel-conta {
+  max-width: 260px;
+  text-overflow: ellipsis;
+}
+
+.ctb-relatorios__body,
+.ctb-view-panel__body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* Sem o gap do `.ctb-panel`, quem dá respiro entre a faixa e o conteúdo é o
+   corpo. `--body-pad` é o token do DESIGN §0.5 para isso. A variante `--table`
+   tem padding próprio logo abaixo. */
+.ctb-view-panel__body:not(.ctb-view-panel__body--table) {
+  padding: var(--body-pad);
+}
+
+.ctb-view-panel__body--table,
+.ctb-relatorios__body {
+  overflow-x: auto;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+  padding: var(--body-pad);
+}
+
+.ctb-relatorios__loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 200px;
+  color: var(--text-secondary);
+  font-size: var(--fs-md);
+}
+
+.ctb-relatorios__body .ctb-demo-table thead th,
+.ctb-view-panel__body .ctb-plano-table thead th,
+.ctb-view-panel__body .ctb-lanc-table--ledger thead th,
+.ctb-view-panel__body .ctb-lanc-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--bg-elevated);
+  box-shadow: 0 1px 0 var(--border-solid);
+}
+
+.ctb-lanc-legenda--razao {
+  margin: 0 0 10px;
+}
+
+.ctb-razao-table {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.ctb-razao-table tbody tr {
+  border-bottom: 1px solid var(--border-solid);
+}
+
+.ctb-razao-table tbody td {
+  border-bottom: none;
+  vertical-align: middle;
+}
+
+.ctb-razao-table th:nth-child(1),
+.ctb-razao-table td:nth-child(1) {
+  width: 4.4rem;
+  padding-right: 4px;
+}
+
+.ctb-razao-table th:nth-child(2),
+.ctb-razao-table td:nth-child(2) {
+  width: 4rem;
+  padding-left: 4px;
+  padding-right: 4px;
+}
+
+.ctb-razao-table th:nth-child(3),
+.ctb-razao-table td:nth-child(3) {
+  width: 10.5rem;
+  padding-left: 4px;
+  padding-right: 6px;
+}
+
+.ctb-razao-table th:nth-child(4),
+.ctb-razao-table td:nth-child(4) {
+  width: auto;
+  padding-right: 6px;
+  word-break: break-word;
+  line-height: 1.3;
+}
+
+.ctb-razao-table th:nth-child(5),
+.ctb-razao-table td:nth-child(5),
+.ctb-razao-table th:nth-child(6),
+.ctb-razao-table td:nth-child(6) {
+  width: 6.75rem;
+  white-space: nowrap;
+  text-align: right;
+  padding-left: 4px;
+  padding-right: 6px;
+}
+
+.ctb-razao-table th:nth-child(7),
+.ctb-razao-table td:nth-child(7) {
+  width: 7.25rem;
+  white-space: nowrap;
+  text-align: right;
+  padding-left: 4px;
+  padding-right: 6px;
+}
+
+.ctb-razao-table .ctb-lanc-conta {
+  max-width: none;
+}
+
+.ctb-razao-comp {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.ctb-razao-zero {
+  color: var(--text-tertiary);
+  font-size: var(--fs-sm);
+}
+
+.ctb-relatorios__tabs {
+  order: 1;
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: nowrap;
+  gap: var(--strip-gap);
+  margin: 0;
+  padding-left: var(--strip-gap);
+  border-left: var(--strip-border);
+}
+
+.ctb-relatorios__filtros {
+  order: 2;
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: nowrap;
+  gap: var(--strip-gap);
+  margin: 0;
+  padding-left: var(--strip-gap);
+  align-items: center;
+  border-left: var(--strip-border);
+}
+
+.ctb-relatorios__filtro {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--strip-gap);
+  font-size: var(--fs-strip-label);
+  color: var(--text-secondary);
+  min-width: 0;
+  white-space: nowrap;
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+
+.ctb-relatorios__filtro .fis-input {
+  width: auto;
+  min-width: calc(var(--ctrl-h) * 4);
+  height: var(--ctrl-h);
+  padding: var(--ctrl-pad);
+  font-size: var(--fs-strip);
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.ctb-relatorios__filtro--wide {
+  flex: 1;
+  min-width: 200px;
+}
+
+.ctb-relatorios__acoes-topo {
+  order: 3;
+  display: flex;
+  flex: 0 0 auto;
+  gap: var(--strip-gap);
+  flex-wrap: nowrap;
+  align-items: center;
+  padding-left: var(--strip-gap);
+  border-left: var(--strip-border);
+}
+
+.ctb-relatorios__modelo {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: var(--strip-gap);
+}
+
+.ctb-relatorios__chrome .fis-btn {
+  flex: 0 0 auto;
+  min-height: var(--ctrl-h);
+  padding: var(--ctrl-pad);
+  white-space: nowrap;
+  font-size: var(--fs-strip);
+}
+
+/* ── Documento (igual à Reforma) ─────────────────────────────────────────
+   A visualização padrão é o documento em HTML. O PDF real ocupa o mesmo
+   palco centralizado quando o usuário alterna para "Preview PDF". */
+.ctb-pdf-stage {
+  overflow-y: auto;
+}
+
+.ctb-pdf-frame {
+  display: block;
+  flex: 0 0 auto;
+  width: 100%;
+  max-width: 230mm;
+  margin: 0 auto;
+  min-height: 0;
+  border: 0;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.12);
+}
+
+/* Tela HTML: componente nativo da plataforma, sem aparência de papel/PDF. */
+.ctb-relatorios__tela-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border-solid);
+}
+
+.ctb-relatorios__tela-head h3,
+.ctb-relatorios__tela-head p {
+  margin: 0;
+}
+
+.ctb-relatorios__tela-head h3 {
+  color: var(--text-primary);
+  font-size: var(--fs-md);
+  font-weight: 700;
+}
+
+.ctb-relatorios__tela-head p,
+.ctb-relatorios__tela-head span {
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+}
+
+.ctb-relatorios__resultado {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  margin: 0 0 12px;
+  padding: 8px 10px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius);
+  background: var(--bg-inset);
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.ctb-valor {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  font-weight: 650;
+}
+
+.ctb-valor--positivo {
+  color: var(--success);
+}
+
+.ctb-valor--negativo {
+  color: var(--error);
+}
+
+.ctb-valor--zero,
+.ctb-valor--debito,
+.ctb-valor--credito {
+  color: var(--text-secondary);
+}
+
+.ctb-valor--saldo {
+  color: var(--text-primary);
+}
+
+.ctb-valor--invertido {
+  color: var(--warning);
+}
+
+.ctb-relatorios__body .ctb-demo-table,
+.ctb-relatorios__body .ctb-lanc-table {
+  width: 100%;
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  line-height: 1.4;
+}
+
+.ctb-relatorios__body .ctb-demo-table th,
+.ctb-relatorios__body .ctb-lanc-table th {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.ctb-relatorios__body .ctb-demo-table td,
+.ctb-relatorios__body .ctb-lanc-table td {
+  padding-top: 7px;
+  padding-bottom: 7px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.ctb-relatorios__body .ctb-demo-table th:first-child,
+.ctb-relatorios__body .ctb-demo-table th:nth-child(2),
+.ctb-relatorios__body .ctb-demo-table td:first-child,
+.ctb-relatorios__body .ctb-demo-table td.ctb-demo-desc,
+.ctb-relatorios__body .ctb-demo-table td.ctb-plano-codigo,
+.ctb-relatorios__body .ctb-lanc-table th:first-child,
+.ctb-relatorios__body .ctb-lanc-table th:nth-child(2),
+.ctb-relatorios__body .ctb-lanc-table td:first-child,
+.ctb-relatorios__body .ctb-lanc-table td:nth-child(2) {
+  text-align: left;
+}
+
+.ctb-relatorios__body .ctb-demo-table tbody td:not(.ctb-demo-desc) {
+  white-space: nowrap;
+}
+
+.ctb-relatorios__body .ctb-demo-table tbody tr {
+  transition: background-color 120ms ease;
+}
+
+.ctb-relatorios__body .ctb-demo-table tbody tr.ctb-demo-row--analitica:nth-child(even) td {
+  background: var(--bg-inset);
+}
+
+.ctb-relatorios__body .ctb-demo-table tbody tr:hover td {
+  background: var(--bg-elevated);
+}
+
+.ctb-relatorios__body .ctb-demo-table tr[class*='ctb-demo-row--nivel-'] .ctb-demo-desc {
+  position: relative;
+  padding-left: calc(10px + var(--ctb-tree-depth, 0) * 16px);
+}
+
+.ctb-relatorios__body .ctb-demo-table tr[class*='ctb-demo-row--nivel-']:not(.ctb-demo-row--nivel-1) .ctb-demo-desc::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(3px + var(--ctb-tree-depth, 0) * 16px);
+  border-left: 1px solid var(--border-solid);
+}
+
+.ctb-relatorios__body .ctb-demo-table tr[class*='ctb-demo-row--nivel-']:not(.ctb-demo-row--nivel-1) .ctb-demo-desc::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: calc(3px + var(--ctb-tree-depth, 0) * 16px);
+  width: 7px;
+  border-top: 1px solid var(--border-solid);
+}
+
+.ctb-relatorios__body .ctb-demo-table tr.ctb-demo-row--sint td {
+  background: var(--accent-soft);
+  font-weight: 700;
+}
+
+.ctb-relatorios__body .ctb-demo-table tr.ctb-demo-row--nivel-1 td {
+  color: var(--accent-text);
+  font-weight: 800;
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.ctb-relatorios__body .ctb-demo-table tr.ctb-demo-row--analitica .ctb-demo-desc {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.ctb-relatorio-resumo {
+  margin-top: 20px;
+}
+
+.ctb-demo-table--dominio .ctb-demo-desc {
+  max-width: 280px;
+}
+
+.ctb-relatorios__periodo {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  margin: 0 0 10px;
+}
+
+.ctb-relatorios__totais {
+  display: flex;
+  gap: 24px;
+  margin-top: 12px;
+  font-size: var(--fs-md);
+}
+
+.ctb-demo-table {
+  font-size: var(--fs-sm);
+}
+
+.ctb-demo-table .ctb-demo-desc,
+.ctb-demo-dre--conta td:first-child,
+.ctb-demo-table td:nth-child(2),
+.ctb-demo-table--dominio td:nth-child(3) {
+  white-space: normal;
+  word-break: break-word;
+  line-height: 1.35;
+  max-width: 420px;
+}
+
+.ctb-balanco-secao {
+  margin-bottom: 20px;
+}
+
+.ctb-balanco-2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .ctb-balanco-2col {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ctb-relatorios__diff {
+  color: var(--warning);
+  display: block;
+  margin-top: 6px;
+  font-size: var(--fs-sm);
+}
+
+.ctb-demo-row--sint {
+  font-weight: 600;
+  background: rgba(191, 161, 74, 0.06);
+}
+
+.ctb-demo-dre--grupo td {
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: var(--fs-sm);
+  padding-top: 0.62rem;
+  padding-bottom: 0.62rem;
+  color: var(--accent-text);
+  background: var(--accent-soft);
+  border-top: 1px solid var(--border-solid);
+}
+
+.ctb-demo-dre--grupo + .ctb-demo-dre--grupo td {
+  border-top-color: var(--border-solid);
+}
+
+.ctb-demo-dre--conta td {
+  background: var(--bg-card);
+}
+
+.ctb-demo-dre--conta .ctb-demo-desc {
+  padding-left: calc(1rem + var(--ctb-dre-depth, 0) * 0.75rem);
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.ctb-demo-dre--grupo .ctb-demo-desc,
+.ctb-demo-dre--subtotal .ctb-demo-desc,
+.ctb-demo-dre--total .ctb-demo-desc,
+.ctb-demo-dre--info .ctb-demo-desc {
+  padding-left: calc(0.5rem + var(--ctb-dre-depth, 0) * 0.75rem);
+}
+
+/* Mesma assinatura do Balanço: a barra vertical marca somente o começo da
+   hierarquia, sem desenhar uma coluna artificial em cada célula. */
+.ctb-demo-dre--nivel-1 > td:first-child {
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.ctb-demo-dre--nivel-1 > td {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font-weight: 800;
+}
+
+.ctb-demo-dre--nivel-2.ctb-demo-dre--grupo > td {
+  background: color-mix(in srgb, var(--accent) 5%, var(--bg-card));
+}
+
+.ctb-demo-dre--subtotal td {
+  font-weight: 650;
+  background: var(--bg-inset);
+  border-top: 1px solid var(--border-solid);
+}
+
+.ctb-demo-dre--destaque td {
+  font-weight: 700;
+  background: var(--accent-soft);
+  border-top: 1px solid var(--accent-border);
+  border-bottom: 1px solid var(--accent-border);
+}
+
+.ctb-demo-dre--destaque td:first-child,
+.ctb-demo-dre--total td:first-child {
+  color: var(--accent-text);
+}
+
+.ctb-demo-dre--total td {
+  padding-top: 0.7rem;
+  padding-bottom: 0.7rem;
+  font-size: var(--fs-sm);
+  font-weight: 800;
+  background: var(--accent-soft);
+  border-top: 1px solid var(--accent-border);
+}
+
+.ctb-demo-dre--info td {
+  color: var(--text-tertiary);
+  font-style: italic;
+}
+
+.ctb-conta-inline {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  padding: 8px 0 0;
+}
+
+.ctb-conta-inline strong {
+  color: var(--text-primary);
+}
+
+.ctb-conta-inline__hint {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.ctb-conta-card {
+  margin-top: 0;
+}
+
+.ctb-conta-card__actions {
+  margin-top: 12px;
+}
+
+.ctb-loading {
+  margin: 0 0 8px;
+}
+
+/* Layout fixo em todas as abas do módulo */
+.app-main:has(.ctb-page-split) {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  padding: 16px 20px;
+  padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+}
+
+.app-main:has(.ctb-page-split) > .ctb-page.fis-page--wide {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 8px 0 0;
+}
+
+.app-main:has(.ctb-page-split) .fis-header {
+  flex-shrink: 0;
+  margin-bottom: 8px;
+}
+
+.ctb-page .ctr-split.ctb-page-split {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  align-items: stretch;
+  gap: 14px;
+  width: 100%;
+}
+
+.ctr-rail.ctb-rail {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  max-height: none;
+  overflow: hidden;
+  position: relative;
+  top: auto;
+  flex-shrink: 0;
+}
+
+.ctb-rail .ctr-rail__chrome,
+.ctb-rail .ctr-legenda {
+  flex-shrink: 0;
+}
+
+.ctb-rail .ctr-rail__lista {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 2px;
+}
+
+.ctb-work-panel {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.ctb-work-panel--empty {
+  overflow: hidden;
+}
+
+.ctb-work-chrome {
+  flex-shrink: 0;
+  padding-bottom: 4px;
+  border-bottom: var(--strip-border);
+  margin-bottom: 8px;
+  background: var(--bg-main);
+  z-index: 3;
+}
+
+.ctb-work-chrome .sn-tabs {
+  margin-bottom: 0;
+}
+
+.ctb-work-area:not(.ctb-work-area--loading) {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding-right: 4px;
+  padding-bottom: 0;
+}
+
+.ctb-view-active {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.ctb-scroll-y {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(191, 161, 74, 0.4) rgba(255, 255, 255, 0.04);
+}
+
+.ctb-scroll-y::-webkit-scrollbar {
+  width: 3px;
+}
+
+.ctb-scroll-y::-webkit-scrollbar-thumb {
+  background: rgba(191, 161, 74, 0.28);
+  border-radius: 999px;
+}
+
+/* Painel ativo de cada aba — chrome fixo + corpo rolável */
+.ctb-view-panel {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding-bottom: 0;
+}
+
+.ctb-relatorios.ctb-view-panel {
+  flex: 1;
+  min-height: 0;
+}
+
+.ctb-view-panel__body {
+  padding-top: 10px;
+}
+
+.ctb-panel__toolbar {
+  flex-shrink: 0;
+}
+
+.ctb-lanc-legenda {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 4px 0 10px;
+  font-size: var(--fs-sm);
+}
+
+.ctb-lanc-legenda__item--entrada {
+  color: var(--success);
+}
+
+.ctb-lanc-legenda__item--saida {
+  color: var(--error);
+}
+
+.ctb-lanc-legenda__nota {
+  color: var(--text-tertiary);
+  margin-left: auto;
+}
+
+.ctb-lanc-table--ledger {
+  margin: 0;
+}
+
+.ctb-lanc-table--ledger tbody tr {
+  border-bottom: 1px solid var(--border-solid);
+}
+
+.ctb-lanc-table--ledger tbody td {
+  border-bottom: none;
+  vertical-align: middle;
+}
+
+.ctb-lanc-table--ledger td:last-child,
+.ctb-lanc-table--ledger th:last-child {
+  text-align: right;
+  font-variant-numeric: normal;
+  white-space: nowrap;
+}
+
+.ctb-lanc-table--ledger .ctb-lanc-acoes {
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.ctb-lanc-row--entrada {
+  background: color-mix(in srgb, var(--success) 7%, transparent);
+  box-shadow: inset 3px 0 0 var(--success);
+}
+
+.ctb-lanc-row--saida {
+  background: color-mix(in srgb, var(--error) 7%, transparent);
+  box-shadow: inset 3px 0 0 var(--error);
+}
+
+.ctb-lanc-row--debito,
+.ctb-lanc-row--credito,
+.ctb-lanc-row--misto,
+.ctb-lanc-row--neutro {
+  box-shadow: inset 3px 0 0 var(--border-solid);
+}
+
+.ctb-date-badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-primary);
+  background: rgba(191, 161, 74, 0.12);
+  border: 1px solid rgba(191, 161, 74, 0.35);
+}
+
+.ctb-lanc-conta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  line-height: 1.25;
+  max-width: 220px;
+}
+
+.ctb-lanc-conta__nome {
+  font-size: var(--fs-sm);
+  color: var(--text-primary);
+  word-break: break-word;
+}
+
+.ctb-lanc-conta__cod {
+  font-size: var(--fs-xs);
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.ctb-lanc-valor {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.ctb-lanc-valor--entrada {
+  color: var(--success);
+}
+
+.ctb-lanc-valor--saida {
+  color: var(--error);
+}
+
+.ctb-lanc-valor--neutro {
+  color: var(--text-primary);
+}
+
+.ctb-lanc-valor--debito,
+.ctb-lanc-valor--credito {
+  color: var(--text-secondary);
+}
+
+.ctb-col-acoes {
+  width: 88px;
+}
+
+.ctb-work-area--loading {
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Loading centralizado — ver HubLoadingCentro + .ui-loading-centro em globals.css */
+
+
+.ctb-integ-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 20px;
+  margin-bottom: 14px;
+  padding: 10px 12px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+}
+
+.ctb-integ-header__identity {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  min-width: 0;
+}
+
+.ctb-integ-header .ctb-panel__title {
+  margin: 0;
+}
+
+.ctb-integ-header__periodo,
+.ctb-integ-header__regime {
+  padding-left: 12px;
+  border-left: 1px solid var(--border-solid);
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ctb-integ-header__periodo {
+  color: var(--accent);
+}
+
+.ctb-integ-modo__btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ctb-integ-passos {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@media (max-width: 760px) {
+  .ctb-integ-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+.ctb-integ-passo {
+  padding: 14px 16px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+  border-left-width: 4px;
+}
+
+.ctb-integ-passo--receitas { border-left-color: #15803d; }
+.ctb-integ-passo--entradas { border-left-color: #2563eb; }
+.ctb-integ-passo--das { border-left-color: #b45309; }
+.ctb-integ-passo--prolabore { border-left-color: #7e22ce; }
+.ctb-integ-passo--despesas { border-left-color: var(--accent); }
+
+.ctb-integ-passo__acoes > .fis-btn,
+.ctb-integ-passo__acao > .fis-btn {
+  min-width: 132px;
+  justify-content: center;
+}
+
+.ctb-integ-passo__acao {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.ctb-integ-matriz {
+  overflow: hidden;
+  border: 1px solid var(--border-solid);
+  border-radius: 8px;
+}
+
+.ctb-integ-matriz__head,
+.ctb-integ-matriz__row {
+  display: grid;
+  grid-template-columns: minmax(190px, 1.25fr) minmax(100px, .5fr) minmax(130px, .65fr) minmax(180px, .8fr) 148px;
+  gap: 10px;
+  align-items: center;
+  padding: 8px 10px;
+}
+
+.ctb-integ-matriz__head {
+  background: var(--bg-soft);
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+
+.ctb-integ-matriz__row {
+  min-height: 42px;
+  border-top: 1px solid var(--border-solid);
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  position: relative;
+  transition: background-color .18s ease, box-shadow .18s ease, color .18s ease;
+}
+
+.ctb-integ-matriz__row--disponivel {
+  background: color-mix(in srgb, var(--accent) 12%, var(--bg-card));
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+.ctb-integ-matriz__row--disponivel > * {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  justify-content: center;
+  border-left: 3px solid color-mix(in srgb, var(--accent) 78%, transparent);
+  padding-left: 10px;
+}
+.ctb-integ-matriz__row--disponivel > strong,
+.ctb-integ-matriz__row--disponivel .ctb-integ-matriz__metric > span {
+  color: var(--accent);
+  font-weight: 700;
+}
+.ctb-integ-matriz__row--concluida {
+  background: color-mix(in srgb, var(--success) 8%, var(--bg-card));
+  box-shadow: inset 3px 0 0 var(--success);
+}
+.ctb-integ-matriz__row--concluida > * {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  justify-content: center;
+  border-left: 3px solid color-mix(in srgb, var(--success) 62%, transparent);
+  padding-left: 10px;
+}
+.ctb-integ-matriz__row--concluida > strong,
+.ctb-integ-matriz__row--concluida .ctb-integ-matriz__metric > span {
+  color: var(--success);
+  font-weight: 700;
+}
+.ctb-integ-matriz__row--total {
+  min-height: 48px;
+  border-top: 2px solid color-mix(in srgb, var(--accent) 55%, var(--border-solid));
+  background: color-mix(in srgb, var(--accent) 6%, var(--bg-soft));
+  font-weight: 700;
+}
+.ctb-integ-matriz__row--total.ctb-integ-matriz__row--disponivel {
+  background: color-mix(in srgb, var(--accent) 16%, var(--bg-card));
+}
+.ctb-integ-matriz__row--total.ctb-integ-matriz__row--concluida {
+  background: color-mix(in srgb, var(--success) 11%, var(--bg-card));
+}
+.ctb-integ-matriz__row--rodando {
+  background: color-mix(in srgb, var(--accent) 12%, var(--bg-card));
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+.ctb-integ-matriz__row--vazia { color: var(--text-secondary); }
+.ctb-integ-matriz__row--destaque:not(.ctb-integ-matriz__row--disponivel):not(.ctb-integ-matriz__row--concluida) {
+  background: color-mix(in srgb, var(--accent) 5%, transparent);
+}
+.ctb-integ-matriz__metric {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-variant-numeric: tabular-nums;
+}
+.ctb-integ-matriz__metric small {
+  color: var(--text-muted);
+  font-size: var(--fs-xs);
+  font-weight: 400;
+}
+.ctb-integ-matriz__ok { color: var(--success); font-weight: 600; }
+.ctb-integ-matriz__pendente { color: var(--warning); font-weight: 600; }
+.ctb-integ-matriz__vazio { color: var(--text-muted); }
+.ctb-integ-matriz__acao { display: flex; align-items: center; gap: 8px; justify-content: flex-end; }
+.ctb-integ-matriz__progresso {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+}
+.ctb-integ-matriz__progresso > span {
+  display: block;
+  width: 38%;
+  height: 100%;
+  background: var(--accent);
+  animation: ctb-integ-linha-progresso 1.05s ease-in-out infinite;
+}
+@keyframes ctb-integ-linha-progresso {
+  from { transform: translateX(-110%); }
+  to { transform: translateX(290%); }
+}
+.ctb-integ-matriz__total { margin-left: auto; color: var(--text-primary); font-size: var(--fs-sm); white-space: nowrap; }
+.ctb-integ-passo__head-copy { min-width: 0; }
+.ctb-integ-passo__head-actions {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--strip-gap);
+}
+.ctb-integ-passo__head-actions .ctb-integ-matriz__total { margin-left: 0; }
+
+.ctb-integ-matriz .fis-btn {
+  width: 132px;
+  min-width: 132px;
+  min-height: 30px;
+  padding: 4px 9px;
+  font-size: var(--fs-xs);
+  justify-content: center;
+}
+
+@media (max-width: 760px) {
+  .ctb-integ-matriz__head { display: none; }
+  .ctb-integ-matriz__row { grid-template-columns: 1fr auto; }
+  .ctb-integ-matriz__row > span:nth-child(2),
+  .ctb-integ-matriz__row > span:nth-child(3),
+  .ctb-integ-matriz__row > span:nth-child(4) { grid-column: 1; }
+  .ctb-integ-matriz__acao { grid-column: 2; grid-row: 1 / span 4; }
+  .ctb-integ-matriz__total { white-space: normal; text-align: right; }
+  .ctb-integ-passo__head-actions { align-items: flex-end; flex-direction: column; }
+}
+
+.ctb-integ-estimativa-info {
+  margin: 2px 0 10px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: rgba(251, 191, 36, 0.08);
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.ctb-integ-passo__head {
+  display: flex;
+  gap: var(--card-head-gap);
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.ctb-integ-passo__num {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: var(--accent);
+  background: rgba(191, 161, 74, 0.15);
+  border: 1px solid rgba(191, 161, 74, 0.35);
+}
+
+.ctb-integ-passo__titulo {
+  margin: 0 0 4px;
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ctb-integ-passo__desc {
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.ctb-integ-passo__fonte {
+  margin: 0 0 10px;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.ctb-integ-passo__fonte-label {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ctb-integ-passo__fonte a {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.ctb-integ-passo__status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.ctb-integ-passo__pill {
+  font-size: var(--fs-sm);
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border-solid);
+  color: var(--text-secondary);
+}
+
+.ctb-integ-passo__pill--ok {
+  border-color: rgba(34, 197, 94, 0.4);
+  color: var(--success);
+  background: rgba(34, 197, 94, 0.08);
+}
+
+.ctb-integ-passo__pill--pend {
+  border-color: rgba(251, 191, 36, 0.35);
+  color: var(--warning);
+  background: rgba(251, 191, 36, 0.06);
+}
+
+.ctb-integ-impostos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.75rem;
+  margin: 0.35rem 0 0.5rem;
+  padding: 0;
+  list-style: none;
+  font-size: var(--fs-sm);
+}
+
+.ctb-integ-impostos li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  background: var(--fis-surface-2, rgba(255, 255, 255, 0.04));
+}
+
+.ctb-integ-impostos strong {
+  font-weight: 600;
+}
+
+.ctb-integ-passo__aviso {
+  margin: 0 0 10px;
+  font-size: var(--fs-sm);
+  color: var(--warning);
+  line-height: 1.4;
+}
+
+.ctb-integ-passo__aviso a {
+  color: var(--accent);
+}
+
+.ctb-integ-passo__acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+@media (max-width: 720px) {
+  .ctb-integ-passo__acao,
+  .ctb-integ-passo__acao > .fis-btn {
+    width: 100%;
+  }
+}
+
+.ctb-integ-rodape {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-solid);
+}
+
+.ctb-integ-guia {
+  margin: 0;
+  padding-left: 1.2rem;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.ctb-integ-resumo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+  margin: 12px 0 16px;
+}
+
+.ctb-integ-resumo__bloco {
+  padding: 12px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+}
+
+.ctb-integ-resumo__bloco--ano {
+  border-color: rgba(191, 161, 74, 0.28);
+}
+
+.ctb-integ-resumo__titulo {
+  display: block;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.ctb-kpi-row--compact {
+  margin-bottom: 0;
+}
+
+.ctb-integ-acoes {
+  flex-wrap: wrap;
+  gap: 8px 10px;
+}
+
+.ctb-sugestao-banco {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-solid);
+  white-space: nowrap;
+}
+
+.ctb-sugestao-conta {
+  min-width: 160px;
+  font-weight: 500;
+}
+
+/* Dois seletores só quando nenhum lado é conhecido. Empilhados eles dobravam
+   a altura do cartão; lado a lado a linha continua uma linha. */
+.ctb-sugestao-dupla {
+  display: flex;
+  gap: 4px;
+  min-width: 0;
+}
+
+.ctb-sugestao-dupla > * {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.ctb-sugestoes-panel {
+  margin: 16px 0 20px;
+  padding: 14px;
+  border: 1px solid rgba(251, 191, 36, 0.35);
+  border-radius: 8px;
+  background: rgba(251, 191, 36, 0.06);
+}
+
+.ctb-sugestoes-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--card-head-gap);
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.ctb-sugestoes-table {
+  border-collapse: collapse;
+}
+
+.ctb-sugestoes-table tbody tr {
+  border-bottom: 1px solid var(--border-solid);
+}
+
+.ctb-sugestoes-table tbody td {
+  border-bottom: none;
+  vertical-align: middle;
+}
+
+.ctb-sugestoes-table .fis-input--table {
+  min-width: 180px;
+  max-width: 280px;
+  font-size: var(--fs-sm);
+}
+
+.ctb-sugestoes-table td:nth-child(4),
+.ctb-sugestoes-table td:nth-child(5) {
+  min-width: 200px;
+}
+
+.ctb-sugestoes-table td:last-child {
+  text-align: right;
+  font-variant-numeric: normal;
+  vertical-align: middle;
+}
+
+.ctb-sugestoes-table .ctb-lanc-acoes {
+  justify-content: flex-end;
+  align-items: center;
+  height: 100%;
+}
+
+.ctb-desc-simples {
+  font-size: var(--fs-sm);
+  color: var(--text-primary);
+  cursor: default;
+}
+
+.ctb-desc-simples--hint {
+  border-bottom: 1px dotted var(--text-tertiary);
+}
+
+/* Duas linhas e reticências — o texto inteiro fica no `title`. Solto, um
+   motivo longo esticava o cartão para cinco linhas de altura. */
+.ctb-sugestao-motivo {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: var(--fs-xs);
+  line-height: 1.3;
+  color: var(--text-tertiary);
+}
+
+.ctb-sugestao-motivo--warn {
+  color: var(--warning);
+  font-weight: 600;
+}
+
+.ctb-sugestao-ia {
+  display: block;
+  max-width: 34rem;
+  margin-top: 4px;
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+  line-height: 1.35;
+  white-space: normal;
+}
+
+.ctb-sugestao-row--nota {
+  background: rgba(251, 191, 36, 0.04);
+}
+
+/* Plano de contas — hierarquia sintética / analítica */
+.ctb-plano-table {
+  margin-top: 4px;
+}
+
+.ctb-plano-row--sint {
+  background: rgba(191, 161, 74, 0.04);
+}
+
+.ctb-plano-row--sint .ctb-plano-codigo,
+.ctb-plano-row--sint .ctb-plano-desc {
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.02em;
+}
+
+.ctb-plano-row--anal .ctb-plano-desc {
+  color: var(--text-primary);
+  font-weight: 400;
+}
+
+.ctb-plano-row--subconta:hover {
+  background: rgba(59, 130, 246, 0.04);
+}
+
+.ctb-plano-row--editing {
+  background: rgba(191, 161, 74, 0.06);
+}
+
+.ctb-plano-nome {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: default;
+}
+
+.ctb-plano-nome--editavel {
+  cursor: pointer;
+}
+
+.ctb-plano-nome--editavel:hover {
+  color: var(--info);
+  text-decoration: underline dotted rgba(147, 197, 253, 0.6);
+  text-underline-offset: 3px;
+}
+
+.ctb-plano-edit-wrap {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  max-width: 100%;
+}
+
+.ctb-plano-edit-input {
+  flex: 1;
+  min-width: 120px;
+}
+
+.ctb-plano-edit-icon {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 1px solid rgba(191, 161, 74, 0.35);
+  border-radius: 6px;
+  background: rgba(191, 161, 74, 0.12);
+  color: var(--accent);
+  font-size: var(--fs-md);
+  line-height: 1;
+  cursor: pointer;
+}
+
+.ctb-plano-edit-icon:hover:not(:disabled) {
+  background: rgba(191, 161, 74, 0.22);
+}
+
+.ctb-plano-edit-icon--cancel {
+  border-color: var(--border-solid);
+  background: transparent;
+  color: var(--text-secondary);
+}
+
+.ctb-plano-edit-icon--cancel:hover {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.ctb-plano-aviso-hint {
+  display: block;
+  margin-top: 4px;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.ctb-plano-codigo {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.ctb-plano-badge {
+  display: inline-block;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--border-solid);
+  color: var(--text-secondary);
+}
+
+.ctb-plano-badge--sint {
+  border-color: rgba(191, 161, 74, 0.45);
+  color: var(--accent);
+  background: rgba(191, 161, 74, 0.08);
+}
+
+.ctb-plano-badge--anal {
+  border-color: rgba(96, 165, 250, 0.35);
+  color: var(--info);
+  background: rgba(59, 130, 246, 0.08);
+}
+
+.ctb-plano-form {
+  display: grid;
+  gap: 10px;
+  max-width: 520px;
+  margin-bottom: 8px;
+}
+
+.ctb-plano-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.ctb-lanc-busca {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin: 12px 0 16px;
+  max-width: 420px;
+}
+
+.ctb-lanc-busca .fis-input {
+  flex: 1;
+}
+
+/* A célula continua sendo célula: `display: flex` num `<td>` tira ele do
+   layout de tabela e ele para de esticar até a altura da linha — sobrava um
+   retângulo sem fundo embaixo do botão, que na tela lia como linha quebrada.
+   O arranjo dos botões vai no conteúdo, com `inline-flex`. */
+.ctb-lanc-acoes {
+  white-space: nowrap;
+  text-align: right;
+  vertical-align: middle;
+}
+
+.ctb-lanc-acoes > button,
+.ctb-lanc-acoes > .fis-btn {
+  vertical-align: middle;
+}
+
+.ctb-lanc-acoes > button + button,
+.ctb-lanc-acoes > .fis-btn + .fis-btn {
+  margin-left: 6px;
+}
+
+.ctb-lanc-row--edit td {
+  vertical-align: middle;
+}
+
+.fis-input--table {
+  width: 100%;
+  min-width: 88px;
+  padding: 4px 8px;
+  font-size: var(--fs-sm);
+}
+
+.ctb-plano-aviso {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-solid);
+  background: rgba(59, 130, 246, 0.06);
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+}
+.ctb-relatorio-observacao {
+  display: block;
+  margin-top: 3px;
+  color: var(--text-tertiary);
+  font-size: 0.72rem;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+/* ============================================================
+   ORIGEM DO LANÇAMENTO
+   Clicar na linha do razão abre a auditoria abaixo: documento
+   de origem, partidas, trilha do lote e títulos vinculados.
+   Só tokens — Premium, Escuro e Claro.
+   ============================================================ */
+
+.ctb-lanc-row--clicavel {
+  cursor: pointer;
+  transition: background 0.14s ease;
+}
+
+.ctb-lanc-row--clicavel:hover > td {
+  background: var(--bg-inset);
+}
+
+.ctb-lanc-row--aberta > td {
+  background: var(--accent-soft);
+}
+
+.ctb-lanc-caret {
+  display: inline-block;
+  width: 0.85em;
+  margin-right: 0.35rem;
+  color: var(--text-tertiary);
+  font-size: 0.7rem;
+  transition: color 0.14s ease;
+}
+
+.ctb-lanc-row--aberta .ctb-lanc-caret {
+  color: var(--accent-text);
+}
+
+/* O painel ocupa a única célula da linha, então casa com `td:last-child` do
+   ledger e herdaria alinhamento à direita e nowrap — que cortam os valores.
+   O seletor precisa superar aquela especificidade (0,2,1). */
+.ctb-lanc-table--ledger tbody .ctb-origem-row > td {
+  padding: 0;
+  background: var(--bg-inset);
+  border-bottom: 1px solid var(--border-solid);
+  text-align: left;
+  white-space: normal;
+}
+
+.ctb-origem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding: 0.9rem 1rem 1.1rem;
+  border-left: 3px solid var(--accent);
+  animation: ctb-origem-abre 0.16s ease-out;
+}
+
+@keyframes ctb-origem-abre {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.ctb-origem__estado {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.ctb-origem__estado--erro {
+  color: var(--error);
+}
+
+/* ---- avisos ---- */
+
+.ctb-origem-avisos {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.ctb-origem-aviso {
+  margin: 0;
+  padding: 0.45rem 0.65rem;
+  border-radius: var(--radius);
+  border-left: 3px solid var(--text-tertiary);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  line-height: 1.35;
+}
+
+.ctb-origem-aviso--alerta {
+  border-left-color: var(--warning);
+  color: var(--text-primary);
+}
+
+.ctb-origem-aviso--erro {
+  border-left-color: var(--error);
+  color: var(--text-primary);
+}
+
+.ctb-origem-aviso--info {
+  border-left-color: var(--info);
+}
+
+/* ---- abas do detalhe ----
+   Antes eram cards soltos lado a lado: cada um com borda própria, alturas
+   diferentes, e o olho não sabia em que ordem ler. Agora é uma aba por
+   assunto (lançamento, documento, título, auditoria) e os dados descem em
+   sequência dentro dela — que é como se lê um registro contábil. */
+
+.ctb-origem-abas {
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+  border-bottom: 1px solid var(--border-solid);
+  margin-bottom: 0.75rem;
+}
+
+.ctb-origem-aba {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.4rem 0.75rem;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  background: transparent;
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color 0.14s ease, border-color 0.14s ease;
+}
+
+.ctb-origem-aba:hover {
+  color: var(--text-secondary);
+}
+
+.ctb-origem-aba--ativa {
+  color: var(--accent-text);
+  border-bottom-color: var(--accent-text);
+}
+
+.ctb-origem-aba__n {
+  padding: 0 0.3rem;
+  border-radius: 999px;
+  background: var(--bg-inset);
+  color: var(--text-tertiary);
+  font-size: 0.62rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.ctb-origem-aba--ativa .ctb-origem-aba__n {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+/* O status do lançamento não é aba: vale para o registro inteiro. */
+.ctb-origem-abas__selo {
+  margin-left: auto;
+  padding-bottom: 0.3rem;
+}
+
+.ctb-origem-painel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* Dados em sequência, duas colunas quando cabe — a leitura continua de cima
+   para baixo dentro de cada coluna. */
+.ctb-origem-dados {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 0.25rem 1.5rem;
+  align-content: start;
+}
+
+.ctb-origem-secao {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.ctb-origem-secao__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--border-solid);
+}
+
+.ctb-origem-secao__titulo {
+  margin: 0;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+}
+
+.ctb-origem-titulos {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* ---- grade de blocos (ainda usada fora do painel de origem) ---- */
+
+.ctb-origem-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(268px, 1fr));
+  gap: 0.7rem;
+  align-items: start;
+}
+
+.ctb-origem-bloco {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+  min-width: 0;
+}
+
+.ctb-origem-bloco__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border-solid);
+}
+
+.ctb-origem-bloco__titulo {
+  margin: 0;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+}
+
+/* ---- linha rótulo/valor ---- */
+
+.ctb-origem-linha {
+  display: grid;
+  grid-template-columns: minmax(86px, 34%) 1fr;
+  gap: 0.5rem;
+  align-items: baseline;
+  font-size: var(--fs-sm);
+  line-height: 1.4;
+}
+
+.ctb-origem-linha__rotulo {
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+}
+
+.ctb-origem-linha__valor {
+  color: var(--text-primary);
+  overflow-wrap: anywhere;
+}
+
+.ctb-origem-chave {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.68rem;
+  color: var(--text-secondary);
+  overflow-wrap: anywhere;
+}
+
+/* ---- selos ---- */
+
+.ctb-origem-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.1rem 0.42rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-solid);
+  background: var(--bg-inset);
+  color: var(--text-secondary);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.ctb-origem-badge--postado,
+.ctb-origem-badge--baixado {
+  border-color: var(--success);
+  color: var(--success);
+}
+
+.ctb-origem-badge--aberto,
+.ctb-origem-badge--parcial,
+.ctb-origem-badge--rascunho {
+  border-color: var(--warning);
+  color: var(--warning);
+}
+
+.ctb-origem-badge--estornado,
+.ctb-origem-badge--cancelado,
+.ctb-origem-badge--vencido {
+  border-color: var(--error);
+  color: var(--error);
+}
+
+/* ---- tabelas internas ---- */
+
+.ctb-origem-tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-sm);
+}
+
+/* Partidas contábeis não precisam ocupar toda a largura do painel. Manter as
+   duas colunas monetárias fixas e próximas torna D/C comparáveis por linha. */
+.ctb-origem-partidas-scroll {
+  width: min(100%, 980px);
+  overflow-x: auto;
+}
+
+.ctb-origem-tabela--partidas {
+  min-width: 620px;
+  table-layout: fixed;
+}
+
+.ctb-origem-tabela--partidas .ctb-origem-col-valor {
+  width: 150px;
+}
+
+.ctb-origem-baixa-resumo {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  width: min(100%, 980px);
+  margin-bottom: 8px;
+}
+
+.ctb-origem-baixa-resumo > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  padding: 7px 10px;
+  border: 1px solid var(--border-solid);
+  border-radius: 7px;
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+}
+
+.ctb-origem-baixa-resumo__rotulo {
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+}
+
+@media (max-width: 640px) {
+  .ctb-origem-baixa-resumo {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ctb-origem-tabela th {
+  padding: 0.25rem 0.4rem;
+  text-align: left;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+  color: var(--text-tertiary);
+  border-bottom: 1px solid var(--border-solid);
+  white-space: nowrap;
+}
+
+.ctb-origem-tabela td {
+  padding: 0.3rem 0.4rem;
+  border-bottom: 1px solid var(--border-solid);
+  color: var(--text-primary);
+  vertical-align: top;
+}
+
+.ctb-origem-tabela tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.ctb-origem-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.ctb-origem-conta__nome {
+  display: block;
+  color: var(--text-primary);
+}
+
+.ctb-origem-conta__cod {
+  display: block;
+  color: var(--text-tertiary);
+  font-size: 0.68rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.ctb-origem-itens-scroll {
+  max-height: 280px;
+  overflow: auto;
+}
+
+.ctb-origem-tabela--itens .ctb-origem-item__desc {
+  min-width: 180px;
+  max-width: 340px;
+}
+
+/* ---- trilha de eventos ---- */
+
+.ctb-origem-eventos {
+  list-style: none;
+  margin: 0.4rem 0 0;
+  padding: 0 0 0 0.75rem;
+  border-left: 2px solid var(--border-solid);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.ctb-origem-evento {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem;
+  font-size: var(--fs-sm);
+}
+
+.ctb-origem-evento::before {
+  content: '';
+  position: absolute;
+  left: -1.03rem;
+  top: 0.42em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.ctb-origem-evento--estorno::before,
+.ctb-origem-evento--reversao::before {
+  background: var(--error);
+}
+
+.ctb-origem-evento__tipo {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.ctb-origem-evento__quando {
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+  font-variant-numeric: tabular-nums;
+}
+
+.ctb-origem-evento__desc {
+  flex-basis: 100%;
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+}
+
+/* ---- títulos AR/AP ---- */
+
+.ctb-origem-titulo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--border-solid);
+}
+
+.ctb-origem-titulo:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.ctb-origem-titulo__topo {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+}
+
+.ctb-origem-titulo__detalhe,
+.ctb-origem-titulo__baixas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+  font-variant-numeric: tabular-nums;
+}
+
+.ctb-origem-titulo__baixas {
+  color: var(--success);
+}
+
+@media (max-width: 720px) {
+  .ctb-origem-grid,
+  .ctb-origem-dados {
+    grid-template-columns: 1fr;
+  }
+
+  .ctb-origem-linha {
+    grid-template-columns: 1fr;
+    gap: 0.1rem;
+  }
+
+  /* Abas não cabem numa linha em tela estreita: rolam em vez de quebrar. */
+  .ctb-origem-abas {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .ctb-origem-abas::-webkit-scrollbar {
+    display: none;
+  }
+
+  .ctb-origem-aba {
+    white-space: nowrap;
+  }
+}
+
+/* ============================================================
+   FAIXA DE PROCEDÊNCIA + CHIPS DE MÓDULO
+   Cada lançamento vira um par colado: a linha do razão e, sob
+   ela, de onde o fato veio. O par é a unidade visual da lista.
+   ============================================================ */
+
+.ctb-modulo-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 0.75rem;
+}
+
+.ctb-modulo-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-solid);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition: border-color 0.14s ease, color 0.14s ease, background 0.14s ease;
+}
+
+.ctb-modulo-chip:hover {
+  border-color: var(--accent-border);
+  color: var(--text-primary);
+}
+
+.ctb-modulo-chip--ativo {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.ctb-modulo-chip__n {
+  padding: 0 0.3rem;
+  border-radius: 999px;
+  background: var(--bg-inset);
+  color: var(--text-tertiary);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.68rem;
+}
+
+.ctb-modulo-chip--ativo .ctb-modulo-chip__n {
+  background: var(--bg-card);
+  color: var(--accent-text);
+}
+
+/* ---- o par: linha do razão colada à faixa ---- */
+
+/* A linha de cima não fecha borda: quem fecha o par é a faixa.
+   A borda mora no `td` (`.ctb-lanc-table td`), não no `tr` — com
+   `border-collapse: collapse` zerar no `tr` não apaga nada, e a linha
+   aparecia cortando o par no meio. */
+.ctb-lanc-table--ledger tbody tr.ctb-lanc-row--clicavel:has(+ .ctb-proc-row) > td {
+  border-bottom: none;
+}
+
+.ctb-lanc-table--ledger tbody .ctb-proc-row > td {
+  /* Célula única da linha: cai no `td:last-child` do ledger e herdaria
+     alinhamento à direita e nowrap. Mesma armadilha do painel de origem. */
+  text-align: left;
+  white-space: normal;
+  padding: 0 0.75rem 0.5rem;
+  border-bottom: 2px solid var(--border-solid);
+  background: transparent;
+}
+
+/* Aberto, o par vira um bloco só com o painel de origem: borda entre eles
+   partiria o card ao meio. Quem fecha passa a ser o painel. */
+.ctb-lanc-table--ledger tbody .ctb-proc-row:has(+ .ctb-origem-row) > td,
+.ctb-lanc-table--ledger tbody tr.ctb-lanc-row--clicavel:has(+ .ctb-origem-row) > td {
+  border-bottom: none;
+}
+
+.ctb-proc-row {
+  cursor: pointer;
+}
+
+.ctb-proc-row:hover > td .ctb-proc-badge {
+  border-color: rgba(191, 161, 74, 0.7);
+  background: rgba(191, 161, 74, 0.2);
+}
+
+/* ---- a faixa em si ---- */
+
+.ctb-proc-badge {
+  display: inline-flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  padding: 4px 10px;
+  border-radius: 6px;
+  /* Mesmo âmbar do `.ctb-date-badge`, que já é a cor de documento na tela. */
+  background: rgba(191, 161, 74, 0.12);
+  border: 1px solid rgba(191, 161, 74, 0.35);
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  line-height: 1.35;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+
+.ctb-proc-row--aberta > td .ctb-proc-badge {
+  border-color: rgba(191, 161, 74, 0.75);
+  background: rgba(191, 161, 74, 0.22);
+}
+
+.ctb-proc-badge__caret {
+  color: var(--text-tertiary);
+  font-size: 0.7rem;
+}
+
+.ctb-proc-badge__papel {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+  color: var(--text-tertiary);
+}
+
+.ctb-proc-badge__nome {
+  font-weight: 600;
+}
+
+/* Nome recuperado de outra nota do mesmo documento: é dado bom, mas não veio
+   deste XML. Itálico avisa sem gritar. */
+.ctb-proc-badge__nome--inferido {
+  font-style: italic;
+  font-weight: 500;
+}
+
+/* `Consumidor final` é rótulo, não nome de ninguém: não pode ter o mesmo peso
+   visual de uma razão social de verdade. */
+.ctb-proc-badge__nome--rotulo {
+  font-weight: 500;
+  color: var(--text-tertiary);
+}
+
+.ctb-proc-badge__doc {
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.ctb-proc-badge__canal {
+  padding: 0 0.35rem;
+  border-radius: 4px;
+  background: var(--bg-inset);
+  border: 1px solid var(--border-solid);
+  color: var(--text-secondary);
+  font-size: 0.66rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+/* Procedência que não é documento fiscal: âmbar não cabe, é neutra. */
+.ctb-proc-badge--estimado,
+.ctb-proc-badge--sistema,
+.ctb-proc-badge--manual,
+.ctb-proc-badge--declarado,
+.ctb-proc-badge--extrato {
+  background: var(--bg-inset);
+  border-color: var(--border-solid);
+  color: var(--text-secondary);
+}
+
+/* Origem que deveria existir e não existe: isso é defeito, não decoração. */
+.ctb-proc-badge--ausente {
+  background: transparent;
+  border-color: var(--error);
+  border-style: dashed;
+  color: var(--error);
+}
+
+@media (max-width: 720px) {
+  .ctb-proc-badge {
+    gap: 0.3rem;
+  }
+
+  .ctb-proc-badge__papel {
+    flex-basis: 100%;
+  }
+}
+
+/* ============================================================
+   BARRA DE UMA LINHA
+   Header dos módulos: título, filtros, busca e ação na mesma
+   faixa. Só quebra quando a largura realmente não comporta.
+
+/* Os chips carregam o aperto: encolhem antes de qualquer coisa quebrar. */
+.ctb-modulo-chips--inline {
+  margin: 0;
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-x: auto;
+  flex-wrap: nowrap;
+  scrollbar-width: thin;
+}
+
+.ctb-modulo-chips--inline .ctb-modulo-chip {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 900px) {
+}
+
+@media (max-width: 640px) {
+
+}
+
+
+/* ============================================================
+   LOG DO FLUXO
+   O fluxo roda dentro do card: barra de progresso no header e
+   cada passo aparecendo conforme o backend termina. A barra
+   mede passos concluídos — nunca tempo estimado.
+   ============================================================ */
+
+.ctb-fluxo {
+  margin-bottom: 0.9rem;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--border-solid);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+}
+
+.ctb-fluxo--erro {
+  border-left-color: var(--error);
+}
+
+.ctb-fluxo__head {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.ctb-fluxo__titulo {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+  color: var(--text-tertiary);
+}
+
+.ctb-fluxo__contador {
+  font-size: var(--fs-xs);
+  font-variant-numeric: tabular-nums;
+  color: var(--text-secondary);
+}
+
+.ctb-fluxo__fechar {
+  margin-left: auto;
+  border: none;
+  background: transparent;
+  color: var(--text-tertiary);
+  cursor: pointer;
+  font-size: 0.8rem;
+  line-height: 1;
+  padding: 0.15rem 0.3rem;
+}
+
+.ctb-fluxo__fechar:hover {
+  color: var(--text-primary);
+}
+
+.ctb-fluxo__barra {
+  height: 5px;
+  border-radius: 999px;
+  background: var(--bg-inset);
+  overflow: hidden;
+}
+
+.ctb-fluxo__barra-fill {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent);
+  transition: width 0.3s ease;
+}
+
+.ctb-fluxo--erro .ctb-fluxo__barra-fill {
+  background: var(--error);
+}
+
+.ctb-fluxo__passos {
+  list-style: none;
+  margin: 0.6rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.3rem 0.9rem;
+}
+
+.ctb-fluxo__passo {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  font-size: var(--fs-sm);
+  color: var(--text-tertiary);
+  min-width: 0;
+}
+
+.ctb-fluxo__passo--ok {
+  color: var(--text-primary);
+}
+
+.ctb-fluxo__passo--rodando {
+  color: var(--accent-text);
+}
+
+.ctb-fluxo__marca {
+  flex: 0 0 auto;
+  width: 0.9em;
+  text-align: center;
+  font-weight: 700;
+}
+
+.ctb-fluxo__passo--ok .ctb-fluxo__marca {
+  color: var(--success);
+}
+
+.ctb-fluxo__passo--rodando .ctb-fluxo__marca {
+  animation: ctb-fluxo-pulsa 1s ease-in-out infinite;
+}
+
+@keyframes ctb-fluxo-pulsa {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 1; }
+}
+
+.ctb-fluxo__rotulo {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ctb-fluxo__resumo {
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ctb-fluxo__erro {
+  margin: 0.5rem 0 0;
+  color: var(--error);
+  font-size: var(--fs-sm);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ctb-fluxo__passo--rodando .ctb-fluxo__marca { animation: none; }
+  .ctb-fluxo__barra-fill { transition: none; }
+}
+
+/* ============================================================
+   CONTRAPARTE NOS RELATÓRIOS
+   Razão usa a faixa de procedência dos Lançamentos; Balancete,
+   Balanço e DRE abrem a conta por entidade real. Sintético não
+   mostra nada disso — lá a conta é o menor grão.
+   ============================================================ */
+
+/* A faixa é célula única (colSpan), então casa com `.ctb-lanc-table
+   td:last-child` (0,2,1) e herdaria alinhamento à direita. O seletor precisa
+   superar aquela especificidade — mesma armadilha de especificidade. */
+.ctb-lanc-table tbody .ctb-proc-row--relatorio > td {
+  padding: 0.15rem 0.5rem 0.4rem 1.6rem;
+  background: transparent;
+  border-bottom: 1px solid var(--border-solid);
+  text-align: left;
+  white-space: normal;
+}
+
+.ctb-lanc-table tbody .ctb-ent-row > td {
+  padding: 0.15rem 0.5rem 0.2rem 1.9rem;
+  background: transparent;
+  border-bottom: none;
+  text-align: left;
+  white-space: normal;
+}
+
+.ctb-lanc-table tbody .ctb-ent-row:last-of-type > td {
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--border-solid);
+}
+
+.ctb-ent-item {
+  display: inline-flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-size: var(--fs-xs);
+  color: var(--text-secondary);
+}
+
+.ctb-ent-item::before {
+  content: '└';
+  color: var(--text-tertiary);
+  margin-right: 0.1rem;
+}
+
+.ctb-ent-item__nome {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ctb-ent-item__nome--inferido {
+  font-style: italic;
+  font-weight: 500;
+}
+
+.ctb-ent-item__nome--rotulo {
+  font-weight: 500;
+  color: var(--text-tertiary);
+}
+
+/* O documento fica em cinza ao lado do nome: quem confere lê o nome, quem
+   audita confere o CPF/CNPJ. */
+.ctb-ent-item__doc,
+.ctb-ent-item__valor {
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.ctb-ent-item__qtd {
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+  color: var(--text-tertiary);
+}
+
+/* ============================================================
+   BLOCOS DO EXTRATO
+   Três estados separados — A confirmar, Classificados, No razão.
+   Cada um com altura fixa e rolagem própria: um OFX de ano
+   inteiro traz milhares de linhas e a página não pode crescer
+   sem fim.
+   ============================================================ */
+
+.ctb-bloco {
+  margin-bottom: 0.9rem;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+  overflow: hidden;
+}
+
+.ctb-bloco--confirmar { border-left: 3px solid var(--warning); }
+.ctb-bloco--ok        { border-left: 3px solid var(--success); }
+.ctb-bloco--aviso     { border-left: 3px solid var(--warning); }
+.ctb-bloco--neutro    { border-left: 3px solid var(--border-solid); }
+
+.ctb-bloco__head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.6rem 0.8rem;
+  border-bottom: 1px solid var(--border-solid);
+  background: var(--bg-inset);
+}
+
+.ctb-bloco__titulo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.ctb-bloco__contagem {
+  padding: 0.05rem 0.4rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-solid);
+  background: var(--bg-card);
+  font-size: 0.68rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-secondary);
+}
+
+.ctb-bloco__contagem--ok       { border-color: var(--success); color: var(--success); }
+.ctb-bloco__contagem--aviso,
+.ctb-bloco__contagem--confirmar { border-color: var(--warning); color: var(--warning); }
+
+.ctb-bloco__busca {
+  flex: 1 1 200px;
+  min-width: 140px;
+  max-width: 320px;
+}
+
+.ctb-bloco__hint {
+  margin: 0;
+  padding: 0.4rem 0.8rem 0;
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+}
+
+/* A altura fixa é o ponto do bloco — não trocar por `height: auto`.
+   Quem precisa de mais espaço passa `altura` (ex.: o razão, que é a lista
+   principal da aba). O mínimo evita bloco espremido em tela baixa. */
+.ctb-bloco__corpo {
+  max-height: 340px;
+  min-height: 120px;
+  overflow-y: auto;
+  padding: 0 0.3rem 0.3rem;
+}
+
+/* ---- identidade da linha: data · origem · valor · histórico ---- */
+
+
+.ctb-mov-conf {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* O cabeçalho da tabela acompanha a rolagem do bloco. */
+.ctb-bloco__corpo thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--bg-card);
+}
+
+/* ============================================================
+   SELETOR DE CONTA EM JANELA PRÓPRIA
+   O <select> com o plano inteiro montava milhões de <option>.
+   A lista também não pode viver dentro de card/scroll: abre em
+   portal modal, acima da plataforma, com no máximo 60 resultados.
+   ============================================================ */
+
+.ctb-conta-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  padding: 0.25rem 0.45rem;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius);
+  background: var(--bg-inset);
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  cursor: pointer;
+  overflow: hidden;
+  white-space: nowrap;
+  transition: border-color 0.14s ease;
+}
+
+.ctb-conta-btn > span:first-child {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ctb-conta-btn__seta {
+  flex: 0 0 auto;
+  color: var(--text-tertiary);
+  font-size: var(--fs-sm);
+}
+
+.ctb-conta-btn:hover {
+  border-color: var(--accent-border);
+}
+
+.ctb-conta-btn--vazio {
+  color: var(--text-tertiary);
+  font-style: italic;
+}
+
+.ctb-conta-modal {
+  position: fixed;
+  z-index: 10000;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgba(8, 12, 22, 0.62);
+  backdrop-filter: blur(3px);
+}
+
+.ctb-conta-modal__painel {
+  display: flex;
+  flex-direction: column;
+  width: min(760px, calc(100vw - 32px));
+  max-height: min(720px, calc(100vh - 48px));
+  overflow: hidden;
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-lg, 12px);
+  background: var(--bg-card);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.42);
+}
+
+.ctb-conta-modal__header,
+.ctb-conta-modal__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--card-head-gap);
+  padding: var(--card-head-pad);
+  border-bottom: var(--card-head-border);
+  background: var(--bg-inset);
+}
+
+.ctb-conta-modal__titulo,
+.ctb-conta-modal__titulo > strong,
+.ctb-conta-modal__titulo > small {
+  display: block;
+}
+
+.ctb-conta-modal__titulo > strong { color: var(--text-primary); font-size: var(--fs-md); }
+.ctb-conta-modal__titulo > small { margin-top: 2px; color: var(--text-tertiary); font-size: var(--fs-xs); }
+
+.ctb-conta-modal__fechar {
+  display: grid;
+  place-items: center;
+  width: var(--ctrl-h);
+  height: var(--ctrl-h);
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.ctb-conta-modal__busca {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-bottom: 1px solid var(--border-solid);
+}
+
+.ctb-conta-modal__busca > span,
+.ctb-conta-modal__footer > span {
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+  white-space: nowrap;
+}
+
+.ctb-conta-modal__atual {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border-solid);
+  background: var(--accent-soft);
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+}
+
+.ctb-conta-modal__atual > strong { overflow: hidden; color: var(--text-primary); text-overflow: ellipsis; white-space: nowrap; }
+.ctb-conta-modal code { color: var(--text-tertiary); font-family: inherit; font-variant-numeric: tabular-nums; }
+
+.ctb-conta-modal__lista {
+  min-height: 220px;
+  overflow-y: auto;
+  padding: 6px;
+}
+
+.ctb-conta-modal__opcao {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 9px 10px;
+  border: 0;
+  border-bottom: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-primary);
+  text-align: left;
+  cursor: pointer;
+}
+
+.ctb-conta-modal__opcao:hover,
+.ctb-conta-modal__opcao[aria-selected='true'] { background: var(--accent-soft); }
+.ctb-conta-modal__opcao--sped { border: 1px dashed var(--accent-border); }
+.ctb-conta-modal__opcao:disabled { cursor: progress; opacity: 0.7; }
+
+.ctb-conta-modal__opcao-texto { display: flex; flex-direction: column; min-width: 0; gap: 2px; }
+.ctb-conta-modal__opcao-texto > strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: var(--fs-sm); }
+.ctb-conta-modal__opcao-texto > code { font-size: var(--fs-xs); }
+.ctb-conta-modal__opcao-status { color: var(--accent-text); font-size: var(--fs-xs); font-weight: 700; white-space: nowrap; }
+.ctb-conta-modal__vazio { margin: 0; padding: 28px 12px; color: var(--text-tertiary); text-align: center; }
+
+.ctb-conta-modal__footer {
+  border-top: 1px solid var(--border-solid);
+  border-bottom: 0;
+}
+
+@media (max-width: 640px) {
+  .ctb-conta-modal { padding: 8px; }
+  .ctb-conta-modal__painel { width: calc(100vw - 16px); max-height: calc(100vh - 16px); }
+  .ctb-conta-modal__busca { grid-template-columns: 1fr; }
+  .ctb-conta-modal__busca > span { display: none; }
+  .ctb-conta-modal__atual { grid-template-columns: 1fr auto; }
+  .ctb-conta-modal__atual > span { display: none; }
+}
+
+/* ---- rodapé de paginação do bloco ---- */
+
+.ctb-bloco__rodape {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.8rem;
+  border-top: 1px solid var(--border-solid);
+  background: var(--bg-inset);
+}
+
+.ctb-bloco__mostrando {
+  margin-right: auto;
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ============================================================
+   FAIXA COMPACTA DO EXTRATO
+   Os cinco cartões grandes ocupavam meia tela antes da fila de
+   trabalho. Viram números inline na mesma faixa do título e das
+   ações — o espaço pertence ao «A confirmar».
+
+/* `gap: 0.35rem` sem separador colava os números: «0 no razão0 prontos0 a
+   confirmar» virava uma frase só. Régua da faixa + ponto entre eles. */
+.ctb-mini-stats {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--strip-gap-row) var(--strip-gap);
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.ctb-mini-stats > .ctb-mini-stat + .ctb-mini-stat::before {
+  content: '·';
+  margin-right: var(--strip-gap);
+  color: var(--text-tertiary);
+  opacity: 0.5;
+}
+
+.ctb-mini-stat {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.28rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-solid);
+  background: var(--bg-inset);
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+  white-space: nowrap;
+}
+
+.ctb-mini-stat b {
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.ctb-mini-stat--ok {
+  border-color: var(--success);
+}
+
+.ctb-mini-stat--ok b {
+  color: var(--success);
+}
+
+.ctb-mini-stat--alerta {
+  border-color: var(--warning);
+  background: var(--accent-soft);
+}
+
+.ctb-mini-stat--alerta b {
+  color: var(--warning);
+}
+
+/* Chips de mês menores: são navegação, não conteúdo. */
+.ctb-extrato-meses {
+  gap: 0.25rem;
+  margin: 0.5rem 0 0.7rem;
+}
+
+.ctb-extrato-mes-chip {
+  padding: 0.12rem 0.45rem;
+  font-size: var(--fs-xs);
+}
+
+@media (max-width: 1100px) {
+  /* Sem espaço para tudo: o que já aparece nos blocos abaixo sai daqui. */
+  .ctb-mini-stat:not(.ctb-mini-stat--alerta) {
+    display: none;
+  }
+}
+
+/* ============================================================
+   COLUNAS DO EXTRATO
+   data · conta bancária · valor · histórico · conta sugerida ·
+   confiança. Larguras vêm do <colgroup> para os valores ficarem
+   alinhados entre os blocos, com nomes de conta de qualquer
+   tamanho. Não voltar a empacotar tudo numa célula só.
+   ============================================================ */
+
+.ctb-mov-live-table--colunas {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.ctb-mov-live-table--colunas td,
+.ctb-mov-live-table--colunas th {
+  vertical-align: middle;
+  padding: 0.4rem 0.5rem;
+}
+
+.ctb-lanc-table .ctb-col-num,
+.ctb-mov-live-table--colunas th.ctb-col-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.ctb-mov-valor {
+  font-weight: 700;
+}
+
+.ctb-mov-valor--entrada { color: var(--success); }
+.ctb-mov-valor--saida   { color: var(--error); }
+
+.ctb-mov-hist {
+  display: block;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ---- conta em duas linhas: nome em cima, código embaixo ---- */
+
+.ctb-conta-cel {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.ctb-conta-cel__nome {
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ctb-conta-cel__cod {
+  color: var(--text-tertiary);
+  font-size: 0.66rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.ctb-conta-cel--vazio {
+  color: var(--text-tertiary);
+}
+
+/* A conta bancária é contexto, não o dado principal da linha. */
+.ctb-conta-cel--banco .ctb-conta-cel__nome {
+  font-weight: 500;
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+/* ---- confiança com faixa ---- */
+
+.ctb-conf {
+  display: inline-block;
+  padding: 0.08rem 0.4rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-solid);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.ctb-conf--alta  { border-color: var(--success); color: var(--success); }
+.ctb-conf--media { border-color: var(--warning); color: var(--warning); }
+.ctb-conf--baixa { border-color: var(--error);   color: var(--error); }
+.ctb-conf--vazio { color: var(--text-tertiary); }
+
+/* ---- filtro entrada/saída dentro de cada bloco ---- */
+
+.ctb-bloco__sentido {
+  display: inline-flex;
+  gap: 0.25rem;
+  flex: 0 0 auto;
+}
+
+.ctb-sentido-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-solid);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.14s ease, color 0.14s ease, background 0.14s ease;
+}
+
+.ctb-sentido-chip:hover {
+  border-color: var(--accent-border);
+  color: var(--text-primary);
+}
+
+.ctb-sentido-chip__n {
+  padding: 0 0.25rem;
+  border-radius: 999px;
+  background: var(--bg-inset);
+  color: var(--text-tertiary);
+  font-size: 0.64rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.ctb-sentido-chip--entrada { color: var(--success); }
+.ctb-sentido-chip--saida   { color: var(--error); }
+
+.ctb-sentido-chip--ativo {
+  border-color: currentColor;
+  background: var(--accent-soft);
+}
+
+.ctb-sentido-chip--entrada.ctb-sentido-chip--ativo { border-color: var(--success); }
+.ctb-sentido-chip--saida.ctb-sentido-chip--ativo   { border-color: var(--error); }
+
+.ctb-sentido-chip--ativo .ctb-sentido-chip__n {
+  background: var(--bg-card);
+  color: inherit;
+}
+
+/* ============================================================
+   PLANO DE CONTAS — ÁRVORE COM AÇÕES NA LINHA
+   Reconstrução da aba: barra única no topo, tabela em árvore
+   (Código · Conta · Tipo · Ações), criação inline logo abaixo
+   da linha clicada e menu de contexto.
+
+   Só tokens: a aba tem que ler igual nos 3 temas (Premium,
+   Escuro e Claro). Nada de hex fixo aqui.
+   ============================================================ */
+
+.ctb-arv-table {
+  table-layout: auto;
+}
+
+/* Trilho colorido por grupo do 1º dígito, colado na célula de código.
+   É o que dá leitura de "onde estou" sem precisar de ícone de pasta. */
+.ctb-arv-codigo {
+  border-left: 3px solid transparent;
+  padding-left: 10px;
+}
+
+.ctb-arv-codigo--g1 { border-left-color: var(--success); }
+.ctb-arv-codigo--g2 { border-left-color: var(--error); }
+.ctb-arv-codigo--g3 { border-left-color: var(--info); }
+.ctb-arv-codigo--g4 { border-left-color: var(--warning); }
+
+/* A indentação por nível vai inline (padding-left calculado no JS),
+   porque o nível é dado e não classe — não dá para prever no CSS. */
+.ctb-arv-conta {
+  white-space: normal;
+}
+
+.ctb-arv-nome-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.ctb-arv-row--fixa .ctb-plano-nome {
+  cursor: default;
+}
+
+/* Âncora da criação inline: fica visualmente presa à linha nova. */
+.ctb-arv-row--ancora > td {
+  border-bottom-color: transparent;
+}
+
+/* ---- selos ---- */
+.ctb-arv-selo {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 999px;
+  border: 1px solid var(--border-solid);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.ctb-arv-selo--novo {
+  border-color: var(--success);
+  color: var(--success);
+}
+
+.ctb-arv-selo--classificar {
+  border-color: var(--warning);
+  color: var(--warning);
+}
+
+/* ---- ações na linha ---- */
+.ctb-arv-acoes-cell {
+  width: 1%;
+}
+
+/* Em repouso quase somem: a árvore é para ler, não para clicar.
+   Só aparecem de verdade na linha sob o mouse. */
+.ctb-arv-acoes {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  justify-content: flex-end;
+  opacity: 0.25;
+  transition: opacity 0.12s ease;
+}
+
+.ctb-arv-table tbody tr:hover .ctb-arv-acoes,
+.ctb-arv-acoes:focus-within {
+  opacity: 1;
+}
+
+.ctb-arv-acao {
+  padding: 2px 7px;
+  border: 1px solid var(--border-solid);
+  border-radius: 6px;
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color 0.12s ease, color 0.12s ease, background 0.12s ease;
+}
+
+.ctb-arv-acao:hover:not(:disabled) {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.ctb-arv-acao:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ---- linha de criação inline ----
+   A célula usa colSpan e por isso casa com `.ctb-lanc-table td:last-child`
+   (0,2,1), herdando text-align:right + nowrap e cortando o formulário.
+   O reset abaixo tem especificidade maior (0,2,2) de propósito. */
+.ctb-lanc-table tbody .ctb-arv-nova > td,
+.ctb-lanc-table tbody .ctb-arv-mais > td,
+.ctb-lanc-table tbody .ctb-arv-vazio > td {
+  text-align: left;
+  white-space: normal;
+  font-variant-numeric: normal;
+}
+
+.ctb-arv-nova > td {
+  background: var(--accent-soft);
+  border-left: 3px solid var(--accent);
+  padding: 8px 10px;
+}
+
+.ctb-arv-nova__form {
+  display: grid;
+  grid-template-columns: minmax(205px, auto) minmax(220px, 1fr) minmax(300px, 1.35fr) minmax(140px, 0.45fr) auto;
+  align-items: end;
+  gap: 10px;
+}
+
+.ctb-arv-nova__cod {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 5px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.ctb-arv-nova__cod-linha {
+  display: flex;
+  min-height: 34px;
+  align-items: center;
+  gap: 7px;
+}
+
+.ctb-arv-nova__label,
+.ctb-arv-nova__campo > span,
+.ctb-arv-nova__sped > span {
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
+
+.ctb-arv-nova__auto {
+  padding: 1px 6px;
+  border-radius: 999px;
+  border: 1px solid var(--accent-border);
+  background: var(--bg-card);
+  color: var(--text-tertiary);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.ctb-arv-nova__input {
+  width: 100%;
+  min-width: 160px;
+}
+
+.ctb-arv-nova__campo {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.ctb-arv-nova__select {
+  flex: 0 0 auto;
+  width: auto;
+  min-width: 150px;
+}
+
+.ctb-arv-nova__sped {
+  display: flex;
+  min-width: 260px;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.ctb-arv-nova__select--sped {
+  width: 100%;
+  min-width: 0;
+  color: var(--text-primary);
+  font-weight: 600;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.ctb-arv-nova__acoes {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 7px;
+  min-height: 34px;
+}
+
+.ctb-arv-nova__form .fis-input,
+.ctb-arv-nova__acoes .fis-btn {
+  height: 34px;
+  min-height: 34px;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.ctb-arv-nova__acoes .fis-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding-block: 0;
+}
+
+.ctb-arv-erro {
+  grid-column: 1 / -1;
+  color: var(--error);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+}
+
+@media (max-width: 1280px) {
+  .ctb-arv-nova__form {
+    grid-template-columns: minmax(190px, auto) minmax(220px, 1fr) minmax(280px, 1.2fr);
+  }
+
+  .ctb-arv-nova__campo--tipo { grid-column: 1; }
+  .ctb-arv-nova__acoes { grid-column: 2 / -1; }
+}
+
+/* ---- rodapé de paginação (acima de 200 contas) ---- */
+.ctb-arv-mais > td {
+  padding: 10px;
+}
+
+.ctb-arv-mais__info {
+  margin-left: 8px;
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+}
+
+.ctb-arv-vazio > td {
+  padding: 18px 10px;
+  color: var(--text-tertiary);
+}
+
+/* ---- menu de contexto ----
+   position: fixed porque o corpo do painel rola com overflow hidden;
+   ancorar no fluxo faria o menu ser cortado na borda da tabela. */
+.ctb-arv-menu {
+  position: fixed;
+  z-index: 60;
+  min-width: 224px;
+  padding: 4px;
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius);
+  background: var(--bg-elevated);
+  /* sombra pelo token: no tema Claro uma sombra preta forte fica suja */
+  box-shadow: var(--shadow-card);
+}
+
+.ctb-arv-menu__item {
+  display: block;
+  width: 100%;
+  padding: 7px 10px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  text-align: left;
+  cursor: pointer;
+}
+
+.ctb-arv-menu__item:hover:not(:disabled) {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.ctb-arv-menu__item:disabled {
+  color: var(--text-tertiary);
+  cursor: not-allowed;
+}
+
+.ctb-arv-menu__item--perigo {
+  color: var(--error);
+}
+
+.ctb-arv-menu__item--perigo:hover:not(:disabled) {
+  background: var(--error-soft);
+  color: var(--error);
+}
+
+.ctb-arv-menu__sep {
+  height: 1px;
+  margin: 4px 2px;
+  background: var(--border-solid);
+}
+
+/* ============================================================
+   SINTÉTICA × ANALÍTICA NA ÁRVORE
+   Sintética só totaliza; analítica é onde o lançamento e a
+   subconta nascem. Antes as duas tinham o mesmo peso visual e
+   o `+ sub` aparecia nas duas — clicar na sintética só dava erro.
+   ============================================================ */
+
+/* Níveis estruturais internos usam apenas corte neutro. A separação azul e o
+   respiro grande ficam reservados ao grupo total (nível 1). */
+.ctb-arv-table tbody tr.ctb-arv-row--grupo > td {
+  border-top: 1px solid var(--border-strong, var(--border-solid));
+}
+
+/* Sintéticas internas não repetem a linha azul: a profundidade é comunicada por
+   uma escala neutra de fundos e tipografia. */
+.ctb-arv-table tbody tr.ctb-arv-row--sint > td {
+  border-top: 1px solid var(--border-strong, var(--border-solid));
+  box-shadow: none;
+}
+
+/* Somente 1 Ativo / 2 Passivo / 3 Resultado / 4 Despesa abre um grande bloco. */
+.ctb-arv-table tbody tr.ctb-arv-row--sint.ctb-arv-row--nivel-1 > td {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  border-top: 16px solid var(--bg-card);
+  background: color-mix(in srgb, var(--text-primary) 15%, var(--bg-card));
+  box-shadow: inset 0 4px 0 color-mix(in srgb, var(--info) 76%, var(--border-solid));
+}
+
+.ctb-arv-table tbody tr.ctb-arv-row--sint.ctb-arv-row--nivel-2 > td {
+  background: color-mix(in srgb, var(--text-primary) 10%, var(--bg-card));
+}
+
+.ctb-arv-table tbody tr.ctb-arv-row--sint.ctb-arv-row--nivel-3 > td {
+  background: color-mix(in srgb, var(--text-primary) 7%, var(--bg-card));
+}
+
+.ctb-arv-table tbody tr.ctb-arv-row--sint.ctb-arv-row--nivel-4 > td {
+  background: color-mix(in srgb, var(--text-primary) 4%, var(--bg-card));
+}
+
+/* Sintética: caixa-alta, sem realce de leitura — é rótulo, não conta. */
+.ctb-arv-table tbody tr.ctb-arv-row--fixa .ctb-arv-nome-wrap,
+.ctb-arv-table tbody tr.ctb-arv-row--sint .ctb-arv-nome-wrap {
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.ctb-arv-table tbody tr.ctb-arv-row--sint.ctb-arv-row--nivel-1 .ctb-arv-nome-wrap {
+  color: var(--text-primary);
+  font-size: var(--fs-md);
+  font-weight: 800;
+  letter-spacing: 0.035em;
+}
+
+.ctb-arv-table tbody tr.ctb-arv-row--sint.ctb-arv-row--nivel-2 .ctb-arv-nome-wrap {
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  font-weight: 800;
+}
+
+.ctb-arv-table tbody tr.ctb-arv-row--sint.ctb-arv-row--nivel-3 .ctb-arv-nome-wrap {
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  font-weight: 750;
+}
+
+/* Analítica: é a folha — nome legível e um marcador de que recebe lançamento. */
+.ctb-arv-table tbody tr.ctb-arv-row--anal .ctb-arv-nome-wrap {
+  font-weight: 500;
+  color: var(--text-primary);
+  text-transform: none;
+}
+
+.ctb-arv-table tbody tr.ctb-arv-row--anal .ctb-arv-nome-wrap::before {
+  content: '·';
+  margin-right: 0.4rem;
+  color: var(--accent);
+  font-weight: 800;
+}
+
+/* A conta-base do catálogo SPED e a subconta da empresa são ambas analíticas
+   no dado, mas exercem papéis diferentes na tela. A base abre uma família; a
+   subconta é a folha em que o lançamento normalmente acontece. */
+.ctb-arv-table tbody tr.ctb-arv-row--sped-base > td {
+  background: color-mix(in srgb, var(--info) 6%, var(--bg-card));
+}
+
+.ctb-arv-table tbody tr.ctb-arv-row--sped-base .ctb-arv-nome-wrap {
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.ctb-arv-table tbody tr.ctb-arv-row--sped-base .ctb-arv-nome-wrap::before,
+.ctb-arv-table tbody tr.ctb-arv-row--subconta .ctb-arv-nome-wrap::before {
+  content: none;
+}
+
+.ctb-arv-sped-mark {
+  display: inline-grid;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  place-items: center;
+  border-radius: 5px;
+  background: var(--info);
+  color: var(--bg-main);
+  font-size: var(--fs-2xs, 0.62rem);
+  font-weight: 800;
+  line-height: 1;
+}
+
+.ctb-arv-ramo {
+  color: var(--info);
+  font-weight: 800;
+}
+
+.ctb-arv-table tbody tr.ctb-arv-row--subconta > td {
+  background: color-mix(in srgb, var(--bg-inset) 34%, var(--bg-card));
+}
+
+/* Ação impossível some do caminho em vez de dar erro ao clicar. */
+.ctb-arv-acao:disabled {
+  opacity: 0.28;
+  cursor: not-allowed;
+}
+
+.ctb-arv-acao:disabled:hover {
+  border-color: var(--border-solid);
+  color: var(--text-secondary);
+}
+
+/* Selo diz o que a conta É; o tipo D/C vira detalhe ao lado. */
+.ctb-plano-badge {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  padding: 0.05rem 0.4rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-solid);
+  font-size: 0.64rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.ctb-plano-badge--anal {
+  border-color: var(--accent-border);
+  color: var(--accent-text);
+}
+
+.ctb-plano-badge--sped {
+  border-color: color-mix(in srgb, var(--info) 65%, var(--border-solid));
+  background: color-mix(in srgb, var(--info) 8%, var(--bg-card));
+  color: var(--info);
+}
+
+.ctb-plano-badge--subconta {
+  border-color: color-mix(in srgb, var(--success) 55%, var(--border-solid));
+  color: var(--success);
+}
+
+.ctb-plano-badge--sint {
+  color: var(--text-tertiary);
+}
+
+.ctb-plano-badge__tipo {
+  padding-left: 0.3rem;
+  border-left: 1px solid var(--border-solid);
+  color: var(--text-tertiary);
+  font-weight: 600;
+}
+
+/* ---- vaga do referencial: a linha onde DÁ para criar ---- */
+
+/* Fundo mais claro que a estrutura: é espaço vazio esperando ser ocupado,
+   como uma linha em branco num balanço. */
+.ctb-arv-table tbody tr.ctb-arv-row--vaga > td {
+  background: var(--bg-inset);
+  border-left: 2px dashed var(--accent-border);
+}
+
+.ctb-arv-table tbody tr.ctb-arv-row--vaga .ctb-arv-nome-wrap {
+  color: var(--text-tertiary);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.ctb-arv-table tbody tr.ctb-arv-row--vaga .ctb-arv-nome-wrap::before {
+  content: '○';
+  color: var(--accent-border);
+}
+
+/* O botão de criar é a razão da linha existir: fica sempre visível. */
+.ctb-arv-table tbody tr.ctb-arv-row--vaga .ctb-arv-acoes {
+  opacity: 1;
+}
+
+.ctb-arv-acao--criar {
+  border-color: var(--accent);
+  color: var(--accent-text);
+  background: var(--accent-soft);
+  font-weight: 700;
+}
+
+.ctb-arv-acao--criar:hover:not(:disabled) {
+  background: var(--accent);
+  color: var(--bg-main);
+}
+
+.ctb-plano-badge--vaga {
+  border-style: dashed;
+  border-color: var(--accent-border);
+  color: var(--text-tertiary);
+}
+
+/* ---- barra de execução dos passos de Integração ---- */
+
+/* Indeterminada de propósito: a importação é uma requisição só, sem fase
+   intermediária para medir. Porcentagem aqui seria número inventado —
+   a listra andando diz «trabalhando» sem afirmar quanto falta. */
+.ctb-integ-barra {
+  position: relative;
+  flex: 1 1 120px;
+  max-width: 220px;
+  height: 3px;
+  border-radius: 999px;
+  background: var(--bg-inset);
+  overflow: hidden;
+}
+
+.ctb-integ-barra__pulso {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 38%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-text));
+  animation: ctb-integ-anda 1.1s ease-in-out infinite;
+}
+
+@keyframes ctb-integ-anda {
+  0%   { left: -38%; }
+  100% { left: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ctb-integ-barra__pulso {
+    animation: none;
+    left: 0;
+    width: 100%;
+    opacity: 0.5;
+  }
+}
+
+/* ============================================================
+   RELATÓRIOS: BLOCOS, GRAMÁTICA DE CONTA E LIMITE DE ENTIDADES
+
+   Três problemas da aba Relatórios, no modo Tela (o Preview PDF usa
+   HTML gerado no backend e não passa por aqui):
+
+   1. Razão renderizava todas as contas com todos os movimentos de uma
+      vez. Cada conta virou um bloco com rolagem E paginação. A rolagem
+      sozinha não resolve: `overflow-y` limita a altura pintada, mas o
+      React continua montando cada <tr> no DOM — o custo está na
+      montagem e no layout. Só renderizar as primeiras N linhas é o que
+      segura o navegador.
+   2. Balancete e Balanço mostravam sintética e analítica com o mesmo
+      peso. Aqui vale a mesma gramática do Plano de contas, para
+      a plataforma ler igual em toda parte.
+   3. "Por entidade" e "Completo" abriam dezenas de contrapartes por
+      conta — mesmo limite, com "ver todas" por conta.
+
+   Tudo em tokens: precisa funcionar em Premium, Escuro e Claro.
+   ============================================================ */
+
+/* ---- 1. Razão em blocos ---- */
+
+.ctb-bloco--razao {
+  margin-bottom: 0.55rem;
+  border-radius: 8px;
+}
+
+/* No Razão, cada conta é uma faixa de conferência — não um card de formulário.
+   O bloco genérico vem do Importador e traz altura/padding maiores; aqui a
+   leitura precisa ser mais densa para caber mais contas sem perder colunas. */
+.ctb-bloco--razao .ctb-bloco__head {
+  gap: 6px;
+  padding: 5px 8px;
+}
+
+.ctb-bloco--razao .ctb-bloco__busca {
+  flex: 0 1 280px;
+  margin-bottom: 0;
+  padding-block: 4px;
+}
+
+.ctb-bloco--razao .ctb-bloco__corpo {
+  min-height: 0;
+  padding: 0 6px 6px;
+}
+
+.ctb-bloco--razao .ctb-cards {
+  gap: 4px;
+}
+
+.ctb-bloco--razao .ctb-cards__cabecalho {
+  padding: 4px 8px 2px;
+}
+
+/* O código é a âncora de leitura; o nome vem depois, com menos peso. */
+.ctb-bloco__cod {
+  font-variant-numeric: tabular-nums;
+  color: var(--accent-text);
+  font-weight: 700;
+}
+
+.ctb-bloco__nome {
+  color: var(--text-primary);
+  font-weight: 600;
+  white-space: normal;
+}
+
+/* O título do bloco pode quebrar: nome de conta é longo e o `nowrap`
+   herdado de `.ctb-bloco__titulo` empurrava a busca para fora da faixa. */
+.ctb-bloco--razao .ctb-bloco__titulo {
+  flex: 1 1 320px;
+  min-width: 0;
+  flex-wrap: wrap;
+  gap: 5px;
+  white-space: normal;
+}
+
+.ctb-bloco--razao .ctb-bloco__contagem {
+  padding: 0 6px;
+  line-height: 1.45;
+}
+
+/* A tabela do razão dentro do bloco não pode ganhar margem própria:
+   o padding do corpo já dá o respiro e o thead precisa colar no topo. */
+.ctb-bloco--razao .ctb-razao-table {
+  margin: 0;
+  width: 100%;
+}
+
+/* O thead sticky vem de `.ctb-bloco__corpo thead th`, mas as linhas de
+   totais têm fundo próprio e passariam por cima na rolagem. */
+.ctb-bloco--razao .ctb-bloco__corpo thead th {
+  z-index: 2;
+}
+
+/* Total da conta fecha o bloco: vem do backend e vale para o período
+   inteiro, não só para as linhas visíveis. */
+.ctb-relatorios__body .ctb-razao-table tbody tr.ctb-razao-total > td {
+  border-top: 1px solid var(--border-solid);
+}
+
+/* ---- 2. Sintética × analítica no Balancete e no Balanço ----
+   Mesma gramática do Plano de contas. */
+
+/* Sintética é rótulo de grupo, não conta: caixa-alta, miúda, apagada.
+   Supera `.ctb-relatorios__body .ctb-demo-table tr.ctb-demo-row--sint td`
+   (0,3,2) por ter um elemento a mais (0,3,3). */
+.ctb-relatorios__body .ctb-demo-table tbody tr.ctb-demo-row--sint > td {
+  background: var(--bg-inset);
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+/* Analítica é a folha — é ela que recebe lançamento. Nome legível,
+   peso normal, sem caixa-alta. */
+.ctb-relatorios__body .ctb-demo-table tbody tr.ctb-demo-row--analitica > td {
+  color: var(--text-primary);
+  font-weight: 400;
+  text-transform: none;
+}
+
+.ctb-relatorios__body .ctb-demo-table tbody tr.ctb-demo-row--analitica .ctb-demo-desc__nome {
+  color: var(--text-primary);
+  font-weight: 400;
+  text-transform: none;
+}
+
+/* O marcador vai no <span> do nome, não no <td>: os pseudo-elementos do
+   `.ctb-demo-desc` já desenham as guias da árvore (::before é a linha
+   vertical, ::after o traço horizontal) e seriam sobrescritos. */
+.ctb-relatorios__body .ctb-demo-table tbody tr.ctb-demo-row--analitica .ctb-demo-desc__nome::before {
+  content: '·';
+  margin-right: 0.4rem;
+  color: var(--accent);
+  font-weight: 800;
+}
+
+/* Nível 1 e 2 são os cortes de bloco do balanço: ganham respiro acima.
+   Supera `tr.ctb-demo-row--nivel-1 td` (0,3,2) pelo elemento extra. */
+.ctb-relatorios__body .ctb-demo-table tbody tr.ctb-demo-row--nivel-1 > td,
+.ctb-relatorios__body .ctb-demo-table tbody tr.ctb-demo-row--nivel-2 > td {
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border-solid);
+}
+
+/* Nível 1 continua sendo o topo da árvore: barra de acento à esquerda. */
+.ctb-relatorios__body .ctb-demo-table tbody tr.ctb-demo-row--nivel-1 > td {
+  color: var(--accent-text);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+/* Primeira linha da tabela não precisa de traço acima — não separa nada. */
+.ctb-relatorios__body .ctb-demo-table tbody tr:first-child > td {
+  border-top: none;
+  padding-top: 7px;
+}
+
+/* Indentação progressiva: cada nível afasta o nome mais um degrau. O
+   recuo já vem de `--ctb-tree-depth`; aqui só se garante que a analítica
+   fique visivelmente à frente do grupo que a contém. */
+.ctb-relatorios__body .ctb-demo-table tbody tr.ctb-demo-row--analitica .ctb-demo-desc {
+  padding-left: calc(16px + var(--ctb-tree-depth, 0) * 16px);
+}
+
+/* ---- 3. Limite de contrapartes por conta ---- */
+
+/* Célula com colSpan casa com `.ctb-lanc-table td:last-child` (0,2,1) e
+   herdaria `text-align: right` + `white-space: nowrap`, cortando o botão.
+   Este reset é (0,2,2) de propósito — mesma armadilha de especificidade. */
+.ctb-lanc-table tbody .ctb-ent-mais > td {
+  padding: 0.1rem 0.5rem 0.45rem 1.9rem;
+  background: transparent;
+  border-bottom: 1px solid var(--border-solid);
+  text-align: left;
+  white-space: normal;
+  font-variant-numeric: normal;
+}
+
+.ctb-ent-mais__btn {
+  padding: 1px 7px;
+  border: 1px solid var(--border-solid);
+  border-radius: 6px;
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  line-height: 1.5;
+  cursor: pointer;
+  transition: border-color 0.12s ease, color 0.12s ease, background 0.12s ease;
+}
+
+.ctb-ent-mais__btn:hover {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.ctb-ent-mais__info {
+  margin-left: 0.5rem;
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ============================================================
+   CARTÃO DE LANÇAMENTO — a unidade visual única
+   Um lançamento = um elemento com borda fechada. Fechado ou
+   aberto, o contorno é o mesmo: é a borda que responde «onde
+   começa e onde termina». O detalhe cresce DENTRO dela.
+   Vale igual em Visão geral, Importador, Lançamentos e Razão.
+   ============================================================ */
+
+.ctb-cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--card-head-gap);
+}
+
+.ctb-cards__cabecalho {
+  display: grid;
+  gap: var(--card-pad);
+  padding: 0 var(--card-pad) 2px;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+}
+
+/* `--border-solid` no tema Claro é quase o fundo da página (contraste medido
+   1,13): a borda sumia, e é ela que responde «onde começa e termina». O token
+   forte é um preto com alfa — visível no claro, discreto no escuro. */
+.ctb-card {
+  border: 1px solid var(--border-strong, var(--border-solid));
+  border-radius: 10px;
+  background: var(--bg-card);
+  overflow: hidden;
+  transition: border-color 0.14s ease, background 0.14s ease;
+}
+
+.ctb-card--clicavel .ctb-card__linha {
+  cursor: pointer;
+}
+
+.ctb-card--clicavel:hover {
+  border-color: var(--border-strong, var(--border-solid));
+  background: var(--bg-card-hover, var(--bg-card));
+}
+
+/* Aberto o cartão se destaca pela borda, não por outra caixa dentro. */
+.ctb-card--aberto {
+  border-color: var(--accent);
+  background: var(--bg-elevated, var(--bg-card));
+}
+
+.ctb-card__linha {
+  display: grid;
+  gap: var(--card-pad);
+  align-items: center;
+  padding: var(--card-head-pad);
+}
+
+.ctb-card__linha:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+/* Trilho de natureza: entrada e saída se leem antes de ler o valor. */
+.ctb-card--entrada { border-left: 3px solid var(--success); }
+.ctb-card--saida { border-left: 3px solid var(--error); }
+
+.ctb-card__data {
+  justify-self: start;
+  padding: 3px 6px;
+  border: 1px solid var(--border-accent, rgba(191, 161, 74, 0.35));
+  border-radius: 5px;
+  color: var(--accent-text);
+  font-size: var(--fs-xs);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.ctb-extrato-selecao-data {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.ctb-extrato-selecao-data input,
+.ctb-extrato-lote input[type='checkbox'] {
+  width: 14px;
+  height: 14px;
+  accent-color: var(--accent);
+}
+
+.ctb-extrato-lote {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2, 8px);
+  flex-wrap: wrap;
+  margin: 0 var(--space-3, 12px) var(--space-2, 8px);
+  padding: var(--space-2, 8px) var(--space-3, 12px);
+  border: 1px solid var(--border-solid);
+  border-radius: var(--radius-md, 8px);
+  background: var(--bg-inset);
+  box-shadow: none;
+}
+
+.ctb-extrato-lote--ativo {
+  border-color: var(--border-accent, rgba(191, 161, 74, 0.42));
+  background: color-mix(in srgb, var(--accent) 7%, var(--bg-inset));
+}
+
+.ctb-extrato-lote__marcar {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+}
+
+.ctb-extrato-lote > strong {
+  color: var(--accent-text);
+  font-size: var(--fs-xs);
+  white-space: nowrap;
+}
+
+.ctb-extrato-lote__explica,
+.ctb-extrato-lote__vazio {
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+}
+
+.ctb-extrato-lote__vazio {
+  margin-left: auto;
+}
+
+.ctb-extrato-lote__conta {
+  flex: 1 1 260px;
+  min-width: 220px;
+  max-width: 420px;
+}
+
+.ctb-card__desc {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.ctb-card__titulo {
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+/* A procedência é subtítulo, não faixa: some a linha solta entre o
+   lançamento e o detalhe, que era o pedaço sem dono na tela. */
+.ctb-card__sub {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem;
+  font-size: var(--fs-xs);
+  color: var(--text-tertiary);
+  line-height: 1.4;
+}
+
+.ctb-card__sub-papel {
+  font-weight: 700;
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+
+.ctb-card__sub-nome {
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.ctb-card__sub-nome--inferido {
+  font-style: italic;
+  font-weight: 500;
+}
+
+.ctb-card__sub-nome--rotulo {
+  font-weight: 500;
+  color: var(--text-tertiary);
+}
+
+.ctb-card__sub-doc {
+  font-variant-numeric: tabular-nums;
+}
+
+.ctb-card__sub-canal {
+  padding: 0 0.35rem;
+  border: 1px solid var(--border-solid);
+  border-radius: 99px;
+  font-size: var(--fs-2xs, 0.62rem);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+
+.ctb-card__col {
+  min-width: 0;
+  font-size: var(--fs-xs);
+  color: var(--text-secondary);
+}
+
+.ctb-card__conta {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.35;
+  min-width: 0;
+}
+
+.ctb-card__contas {
+  display: grid;
+  gap: var(--strip-gap);
+  min-width: 0;
+}
+
+.ctb-card__conta-nome {
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ctb-card__conta-cod {
+  color: var(--text-tertiary);
+  font-size: var(--fs-2xs, 0.62rem);
+  font-variant-numeric: tabular-nums;
+}
+
+.ctb-card__vazio { color: var(--text-tertiary); }
+
+.ctb-card__valor {
+  justify-self: end;
+  font-size: var(--fs-sm);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.ctb-card__valor--entrada { color: var(--success); }
+.ctb-card__valor--saida { color: var(--error); }
+.ctb-card__valor--neutro { color: var(--text-primary); }
+
+.ctb-card__toggle,
+.ctb-card__acao {
+  justify-self: end;
+  white-space: nowrap;
+}
+
+.ctb-lancamento-acoes {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--strip-gap);
+}
+
+.ctb-pagamento-form {
+  display: grid;
+  gap: var(--body-gap);
+  margin-top: var(--body-gap);
+}
+
+.ctb-pagamento-form > label {
+  display: grid;
+  gap: var(--strip-gap);
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+}
+
+.ctb-despesa-fixa-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--body-gap);
+  margin-top: var(--body-gap);
+}
+
+.ctb-despesa-fixa-form > label {
+  display: grid;
+  gap: var(--strip-gap);
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+}
+
+.ctb-despesa-fixa-form > label:first-child {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 720px) {
+  .ctb-despesa-fixa-form { grid-template-columns: 1fr; }
+  .ctb-despesa-fixa-form > label:first-child { grid-column: 1; }
+}
+
+.ctb-pagamento-form__ajuda {
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.ctb-pagamento-form__banco {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--strip-gap);
+}
+
+.ctb-pagamento-form__banco > label {
+  display: grid;
+  gap: var(--strip-gap);
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+}
+
+@media (max-width: 720px) {
+  .ctb-pagamento-form__banco { grid-template-columns: 1fr; }
+}
+
+.ctb-card__caret {
+  color: var(--text-tertiary);
+  font-size: 0.7rem;
+}
+
+.ctb-card--aberto .ctb-card__caret { color: var(--accent-text); }
+
+/* O detalhe é fundo, não caixa: nenhuma borda nova dentro do cartão. */
+.ctb-card__detalhe {
+  border-top: var(--card-head-border);
+  background: var(--bg-inset);
+  padding: var(--card-pad);
+}
+
+@media (max-width: 860px) {
+  .ctb-cards__cabecalho { display: none; }
+
+  .ctb-card__linha {
+    grid-template-columns: 1fr auto !important;
+    row-gap: 6px;
+  }
+
+  .ctb-card__data { grid-column: 1; }
+  .ctb-card__toggle, .ctb-card__acao { grid-column: 2; grid-row: 1; }
+  .ctb-card__desc, .ctb-card__col { grid-column: 1 / -1; }
+  .ctb-card__valor { grid-column: 1 / -1; justify-self: start; }
+}
+
+/* ---- selos, datas e conferência dentro do detalhe ---- */
+
+.ctb-selos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.ctb-selo {
+  padding: 2px 9px;
+  border: 1px solid var(--border-solid);
+  border-radius: 99px;
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: var(--fs-2xs, 0.64rem);
+  font-weight: 600;
+  letter-spacing: var(--ls-label);
+  white-space: nowrap;
+}
+
+.ctb-selo--ok {
+  border-color: var(--success);
+  color: var(--success);
+}
+
+.ctb-selo--acento {
+  border-color: var(--border-accent, rgba(191, 161, 74, 0.35));
+  color: var(--accent-text);
+}
+
+/* Três datas lado a lado, sempre na mesma ordem: emissão do documento,
+   data contábil e quando foi gravado. Antes estavam espalhadas entre
+   «Data», «Competência» e «Criado em», em formatos diferentes. */
+.ctb-datas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 8px;
+}
+
+.ctb-datacx {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 7px 10px;
+  border-radius: 7px;
+  background: var(--bg-card);
+}
+
+.ctb-datacx__rotulo {
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+}
+
+.ctb-datacx__valor {
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.ctb-origem-historico {
+  margin: 0 0 6px;
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+}
+
+.ctb-partidas-check {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+}
+
+.ctb-partidas-check--ok { color: var(--success); }
+.ctb-partidas-check--erro { color: var(--error); }
+
+.ctb-origem-tabela tfoot td {
+  border-top: 1px solid var(--border-solid);
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+/* ---- variantes do cartão por tela ---- */
+
+.ctb-card__comp,
+.ctb-card__num {
+  font-size: var(--fs-xs);
+  font-variant-numeric: tabular-nums;
+}
+
+.ctb-card__comp { color: var(--text-tertiary); }
+.ctb-card__num { justify-self: end; }
+.ctb-card__num--debito { color: var(--text-secondary); }
+.ctb-card__num--credito { color: var(--text-secondary); }
+.ctb-card__num--zero { color: var(--text-tertiary); }
+
+/* Razão fechado é linha de conferência, não ficha: histórico em até duas
+   linhas e procedência em uma. O detalhe completo continua ao abrir. */
+.ctb-bloco--razao .ctb-card:not(.ctb-card--aberto) .ctb-card__titulo {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+}
+
+.ctb-bloco--razao .ctb-card:not(.ctb-card--aberto) .ctb-card__sub {
+  flex-wrap: nowrap;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.ctb-bloco--razao .ctb-card:not(.ctb-card--aberto) .ctb-card__sub > * {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ctb-bloco--razao .ctb-card {
+  border-radius: 7px;
+}
+
+.ctb-bloco--razao .ctb-card:not(.ctb-card--aberto) .ctb-card__linha {
+  gap: 8px;
+  min-height: 42px;
+  padding: 4px 8px;
+}
+
+.ctb-bloco--razao .ctb-card:not(.ctb-card--aberto) .ctb-card__data {
+  padding: 2px 5px;
+}
+
+.ctb-bloco--razao .ctb-card:not(.ctb-card--aberto) .ctb-card__desc {
+  gap: 0;
+}
+
+/* Linhas de saldo do Razão: mesma grade dos cartões, sem borda de cartão —
+   não são lançamento, são totalização. */
+.ctb-razao-saldo-ant,
+.ctb-razao-total-card {
+  display: grid;
+  gap: 10px;
+  align-items: baseline;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: var(--bg-inset);
+  font-size: var(--fs-xs);
+}
+
+.ctb-razao-total-card {
+  border: 1px solid var(--border-solid);
+  font-weight: 600;
+}
+
+.ctb-bloco--razao :is(.ctb-razao-saldo-ant, .ctb-razao-total-card) {
+  gap: 8px;
+  padding: 5px 8px;
+  border-radius: 6px;
+}
+
+/* O rótulo ocupa as colunas iniciais até a primeira coluna numérica. */
+.ctb-razao-saldo-ant__rot {
+  grid-column: 1 / 4;
+  color: var(--text-secondary);
+  font-weight: 600;
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+
+.ctb-razao-saldo-ant > .ctb-valor,
+.ctb-razao-saldo-ant > [class*='ctb-saldo'],
+.ctb-razao-total-card > [class*='ctb-saldo'] {
+  grid-column: 6;
+  justify-self: end;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Seletor de conta dentro do cartão do Importador. */
+.ctb-card__editor { display: block; min-width: 0; }
+
+.ctb-card__motivo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  font-size: var(--fs-xs);
+}
+
+.ctb-selo--alerta {
+  border-color: var(--warning);
+  color: var(--warning);
+}
+
+/* ---- selos, datas e conferência dentro do detalhe ---- */
+
+.ctb-selos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.ctb-selo {
+  padding: 2px 9px;
+  border: 1px solid var(--border-solid);
+  border-radius: 99px;
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: var(--fs-2xs, 0.64rem);
+  font-weight: 600;
+  letter-spacing: var(--ls-label);
+  white-space: nowrap;
+}
+
+.ctb-selo--ok {
+  border-color: var(--success);
+  color: var(--success);
+}
+
+.ctb-selo--acento {
+  border-color: var(--border-accent, rgba(191, 161, 74, 0.35));
+  color: var(--accent-text);
+}
+
+/* Três datas lado a lado, sempre na mesma ordem: emissão do documento,
+   data contábil e quando foi gravado. Antes estavam espalhadas entre
+   «Data», «Competência» e «Criado em», em formatos diferentes. */
+.ctb-datas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 8px;
+}
+
+.ctb-datacx {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 7px 10px;
+  border-radius: 7px;
+  background: var(--bg-card);
+}
+
+.ctb-datacx__rotulo {
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+}
+
+.ctb-datacx__valor {
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.ctb-origem-historico {
+  margin: 0 0 6px;
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+}
+
+.ctb-partidas-check {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+}
+
+.ctb-partidas-check--ok { color: var(--success); }
+.ctb-partidas-check--erro { color: var(--error); }
+
+.ctb-origem-tabela tfoot td {
+  border-top: 1px solid var(--border-solid);
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+/* ---- variantes do cartão por tela ---- */
+
+.ctb-card__comp,
+.ctb-card__num {
+  font-size: var(--fs-xs);
+  font-variant-numeric: tabular-nums;
+}
+
+.ctb-card__comp { color: var(--text-tertiary); }
+.ctb-card__num { justify-self: end; }
+.ctb-card__num--debito { color: var(--text-secondary); }
+.ctb-card__num--credito { color: var(--text-secondary); }
+.ctb-card__num--zero { color: var(--text-tertiary); }
+
+/* Linhas de saldo do Razão: mesma grade dos cartões, sem borda de cartão —
+   não são lançamento, são totalização. */
+.ctb-razao-saldo-ant,
+.ctb-razao-total-card {
+  display: grid;
+  gap: 10px;
+  align-items: baseline;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: var(--bg-inset);
+  font-size: var(--fs-xs);
+}
+
+.ctb-razao-total-card {
+  border: 1px solid var(--border-solid);
+  font-weight: 600;
+}
+
+/* O rótulo ocupa as colunas iniciais até a primeira coluna numérica. */
+.ctb-razao-saldo-ant__rot {
+  grid-column: 1 / 4;
+  color: var(--text-secondary);
+  font-weight: 600;
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+
+.ctb-razao-saldo-ant > .ctb-valor,
+.ctb-razao-saldo-ant > [class*='ctb-saldo'],
+.ctb-razao-total-card > [class*='ctb-saldo'] {
+  grid-column: 6;
+  justify-self: end;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Seletor de conta dentro do cartão do Importador. */
+.ctb-card__editor { display: block; min-width: 0; }
+
+.ctb-card__motivo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  font-size: var(--fs-xs);
+}
+
+.ctb-selo--alerta {
+  border-color: var(--warning);
+  color: var(--warning);
+}
+
+/* ============================================================
+   SUB-HEADER DA CONTABILIDADE
+   Faixa de sub-modo colada sob a faixa ③, gramática da Reforma:
+   grupos com rótulo, separador, ação principal à direita.
+   Sem margem e sem raio — quem separa faixa é a borda.
+   ============================================================ */
+
+
+/* ============================================================
+   HEADER DA CONTABILIDADE — régua da Reforma Tributária
+   Reescrito do zero. A Reforma é o modelo da plataforma: cápsula
+   segmentada por grupo, rótulo em maiúscula miúda, separador fino
+   entre grupos, ações à direita. Nada de medida própria — todos os
+   valores saem dos tokens de faixa do DESIGN §0.5, os MESMOS que
+   `.rt-toolbar` consome.
+   ============================================================ */
+
+/* Faixa de sub-modo, colada sob a faixa ③. Fundo `--strip-bg-nav`
+   é o que o DESIGN §0.5 define para sub-modo — a Reforma não tem
+   porque lá só existe UMA faixa, não um recorte dentro dela. */
+.ctb-subhead {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: var(--strip-gap-row) var(--strip-gap);
+  min-height: var(--strip-min-h);
+  padding: var(--strip-pad);
+  margin: 0;
+  border-bottom: var(--strip-border);
+  border-radius: 0;
+  background: var(--strip-bg-nav);
+  overflow-x: auto;
+  scrollbar-width: none;
+  flex-shrink: 0;
+}
+
+/* Com card solto abaixo: não colar a faixa no card */
+.ctb-subhead.sn-view-toolbar {
+  margin-bottom: 0;
+}
+
+.ctb-subhead::-webkit-scrollbar {
+  display: none;
+}
+
+/* Rótulo de grupo — espelha `.rt-toolbar__lab`. */
+.ctb-subhead__lab {
+  flex: 0 0 auto;
+  color: var(--text-tertiary);
+  font-size: var(--fs-strip-label);
+  font-weight: 700;
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+
+/* Contexto curto (período, contagem). Não é título de módulo. */
+.ctb-subhead__info {
+  flex: 0 0 auto;
+  color: var(--text-secondary);
+  font-size: var(--fs-strip);
+  white-space: nowrap;
+}
+
+/* Separador entre grupos — espelha `.rt-sep--block`. */
+.ctb-subhead__sep {
+  flex: 0 0 auto;
+  color: var(--text-tertiary);
+  font-size: var(--fs-strip);
+  font-weight: 500;
+  opacity: 0.3;
+  padding: 0 4px;
+  user-select: none;
+}
+
+/* Ações à direita — espelha `.rt-toolbar__acoes`. */
+.ctb-subhead__acoes {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--strip-gap);
+  flex: 0 0 auto;
+  margin-left: auto;
+  padding-left: 8px;
+}
+
+/* Cápsula segmentada — espelha `.rt-seg`. */
+.ctb-seg {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-pill);
+  flex: 0 0 auto;
+}
+
+.ctb-seg button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font: inherit;
+  font-size: var(--fs-strip);
+  font-weight: 500;
+  padding: var(--ctrl-pad);
+  /* `--ctrl-h` para o botão bater com o dos outros níveis do hub: sem isso
+     ele nasce com 18px (só o padding) contra os 22px da faixa ② e o
+     «selecionado» fica de dois tamanhos na mesma tela. */
+  min-height: var(--ctrl-h);
+  border: none;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.15s, background 0.15s;
+}
+
+.ctb-seg button:hover:not(:disabled) {
+  color: var(--text-primary);
+}
+
+.ctb-seg button.on {
+  color: var(--accent-text);
+  background: var(--accent-soft);
+}
+
+.ctb-seg button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Sem o contorno externo. A cápsula da Reforma envolve 2 ou 3 botões; com as
+   8 sub-abas da Contabilidade ela vira uma caixa gigante em volta de tudo.
+   Os botões mantêm a mesma gramática — ativo com fundo de acento —, só o
+   contêiner deixa de desenhar. */
+.ctb-seg--nu {
+  border: 0;
+  padding: 0;
+  gap: var(--strip-gap);
+}
+
+.ctb-seg__n {
+  font-size: var(--fs-strip-label);
+  font-variant-numeric: tabular-nums;
+  opacity: 0.75;
+}
+
+/* Ação da faixa ④ = o MESMO chip da faixa ③ (`.eh-chip-btn`).
+   O seletor repete `.ctb-page--hub` porque `ContabilidadeHub.css` tem
+   `.ctb-page--hub .fis-btn:not(.fis-btn--ghost):not(.pla-icon-btn)` — (0,4,0),
+   que vence qualquer `.ctb-subhead .fis-btn` (0,2,0) e repintava o botão de
+   dourado cheio. Empatar em (0,4,0) também não bastava: `ContabilidadeHub.css`
+   carrega depois e ganharia pela ordem. O `:not(.ctb-nada)` — classe que não
+   existe — sobe para (0,5,0) sem mudar o que casa. É feio, mas é honesto: a
+   alternativa seria `!important`, que quebra o próximo que precisar ajustar.
+   O `.fis-btn` é botão de corpo: tem preenchimento, raio e peso próprios, e
+   dentro da faixa cada ação virava um bloco cheio — enquanto no nível de cima
+   a mesma ação é um chip de contorno. Reescopado aqui, os cinco views ganham
+   o chip de uma vez, sem tocar em JSX. */
+.ctb-page--hub .ctb-subhead .fis-btn:not(.pla-icon-btn):not(.ctb-nada),
+.ctb-subhead .fis-btn:not(.pla-icon-btn) {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: var(--ctrl-h);
+  padding: var(--chip-pad);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--chip-radius);
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: var(--fs-strip);
+  font-weight: 600;
+  line-height: 1.3;
+  white-space: nowrap;
+  box-shadow: none;
+}
+
+.ctb-page--hub .ctb-subhead .fis-btn:not(.pla-icon-btn):not(.ctb-nada):hover:not(:disabled),
+.ctb-subhead .fis-btn:not(.pla-icon-btn):hover:not(:disabled) {
+  color: var(--text-primary);
+  border-color: var(--border);
+  background: transparent;
+}
+
+.ctb-page--hub .ctb-subhead .fis-btn:not(.ctb-nada):disabled,
+.ctb-subhead .fis-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+/* A ação principal continua sendo a mais forte da faixa, mas pelo contorno de
+   acento — não por preenchimento, que faria dela o único bloco cheio da tela. */
+.ctb-page--hub .ctb-subhead .fis-btn--primary:not(.ctb-nada),
+.ctb-subhead .fis-btn--primary {
+  border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  color: var(--accent-text);
+}
+
+.ctb-page--hub .ctb-subhead .fis-btn--primary:not(.ctb-nada):hover:not(:disabled),
+.ctb-subhead .fis-btn--primary:hover:not(:disabled) {
+  border-color: var(--accent);
+  color: var(--accent-text);
+}
+
+.ctb-subhead .ui-input,
+.ctb-subhead input,
+.ctb-subhead select {
+  min-height: var(--ctrl-h);
+  font-size: var(--fs-strip);
+}
+
+.ctb-subhead .ctb-extrato-btn {
+  flex-direction: row;
+  align-items: center;
+  min-width: 0;
+  max-width: none;
+  min-height: var(--ctrl-h);
+  padding: var(--ctrl-pad) !important;
+  text-align: center;
+}
+
+.ctb-subhead .ctb-extrato-btn__label {
+  white-space: nowrap;
+  font-size: var(--fs-strip);
+}
+
+.ctb-subhead .ctb-extrato-btn__track {
+  height: 2px;
+}
+
+/* Legenda de cor na faixa — texto miúdo, mesma altura dos demais controles. */
+.ctb-subhead__legenda {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  flex: 0 0 auto;
+  color: var(--text-tertiary);
+  font-size: var(--fs-strip-label);
+  white-space: nowrap;
+}
+
+/* ============================================================
+   LANÇAMENTOS — visual refeito como uma superfície única
+   O CSS antigo do editor existia duas vezes e competia com o card
+   genérico. Esta seção é a única dona da aba Lançamentos.
+   ============================================================ */
+
+.ctb-lancamentos__body {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.ctb-lancamentos__razao {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.ctb-lancamentos__razao .ctb-bloco__head {
+  display: grid;
+  grid-template-columns: auto auto minmax(260px, 520px) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--card-head-gap);
+  padding: var(--card-head-pad);
+  border-bottom: var(--card-head-border);
+  background: var(--bg-inset);
+}
+
+.ctb-lancamentos__razao .ctb-bloco__titulo {
+  grid-column: 1;
+  font-size: var(--fs-md);
+}
+
+.ctb-lancamentos__razao .ctb-bloco__sentido { grid-column: 2; }
+
+.ctb-lancamentos__razao .ctb-bloco__busca {
+  grid-column: 3;
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+}
+
+.ctb-lancamentos__razao .ctb-bloco__head::after {
+  grid-column: 4;
+  justify-self: end;
+  content: 'verde: entrada  ·  vermelho: saída';
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+  white-space: nowrap;
+}
+
+.ctb-lancamentos__razao .ctb-bloco__corpo {
+  flex: 1;
+  min-height: 180px;
+  max-height: none;
+  padding: 0 10px 10px;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.ctb-lancamentos__razao .ctb-cards {
+  width: 100%;
+  min-width: 0;
+}
+
+.ctb-lancamentos__razao .ctb-cards__cabecalho {
+  position: sticky;
+  z-index: 2;
+  top: 0;
+  margin: 0 -10px 6px;
+  padding: 8px 22px;
+  background: var(--bg-card);
+  box-shadow: 0 1px 0 var(--border-solid);
+}
+
+.ctb-lanc-form {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--accent-border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-md, 8px);
+  background: var(--bg-card);
+  box-shadow: var(--shadow-sm);
+}
+
+.ctb-lanc-form--novo {
+  width: auto;
+  margin: var(--body-pad);
+}
+
+.ctb-lanc-form--editar { margin: 6px 0; }
+
+.ctb-lanc-form__head {
+  display: flex;
+  align-items: center;
+  gap: var(--card-head-gap);
+  padding: var(--card-head-pad);
+  border-bottom: var(--card-head-border);
+  background: var(--bg-inset);
+}
+
+.ctb-lanc-form__icone {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  flex: 0 0 auto;
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-pill);
+  color: var(--accent-text);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+}
+
+.ctb-lanc-form__head > span:last-child,
+.ctb-lanc-form__head strong,
+.ctb-lanc-form__head small { display: block; }
+.ctb-lanc-form__head strong { color: var(--text-primary); font-size: var(--fs-sm); }
+.ctb-lanc-form__head small { margin-top: 1px; color: var(--text-tertiary); font-size: var(--fs-xs); }
+
+.ctb-lanc-form__grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  align-items: end;
+  gap: 12px;
+  padding: var(--card-pad);
+}
+
+.ctb-lanc-form__campo {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 4px;
+}
+
+.ctb-lanc-form__campo > span {
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+
+.ctb-lanc-form__campo--data { grid-column: span 2; }
+.ctb-lanc-form__campo--historico { grid-column: span 8; }
+.ctb-lanc-form__campo--valor { grid-column: span 2; }
+.ctb-lanc-form__campo--debito,
+.ctb-lanc-form__campo--credito { grid-column: span 6; }
+
+.ctb-lanc-form__campo .fis-input,
+.ctb-lanc-form__campo .ctb-conta-btn {
+  min-height: 36px;
+  padding-inline: 10px;
+  border-color: var(--border-solid);
+  background: var(--bg-inset);
+  font-style: normal;
+}
+
+.ctb-lanc-form__campo .ctb-conta-btn:hover { border-color: var(--accent); }
+
+.ctb-lanc-form__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: var(--card-head-pad);
+  border-top: var(--card-head-border);
+  background: var(--bg-inset);
+}
+
+.ctb-lanc-form__footer > span {
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+}
+
+.ctb-lanc-form__acoes {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--strip-gap);
+  flex: 0 0 auto;
+}
+
+.ctb-conta-modal__lista {
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent) var(--bg-inset);
+}
+
+.ctb-conta-modal__lista::-webkit-scrollbar { width: 3px; }
+.ctb-conta-modal__lista::-webkit-scrollbar-track { margin-block: 5px; background: var(--bg-inset); }
+.ctb-conta-modal__lista::-webkit-scrollbar-thumb {
+  min-height: 42px;
+  border: 2px solid var(--bg-inset);
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+}
+
+@media (max-width: 1180px) {
+  .ctb-lancamentos__razao .ctb-bloco__head {
+    grid-template-columns: auto minmax(0, 1fr) minmax(220px, 360px);
+  }
+  .ctb-lancamentos__razao .ctb-bloco__titulo { grid-column: 1; }
+  .ctb-lancamentos__razao .ctb-bloco__sentido { grid-column: 2; }
+  .ctb-lancamentos__razao .ctb-bloco__busca { grid-column: 3; }
+  .ctb-lancamentos__razao .ctb-bloco__head::after { display: none; }
+}
+
+@media (max-width: 820px) {
+  .ctb-lancamentos__razao .ctb-bloco__head {
+    grid-template-columns: 1fr;
+    align-items: stretch;
+  }
+  .ctb-lancamentos__razao .ctb-bloco__titulo,
+  .ctb-lancamentos__razao .ctb-bloco__sentido,
+  .ctb-lancamentos__razao .ctb-bloco__busca { grid-column: 1; }
+  .ctb-lanc-form__campo--data,
+  .ctb-lanc-form__campo--historico,
+  .ctb-lanc-form__campo--valor,
+  .ctb-lanc-form__campo--debito,
+  .ctb-lanc-form__campo--credito { grid-column: 1 / -1; }
+  .ctb-lanc-form__footer { align-items: stretch; flex-direction: column; }
+  .ctb-lanc-form__acoes { justify-content: stretch; }
+  .ctb-lanc-form__acoes .fis-btn { flex: 1; }
+}
+.ctb-limpar-campo {
+  display: grid;
+  gap: var(--strip-gap);
+  margin: 16px 0;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+}
+
+.ctb-limpar-campo small,
+.ctb-limpar-plano small {
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.ctb-limpar-plano {
+  display: flex;
+  gap: var(--strip-gap);
+  align-items: flex-start;
+  margin: 0 0 16px;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  cursor: pointer;
+}
+
+.ctb-limpar-plano span {
+  display: grid;
+  gap: 2px;
+}

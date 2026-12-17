@@ -1,0 +1,181 @@
+{
+  "schema": "ncm_por_artigo_index",
+  "versao": "1.0.1-art142-estrito",
+  "fonte_decisoes": "decisoes_estudo_enquadramento.md § 0-NCM-ART",
+  "plugado_no_motor": false,
+  "gerado_em": "2026-09-01",
+  "artigos": [
+    {
+      "artigo": "125",
+      "tipo": "LISTA",
+      "arquivo": "ncm_art_125.json",
+      "schema": "ncm_art_v1",
+      "status": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "ncms_8dig_unicos": 264,
+      "anexos": [
+        "I"
+      ]
+    },
+    {
+      "artigo": "131",
+      "tipo": "LISTA",
+      "arquivo": "ncm_art_131.json",
+      "schema": "ncm_art_v1",
+      "status": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "ncms_8dig_unicos": 103,
+      "anexos": [
+        "IV"
+      ]
+    },
+    {
+      "artigo": "132",
+      "tipo": "LISTA",
+      "arquivo": "ncm_art_132.json",
+      "schema": "ncm_art_v1",
+      "status": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "ncms_8dig_unicos": 31,
+      "anexos": [
+        "V"
+      ]
+    },
+    {
+      "artigo": "133",
+      "tipo": "CONDICAO",
+      "arquivo": "ncm_art_133.json",
+      "schema": "ncm_art_v1",
+      "status": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "ncms_8dig_unicos": 0,
+      "anexos": []
+    },
+    {
+      "artigo": "135",
+      "tipo": "LISTA",
+      "arquivo": "ncm_art_135.json",
+      "schema": "ncm_art_v1",
+      "status": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "ncms_8dig_unicos": 424,
+      "anexos": [
+        "VII"
+      ]
+    },
+    {
+      "artigo": "136",
+      "tipo": "LISTA",
+      "arquivo": "ncm_art_136.json",
+      "schema": "ncm_art_v1",
+      "status": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "ncms_8dig_unicos": 7,
+      "anexos": [
+        "VIII"
+      ]
+    },
+    {
+      "artigo": "137",
+      "tipo": "CONDICAO",
+      "arquivo": "ncm_art_137.json",
+      "schema": "ncm_art_v1",
+      "status": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "ncms_8dig_unicos": 0,
+      "anexos": []
+    },
+    {
+      "artigo": "138",
+      "tipo": "LISTA",
+      "arquivo": "ncm_art_138.json",
+      "schema": "ncm_art_v1",
+      "status": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "ncms_8dig_unicos": 957,
+      "anexos": [
+        "IX"
+      ]
+    },
+    {
+      "artigo": "142",
+      "tipo": "LISTA",
+      "arquivo": "ncm_art_142.json",
+      "schema": "ncm_art_v1",
+      "status": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "ncms_8dig_unicos": 86,
+      "anexos": [
+        "XI"
+      ]
+    },
+    {
+      "artigo": "144",
+      "tipo": "LISTA",
+      "arquivo": "ncm_art_144.json",
+      "schema": "ncm_art_v1",
+      "status": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "ncms_8dig_unicos": 44,
+      "anexos": [
+        "XII"
+      ]
+    },
+    {
+      "artigo": "145",
+      "tipo": "LISTA",
+      "arquivo": "ncm_art_145.json",
+      "schema": "ncm_art_v1",
+      "status": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "ncms_8dig_unicos": 7,
+      "anexos": [
+        "XIII"
+      ]
+    },
+    {
+      "artigo": "146",
+      "tipo": "CONDICAO_SANITARIA_LISTA_DINAMICA",
+      "arquivo": "ncm_art_146.json",
+      "schema": "reforma_ncm_artigo_v2",
+      "status": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "ncms_8dig_unicos": 0,
+      "anexos": [
+        "VI (rota condicionada)",
+        "XIV (revogado, sem uso)"
+      ]
+    },
+    {
+      "artigo": "147",
+      "arquivo": "ncm_art_147.json",
+      "schema": "ncm_art_v1",
+      "status": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "ncms_8dig_unicos": 0,
+      "anexos": []
+    },
+    {
+      "artigo": "148",
+      "tipo": "LISTA",
+      "arquivo": "ncm_art_148.json",
+      "schema": "ncm_art_v1",
+      "status": "auditado_com_duvidas_deliberadas",
+      "plugado_no_motor": false,
+      "ncms_8dig_unicos": 126,
+      "anexos": [
+        "XV"
+      ]
+    },
+    {
+      "artigo": "273",
+      "tipo": "EXCLUSAO",
+      "arquivo": "ncm_art_273.json",
+      "schema": "ncm_art_v1",
+      "status": "auditado_interpretacao_categoria",
+      "plugado_no_motor": false,
+      "ncms_8dig_unicos": 23,
+      "anexos": []
+    }
+  ]
+}

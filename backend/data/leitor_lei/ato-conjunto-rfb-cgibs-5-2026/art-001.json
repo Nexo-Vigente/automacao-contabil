@@ -1,0 +1,69 @@
+{
+  "tema": "Regulamenta PNCT 2026",
+  "resumo": "Regulamenta o PNCT para 2026 e define que os enquadrados poderão usar as garantias do art. 2º, § 2º.",
+  "pontos": [
+    {
+      "marcador": "Caput",
+      "texto": "Regulamenta (define as regras operacionais), para o ano de 2026, o Programa Nacional de Conformidade Tributária - PNCT (programa federal de ajuste tributário), instituído pelos arts. 471-A a 471-C da Lei Complementar nº 214/2025 (normas que criam o PNCT), com o objetivo de assegurar a adaptação assistida (ajuste com apoio do Fisco) dos sujeitos passivos (quem deve pagar tributo) às obrigações de emissão de documentos fiscais (dever de emitir os documentos exigidos pelo Fisco)."
+    },
+    {
+      "marcador": "Parágrafo único",
+      "texto": "O PNCT permitirá aos sujeitos passivos (quem deve pagar tributo) enquadrados no Programa (admitidos formalmente) a fruição (uso efetivo) das garantias (proteções previstas) constantes do art. 2º, § 2º, deste Ato Conjunto (remete para a lista de garantias)."
+    }
+  ],
+  "naPratica": "No escritório, verificar quais clientes buscam enquadramento no PNCT 2026; organizar a adaptação da emissão de documentos fiscais; e, após o enquadramento, anotar que o cliente poderá usar as garantias do art. 2º, § 2º deste Ato Conjunto.",
+  "exemplo": "Padaria Pão Quente Ltda. inicia, em 01/03/2026, a implantação de rotinas para emitir 400 documentos fiscais por mês. O contador protocola o pedido de enquadramento no PNCT 2026. Ao ser enquadrada, a padaria passa a poder usufruir das garantias previstas no art. 2º, § 2º, enquanto realiza a adaptação assistida da emissão de seus documentos.",
+  "palavras": [
+    {
+      "termo": "PNCT",
+      "definicao": "programa do governo para apoiar o ajuste do contribuinte às regras tributárias"
+    },
+    {
+      "termo": "sujeitos passivos",
+      "definicao": "pessoas físicas ou jurídicas obrigadas a pagar tributos"
+    },
+    {
+      "termo": "adaptação assistida",
+      "definicao": "processo de ajuste com apoio e orientação do Fisco"
+    },
+    {
+      "termo": "emissão de documentos fiscais",
+      "definicao": "ato de gerar as notas e demais documentos exigidos pelo Fisco"
+    },
+    {
+      "termo": "regulamenta",
+      "definicao": "detalha como uma lei ou programa vai funcionar na prática"
+    },
+    {
+      "termo": "fruição",
+      "definicao": "uso efetivo de um direito previsto"
+    },
+    {
+      "termo": "garantias",
+      "definicao": "proteções ou benefícios previstos em norma"
+    },
+    {
+      "termo": "enquadrados",
+      "definicao": "aceitos e incluídos formalmente no programa"
+    }
+  ],
+  "referencias": [
+    {
+      "norma": "Arts. 471-A a 471-C da LC 214/2025",
+      "explicacao": "instituem o PNCT; este artigo diz que o Ato Conjunto o regulamenta para 2026"
+    },
+    {
+      "norma": "Art. 2º, § 2º deste Ato Conjunto",
+      "explicacao": "lista as garantias; este artigo assegura que os enquadrados poderão usá-las"
+    }
+  ],
+  "artigo": "1",
+  "rotulo": "Art. 1º",
+  "gerado": {
+    "em": "2026-08-23T14:28:40.386Z",
+    "modelo": "gpt-5",
+    "versao": 1,
+    "tokensEntrada": 761,
+    "tokensSaida": 3074
+  }
+}

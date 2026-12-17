@@ -1,0 +1,85 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "246",
+  "metadata": {
+    "bloco_normativo": "concursos_apostas",
+    "tema": "Concursos de prognósticos e apostas",
+    "papel": "aliquota",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "aliquota_especifica",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Objeto: As alíquotas do IBS e da CBS sobre concursos de prognósticos são nacionalmente uniformes e correspondem à soma das alíquotas de referência das esferas federativas. Créditos: o artigo não expressa efeito autônomo sobre créditos. Produção de efeitos: o artigo não expressa marco temporal autônomo; observar a vigência geral e as remissões."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "246",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 246.\nAs alíquotas do IBS e da CBS sobre concursos de prognósticos são\nnacionalmente uniformes e correspondem à soma das alíquotas de\nreferência das esferas federativas."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "As alíquotas do IBS e da CBS sobre concursos de prognósticos são nacionalmente uniformes e correspondem à soma das alíquotas de referência das esferas federativas."
+    ],
+    "duvida": [
+      "Confirmar na auditoria a aplicação do art. 246 à operação concreta e a documentação de seus requisitos."
+    ],
+    "excluido": [],
+    "gates": [],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "As alíquotas do IBS e da CBS sobre concursos de prognósticos são nacionalmente uniformes e correspondem à soma das alíquotas de referência das esferas federativas.",
+    "explicacao_cliente": "O art. 246 as alíquotas do IBS e da CBS sobre concursos de prognósticos são nacionalmente uniformes e correspondem à soma das alíquotas de referência das esferas federativas. A aplicação depende da confirmação dos fatos, documentos e demais dispositivos expressamente relacionados.",
+    "documentos_para_confirmar": [
+      "Autorização do operador, registros das apostas, premiações, destinações legais e localização das partes quando exigida."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material por texto compilado"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada com alterações da LC 227/2026 — texto local e fontes oficiais registradas na base normativa."
+    ],
+    "decisoes": [
+      "Alíquotas são nacionalmente uniformes e iguais à soma das referências, sem redutor expresso.",
+      "Não inventar percentual fixo fora das alíquotas vigentes da competência."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Obter alíquotas de referência vigentes por competência.",
+    "Manter fora do motor até autorização após consolidação da auditoria."
+  ]
+}

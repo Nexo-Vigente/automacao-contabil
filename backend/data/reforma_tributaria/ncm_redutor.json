@@ -1,0 +1,3021 @@
+{
+  "tema": "NCM → redutor LC 214 (produto)",
+  "tarefa": "T-REF85+T-REF85b+T-REF99",
+  "gerado_em": "2026-08-07",
+  "fonte": "LC_214_2025.txt (Anexos I, IV–VIII, XI defesa 2.x, XII, XIII, XV; XIV revogado ignorado)",
+  "meta": {
+    "total_prefixos": 412,
+    "total_ncms_universo_cobertos": 1146,
+    "meta_ncms_aprox": 959,
+    "universo_oficial": 10515
+  },
+  "cobertura": {
+    "I": {
+      "itens": 26,
+      "esperados": 26,
+      "ncms": 264,
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "itens_sem_ncm_universo": []
+    },
+    "XV": {
+      "itens": 6,
+      "esperados": 6,
+      "ncms": 126,
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "itens_sem_ncm_universo": []
+    },
+    "VII": {
+      "itens": 17,
+      "esperados": 17,
+      "ncms": 424,
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "itens_sem_ncm_universo": []
+    },
+    "VIII": {
+      "itens": 7,
+      "esperados": 7,
+      "ncms": 7,
+      "redutor": "reducao_60",
+      "perfil": "higiene_art136",
+      "itens_sem_ncm_universo": []
+    },
+    "IV": {
+      "itens": 105,
+      "esperados": 105,
+      "ncms": 103,
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "itens_sem_ncm_universo": []
+    },
+    "V": {
+      "itens": 3,
+      "esperados": 3,
+      "ncms": 31,
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "itens_sem_ncm_universo": []
+    },
+    "XII": {
+      "itens": 17,
+      "esperados": 17,
+      "ncms": 44,
+      "redutor": "zero",
+      "perfil": "dispositivos_medicos_art131",
+      "itens_sem_ncm_universo": []
+    },
+    "XIII": {
+      "itens": 6,
+      "esperados": 6,
+      "ncms": 7,
+      "redutor": "zero",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "itens_sem_ncm_universo": []
+    },
+    "VI": {
+      "itens": 81,
+      "esperados": 81,
+      "ncms": 64,
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "itens_sem_ncm_universo": []
+    },
+    "XI": {
+      "itens": 30,
+      "esperados": 30,
+      "ncms": 225,
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "itens_sem_ncm_universo": [],
+      "nota": "Folhas 2.1–2.30 (bens/NCM). Folhas 1.x = NBS → gerador NBS (T-REF86)."
+    }
+  },
+  "por_prefixo": {
+    "10": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 15
+    },
+    "12": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 15
+    },
+    "1102": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 4
+    },
+    "1105": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 4
+    },
+    "1106": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 4
+    },
+    "1208": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 4
+    },
+    "1508": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 8
+    },
+    "1511": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 8
+    },
+    "1512": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 8
+    },
+    "1513": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 8
+    },
+    "1514": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 8
+    },
+    "1515": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 8
+    },
+    "2004": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 16
+    },
+    "2005": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 16
+    },
+    "2008": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 11
+    },
+    "2009": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 10
+    },
+    "2106": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.10"
+    },
+    "3006": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 49,
+      "excluido": true
+    },
+    "3602": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.8"
+    },
+    "8471": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.24"
+    },
+    "8517": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.22"
+    },
+    "8523": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.24"
+    },
+    "8525": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.9"
+    },
+    "8526": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.6"
+    },
+    "8701": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.5"
+    },
+    "8709": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.1"
+    },
+    "8710": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.2"
+    },
+    "8802": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.14"
+    },
+    "8804": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.16"
+    },
+    "8805": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.17"
+    },
+    "8806": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.14"
+    },
+    "8901": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.21"
+    },
+    "8906": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.21"
+    },
+    "9014": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.20"
+    },
+    "9025": {
+      "redutor": "zero",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 12
+    },
+    "9031": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.4"
+    },
+    "9301": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.7"
+    },
+    "9306": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.8"
+    },
+    "11041": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 6
+    },
+    "11042": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 6
+    },
+    "19021": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 15
+    },
+    "20081": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 17
+    },
+    "21011": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 8
+    },
+    "38221": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 49
+    },
+    "40151": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 58
+    },
+    "85171": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 3
+    },
+    "90213": {
+      "redutor": "zero",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 5
+    },
+    "93062": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.12"
+    },
+    "100620": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 1
+    },
+    "100630": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 1
+    },
+    "110100": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 4
+    },
+    "150790": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 8
+    },
+    "300610": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 23
+    },
+    "391740": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 7
+    },
+    "851762": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.27"
+    },
+    "852351": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.29"
+    },
+    "852352": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.24"
+    },
+    "901420": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.20"
+    },
+    "901812": {
+      "redutor": "zero",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 17
+    },
+    "901820": {
+      "redutor": "zero",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 2
+    },
+    "901831": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 59
+    },
+    "901832": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 60
+    },
+    "902213": {
+      "redutor": "zero",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 7
+    },
+    "902214": {
+      "redutor": "zero",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 7
+    },
+    "902219": {
+      "redutor": "zero",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 7
+    },
+    "902730": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 82
+    },
+    "940290": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 69
+    },
+    "8517627": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.28"
+    },
+    "9018392": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 62
+    },
+    "9018399": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 64
+    },
+    "9018491": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 65
+    },
+    "9027909": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 90
+    },
+    "10064000": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 1
+    },
+    "11010010": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 13
+    },
+    "11022000": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 11
+    },
+    "11029000": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 18
+    },
+    "11031100": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 5
+    },
+    "11031300": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 11
+    },
+    "11031900": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 5
+    },
+    "11041200": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 17
+    },
+    "11041900": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 12
+    },
+    "11042200": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 17
+    },
+    "11042300": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 12
+    },
+    "11062000": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 10
+    },
+    "11081200": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 7
+    },
+    "15131900": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 81
+    },
+    "15132120": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 9
+    },
+    "15132911": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 81
+    },
+    "15171000": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 6
+    },
+    "17011400": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 14
+    },
+    "17019900": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 14
+    },
+    "17023011": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 58
+    },
+    "17025000": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 54
+    },
+    "19011010": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 4
+    },
+    "19011090": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 4
+    },
+    "19012010": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 16
+    },
+    "19012090": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 16
+    },
+    "19019090": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 24
+    },
+    "19021900": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 25
+    },
+    "19022000": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 9
+    },
+    "19023000": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 9
+    },
+    "19030000": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 10
+    },
+    "19059010": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 12
+    },
+    "19059090": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 16
+    },
+    "20021000": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 16
+    },
+    "20029000": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 13
+    },
+    "21069030": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.10"
+    },
+    "21069090": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 4
+    },
+    "22029900": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 2
+    },
+    "25010020": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 22
+    },
+    "25010090": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 22
+    },
+    "28111990": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 14
+    },
+    "28272010": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 26
+    },
+    "28272090": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 26
+    },
+    "28273110": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 27
+    },
+    "28273190": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 27
+    },
+    "28273993": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 25
+    },
+    "28273995": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 28
+    },
+    "28273998": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 31
+    },
+    "28276012": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 61
+    },
+    "28332100": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 75
+    },
+    "28332970": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 76
+    },
+    "28352200": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 51
+    },
+    "28352400": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 49
+    },
+    "28363000": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 21
+    },
+    "28429000": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 72
+    },
+    "28444390": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 39
+    },
+    "29054400": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 74
+    },
+    "29152100": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 7
+    },
+    "29152910": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 4
+    },
+    "29152990": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 3
+    },
+    "29181400": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 10
+    },
+    "29181610": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 57
+    },
+    "29181990": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 13
+    },
+    "29199090": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 55
+    },
+    "29224110": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 66
+    },
+    "29224190": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 2
+    },
+    "29224210": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 12
+    },
+    "29224910": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 56
+    },
+    "29224990": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 9
+    },
+    "29225039": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 6
+    },
+    "29225099": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 73
+    },
+    "29232000": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 63
+    },
+    "29252919": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 19
+    },
+    "29304010": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 67
+    },
+    "29304090": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 67
+    },
+    "29309039": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 24
+    },
+    "29332992": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 59
+    },
+    "29362113": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 69
+    },
+    "29362210": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 33
+    },
+    "29362290": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 34
+    },
+    "29362310": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 71
+    },
+    "29362320": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 53
+    },
+    "29362520": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 32
+    },
+    "29362610": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 23
+    },
+    "29362710": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 8
+    },
+    "29362811": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 79
+    },
+    "29362812": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 1
+    },
+    "29362911": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 11
+    },
+    "29362921": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 35
+    },
+    "29362929": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 36
+    },
+    "29362931": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 22
+    },
+    "29362940": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 38
+    },
+    "29362952": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 68
+    },
+    "30021221": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 45
+    },
+    "30021222": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 46
+    },
+    "30021223": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 47
+    },
+    "30021229": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 48
+    },
+    "30021236": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 18
+    },
+    "30049099": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 5
+    },
+    "30059090": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 35
+    },
+    "30061090": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 36
+    },
+    "30063021": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 50
+    },
+    "30064012": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 51
+    },
+    "30064020": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 4
+    },
+    "30067000": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 52
+    },
+    "30069110": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 53
+    },
+    "30069190": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 54
+    },
+    "31042010": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 29
+    },
+    "31042090": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 29
+    },
+    "33061000": {
+      "redutor": "reducao_60",
+      "perfil": "higiene_art136",
+      "anexo": "VIII",
+      "artigo": "136",
+      "item": 2
+    },
+    "34011190": {
+      "redutor": "reducao_60",
+      "perfil": "higiene_art136",
+      "anexo": "VIII",
+      "artigo": "136",
+      "item": 1
+    },
+    "34011900": {
+      "redutor": "reducao_60",
+      "perfil": "higiene_art136",
+      "anexo": "VIII",
+      "artigo": "136",
+      "item": 6
+    },
+    "35051000": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VI",
+      "artigo": "135",
+      "item": 60
+    },
+    "36020000": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.8"
+    },
+    "37011010": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 3
+    },
+    "37011029": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 28
+    },
+    "37021010": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 19
+    },
+    "37021020": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 18
+    },
+    "38089419": {
+      "redutor": "reducao_60",
+      "perfil": "higiene_art136",
+      "anexo": "VIII",
+      "artigo": "136",
+      "item": 5
+    },
+    "38210000": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 75
+    },
+    "38249989": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 93
+    },
+    "39269030": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 1
+    },
+    "39269040": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 6
+    },
+    "39269050": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 57
+    },
+    "40141000": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 91
+    },
+    "48181000": {
+      "redutor": "reducao_60",
+      "perfil": "higiene_art136",
+      "anexo": "VIII",
+      "artigo": "136",
+      "item": 4
+    },
+    "66020000": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 2
+    },
+    "83024100": {
+      "redutor": "zero",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "XIII",
+      "artigo": "132",
+      "item": 1
+    },
+    "84198110": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 73
+    },
+    "84198999": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 76
+    },
+    "84199040": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 77
+    },
+    "84212911": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 25
+    },
+    "84212990": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 20
+    },
+    "84253110": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 1
+    },
+    "84289090": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 1
+    },
+    "84433222": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 2
+    },
+    "84701000": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 2
+    },
+    "84702900": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 2
+    },
+    "84714900": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.26"
+    },
+    "84715090": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.25"
+    },
+    "84716053": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 3
+    },
+    "84716090": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 2
+    },
+    "84718000": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 2
+    },
+    "84719014": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.24"
+    },
+    "84729099": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 2
+    },
+    "84798912": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 78
+    },
+    "84798999": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 41
+    },
+    "85176234": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.27"
+    },
+    "85176259": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.22"
+    },
+    "85258929": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.9"
+    },
+    "85261000": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.6"
+    },
+    "85437099": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 2
+    },
+    "87082999": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 1
+    },
+    "87089910": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 1
+    },
+    "87100000": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.2"
+    },
+    "87131000": {
+      "redutor": "zero",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "XIII",
+      "artigo": "132",
+      "item": 2
+    },
+    "87139000": {
+      "redutor": "zero",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "XIII",
+      "artigo": "132",
+      "item": 2
+    },
+    "87142000": {
+      "redutor": "zero",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "XIII",
+      "artigo": "132",
+      "item": 3
+    },
+    "88026000": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.15"
+    },
+    "88040000": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.16"
+    },
+    "88051000": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.17"
+    },
+    "88052100": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.18"
+    },
+    "89012000": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.21"
+    },
+    "89061000": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.21"
+    },
+    "90172000": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 2
+    },
+    "90181100": {
+      "redutor": "zero",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 1
+    },
+    "90181210": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 1,
+      "excluido": true
+    },
+    "90181290": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 1,
+      "excluido": true
+    },
+    "90181300": {
+      "redutor": "zero",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 16
+    },
+    "90181410": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 1,
+      "excluido": true
+    },
+    "90181420": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 1,
+      "excluido": true
+    },
+    "90181490": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 1,
+      "excluido": true
+    },
+    "90181910": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 1,
+      "excluido": true
+    },
+    "90181920": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 1,
+      "excluido": true
+    },
+    "90181980": {
+      "redutor": "zero",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 1
+    },
+    "90182010": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 70
+    },
+    "90183910": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 61
+    },
+    "90183929": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 98
+    },
+    "90183930": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 63
+    },
+    "90183991": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 102
+    },
+    "90183999": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 68
+    },
+    "90184920": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 66
+    },
+    "90185090": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 74
+    },
+    "90189010": {
+      "redutor": "zero",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 15
+    },
+    "90189021": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 71
+    },
+    "90189040": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 24
+    },
+    "90189095": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 67
+    },
+    "90189099": {
+      "redutor": "zero",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 9
+    },
+    "90192040": {
+      "redutor": "zero",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 13
+    },
+    "90211010": {
+      "redutor": "zero",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 3
+    },
+    "90211020": {
+      "redutor": "zero",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 4
+    },
+    "90212900": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 42
+    },
+    "90213991": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 5,
+      "excluido": true
+    },
+    "90213999": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 5,
+      "excluido": true
+    },
+    "90214000": {
+      "redutor": "zero",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "XIII",
+      "artigo": "132",
+      "item": 4
+    },
+    "90215000": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 26
+    },
+    "90219011": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 43
+    },
+    "90219012": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 40
+    },
+    "90219019": {
+      "redutor": "zero",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "XIII",
+      "artigo": "132",
+      "item": 6
+    },
+    "90219080": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 12
+    },
+    "90219089": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 37
+    },
+    "90219091": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 13
+    },
+    "90219092": {
+      "redutor": "zero",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "XIII",
+      "artigo": "132",
+      "item": 5
+    },
+    "90219099": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 95
+    },
+    "90221200": {
+      "redutor": "zero",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 6
+    },
+    "90221991": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 7,
+      "excluido": true
+    },
+    "90222110": {
+      "redutor": "zero",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 8
+    },
+    "90222120": {
+      "redutor": "zero",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 10
+    },
+    "90222190": {
+      "redutor": "zero",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "XII",
+      "artigo": "131",
+      "item": 11
+    },
+    "90251990": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 2
+    },
+    "90272012": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 79
+    },
+    "90272021": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 80
+    },
+    "90272029": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 81
+    },
+    "90275020": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 83
+    },
+    "90275050": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 84
+    },
+    "90275090": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 85
+    },
+    "90278100": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 87
+    },
+    "90278999": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 86
+    },
+    "90279010": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_medicos_art131",
+      "anexo": "IV",
+      "artigo": "131",
+      "item": 89
+    },
+    "90318099": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.4"
+    },
+    "91021110": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 2
+    },
+    "91021190": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 2
+    },
+    "91029100": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 2
+    },
+    "91031000": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 3
+    },
+    "91051100": {
+      "redutor": "reducao_60",
+      "perfil": "dispositivos_acessibilidade_art132",
+      "anexo": "V",
+      "artigo": "132",
+      "item": 3
+    },
+    "93012000": {
+      "redutor": "reducao_60",
+      "perfil": "soberania_art142",
+      "anexo": "XI",
+      "artigo": "142",
+      "item": "2.7"
+    },
+    "96032100": {
+      "redutor": "reducao_60",
+      "perfil": "higiene_art136",
+      "anexo": "VIII",
+      "artigo": "136",
+      "item": 3
+    },
+    "96190000": {
+      "redutor": "reducao_60",
+      "perfil": "higiene_art136",
+      "anexo": "VIII",
+      "artigo": "136",
+      "item": 7
+    },
+    "04011010": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 2
+    },
+    "04011090": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 2
+    },
+    "04012010": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 2
+    },
+    "04012090": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 2
+    },
+    "04014010": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 2
+    },
+    "04015010": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 2
+    },
+    "04021010": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 3
+    },
+    "04021090": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 3
+    },
+    "04022110": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 3
+    },
+    "04022120": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 3
+    },
+    "04022910": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 3
+    },
+    "04022920": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 3
+    },
+    "04051000": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 5
+    },
+    "07133319": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 7
+    },
+    "07133329": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 7
+    },
+    "07133399": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 7
+    },
+    "07133590": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 7
+    },
+    "0901": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 8
+    },
+    "02061000": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 19
+    },
+    "02102000": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 19
+    },
+    "02062": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 19
+    },
+    "0201": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 19
+    },
+    "0202": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 19
+    },
+    "02063000": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 19
+    },
+    "020910": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 19
+    },
+    "02064": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 19
+    },
+    "02101": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 19
+    },
+    "0203": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 19
+    },
+    "02109920": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 19
+    },
+    "02109990": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 19
+    },
+    "02068000": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 19
+    },
+    "02069000": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 19
+    },
+    "0204": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 19
+    },
+    "02099000": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 19
+    },
+    "0210991": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 19
+    },
+    "0207": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 19
+    },
+    "02074300": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "I",
+      "artigo": "125",
+      "item": 19,
+      "excluido": true
+    },
+    "02075300": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "I",
+      "artigo": "125",
+      "item": 19,
+      "excluido": true
+    },
+    "0302": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 20
+    },
+    "0303": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 20
+    },
+    "0304": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 20
+    },
+    "03025100": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "I",
+      "artigo": "125",
+      "item": 20,
+      "excluido": true
+    },
+    "03025200": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "I",
+      "artigo": "125",
+      "item": 20,
+      "excluido": true
+    },
+    "03025300": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "I",
+      "artigo": "125",
+      "item": 20,
+      "excluido": true
+    },
+    "03021": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "I",
+      "artigo": "125",
+      "item": 20,
+      "excluido": true
+    },
+    "03023": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "I",
+      "artigo": "125",
+      "item": 20,
+      "excluido": true
+    },
+    "03029": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "I",
+      "artigo": "125",
+      "item": 20,
+      "excluido": true
+    },
+    "03036300": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "I",
+      "artigo": "125",
+      "item": 20,
+      "excluido": true
+    },
+    "03036400": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "I",
+      "artigo": "125",
+      "item": 20,
+      "excluido": true
+    },
+    "03036500": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "I",
+      "artigo": "125",
+      "item": 20,
+      "excluido": true
+    },
+    "03031": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "I",
+      "artigo": "125",
+      "item": 20,
+      "excluido": true
+    },
+    "03034": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "I",
+      "artigo": "125",
+      "item": 20,
+      "excluido": true
+    },
+    "03039": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "I",
+      "artigo": "125",
+      "item": 20,
+      "excluido": true
+    },
+    "03044": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "I",
+      "artigo": "125",
+      "item": 20,
+      "excluido": true
+    },
+    "03045": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "I",
+      "artigo": "125",
+      "item": 20,
+      "excluido": true
+    },
+    "03047": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "I",
+      "artigo": "125",
+      "item": 20,
+      "excluido": true
+    },
+    "03048": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "I",
+      "artigo": "125",
+      "item": 20,
+      "excluido": true
+    },
+    "03049": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "I",
+      "artigo": "125",
+      "item": 20,
+      "excluido": true
+    },
+    "04061010": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 21
+    },
+    "04061090": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 21
+    },
+    "04062000": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 21
+    },
+    "04069010": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 21
+    },
+    "04069020": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 21
+    },
+    "04069030": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 21
+    },
+    "0903": {
+      "redutor": "zero",
+      "perfil": "cesta_basica_art125",
+      "anexo": "I",
+      "artigo": "125",
+      "item": 23
+    },
+    "04072": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 1
+    },
+    "07020000": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 2
+    },
+    "07070000": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 2
+    },
+    "0701": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 2
+    },
+    "0703": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 2
+    },
+    "0704": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 2
+    },
+    "0705": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 2
+    },
+    "0706": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 2
+    },
+    "0708": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 2
+    },
+    "0709": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 2
+    },
+    "0710": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 2
+    },
+    "07108000": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 2,
+      "excluido": true
+    },
+    "07095": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 2,
+      "excluido": true
+    },
+    "0803": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 3
+    },
+    "0804": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 3
+    },
+    "0805": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 3
+    },
+    "0806": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 3
+    },
+    "0807": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 3
+    },
+    "0808": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 3
+    },
+    "0809": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 3
+    },
+    "0810": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 3
+    },
+    "0811": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 3
+    },
+    "06": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 4
+    },
+    "0714": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 5
+    },
+    "08011": {
+      "redutor": "zero",
+      "perfil": "horticolas_art148",
+      "anexo": "XV",
+      "artigo": "148",
+      "item": 6
+    },
+    "03061": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 1
+    },
+    "03063": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 1
+    },
+    "03073100": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 1
+    },
+    "03073200": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 1
+    },
+    "03074200": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 1
+    },
+    "03075100": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 1
+    },
+    "03075200": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 1
+    },
+    "03079100": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 1
+    },
+    "03079200": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 1
+    },
+    "030743": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 1
+    },
+    "03061500": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 1,
+      "excluido": true
+    },
+    "03063100": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 1,
+      "excluido": true
+    },
+    "03063400": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 1,
+      "excluido": true
+    },
+    "03063910": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 1,
+      "excluido": true
+    },
+    "030611": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 1,
+      "excluido": true
+    },
+    "04032000": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 2
+    },
+    "04039000": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 2
+    },
+    "04090000": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 3
+    },
+    "07": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 14
+    },
+    "08": {
+      "redutor": "reducao_60",
+      "perfil": "alimentos_art135",
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 14
+    },
+    "08140000": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 14,
+      "excluido": true
+    },
+    "0711": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 14,
+      "excluido": true
+    },
+    "0812": {
+      "redutor": null,
+      "perfil": null,
+      "anexo": "VII",
+      "artigo": "135",
+      "item": 14,
+      "excluido": true
+    }
+  }
+}

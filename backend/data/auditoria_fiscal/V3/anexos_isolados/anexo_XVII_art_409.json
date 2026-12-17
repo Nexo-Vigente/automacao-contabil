@@ -1,0 +1,101 @@
+{
+  "schema": "reforma_anexo_isolado_v1",
+  "versao": "1.0.0",
+  "anexo": "XVII",
+  "artigo": "409",
+  "metadata": {
+    "diploma": "Lei Complementar 214/2025 compilada com alterações da LC 227/2026",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "auditado_em": "2026-08-19",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "tratamento": {
+    "tipo": "incidencia_imposto_seletivo",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IS"
+    ]
+  },
+  "objeto": "Bens e serviços sujeitos ao Imposto Seletivo",
+  "gates": [
+    "Confirmar simultaneamente categoria, descrição material e referência literal do Anexo XVII; não expandir posições ou subposições para códigos-filhos sem classificador oficial.",
+    "Nos veículos 8704.21, 8704.31, 8704.41.00, 8704.51.00, 8704.60.00 e 8704.90.00, excluir caminhões; a distinção não pode ser decidida somente pelo prefixo NCM.",
+    "Excluir 8802.60.00 da posição 8802 e respeitar as ressalvas para veículos, aeronaves e embarcações com características técnicas específicas para uso operacional das Forças Armadas ou dos órgãos de Segurança Pública.",
+    "Produtos fumígenos e bebidas alcoólicas somente se sujeitam ao IS quando acondicionados em embalagem primária destinada ao consumidor final, conforme art. 409, § 2º.",
+    "Concursos de prognósticos e fantasy sport são serviços listados sem NBS no Anexo XVII; dependem de classificação material da operação.",
+    "Alíquotas dependem de lei ordinária e das regras dos arts. 419 a 423; não inferir percentual a partir do Anexo."
+  ],
+  "parametros_especificos": {
+    "categorias_literais": [
+      "Veículos",
+      "Aeronaves e Embarcações",
+      "Produtos fumígenos",
+      "Bebidas alcóolicas",
+      "Bebidas açucaradas",
+      "Bens minerais",
+      "Concursos de prognósticos e Fantasy sport"
+    ],
+    "regra_aliquota": "O anexo delimita bens e serviços sujeitos ao IS; não contém alíquota numérica."
+    ,
+    "duvidas_deliberadas": [
+      "A exclusão de caminhões e as ressalvas de uso operacional exigem atributos do bem além da referência NCM.",
+      "Os serviços de concursos de prognósticos e fantasy sport não possuem NBS expressa no Anexo XVII."
+    ]
+  },
+  "codigos_expressos": {
+    "ncm_referencias_expressas": [
+      "87.03",
+      "8704.21",
+      "8704.31",
+      "8704.41.00",
+      "8704.51.00",
+      "8704.60.00",
+      "8704.90.00",
+      "8802.60.00",
+      "2202.10.00",
+      "2709.00.10",
+      "2711.11.00",
+      "2711.21.00",
+      "2208",
+      "8802",
+      "2401",
+      "2402",
+      "2403",
+      "2404",
+      "2203",
+      "2204",
+      "2205",
+      "2206",
+      "2601",
+      "8903"
+    ],
+    "nbs_referencias_expressas": [],
+    "capitulos_ncm_expressos": []
+  },
+  "linhas_com_referencias": [
+    "87.03; 8704.21 (exceto",
+    "os caminhões); 8704.31 (exceto os caminhões); 8704.41.00 (exceto os",
+    "caminhões); 8704.51.00 (exceto os caminhões); 8704.60.00 (exceto os",
+    "caminhões); 8704.90.00 (exceto os caminhões); ressalvados os",
+    "8802.60.00; e embarcações com motor classificadas na posição 8903;",
+    "2202.10.00",
+    "2601; 2709.00.10;",
+    "2711.11.00; 2711.21.00"
+  ],
+  "linhas_com_excecoes_ou_ressalvas": [
+    "87.03; 8704.21 (exceto",
+    "os caminhões); 8704.31 (exceto os caminhões); 8704.41.00 (exceto os",
+    "caminhões); 8704.51.00 (exceto os caminhões); 8704.60.00 (exceto os",
+    "caminhões); 8704.90.00 (exceto os caminhões); ressalvados os",
+    "8802, exceto o código"
+  ],
+  "fonte": {
+    "local": "data/base_legal/federal/LC_214_2025.txt",
+    "oficial_lc214": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+    "oficial_lc227": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
+    "sha256_trecho": "6ca4861aebbd191d0139fb610380a82c74a5b291895417788a9aac14db4acefc"
+  },
+  "alerta": "Referências são literais e não foram expandidas para códigos-filhos; exige auditoria humana do anexo e da operação."
+}

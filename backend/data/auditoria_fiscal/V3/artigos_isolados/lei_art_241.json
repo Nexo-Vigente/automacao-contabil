@@ -1,0 +1,87 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "241",
+  "metadata": {
+    "bloco_normativo": "planos_saude",
+    "tema": "Planos de assistência à saúde",
+    "papel": "importacao",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "importacao_regime_especifico",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Objeto: Caso venha a ser permitida a importação de serviços de planos de assistência à saúde, deverá haver a incidência de IBS e de CBS pela mesma alíquota aplicável às operações realizadas no País sobre o valor da operação, podendo regulamento prever fator de redução para contemplar uma margem presumida,… Créditos: o artigo não expressa efeito autônomo sobre créditos. Produção de efeitos: o artigo não expressa marco temporal autônomo; observar a vigência geral e as remissões."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "241",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 241.\nCaso venha a ser permitida a importação de serviços de planos de\nassistência à saúde, deverá haver a incidência de IBS e de CBS pela\nmesma alíquota aplicável às operações realizadas no País sobre o valor\nda operação, podendo regulamento prever fator de redução para contemplar\numa margem presumida, observados os limites estabelecidos neste Capítulo\npara as deduções de base de cálculo desses serviços.\nParágrafo\núnico. Aplica-se o disposto no Capítulo IV do Título I deste Livro às\nimportações de que trata o caput deste artigo, naquilo que\nnão conflitar com o disposto neste artigo."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Caso venha a ser permitida a importação de serviços de planos de assistência à saúde, deverá haver a incidência de IBS e de CBS pela mesma alíquota aplicável às operações realizadas no País sobre o valor da operação, podendo regulamento prever fator de redução para contemplar uma margem presumida,…"
+    ],
+    "duvida": [
+      "Confirmar na auditoria a aplicação do art. 241 à operação concreta e a documentação de seus requisitos."
+    ],
+    "excluido": [],
+    "gates": [
+      "Caso venha a ser permitida a importação de serviços de planos de assistência à saúde, deverá haver a incidência de IBS e de CBS pela mesma alíquota aplicável às operações realizadas no País sobre o valor da operação, podendo regulamento prever fator de redução para contemplar uma margem presumida, observados os limites estabelecidos neste Capítulo para as deduções de base de cálculo desses serviços."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Caso venha a ser permitida a importação de serviços de planos de assistência à saúde, deverá haver a incidência de IBS e de CBS pela mesma alíquota aplicável às operações realizadas no País sobre o valor da operação, podendo regulamento prever fator de redução para contemplar uma margem presumida,…",
+    "explicacao_cliente": "O art. 241 caso venha a ser permitida a importação de serviços de planos de assistência à saúde, deverá haver a incidência de IBS e de CBS pela mesma alíquota aplicável às operações realizadas no País sobre o valor da operação, podendo regulamento prever fator de redução para contemplar uma margem presumida,… A aplicação depende da confirmação dos fatos, documentos e demais dispositivos expressamente relacionados.",
+    "documentos_para_confirmar": [
+      "Contrato do plano, identificação do prestador e beneficiário, contraprestações, indenizações e pagamentos."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material por texto compilado"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada com alterações da LC 227/2026 — texto local e fontes oficiais registradas na base normativa."
+    ],
+    "decisoes": [
+      "Regra é condicional à futura permissão de importação; se permitida, mesma alíquota nacional sobre o valor da operação.",
+      "Fator de margem presumida só existe se previsto em regulamento; não inventar percentual."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar se a importação está juridicamente permitida e qual fator regulamentar vigente.",
+    "Manter fora do motor até autorização após consolidação da auditoria."
+  ]
+}

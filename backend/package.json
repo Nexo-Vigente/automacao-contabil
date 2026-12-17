@@ -1,0 +1,58 @@
+{
+  "name": "nexo-automacao-contabil",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=24.22.1 <26"
+  },
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "migrate:agenda": "node migrations/multi/referencia-003-agenda_ato_declaratorio_e_agenda_mensal.js",
+    "migrate:leis-imobiliarias": "node migrations/multi/referencia-014-create_leis_imobiliarias.js",
+    "migrate:leis-imobiliarias:estudo": "node migrations/multi/referencia-015-leis_imobiliarias_estudo_cols.js",
+    "migrate:leis-imobiliarias:chat": "node migrations/multi/referencia-016-leis_imobiliarias_chat_tables.js",
+    "leis-imobiliarias:popular": "node scripts/popular-leis-imobiliarias.js",
+    "agenda:fetch-oficial": "node scripts/fetch-agenda-oficial.js",
+    "agenda:job": "node scripts/job-agenda-mensal.js",
+    "cnae:popular": "node scripts/popular-cnae-ibge.js",
+    "migrate:consultor": "node scripts/aplicar-migration-consultor.js",
+    "setup:multi-tenant": "node scripts/setup-multi-tenant.js",
+    "casca:multi-tenant": "node scripts/criar-casca-multi-tenant.js",
+    "provisionar:escritorio": "node scripts/provisionar-escritorio.js",
+    "seguranca:criar-secrets": "node scripts/seguranca/criar-secrets-file.js",
+    "seguranca:importar-env": "node scripts/seguranca/importar-secrets-do-env.js",
+    "seguranca:validar": "node scripts/seguranca/validar-segredos.js",
+    "seguranca:revogar": "node scripts/seguranca/revogar-segredos.js",
+    "popular:referencia": "node scripts/popular-referencia-standalone.js",
+    "popular:texto-leis": "node scripts/popular-texto-leis.js --apply"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.106.0",
+    "@xmldom/xmldom": "^0.9.10",
+    "cheerio": "^1.2.0",
+    "compression": "^1.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.0",
+    "express-rate-limit": "^8.2.1",
+    "google-auth-library": "^10.5.0",
+    "jsonwebtoken": "^9.0.3",
+    "jwks-rsa": "^3.2.2",
+    "multer": "^2.2.0",
+    "node-fetch": "^2.7.0",
+    "openai": "^5.23.2",
+    "pdf-parse": "^1.1.4",
+    "pdfkit": "^0.15.2",
+    "pg": "^8.11.3",
+    "puppeteer": "^23.0.0",
+    "unzipper": "^0.10.14",
+    "xlsx": "^0.18.5",
+    "xml-crypto": "^6.1.2"
+  }
+}

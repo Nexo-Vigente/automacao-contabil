@@ -1,0 +1,192 @@
+{
+  "tema": "IBS",
+  "nome": "Imposto sobre Bens e Serviços (IBS)",
+  "atualizado_em": "2026-02-11",
+  "o_que_e": "Tributo sobre consumo de competência compartilhada entre Estados, DF e Municípios, que substitui o ICMS e o ISS de forma faseada. Integra o IVA dual da reforma tributária gerido pelo Comitê Gestor do IBS (CGIBS).",
+  "competencia": "Estados, Distrito Federal e Municípios",
+  "orgao_gestor": {
+    "nome": "Comitê Gestor do IBS (CGIBS)",
+    "funcao": "Administrar, arrecadar e fiscalizar o IBS em todo território nacional",
+    "composicao": "Representantes de Estados, DF e Municípios",
+    "site": "https://cgibs.gov.br/"
+  },
+  "substitui": [
+    {
+      "tributo": "ICMS",
+      "nome_completo": "Imposto sobre Circulação de Mercadorias e Serviços",
+      "esfera": "Estadual",
+      "fase_extincao": "Gradual de 2029 a 2033 (reduções de 10% em 2029 e 2030)"
+    },
+    {
+      "tributo": "ISS",
+      "nome_completo": "Imposto Sobre Serviços",
+      "esfera": "Municipal",
+      "fase_extincao": "Gradual de 2029 a 2033 (reduções de 10% em 2029 e 2030)"
+    }
+  ],
+  "composicao_aliquota": {
+    "descricao": "IBS é composto por duas parcelas unificadas",
+    "parcelas": [
+      {
+        "tipo": "IBS Estadual",
+        "percentual_2026": "0,05%",
+        "competencia": "Estados e Distrito Federal"
+      },
+      {
+        "tipo": "IBS Municipal",
+        "percentual_2026": "0,05%",
+        "competencia": "Municípios"
+      }
+    ],
+    "total_2026": "0,1% (0,05% estadual + 0,05% municipal)"
+  },
+  "aliquotas_transicao": [
+    {
+      "ano": "2026",
+      "aliquota_geral": "0,1%",
+      "parcela_estadual": "0,05%",
+      "parcela_municipal": "0,05%",
+      "tipo": "Experimental/teste",
+      "observacao": "Destaque obrigatório em documentos fiscais; apuração meramente informativa; sem recolhimento efetivo; período educativo (Ato Conjunto RFB/CGIBS nº 1/2025)"
+    },
+    {
+      "ano": "2027",
+      "aliquota_geral": "Conforme LC 214/2025 e regulamentação CGIBS",
+      "tipo": "Início da transição",
+      "observacao": "IBS cobrado efetivamente; início da coexistência com ICMS/ISS"
+    },
+    {
+      "ano": "2029",
+      "aliquota_geral": "Em aumento progressivo",
+      "tipo": "Primeira redução ICMS/ISS",
+      "observacao": "Redução de 10% nas bases de ICMS e ISS"
+    },
+    {
+      "ano": "2030",
+      "aliquota_geral": "Em aumento progressivo",
+      "tipo": "Segunda redução ICMS/ISS",
+      "observacao": "Redução adicional de 10% nas bases de ICMS e ISS"
+    },
+    {
+      "ano": "2033",
+      "aliquota_geral": "Alíquota de referência plena",
+      "tipo": "Regime pleno",
+      "observacao": "Extinção completa de ICMS e ISS; IBS em operação plena"
+    }
+  ],
+  "aliquota_referencia_estimada": {
+    "valor": "Entre 26,5% a 27,5% (IBS + CBS combinados)",
+    "observacao": "Estimativa do governo para alíquota padrão final do IVA dual; IBS representa a parte subnacional dessa alíquota"
+  },
+  "datas_chave": [
+    {
+      "data": "01/01/2026",
+      "evento": "Vigência do destaque obrigatório de IBS (e CBS) nos documentos fiscais eletrônicos",
+      "detalhes": "NF-e, NFC-e, CT-e, CT-e OS, NFS-e, NFCom, NF3e, BP-e e outros"
+    },
+    {
+      "data": "22/12/2025",
+      "evento": "Publicação do Ato Conjunto RFB/CGIBS nº 1/2025",
+      "detalhes": "Define obrigações acessórias e período educativo em 2026"
+    },
+    {
+      "data": "2026 (ano completo)",
+      "evento": "Fase de adaptação e testes",
+      "detalhes": "Sem aplicação de penalidades até 4º mês após publicação dos regulamentos completos; apuração informativa; sem recolhimento efetivo"
+    },
+    {
+      "data": "2027",
+      "evento": "Início da cobrança efetiva do IBS",
+      "detalhes": "IBS passa a ser cobrado com coexistência de ICMS e ISS"
+    },
+    {
+      "data": "2029",
+      "evento": "Primeira redução de ICMS/ISS",
+      "detalhes": "Redução de 10% nas bases de cálculo de ICMS e ISS"
+    },
+    {
+      "data": "2030",
+      "evento": "Segunda redução de ICMS/ISS",
+      "detalhes": "Redução adicional de 10% nas bases de cálculo de ICMS e ISS"
+    },
+    {
+      "data": "2033",
+      "evento": "Extinção completa de ICMS e ISS",
+      "detalhes": "IBS assume totalmente a tributação sobre consumo em nível subnacional"
+    }
+  ],
+  "obrigacoes_praticas_2026": [
+    {
+      "obrigacao": "Destaque de IBS em documentos fiscais eletrônicos",
+      "detalhes": "Emitir NF-e, NFC-e, CT-e, NFS-e e demais documentos com campos específicos de IBS destacado (parcela estadual e municipal)",
+      "prazo": "Desde 01/01/2026",
+      "penalidade": "Período educativo em 2026 - sem penalidades até 4º mês após publicação dos regulamentos"
+    },
+    {
+      "obrigacao": "Ajuste de sistemas (ERP)",
+      "detalhes": "Atualizar sistemas de gestão para incluir campos de IBS nos documentos fiscais eletrônicos conforme leiautes da RFB/CGIBS",
+      "prazo": "Imediato (desde 01/01/2026)",
+      "penalidade": "Impedimento técnico de emissão de documentos fiscais caso não adaptado"
+    },
+    {
+      "obrigacao": "Seguir orientações do CGIBS",
+      "detalhes": "Acompanhar publicações e orientações do Comitê Gestor do IBS sobre leiautes, validações e procedimentos",
+      "prazo": "Contínuo",
+      "penalidade": "Risco de não conformidade com obrigações acessórias"
+    },
+    {
+      "obrigacao": "Manter ICMS e ISS vigentes",
+      "detalhes": "Continuar cumprindo todas as obrigações de ICMS e ISS normalmente durante 2026",
+      "prazo": "Durante todo ano de 2026",
+      "penalidade": "Penalidades aplicáveis de ICMS e ISS permanecem vigentes"
+    }
+  ],
+  "regimes_especiais": [
+    {
+      "regime": "Simples Nacional",
+      "situacao": "Terá regras específicas na reforma; análise de 'realidade econômica' e 'grupo econômico' para agregação de receitas",
+      "detalhes": "LC 214/2025 prevê ajustes; aguardar regulamentação específica do CGIBS"
+    },
+    {
+      "regime": "Setores com alíquotas diferenciadas",
+      "situacao": "Setores específicos podem ter redução de IBS (ex: saúde, educação, transporte público, alimentos da cesta básica)",
+      "detalhes": "Conforme LC 214/2025 e regulamentação do CGIBS"
+    },
+    {
+      "regime": "Zona Franca de Manaus",
+      "situacao": "Regras especiais de transição e manutenção de benefícios",
+      "detalhes": "Livro II da LC 214/2025"
+    }
+  ],
+  "comite_gestor_ibs": {
+    "o_que_e": "Órgão colegiado que administra o IBS nacionalmente, substituindo as administrações estaduais e municipais fragmentadas",
+    "funcoes": [
+      "Arrecadar o IBS em todo território nacional",
+      "Fiscalizar o cumprimento das obrigações tributárias",
+      "Distribuir os valores arrecadados entre Estados, DF e Municípios",
+      "Emitir regulamentos e orientações técnicas",
+      "Gerir o sistema de apuração assistida do IBS"
+    ],
+    "vantagem": "Unificação da administração tributária evita guerra fiscal e simplifica cumprimento de obrigações"
+  },
+  "fonte": "EC 132/2023 | LC 214/2025 | Ato Conjunto RFB/CGIBS nº 1/2025 | Comitê Gestor do IBS",
+  "fonte_url": "https://cgibs.gov.br/",
+  "links_oficiais": [
+    {
+      "titulo": "Comitê Gestor do IBS (CGIBS) - Site oficial",
+      "url": "https://cgibs.gov.br/"
+    },
+    {
+      "titulo": "LC 214/2025 - Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp214.htm"
+    },
+    {
+      "titulo": "Ato Conjunto RFB/CGIBS - Notícia oficial",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/dezembro/receita-federal-e-comite-gestor-do-ibs-definem-regras-relativas-a-obrigacoes-acessorias-da-reforma-tributaria-para-inicio-de-2026"
+    },
+    {
+      "titulo": "Reforma do Consumo - Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-consumo"
+    }
+  ]
+}

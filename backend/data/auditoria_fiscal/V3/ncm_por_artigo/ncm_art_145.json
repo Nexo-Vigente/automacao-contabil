@@ -1,0 +1,375 @@
+{
+  "schema": "ncm_art_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "145",
+  "tipo": "LISTA",
+  "status": "auditado_com_duvidas_deliberadas",
+  "plugado_no_motor": false,
+  "gerado_em": "2026-08-12",
+  "gerado_como": "gerar-ncm-art-por-artigo.js — LC_214 + helpers reforma-gerar-ncm-redutor-v2 + universo Siscomex + cruzamento ncm_redutor_v2 — SEM OpenAI",
+  "fonte_decisoes": "decisoes_estudo_enquadramento.md § 0-NCM-ART",
+  "ideia": {
+    "o_que": "Dispositivos de acessibilidade com alíquota zero — Anexo XIII",
+    "porque_arquivo_separado": "Um JSON por artigo de produto para auditar e, depois, plugar sem misturar com atividade/CNAE.",
+    "camada": "PRODUTO (NCM) — CNAE não concede o redutor.",
+    "nao_confundir": [
+      "132"
+    ]
+  },
+  "lei": {
+    "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+    "caput": "Art. 145 — hipótese própria de alíquota zero; conferir adquirente, anexo e demais condições legais.",
+    "paragrafos": [],
+    "artigos_relacionados": [
+      {
+        "artigo": "132",
+        "papel": "Redução de 60% em hipótese distinta; não combinar os tratamentos."
+      }
+    ]
+  },
+  "regra_operacional": {
+    "entra": "NCM do Anexo XIII com todos os gates do art. 145 comprovados.",
+    "duvida": "NCM compatível sem prova dos demais requisitos → dúvida.",
+    "excluido": "Hipótese apenas do art. 132 ou fora do anexo.",
+    "prioridade": "Alíquota zero do art. 145 somente após confirmação dos gates."
+  },
+  "anexos": [
+    {
+      "anexo": "XIII",
+      "titulo": "Acessibilidade zero (art.145 I · Anexo XIII) — fronteira",
+      "artigo_caput": "145",
+      "redutor": "zero",
+      "fator": 0,
+      "itens": [
+        {
+          "item": 1,
+          "descricao": "Barra de apoio para pessoa com deficiência física 8302.41.00",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "145",
+          "condicao": "Zero pelo art.145 I. Anexo V pode zerar pelo 145 II (AP/CEBAS).",
+          "ncm_sh_lei": [
+            "83024100"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "83024100"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "83024100",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "83024100",
+              "descricao": "-- Para construções"
+            }
+          ]
+        },
+        {
+          "item": 2,
+          "descricao": "CADEIRA DE RODAS E OUTROS VEÍCULOS PARA DEFICIENTES, MESMO COM MOTOR OU OUTRO MECANISMO DE PROPULSÃO 2.1 Sem mecanismo de propulsão 8713.10.00 2.2 Cadeiras de rodas com motor ou outro mecanismo de …",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "145",
+          "condicao": "Zero pelo art.145 I. Anexo V pode zerar pelo 145 II (AP/CEBAS).",
+          "ncm_sh_lei": [
+            "87131000",
+            "87139000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "87131000",
+            "87139000"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "87131000",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "87139000",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "87131000",
+              "descricao": "- Sem mecanismo de propulsão"
+            },
+            {
+              "ncm": "87139000",
+              "descricao": "- Outros"
+            }
+          ]
+        },
+        {
+          "item": 3,
+          "descricao": "Partes e acessórios destinados exclusivamente a aplicação em cadeiras de rodas ou em outros veículos para deficientes 8714.20.00",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "145",
+          "condicao": "Zero pelo art.145 I. Anexo V pode zerar pelo 145 II (AP/CEBAS).",
+          "ncm_sh_lei": [
+            "87142000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "87142000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "87142000",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "87142000",
+              "descricao": "- De cadeiras de rodas ou de outros veículos para pessoas com incapacidade"
+            }
+          ]
+        },
+        {
+          "item": 4,
+          "descricao": "Aparelhos para facilitar a audição dos surdos, exceto partes e acessórios 9021.40.00",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "145",
+          "condicao": "Zero pelo art.145 I. Anexo V pode zerar pelo 145 II (AP/CEBAS).",
+          "ncm_sh_lei": [
+            "90214000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90214000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90214000",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90214000",
+              "descricao": "- Aparelhos para facilitar a audição dos surdos, exceto as partes e acessórios"
+            }
+          ]
+        },
+        {
+          "item": 5,
+          "descricao": "Partes e acessórios de aparelhos para facilitar a audição dos surdos 9021.90.92",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "145",
+          "condicao": "Zero pelo art.145 I. Anexo V pode zerar pelo 145 II (AP/CEBAS).",
+          "ncm_sh_lei": [
+            "90219092"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90219092"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90219092",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90219092",
+              "descricao": "De aparelhos para facilitar a audição dos surdos"
+            }
+          ]
+        },
+        {
+          "item": 6,
+          "descricao": "Implantes cocleares 9021.90.19",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "145",
+          "condicao": "Zero pelo art.145 I. Anexo V pode zerar pelo 145 II (AP/CEBAS).",
+          "ncm_sh_lei": [
+            "90219019"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90219019"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90219019",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90219019",
+              "descricao": "Outros"
+            }
+          ]
+        }
+      ],
+      "totais": {
+        "itens_lei": 6,
+        "ncms_8dig_unicos": 7,
+        "prefixos_redutor_v2": 7
+      }
+    }
+  ],
+  "totais_artigo": {
+    "prefixos_no_redutor_v2_tag": 0,
+    "ncms_8dig_unicos": 7,
+    "anexos": [
+      {
+        "anexo": "XIII",
+        "itens": 6,
+        "ncms": 7
+      }
+    ]
+  },
+  "metadata": {
+    "tipo": "PRODUTO_NCM_LISTA_LEGAL",
+    "tema": "Dispositivos de acessibilidade com alíquota zero — Anexo XIII",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "auditado_em": "2026-08-19",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "origem_migracao": "Envelope auditável aplicado sobre extração determinística preexistente; itens e cruzamentos preservados."
+  },
+  "regra_tributaria": {
+    "tipo": "aliquota_zero",
+    "reducao_percentual": 100,
+    "fator": 0,
+    "objeto": "Dispositivos de acessibilidade com alíquota zero — Anexo XIII",
+    "condicoes": [
+      {
+        "anexo": "XIII",
+        "artigo_efeito": "145",
+        "condicao": "Zero pelo art.145 I. Anexo V pode zerar pelo 145 II (AP/CEBAS)."
+      }
+    ],
+    "regra_operacional": {
+      "entra": "NCM do Anexo XIII com todos os gates do art. 145 comprovados.",
+      "duvida": "NCM compatível sem prova dos demais requisitos → dúvida.",
+      "excluido": "Hipótese apenas do art. 132 ou fora do anexo.",
+      "prioridade": "Alíquota zero do art. 145 somente após confirmação dos gates."
+    }
+  },
+  "base_normativa": {
+    "principal": {
+      "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+      "caput": "Art. 145 — hipótese própria de alíquota zero; conferir adquirente, anexo e demais condições legais.",
+      "paragrafos": [],
+      "artigos_relacionados": [
+        {
+          "artigo": "132",
+          "papel": "Redução de 60% em hipótese distinta; não combinar os tratamentos."
+        }
+      ]
+    },
+    "fontes_oficiais": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    ],
+    "data_consulta": "2026-08-19",
+    "correlacionada": [
+      {
+        "artigo": "132",
+        "papel": "Redução de 60% em hipótese distinta; não combinar os tratamentos."
+      }
+    ],
+    "anexos": [
+      "XIII"
+    ]
+  },
+  "pdf": {
+    "resumo_cliente": "Dispositivos de acessibilidade com alíquota zero — Anexo XIII",
+    "mostrar": [
+      "artigo e percentual",
+      "produto/NCM e descrição",
+      "anexo legal",
+      "condições e documentos de confirmação"
+    ],
+    "alerta": "NCM é evidência do produto; descrição, destinação, regularização e demais gates legais devem ser confirmados."
+  },
+  "auditoria": {
+    "status": "auditado_com_duvidas_deliberadas",
+    "data_consulta_fontes": "2026-08-19",
+    "fontes_oficiais": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    ],
+    "decisoes": ["Anexo XIII é rota geral; Anexo V exige adquirente público ou entidade imune com CEBAS-SUS.", "Norma do órgão público competente é gate obrigatório em ambas as rotas.", "Adquirente sem crédito da saída zerada; fornecedor mantém créditos anteriores."],
+    "limites": [
+      "Expansão de prefixo para NCM de 8 dígitos deve ser amostrada.",
+      "A presença do NCM não substitui gates de destinação, registro ou adquirente."
+    ]
+  },
+  "pendencias": [
+    {
+      "id": "legado_1",
+      "status": "pendente",
+      "descricao": "Validar amostra de itens × TXT do anexo."
+    },
+    {
+      "id": "legado_2",
+      "status": "pendente",
+      "descricao": "Integração técnica futura somente após autorização expressa do revisor."
+    }
+  ]
+}

@@ -1,0 +1,2065 @@
+{
+  "schema": "ncm_art_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "125",
+  "tipo": "LISTA",
+  "status": "auditado_com_duvidas_deliberadas",
+  "plugado_no_motor": false,
+  "gerado_em": "2026-08-12",
+  "gerado_como": "gerar-ncm-art-por-artigo.js — LC_214 + helpers reforma-gerar-ncm-redutor-v2 + universo Siscomex + cruzamento ncm_redutor_v2 — SEM OpenAI",
+  "fonte_decisoes": "decisoes_estudo_enquadramento.md § 0-NCM-ART",
+  "ideia": {
+    "o_que": "Cesta Básica Nacional — Anexo I (exclusive XV)",
+    "porque_arquivo_separado": "Um JSON por artigo de produto para auditar e, depois, plugar sem misturar com atividade/CNAE.",
+    "camada": "PRODUTO (NCM) — CNAE não concede o redutor.",
+    "nao_confundir": [
+      "148/XV",
+      "135/VII",
+      "Exceções nominais Anexo I (atum, foie…)"
+    ]
+  },
+  "lei": {
+    "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+    "caput": "Art. 125 — reduzidas a zero as alíquotas do IBS e da CBS sobre vendas de produtos destinados à alimentação humana relacionados no Anexo I (Cesta Básica Nacional · EC 132 art.8º).",
+    "paragrafos": [
+      {
+        "id": "parágrafo único",
+        "texto": "Aplicam-se os §§ 1º e 2º do art.126 (importação; alteração de lista)."
+      }
+    ],
+    "artigos_relacionados": [
+      {
+        "artigo": "148",
+        "papel": "Exclusive: hortícolas/frutas/ovos → Anexo XV."
+      },
+      {
+        "artigo": "135",
+        "papel": "Zero 125/148 vence −60% 135 no mesmo NCM."
+      }
+    ]
+  },
+  "regra_operacional": {
+    "entra": "NCM no lookup Anexo I → fator 0.",
+    "duvida": "Residual / conformidade / tipificação estreita → dúvida + flag.",
+    "excluido": "Fora do I; item do XV; exceção nominal do Anexo I.",
+    "prioridade": "A alíquota zero prevalece sobre redução de alíquota, conforme art. 7º-A, I e V; não há cumulação sem previsão expressa."
+  },
+  "anexos": [
+    {
+      "anexo": "I",
+      "titulo": "Cesta básica — zero (exclusive XV)",
+      "artigo_caput": "125",
+      "redutor": "zero",
+      "fator": 0,
+      "itens": [
+        {
+          "item": 1,
+          "descricao": "Arroz das subposições 1006.20 e 1006.30 e do código 1006.40.00",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "100620",
+            "100630",
+            "10064000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "10062010",
+            "10062020",
+            "10063011",
+            "10063019",
+            "10063021",
+            "10063029",
+            "10064000"
+          ],
+          "totais": {
+            "prefixos_lei": 3,
+            "ncms_8dig": 7,
+            "no_redutor_v2": 3
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "100620",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "100630",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "10064000",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "10062010",
+              "descricao": "Parboilizado"
+            },
+            {
+              "ncm": "10062020",
+              "descricao": "Não parboilizado"
+            },
+            {
+              "ncm": "10063011",
+              "descricao": "Polido ou brunido"
+            },
+            {
+              "ncm": "10063019",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "10063021",
+              "descricao": "Polido ou brunido"
+            },
+            {
+              "ncm": "10063029",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "10064000",
+              "descricao": "- Arroz quebrado (Trinca de arroz*)"
+            }
+          ]
+        },
+        {
+          "item": 2,
+          "descricao": "Leite, em conformidade com os requisitos da legislação específica relativos ao consumo direto pela população, classificado nos códigos 0401.10.10, 0401.10.90, 0401.20.10, 0401.20.90, 0401.40.10 e 0401.50.10 da NCM/SH",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "04011010",
+            "04011090",
+            "04012010",
+            "04012090",
+            "04014010",
+            "04015010"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "04011010",
+            "04011090",
+            "04012010",
+            "04012090",
+            "04014010",
+            "04015010"
+          ],
+          "totais": {
+            "prefixos_lei": 6,
+            "ncms_8dig": 6,
+            "no_redutor_v2": 6
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "04011010",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "04011090",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "04012010",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "04012090",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "04014010",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "04015010",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "04011010",
+              "descricao": "Leite UHT (<i>Ultra High Temperature</i>)"
+            },
+            {
+              "ncm": "04011090",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "04012010",
+              "descricao": "Leite UHT (<i>Ultra High Temperature</i>)"
+            },
+            {
+              "ncm": "04012090",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "04014010",
+              "descricao": "Leite"
+            },
+            {
+              "ncm": "04015010",
+              "descricao": "Leite"
+            }
+          ]
+        },
+        {
+          "item": 3,
+          "descricao": "Leite em pó, em conformidade com os requisitos da legislação específica, classificado nos códigos 0402.10.10, 0402.10.90, 0402.21.10, 0402.21.20, 0402.29.10 e 0402.29.20",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "04021010",
+            "04021090",
+            "04022110",
+            "04022120",
+            "04022910",
+            "04022920"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "04021010",
+            "04021090",
+            "04022110",
+            "04022120",
+            "04022910",
+            "04022920"
+          ],
+          "totais": {
+            "prefixos_lei": 6,
+            "ncms_8dig": 6,
+            "no_redutor_v2": 6
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "04021010",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "04021090",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "04022110",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "04022120",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "04022910",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "04022920",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "04021010",
+              "descricao": "Com um teor de arsênio, chumbo ou cobre, considerados isoladamente, inferior a 5 ppm"
+            },
+            {
+              "ncm": "04021090",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "04022110",
+              "descricao": "Leite integral"
+            },
+            {
+              "ncm": "04022120",
+              "descricao": "Leite parcialmente desnatado"
+            },
+            {
+              "ncm": "04022910",
+              "descricao": "Leite integral"
+            },
+            {
+              "ncm": "04022920",
+              "descricao": "Leite parcialmente desnatado"
+            }
+          ]
+        },
+        {
+          "item": 4,
+          "descricao": "Fórmulas infantis, em conformidade com os requisitos da legislação específica, classificadas nos códigos 1901.10.10, 1901.10.90 e 2106.90.90",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "19011010",
+            "19011090",
+            "21069090"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "19011010",
+            "19011090",
+            "21069090"
+          ],
+          "totais": {
+            "prefixos_lei": 3,
+            "ncms_8dig": 3,
+            "no_redutor_v2": 3
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "19011010",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "19011090",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "21069090",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "19011010",
+              "descricao": "Leite modificado"
+            },
+            {
+              "ncm": "19011090",
+              "descricao": "Outras"
+            },
+            {
+              "ncm": "21069090",
+              "descricao": "Outras"
+            }
+          ]
+        },
+        {
+          "item": 5,
+          "descricao": "Manteiga do código 0405.10.00",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "04051000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "04051000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "04051000",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "04051000",
+              "descricao": "- Manteiga"
+            }
+          ]
+        },
+        {
+          "item": 6,
+          "descricao": "Margarina do código 1517.10.00",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "15171000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "15171000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "15171000",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "15171000",
+              "descricao": "- Margarina, exceto a margarina líquida"
+            }
+          ]
+        },
+        {
+          "item": 7,
+          "descricao": "Feijões dos códigos 0713.33.19, 0713.33.29, 0713.33.99 e 0713.35.90",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "07133319",
+            "07133329",
+            "07133399",
+            "07133590"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "07133319",
+            "07133329",
+            "07133399",
+            "07133590"
+          ],
+          "totais": {
+            "prefixos_lei": 4,
+            "ncms_8dig": 4,
+            "no_redutor_v2": 4
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "07133319",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "07133329",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "07133399",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "07133590",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "07133319",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "07133329",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "07133399",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "07133590",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 8,
+          "descricao": "Café da posição 09.01 e da subposição 2101.1, ambos",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "0901",
+            "21011"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "09011110",
+            "09011190",
+            "09011200",
+            "09012100",
+            "09012200",
+            "09019000",
+            "21011110",
+            "21011190",
+            "21011200"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 9,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "21011",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0901",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "09011110",
+              "descricao": "Em grão"
+            },
+            {
+              "ncm": "09011190",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "09011200",
+              "descricao": "-- Descafeinado"
+            },
+            {
+              "ncm": "09012100",
+              "descricao": "-- Não descafeinado"
+            },
+            {
+              "ncm": "09012200",
+              "descricao": "-- Descafeinado"
+            },
+            {
+              "ncm": "09019000",
+              "descricao": "- Outros"
+            },
+            {
+              "ncm": "21011110",
+              "descricao": "Café solúvel, mesmo descafeinado"
+            },
+            {
+              "ncm": "21011190",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 9,
+          "descricao": "Óleo de babaçu do código 1513.21.20 , em conformidade com os requisitos da legislação específica relativos ao consumo como alimento",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "15132120"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "15132120"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "15132120",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "15132120",
+              "descricao": "De babaçu"
+            }
+          ]
+        },
+        {
+          "item": 10,
+          "descricao": "Farinha de mandioca classificada no código 1106.20.00 e tapioca e seus sucedâneos do código 1903.00.00",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "11062000",
+            "19030000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "11062000",
+            "19030000"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "11062000",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "19030000",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "11062000",
+              "descricao": "- De sagu ou das raízes ou tubérculos, da posição 07.14"
+            },
+            {
+              "ncm": "19030000",
+              "descricao": "Tapioca e seus sucedâneos preparados a partir de féculas, em flocos, grumos, grãos, pérolas ou formas semelhantes."
+            }
+          ]
+        },
+        {
+          "item": 11,
+          "descricao": "Farinha, grumos e sêmolas, de milho, dos códigos 1102.20.00 e 1103.13.00 da NCM",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "11022000",
+            "11031300"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "11022000",
+            "11031300"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "11022000",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "11031300",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "11022000",
+              "descricao": "- Farinha de milho"
+            },
+            {
+              "ncm": "11031300",
+              "descricao": "-- De milho"
+            }
+          ]
+        },
+        {
+          "item": 12,
+          "descricao": "Grãos de milho classificados no código 1104.19.00 e do código 1104.23.00",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "11041900",
+            "11042300"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "11041900",
+            "11042300"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "11041900",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "11042300",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "11041900",
+              "descricao": "-- De outros cereais"
+            },
+            {
+              "ncm": "11042300",
+              "descricao": "-- De milho"
+            }
+          ]
+        },
+        {
+          "item": 13,
+          "descricao": "Farinha de trigo do código 1101.00.10",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "11010010"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "11010010"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "11010010",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "11010010",
+              "descricao": "De trigo"
+            }
+          ]
+        },
+        {
+          "item": 14,
+          "descricao": "Açúcar classificado nos códigos 1701.14.00 e 1701.99.00",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "17011400",
+            "17019900"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "17011400",
+            "17019900"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "17011400",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "17019900",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "17011400",
+              "descricao": "-- Outros açúcares de cana"
+            },
+            {
+              "ncm": "17019900",
+              "descricao": "-- Outros"
+            }
+          ]
+        },
+        {
+          "item": 15,
+          "descricao": "Massas alimentícias da subposição 1902.1",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "19021"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "19021100",
+            "19021900"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "19021",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "19021100",
+              "descricao": "-- Que contenham ovos"
+            },
+            {
+              "ncm": "19021900",
+              "descricao": "-- Outras"
+            }
+          ]
+        },
+        {
+          "item": 16,
+          "descricao": "Pão comumente denominado pão francês, de formato cilíndrico e alongado, com miolo branco creme e macio, e casca dourada e crocante, elaborado a partir da mistura ou pré-mistura de farinha de trigo, fermento biológico, água, sal, açúcar, aditivos alimentares e produtos de fortificação de farinhas, em conformidade com a legislação vigente, classificado no código 1905.90.90 da NCM/SH, e a pré-mistura ou massa para sua preparação, dos códigos 1901.20.10 e 1901.20.90 da NCM/SH",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "19012010",
+            "19012090",
+            "19059090"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "19012010",
+            "19012090",
+            "19059090"
+          ],
+          "totais": {
+            "prefixos_lei": 3,
+            "ncms_8dig": 3,
+            "no_redutor_v2": 3
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "19012010",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "19012090",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "19059090",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "19012010",
+              "descricao": "Massa para a preparação de pão, sem adição de grãos ou sementes integrais, congelada"
+            },
+            {
+              "ncm": "19012090",
+              "descricao": "Outras"
+            },
+            {
+              "ncm": "19059090",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 17,
+          "descricao": "Grãos de aveia dos códigos 1104.12.00 e 1104.22.00",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "11041200",
+            "11042200"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "11041200",
+            "11042200"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "11041200",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "11042200",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "11041200",
+              "descricao": "-- De aveia"
+            },
+            {
+              "ncm": "11042200",
+              "descricao": "-- De aveia"
+            }
+          ]
+        },
+        {
+          "item": 18,
+          "descricao": "Farinha de aveia classificada no código 1102.90.00",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "11029000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "11029000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "11029000",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "11029000",
+              "descricao": "- Outras"
+            }
+          ]
+        },
+        {
+          "item": 19,
+          "descricao": "Carnes bovina, suína, ovina, caprina e de aves e produtos de origem animal (exceto foies gras) dos seguintes códigos, subposições e posições da NCM/SH: a) 02.01, 02.02, 0206.10.00, 0206.2 e 0210.20.00; b) 02.03, 0206.30.00, 0206.4, 0209.10 e 0210.1; c) 02.04 e 0210.99.20, carne caprina classificada no código 0210.99.90 e miudezas comestíveis de ovinos e caprinos classificadas nos códigos 0206.80.00 e 0206.90.00; d) 02.07, 0209.90.00 e 0210.99.1, exceto os produtos dos códigos 0207.43.00 e 0207.53.00",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "0201",
+            "0202",
+            "0203",
+            "0204",
+            "02061000",
+            "02062",
+            "02063000",
+            "02064",
+            "02068000",
+            "02069000",
+            "0207",
+            "020910",
+            "02099000",
+            "02101",
+            "02102000",
+            "0210991",
+            "02109920",
+            "02109990"
+          ],
+          "ncm_excluidos_lei": [
+            "02074300",
+            "02075300"
+          ],
+          "ncm_universo_expandidos": [
+            "02011000",
+            "02012010",
+            "02012020",
+            "02012090",
+            "02013000",
+            "02021000",
+            "02022010",
+            "02022020",
+            "02022090",
+            "02023000",
+            "02031100",
+            "02031200",
+            "02031900",
+            "02032100",
+            "02032200",
+            "02032900",
+            "02041000",
+            "02042100",
+            "02042200",
+            "02042300",
+            "02043000",
+            "02044100",
+            "02044200",
+            "02044300",
+            "02045000",
+            "02061000",
+            "02062100",
+            "02062200",
+            "02062910",
+            "02062990",
+            "02063000",
+            "02064100",
+            "02064900",
+            "02068000",
+            "02069000",
+            "02071100",
+            "02071210",
+            "02071220",
+            "02071300",
+            "02071411",
+            "02071412",
+            "02071413",
+            "02071419",
+            "02071421",
+            "02071422",
+            "02071423",
+            "02071424",
+            "02071429",
+            "02071431",
+            "02071432",
+            "02071433",
+            "02071434",
+            "02071439",
+            "02072400",
+            "02072500",
+            "02072600",
+            "02072700",
+            "02074100",
+            "02074200",
+            "02074400",
+            "02074500",
+            "02075100",
+            "02075200",
+            "02075400",
+            "02075500",
+            "02076000",
+            "02091011",
+            "02091019",
+            "02091021",
+            "02091029",
+            "02099000",
+            "02101100",
+            "02101200",
+            "02101900",
+            "02102000",
+            "02109911",
+            "02109919",
+            "02109920",
+            "02109990"
+          ],
+          "totais": {
+            "prefixos_lei": 18,
+            "ncms_8dig": 79,
+            "no_redutor_v2": 20
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "02061000",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "02102000",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "02062",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0201",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0202",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "02063000",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "020910",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "02064",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "02101",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0203",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "02109920",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "02109990",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "02068000",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "02069000",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0204",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "02099000",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0210991",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0207",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "02074300",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "02075300",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "02011000",
+              "descricao": "- Carcaças e meias-carcaças"
+            },
+            {
+              "ncm": "02012010",
+              "descricao": "Quartos dianteiros"
+            },
+            {
+              "ncm": "02012020",
+              "descricao": "Quartos traseiros"
+            },
+            {
+              "ncm": "02012090",
+              "descricao": "Outras"
+            },
+            {
+              "ncm": "02013000",
+              "descricao": "- Desossadas"
+            },
+            {
+              "ncm": "02021000",
+              "descricao": "- Carcaças e meias-carcaças"
+            },
+            {
+              "ncm": "02022010",
+              "descricao": "Quartos dianteiros"
+            },
+            {
+              "ncm": "02022020",
+              "descricao": "Quartos traseiros"
+            }
+          ]
+        },
+        {
+          "item": 20,
+          "descricao": "Peixes e carnes de peixes (exceto salmonídeos, atuns, bacalhaus, hadoque, saithe e ovas e outros subprodutos) dos seguintes códigos, subposições e posições da NCM/SH: a) 03.02, exceto 0302.1, 0302.3, 0302.51.00, 0302.52.00, 0302.53.00 e 0302.9; b) 03.03, exceto 0303.1, 0303.4, 0303.63.00, 0303.64.00, 0303.65.00 e 0303.9; c) 03.04, exceto as subposições 0304.4, 0304.5, 0304.7, 0304.8 e 0304.9",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "0302",
+            "0303",
+            "0304"
+          ],
+          "ncm_excluidos_lei": [
+            "03025100",
+            "03025200",
+            "03025300",
+            "03021",
+            "03023",
+            "03029",
+            "03036300",
+            "03036400",
+            "03036500",
+            "03031",
+            "03034",
+            "03039",
+            "03044",
+            "03045",
+            "03047",
+            "03048",
+            "03049"
+          ],
+          "ncm_universo_expandidos": [
+            "03022100",
+            "03022200",
+            "03022300",
+            "03022400",
+            "03022900",
+            "03024100",
+            "03024210",
+            "03024290",
+            "03024300",
+            "03024400",
+            "03024500",
+            "03024600",
+            "03024700",
+            "03024910",
+            "03024990",
+            "03025400",
+            "03025500",
+            "03025600",
+            "03025900",
+            "03027100",
+            "03027210",
+            "03027290",
+            "03027300",
+            "03027400",
+            "03027900",
+            "03028100",
+            "03028200",
+            "03028310",
+            "03028320",
+            "03028400",
+            "03028500",
+            "03028910",
+            "03028921",
+            "03028922",
+            "03028923",
+            "03028924",
+            "03028931",
+            "03028932",
+            "03028933",
+            "03028934",
+            "03028935",
+            "03028936",
+            "03028937",
+            "03028938",
+            "03028941",
+            "03028942",
+            "03028943",
+            "03028944",
+            "03028945",
+            "03028990",
+            "03032300",
+            "03032410",
+            "03032490",
+            "03032500",
+            "03032600",
+            "03032900",
+            "03033100",
+            "03033200",
+            "03033300",
+            "03033400",
+            "03033900",
+            "03035100",
+            "03035300",
+            "03035400",
+            "03035500",
+            "03035600",
+            "03035700",
+            "03035910",
+            "03035920",
+            "03035990",
+            "03036600",
+            "03036700",
+            "03036800",
+            "03036910",
+            "03036990",
+            "03038111",
+            "03038112",
+            "03038113",
+            "03038114",
+            "03038119",
+            "03038190",
+            "03038200",
+            "03038311",
+            "03038319",
+            "03038321",
+            "03038329",
+            "03038400",
+            "03038910",
+            "03038920",
+            "03038932",
+            "03038933",
+            "03038941",
+            "03038942",
+            "03038943",
+            "03038944",
+            "03038945",
+            "03038946",
+            "03038951",
+            "03038952",
+            "03038953",
+            "03038954",
+            "03038955",
+            "03038956",
+            "03038961",
+            "03038962",
+            "03038963",
+            "03038964",
+            "03038965",
+            "03038990",
+            "03043100",
+            "03043210",
+            "03043290",
+            "03043300",
+            "03043900",
+            "03046100",
+            "03046210",
+            "03046290",
+            "03046300",
+            "03046900"
+          ],
+          "totais": {
+            "prefixos_lei": 3,
+            "ncms_8dig": 119,
+            "no_redutor_v2": 20
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "0302",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0303",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0304",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "03025100",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "03025200",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "03025300",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "03021",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "03023",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "03029",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "03036300",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "03036400",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "03036500",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "03031",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "03034",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "03039",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "03044",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "03045",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "03047",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "03048",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "03049",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "03022100",
+              "descricao": "-- Linguados-gigantes (Alabotes*) (<i>Reinhardtius hippoglossoides, Hippoglossus hippoglossus, Hippoglossus stenolepis</i>)"
+            },
+            {
+              "ncm": "03022200",
+              "descricao": "-- Solha (<i>Pleuronectes platessa</i>)"
+            },
+            {
+              "ncm": "03022300",
+              "descricao": "-- Linguados (<i>Solea</i> spp.)"
+            },
+            {
+              "ncm": "03022400",
+              "descricao": "-- Pregado (<i>Psetta maxima</i>)"
+            },
+            {
+              "ncm": "03022900",
+              "descricao": "-- Outros"
+            },
+            {
+              "ncm": "03024100",
+              "descricao": "-- Arenques (<i>Clupea harengus, Clupea pallasii</i>)"
+            },
+            {
+              "ncm": "03024210",
+              "descricao": "Anchoita (<i>Engraulis anchoita</i>)"
+            },
+            {
+              "ncm": "03024290",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 21,
+          "descricao": "Queijos tipo mozarela, minas, prato, queijo de coalho, ricota, requeijão, queijo provolone, queijo parmesão, queijo fresco não maturado e queijo do reino classificados nos códigos 0406.10.10, 0406.10.90, 0406.20.00, 0406.90.10, 0406.90.20 e 0406.90.30 da NCM/SH",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "04061010",
+            "04061090",
+            "04062000",
+            "04069010",
+            "04069020",
+            "04069030"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "04061010",
+            "04061090",
+            "04062000",
+            "04069010",
+            "04069020",
+            "04069030"
+          ],
+          "totais": {
+            "prefixos_lei": 6,
+            "ncms_8dig": 6,
+            "no_redutor_v2": 6
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "04061010",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "04061090",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "04062000",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "04069010",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "04069020",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "04069030",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "04061010",
+              "descricao": "Mozarela"
+            },
+            {
+              "ncm": "04061090",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "04062000",
+              "descricao": "- Queijos ralados ou em pó, de qualquer tipo"
+            },
+            {
+              "ncm": "04069010",
+              "descricao": "Com um teor de umidade inferior a 36,0 %, em peso (massa dura)"
+            },
+            {
+              "ncm": "04069020",
+              "descricao": "Com um teor de umidade igual ou superior a 36,0 % e inferior a 46,0 %, em peso (massa semidura)"
+            },
+            {
+              "ncm": "04069030",
+              "descricao": "Com um teor de umidade igual ou superior a 46,0 % e inferior a 55,0 %, em peso (massa macia)"
+            }
+          ]
+        },
+        {
+          "item": 22,
+          "descricao": "Sal em conformidade com os requisitos da legislação específica relativos ao teor de iodo enquadrado nos limites próprios para consumo humano classificado nos códigos 2501.00.20 e 2501.00.90",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "25010020",
+            "25010090"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "25010020",
+            "25010090"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "25010020",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "25010090",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "25010020",
+              "descricao": "Sal de mesa"
+            },
+            {
+              "ncm": "25010090",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 23,
+          "descricao": "Mate da posição 09.03",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "0903"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "09030010",
+            "09030090"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "0903",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "09030010",
+              "descricao": "Simplesmente cancheado"
+            },
+            {
+              "ncm": "09030090",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 24,
+          "descricao": "Farinha com baixo teor de proteína para pessoas com aminoacidopatias, acidemias e defeitos do ciclo da uréia da NCM 1901.90.90",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "19019090"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "19019090"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "19019090",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "19019090",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 25,
+          "descricao": "Massas com baixo teor de proteína para pessoas com aminoacidopatias, acidemias e defeitos do ciclo da uréia da NCM 1902.19.00",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "19021900"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "19021900"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "19021900",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "19021900",
+              "descricao": "-- Outras"
+            }
+          ]
+        },
+        {
+          "item": 26,
+          "descricao": "Fórmulas Dietoterápicas para Erros Inatos do Metabolismo da NCM 2106.9090",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "125",
+          "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir.",
+          "ncm_sh_lei": [
+            "21069090"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "21069090"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "21069090",
+              "descricao": "Outras"
+            }
+          ]
+        }
+      ],
+      "totais": {
+        "itens_lei": 26,
+        "ncms_8dig_unicos": 264,
+        "prefixos_redutor_v2": 94
+      }
+    }
+  ],
+  "totais_artigo": {
+    "prefixos_no_redutor_v2_tag": 94,
+    "ncms_8dig_unicos": 264,
+    "anexos": [
+      {
+        "anexo": "I",
+        "itens": 26,
+        "ncms": 264
+      }
+    ]
+  },
+  "metadata": {
+    "tipo": "PRODUTO_NCM_LISTA_LEGAL",
+    "tema": "Cesta Básica Nacional — Anexo I (exclusive XV)",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "origem_migracao": "Envelope auditável aplicado sobre extração determinística preexistente; itens e cruzamentos preservados."
+  },
+  "regra_tributaria": {
+    "tipo": "aliquota_zero",
+    "reducao_percentual": 100,
+    "fator": 0,
+    "objeto": "Vendas e, no que couber, importações de produtos destinados à alimentação humana relacionados no Anexo I, observadas descrição, classificação NCM/SH, exceções e requisitos específicos.",
+    "efeito_credito": {
+      "adquirente": "A operação sujeita a alíquota zero não permite apropriação de crédito pelo adquirente, conforme art. 49.",
+      "fornecedor": "São mantidos os créditos relativos às operações anteriores, conforme art. 52."
+    },
+    "condicoes": [
+      {
+        "anexo": "I",
+        "artigo_efeito": "125",
+        "condicao": "Produto destinado à alimentação humana (caput art.125). Exclusive hortícolas/frutas/ovos do Anexo XV (art.148). Conformidade legislação específica quando o item exigir."
+      }
+    ],
+    "regra_operacional": {
+      "entra": "NCM no lookup Anexo I → fator 0.",
+      "duvida": "Residual / conformidade / tipificação estreita → dúvida + flag.",
+      "excluido": "Fora do I; item do XV; exceção nominal do Anexo I.",
+      "prioridade": "A alíquota zero prevalece sobre redução de alíquota, conforme art. 7º-A, I e V; não há cumulação sem previsão expressa."
+    }
+  },
+  "base_normativa": {
+    "principal": {
+      "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+      "caput": "Art. 125 — reduzidas a zero as alíquotas do IBS e da CBS sobre vendas de produtos destinados à alimentação humana relacionados no Anexo I (Cesta Básica Nacional · EC 132 art.8º).",
+      "paragrafos": [
+        {
+          "id": "parágrafo único",
+          "texto": "Aplicam-se os §§ 1º e 2º do art.126 (importação; alteração de lista)."
+        }
+      ],
+      "artigos_relacionados": [
+        {
+          "artigo": "148",
+          "papel": "Exclusive: hortícolas/frutas/ovos → Anexo XV."
+        },
+        {
+          "artigo": "135",
+          "papel": "Zero 125/148 vence −60% 135 no mesmo NCM."
+        }
+      ]
+    },
+    "fontes_oficiais": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    ],
+    "data_consulta": "2026-08-19",
+    "correlacionada": [
+      {
+        "artigo": "148",
+        "papel": "Exclusive: hortícolas/frutas/ovos → Anexo XV."
+      },
+      {
+        "artigo": "135",
+        "papel": "Zero 125/148 vence −60% 135 no mesmo NCM."
+      }
+    ],
+    "anexos": [
+      "I"
+    ]
+  },
+  "pdf": {
+    "resumo_cliente": "Cesta Básica Nacional — Anexo I (exclusive XV)",
+    "mostrar": [
+      "artigo e percentual",
+      "produto/NCM e descrição",
+      "anexo legal",
+      "condições e documentos de confirmação"
+    ],
+    "alerta": "NCM é evidência do produto; descrição, destinação, regularização e demais gates legais devem ser confirmados."
+  },
+  "auditoria": {
+    "status": "auditado_com_duvidas_deliberadas",
+    "data_consulta_fontes": "2026-08-19",
+    "fontes_oficiais": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    ],
+    "escopo": "Art. 125, parágrafo único, arts. 7º-A, 49 e 52, §§ 1º e 2º do art. 126 e os 26 itens do Anexo I da LC 214/2025 compilada com a LC 227/2026.",
+    "fontes_conferidas": [
+      "backend/data/base_legal/federal/LC_214_2025.txt",
+      "backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_125.json",
+      "backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_I_art_125.json",
+      "backend/data/auditoria_fiscal/V3/operacoes_mercantis/catalogo_operacional.json"
+    ],
+    "testes": [
+      "26 itens confrontados com o Anexo I compilado.",
+      "264 NCMs de 8 dígitos, 264 únicos dentro de cada expansão consolidada; 2 ocorrências repetidas entre itens são justificadas pelo NCM 2106.90.90.",
+      "Nenhum NCM expandido ficou fora do prefixo legal ou dentro das exclusões literais registradas."
+    ],
+    "decisoes": [
+      "NCM isolado não concede o benefício: descrição, destinação alimentar, apresentação e requisitos específicos são gates cumulativos quando aplicáveis.",
+      "Importações entram no regime no que couber, por remissão ao art. 126, § 1º.",
+      "Alteração futura da lista depende do art. 126, § 2º.",
+      "Alíquota zero prevalece sobre redução de alíquota na mesma operação, conforme art. 7º-A.",
+      "O adquirente não se credita da aquisição com alíquota zero; o fornecedor mantém os créditos anteriores, conforme arts. 49 e 52."
+    ],
+    "limites": [
+      "A expansão de posição ou subposição depende da tabela NCM vigente na data da operação e deve ser revalidada antes da integração.",
+      "A presença do NCM não substitui gates de descrição, destinação, apresentação ou legislação específica.",
+      "A auditoria jurídica não transforma automaticamente as 264 expansões em enquadramento definitivo de qualquer mercadoria real."
+    ]
+  },
+  "pendencias": [
+    {
+      "id": "legado_1",
+      "status": "concluido",
+      "descricao": "Os 26 itens foram confrontados com o texto compilado do Anexo I; expansões e exclusões foram verificadas estruturalmente."
+    },
+    {
+      "id": "legado_2",
+      "status": "pendente",
+      "descricao": "Ainda NÃO plugado no motor / catálogo / PDF."
+    },
+    {
+      "id": "validar_expansoes_ncm_vigente",
+      "status": "pendente",
+      "descricao": "Antes da integração, validar automaticamente todas as expansões de posições e subposições contra a tabela NCM vigente na data da operação."
+    },
+    {
+      "id": "confirmar_requisito_legislacao_especifica",
+      "status": "pendente",
+      "descricao": "Produtos com requisito de legislação específica permanecem condicionados à evidência documental correspondente."
+    }
+  ]
+}

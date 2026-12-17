@@ -1,0 +1,279 @@
+# Fonte: https://www.gov.br/esocial/pt-br/acesso-ao-sistema/ambiente-de-producao-restrita
+# Baixado: 2026-06-09T21:32:26.331Z
+# HTTP 200
+
+Produção Restrita — eSocial
+ Ir para o
+ Conteúdo
+ 1
+ Ir para a
+ Página Inicial
+ 2
+ Ir para o menu de
+ Navegação
+ 3
+ Ir para a
+ Busca
+ 4
+ Ir para o
+ Mapa do site
+ 5
+ Atenção!
+ Seu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.
+ -->
+ Abrir menu principal de navegação
+ Nome do site -->
+ eSocial
+ Termos mais buscados
+ imposto de renda
+ assinatura
+ inss
+ mei
+ enem
+ Termos mais buscados
+ imposto de renda
+ assinatura
+ inss
+ Acesso ao sistema
+ Acesse o eSocial
+ Orientações de acesso ao eSocial por meio do Gov.br
+ Semáforo
+ Cronograma de implantação
+ Produção Restrita - Ambiente de Testes
+ Orientações - Procuração Eletrônica e Assinatura Digital
+ Empregador Doméstico
+ Manual do Doméstico
+ Perguntas Frequentes
+ Histórico das Perguntas Frequentes - Empregador Doméstico
+ App eSocial Doméstico
+ Orientações
+ Como Acessar o eSocial
+ Consultar Guias Pagas
+ Documento de Arrecadação do eSocial - DAE
+ Direitos do Trabalhador Doméstico
+ Guia FGTS - Recolhimento Anterior a 10/2015
+ FGTS para Empregador Doméstico
+ Saque FGTS
+ Seguro Desemprego
+ Recebimento de benefícios do INSS pelo trabalhador doméstico
+ Tutoriais em vídeo
+ O que muda com o Novo eSocial Simplificado
+ Manual Web Processo Trabalhista
+ Empresas e Órgãos Públicos
+ Manual WEB GERAL / SST
+ Perguntas Frequentes
+ Orientações
+ Consulta Qualificação Cadastral
+ Manual WEB Processo Trabalhista
+ Videoaulas Processos Trabalhistas
+ Microempreendedor Individual
+ Manual WEB MEI
+ Perguntas Frequentes
+ Portal do Empreendedor
+ Segurado Especial
+ Manual do Segurado Especial
+ Notícias
+ Doméstico
+ Empresas
+ Coronavírus - COVID 19
+ Todas as Notícias
+ Documentação Técnica
+ Centrais de conteúdo
+ Conheça o eSocial
+ Legislação
+ Empregador Doméstico
+ Empresas
+ MEI
+ CORONAVíRUS - Orientações
+ Canais de Atendimento
+ Fale Conosco
+ Central 0800 730 0888
+ Serviço de Informação ao Cidadão - SIC
+ Ouvidoria
+ Imprensa
+ Tabelas do eSocial
+ Consulta tabelas do eSocial
+ GOV.BR
+ Serviços
+ Buscar serviços por
+ Categorias
+ Órgãos
+ Estados
+ Serviços por público alvo
+ Cidadãos
+ Empresas
+ Órgãos e Entidades Públicas
+ Demais segmentos (ONGs, organizações sociais, etc)
+ Servidor Público
+ Temas em Destaque
+ Orçamento Nacional
+ Redes de Atendimento do Governo Federal
+ Proteção de Dados Pessoais
+ Serviços para Imigrantes
+ Política e Orçamento Educacionais
+ Educação Profissional e Tecnológica
+ Educação Profissional para Jovens e Adultos
+ Trabalho e Emprego
+ Serviços para Pessoas com Deficiência
+ Combate à Discriminação Racial
+ Política de Proteção Social
+ Política para Mulheres
+ Saúde Reprodutiva da Mulher
+ Cuidados na Primeira Infância
+ Habitação Popular
+ Controle de Poluição e Resíduos Sólidos
+ Notícias
+ Serviços para o cidadão
+ Saúde
+ Agricultura e Pecuária
+ Cidadania e Assistência Social
+ Ciência e Tecnologia
+ Comunicação
+ Cultura e Esporte
+ Economia e Gestão Pública
+ Educação e Pesquisa
+ Energia
+ Forças Armadas e Defesa Civil
+ Infraestrutura
+ Justiça e Segurança
+ Meio Ambiente
+ Trabalho e Previdência
+ Turismo
+ Galeria de Aplicativos
+ Acompanhe o Planalto
+ Navegação
+ Acessibilidade
+ Mapa do Site
+ Termo de Uso e Aviso de Privacidade
+ Consultar minhas solicitações
+ Órgãos do Governo
+ Por dentro do Gov.br
+ Dúvidas Frequentes em relação ao Portal gov.br
+ Dúvidas Frequentes da conta gov.br
+ Ajuda para Navegar o Portal
+ Conheça os elementos do Portal
+ Política de e-participação
+ Termos de Uso
+ Governo Digital
+ Guia de Edição de Serviços do Portal Gov.br
+ Canais do Executivo Federal
+ Dados do Governo Federal
+ Dados Abertos
+ Painel Estatístico de Pessoal
+ Painel de Compras do Governo Federal
+ Acesso à Informação
+ Empresas e Negócios
+ Links Úteis
+ Órgãos do Governo
+ -->
+ Galeria de Aplicativos
+ Participe
+ Órgãos do Governo
+ Galeria de Aplicativos
+ Legislação
+ Acesso à Informação
+ Participe
+ Redes sociais
+ Twitter
+ YouTube
+ Facebook
+ Flickr
+ Você está aqui:
+ Página Inicial
+ Acesso ao sistema
+ Produção Restrita - Ambiente de Testes
+ Produção Restrita - Ambiente de Testes
+ -->
+ Info
+ Produção Restrita - Ambiente de Testes
+ O ambiente de Produção Restrita é uma infraestrutura criada no âmbito do projeto eSocial para viabilizar a realização de testes pelas empresas, sem qualquer efeito jurídico . Trata-se de um ambiente limitado, com número máximo de trabalhadores por empresa, destinado exclusivamente a testes funcionais. Portanto, não é um ambiente para a realização de testes de carga ou testes de performance.
+ Toda evolução do eSocial será implantada primeiramente no ambiente de Produção Restrita, onde ficará disponível para os testes das empresas por um determinado tempo a ser definido de acordo com a característica/tamanho da mudança. Em seguida, será implantada no ambiente de produção efetiva.
+ Com isso, as empresas poderão utilizar o ambiente de produção efetiva já com suas aplicações amadurecidas e estabilizadas diante dos testes realizados na Produção Restrita.
+ O ambiente de Produção Restrita será disponibilizado em duas etapas:
+ Primeira etapa: de 26/06/2017 a 31/07/2017 (empresas de Tecnologia da Informação);
+ Segunda etapa: de 01/08/2017 em diante (qualquer empresa).
+ A Produção Restrita limitará a utilização de 1.000 (mil) vínculos por empregador.
+ Versão do leiaute da produção restrita: S-1.3
+ URL para acesso aos Web Services do eSocial:
+ ATENÇÃO: Este acesso não tem interface visual - via navegadores, semelhante ao eSocial Doméstico. A empresa deverá utilizar sistema próprio de WS para transmissão dos eventos para as URL abaixo.
+ URL do Web Service de envio de lotes:
+ https://webservices.producaorestrita.esocial.gov.br/servicos/empregador/enviarloteeventos/WsEnviarLoteEventos.svc
+ URL do Web Service de consulta de resultado de processamento de lotes:
+ https://webservices.producaorestrita.esocial.gov.br/servicos/empregador/consultarloteeventos/WsConsultarLoteEventos.svc
+ Para mais informações, consulte o Manual de Orientação do Desenvolvedor do eSocial disponível na página de Documentação Técnica .
+ Demandas provenientes da utilização do ambiente de Produção Restrita deverão ser reportadas por meio de formulário próprio, disponibilizado no link Contato abaixo. As respostas serão de acesso público.
+ Documentação Técnica
+ Perguntas Frequentes
+ Fale Conosco
+ -->
+ Acesso ao sistema
+ Acesse o eSocial
+ Orientações de acesso ao eSocial por meio do Gov.br
+ Semáforo
+ Cronograma de implantação
+ Produção Restrita - Ambiente de Testes
+ Orientações - Procuração Eletrônica e Assinatura Digital
+ Empregador Doméstico
+ Manual do Doméstico
+ Perguntas Frequentes
+ Histórico das Perguntas Frequentes - Empregador Doméstico
+ App eSocial Doméstico
+ Orientações
+ Como Acessar o eSocial
+ Consultar Guias Pagas
+ Documento de Arrecadação do eSocial - DAE
+ Direitos do Trabalhador Doméstico
+ Guia FGTS - Recolhimento Anterior a 10/2015
+ FGTS para Empregador Doméstico
+ Saque FGTS
+ Seguro Desemprego
+ Recebimento de benefícios do INSS pelo trabalhador doméstico
+ Tutoriais em vídeo
+ O que muda com o Novo eSocial Simplificado
+ Manual Web Processo Trabalhista
+ Empresas e Órgãos Públicos
+ Manual WEB GERAL / SST
+ Perguntas Frequentes
+ Orientações
+ Consulta Qualificação Cadastral
+ Manual WEB Processo Trabalhista
+ Videoaulas Processos Trabalhistas
+ Microempreendedor Individual
+ Manual WEB MEI
+ Perguntas Frequentes
+ Portal do Empreendedor
+ Segurado Especial
+ Manual do Segurado Especial
+ Notícias
+ Doméstico
+ Empresas
+ Coronavírus - COVID 19
+ Todas as Notícias
+ Documentação Técnica
+ Centrais de conteúdo
+ Conheça o eSocial
+ Legislação
+ Empregador Doméstico
+ Empresas
+ MEI
+ CORONAVíRUS - Orientações
+ Canais de Atendimento
+ Fale Conosco
+ Central 0800 730 0888
+ Serviço de Informação ao Cidadão - SIC
+ Ouvidoria
+ Imprensa
+ Tabelas do eSocial
+ Consulta tabelas do eSocial
+ Redefinir Cookies
+ Redes sociais
+ Twitter
+ YouTube
+ Facebook
+ Flickr
+ Acesso à Informação
+ Todo o conteúdo deste site está publicado sob a licença Creative Commons Atribuição-SemDerivações 3.0 Não Adaptada .
+ Voltar ao topo da página
+ Rejeitar
+ Fale Agora
+ Refazer a busca

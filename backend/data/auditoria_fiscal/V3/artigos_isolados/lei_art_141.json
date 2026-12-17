@@ -1,0 +1,74 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "141",
+  "metadata": {
+    "bloco_normativo": "regimes_diferenciados",
+    "tema": "Regimes diferenciados e alíquota zero",
+    "papel": "ancora",
+    "camada": "beneficio_setorial",
+    "prioridade": "P0",
+    "status_auditoria": "auditado",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "reducao",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "objeto": "Serviço de educação desportiva no código NBS expresso e operações de gestão e exploração do desporto por associações e clubes elegíveis.",
+    "efeito_credito": "sem_regra_especial_no_artigo_aplicar_regras_gerais",
+    "producao_efeitos": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Redutor confirmado em duas rotas: NBS literal para educação desportiva; ou entidade desportiva elegível e filiada para as operações do inciso II."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "141",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 141.\nFicam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da\nCBS incidentes sobre as seguintes operações relacionadas a atividades\ndesportivas:\nI -\nfornecimento de serviço de educação desportiva, classificado no código\n1.2205.12.00 da NBS;\nII - gestão e\nexploração do desporto por associações e clubes esportivos filiados ao\nórgão estadual ou federal responsável pela coordenação dos desportos,\ninclusive por meio de venda de ingressos para eventos desportivos,\nfornecimento oneroso ou não de bens e serviços, inclusive ingressos, por\nmeio de programas de sócio-torcedor, cessão dos direitos desportivos dos\natletas e transferência de atletas para outra entidade desportiva ou seu\nretorno à atividade em outra entidade desportiva.\nSeção XIV\nDa Soberania e da Segurança Nacional, da Segurança da Informação e da\nSegurança Cibernética"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": ["1.2205.12.00"],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Serviço de educação desportiva classificado no código NBS 1.2205.12.00.", "Gestão e exploração do desporto por associação ou clube esportivo filiado ao órgão responsável, nas operações descritas no inciso II."],
+    "duvida": [],
+    "excluido": [],
+    "gates": ["Na educação desportiva, confirmar o código NBS expresso.", "Nas demais operações, confirmar natureza de associação ou clube e filiação ao órgão estadual ou federal competente."],
+    "estado": "aguarda_interpretacao_e_mapeamento"
+  },
+  "pdf": {
+    "resumo_curto": "Reduz em 60% IBS e CBS da educação desportiva indicada e de operações esportivas de associações e clubes filiados.",
+    "explicacao_cliente": "A redução de 60% alcança a educação desportiva na NBS expressa e as operações desportivas enumeradas quando realizadas por associação ou clube com a filiação legal exigida.",
+    "documentos_para_confirmar": ["Nota/contrato e NBS, no inciso I", "Estatuto e prova de filiação, no inciso II", "Instrumento da operação desportiva"],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material por artigo"],
+    "evidencias": ["LC 214/2025 compilada local, art. 141", "LC 227/2026 oficial/local"],
+    "decisoes": ["Confirmado fator 0,4.", "NBS literal 1.2205.12.00 somente para o inciso I.", "Inciso II depende de associação/clube esportivo e filiação; não possui código fiscal expresso."],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Não inferir CNAE para as operações do inciso II."
+  ]
+}

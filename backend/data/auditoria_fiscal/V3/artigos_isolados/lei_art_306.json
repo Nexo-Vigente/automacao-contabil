@@ -1,0 +1,118 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "306",
+  "metadata": {
+    "bloco_normativo": "comuns_regimes_especificos",
+    "tema": "Regras comuns dos regimes específicos",
+    "papel": "regra_geral",
+    "camada": "geral_operacional",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "compras_publicas_servicos_financeiros_saude",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Aplica às aquisições públicas de serviços financeiros e planos de saúde as mesmas regras do art. 473."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "306",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 306.\nNo caso de serviços financeiros e de planos de assistência à saúde\nadquiridos pela União, Estados, Distrito Federal e Municípios, serão\naplicadas as mesmas regras previstas no art. 473 desta Lei Complementar\npara as demais aquisições de bens e serviços pela administração pública\ndireta, por autarquias e por fundações públicas."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "473",
+        "origem": "remissao_expressa_no_texto"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra cumulativamente os requisitos materiais do art. 306."
+    ],
+    "duvida": [
+      "Operação sem prova documental suficiente, conflito entre regimes ou dependência de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo material ou que descumpra gate expresso do art. 306."
+    ],
+    "gates": [
+      "Adquirente deve ser administração direta, autarquia ou fundação da União, Estado, DF ou Município.",
+      "Objeto deve ser serviço financeiro ou plano de assistência à saúde.",
+      "Aplicar integralmente as regras vigentes do art. 473."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Aplica às aquisições públicas de serviços financeiros e planos de saúde as mesmas regras do art. 473.",
+    "explicacao_cliente": "Aplica às aquisições públicas de serviços financeiros e planos de saúde as mesmas regras do art. 473. A aplicação exige validar os requisitos e documentos do caso concreto.",
+    "documentos_para_confirmar": [],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e sanções"
+    ],
+    "decisoes": [
+      "Remissão integral; este artigo não repete nem altera a mecânica do art. 473."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Auditar conjuntamente a redação vigente do art. 473 no momento da aplicação.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Estende às compras públicas de serviços financeiros e planos de saúde as regras próprias da administração pública.",
+    "papel_no_bloco": "cumpre o papel regra_geral no bloco comuns_regimes_especificos",
+    "condicoes_e_gates": [
+      "Adquirente deve ser administração direta, autarquia ou fundação da União, Estado, DF ou Município.",
+      "Objeto deve ser serviço financeiro ou plano de assistência à saúde.",
+      "Aplicar integralmente as regras vigentes do art. 473."
+    ],
+    "remissoes_expressas": [
+      "473"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

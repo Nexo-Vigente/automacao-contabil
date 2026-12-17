@@ -1,0 +1,92 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "200",
+  "metadata": {
+    "bloco_normativo": "servicos_financeiros",
+    "tema": "Regime específico de serviços financeiros",
+    "papel": "incidencia",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "regime_especifico",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Consolidação/transmissão da garantia ao credor não incide; venda subsequente segue a condição tributária e as regras que valeriam para o garantidor. Adquirente herda o tratamento que teria na compra direta; excesso devolvido é apurado líquido de IBS/CBS. Exige prova da garantia, consolidação, condição do garantidor, venda e eventual devolução."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "200",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 200.\nNa alienação de bens móveis ou imóveis que tenham sido objeto de\ngarantia constituída em favor de credor sujeito ao regime específico\ndesta Seção, cuja propriedade tenha sido por ele consolidada ou a ele\ntransmitida em pagamento da dívida, deverá ser observado o seguinte:\nI - a\nconsolidação da propriedade do bem pelo credor não estará sujeita à\nincidência do IBS e da CBS; e\nII - na\nalienação do bem pelo credor:\na) não haverá\nincidência do IBS e da CBS, se o prestador da garantia não for\ncontribuinte desses tributos; ou\nb) haverá\nincidência do IBS e da CBS pelas mesmas regras de apuração que seriam\naplicáveis caso a alienação fosse realizada diretamente pelo prestador\nda garantia, se este for contribuinte do IBS e da CBS.\n§ 1º\nAplicam-se ao adquirente as mesmas regras relativas ao IBS e à CBS que\nseriam aplicáveis caso a alienação fosse realizada pelo prestador da\ngarantia.\n§ 2º Para\nefeitos de eventual devolução pelo credor ao prestador da garantia do\nvalor da alienação em excesso ao da dívida, deverá ser considerado o\nvalor de alienação do bem líquido do IBS e da CBS.\nSeção IV\nDo Arrendamento Mercantil"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Na alienação de bens móveis ou imóveis que tenham sido objeto de garantia constituída em favor de credor sujeito ao regime específico desta Seção, cuja propriedade tenha sido por ele consolidada ou a ele transmitida em pagamento da dívida, deverá ser observado o seguinte:"
+    ],
+    "duvida": [
+      "Confirmar condição do garantidor e regime do bem."
+    ],
+    "excluido": [
+      "I - a consolidação da propriedade do bem pelo credor não estará sujeita à incidência do IBS e da CBS; e II - na alienação do bem pelo credor: a) não haverá incidência do IBS e da CBS, se o prestador da garantia não for contribuinte desses tributos; ou b) haverá incidência do IBS e da CBS pelas mesmas regras de apuração que seriam aplicáveis caso a alienação fosse realizada diretamente pelo prestador da garantia, se…"
+    ],
+    "gates": [
+      "Confirmar condição do garantidor e regime do bem."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Consolidação/transmissão da garantia ao credor não incide; venda subsequente segue a condição tributária e as regras que valeriam para o garantidor.",
+    "explicacao_cliente": "Art. 200: Consolidação/transmissão da garantia ao credor não incide; venda subsequente segue a condição tributária e as regras que valeriam para o garantidor. Adquirente herda o tratamento que teria na compra direta; excesso devolvido é apurado líquido de IBS/CBS. A aplicação depende da confirmação dos documentos e gates indicados.",
+    "documentos_para_confirmar": [
+      "Confirmar condição do garantidor e regime do bem."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada localmente, confrontada com alterações da LC 227/2026.",
+      "Fontes oficiais do Planalto em base_normativa, consultadas em 2026-08-19."
+    ],
+    "decisoes": [
+      "Consolidação/transmissão da garantia ao credor não incide; venda subsequente segue a condição tributária e as regras que valeriam para o garantidor.",
+      "Adquirente herda o tratamento que teria na compra direta; excesso devolvido é apurado líquido de IBS/CBS.",
+      "Exige prova da garantia, consolidação, condição do garantidor, venda e eventual devolução."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar condição do garantidor e regime do bem.",
+    "Manter fora do motor até revisão humana e autorização expressa."
+  ]
+}

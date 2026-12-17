@@ -1,0 +1,92 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "220",
+  "metadata": {
+    "bloco_normativo": "servicos_financeiros",
+    "tema": "Regime específico de serviços financeiros",
+    "papel": "incidencia",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "regime_especifico",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Entidades de mercados organizados, infraestruturas e depositárias centrais do art. 182, X incidem sobre o valor do serviço. As alíquotas são as do art. 189; este artigo não traz percentual numérico nem regra autônoma de crédito."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "220",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 220.\nAs atividades das entidades administradoras de mercados organizados,\ninfraestruturas de mercado e depositárias centrais de que trata o inciso\nX do caput do art. 182 ficam sujeitas à incidência do IBS\ne da CBS sobre o valor da operação de fornecimento de serviços, pelas\nalíquotas previstas no art. 189 desta Lei Complementar."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      "Remissão expressa ao art. 182; confirmar diploma e contexto na auditoria sistemática.",
+      "Remissão expressa ao art. 189; confirmar diploma e contexto na auditoria sistemática."
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "As atividades das entidades administradoras de mercados organizados, infraestruturas de mercado e depositárias centrais de que trata o inciso X do caput do art. 182 ficam sujeitas à incidência do IBS e da CBS sobre o valor da operação de fornecimento de serviços, pelas alíquotas previstas no art.…"
+    ],
+    "duvida": [
+      "Classificar entidade e obter alíquotas vigentes do art. 189."
+    ],
+    "excluido": [],
+    "gates": [
+      "Classificar entidade e obter alíquotas vigentes do art. 189."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Entidades de mercados organizados, infraestruturas e depositárias centrais do art. 182, X incidem sobre o valor do serviço.",
+    "explicacao_cliente": "Art. 220: Entidades de mercados organizados, infraestruturas e depositárias centrais do art. 182, X incidem sobre o valor do serviço. As alíquotas são as do art. 189; este artigo não traz percentual numérico nem regra autônoma de crédito. A aplicação depende da confirmação dos documentos e gates indicados.",
+    "documentos_para_confirmar": [
+      "Classificar entidade e obter alíquotas vigentes do art. 189."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada localmente, confrontada com alterações da LC 227/2026.",
+      "Fontes oficiais do Planalto em base_normativa, consultadas em 2026-08-19."
+    ],
+    "decisoes": [
+      "Entidades de mercados organizados, infraestruturas e depositárias centrais do art. 182, X incidem sobre o valor do serviço.",
+      "As alíquotas são as do art. 189; este artigo não traz percentual numérico nem regra autônoma de crédito."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Classificar entidade e obter alíquotas vigentes do art. 189.",
+    "Manter fora do motor até revisão humana e autorização expressa."
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "162",
+  "metadata": {
+    "bloco_normativo": "reabilitacao_urbana",
+    "tema": "Reabilitação urbana",
+    "papel": "complementar_gate",
+    "camada": "beneficio_setorial",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "escopo_operacional",
+    "reducao_percentual": null,
+    "fator": null,
+    "objeto": "Lista das operações alcançadas pelo benefício de reabilitação urbana.",
+    "efeito_credito": "conforme_art_158_e_regras_gerais_a_confirmar",
+    "producao_efeitos": "A partir de 1º de janeiro de 2026, conforme art. 544, VI.",
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Rol material do benefício: incisos I a IV são serviços até a conclusão do projeto; V é primeira alienação até 5 anos do habite-se; VI é locação por 5 anos do habite-se."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "162",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art.\n162. O benefício de que trata o art. 158 restringir-se-á aos\nprojetos aprovados conforme o art. 163 desta Lei Complementar e\nalcançará as seguintes operações:\nI - prestação\nde serviços de elaboração de projetos arquitetônicos, urbanísticos,\npaisagísticos, ambientais, ecológicos, de engenharia, de infraestruturas\ne de mitigação de riscos e seus correspondentes projetos executivos;\nII -\nprestação de serviços de execução por administração, gerenciamento,\ncoordenação, empreitada ou subempreitada de construção civil, de todas\nas obras e serviços de edificações e de urbanização, de infraestruturas\ne outras obras semelhantes, inclusive serviços auxiliares ou\ncomplementares típicos da construção civil;\nIII -\nprestação de serviços de reparação, restauração, conservação e reforma\nde imóveis;\nIV -\nprestação de serviços relativos a:\na)\nengenharia, topografia, mapeamentos e escaneamentos digitais, modelagens\ndigitais, maquetes, sondagem, fundações, geologia, urbanismo,\nmanutenção, performance ambiental, eficiência climática, limpeza, meio\nambiente e saneamento; e\nb) projetos\ncomplementares de instalações elétricas e hidráulicas, de prevenção e\ncombate a incêndio e estruturais;\nV - primeira\nalienação dos imóveis localizados nas zonas reabilitadas feita pelo\nproprietário no prazo de até 5 (cinco) anos, contado da data de\nexpedição do habite-se;\nVI - locação\ndos imóveis localizados nas zonas reabilitadas, pelo prazo de 5 (cinco)\nanos, contado da data de expedição do habite-se.\nParágrafo\núnico. Os serviços mencionados nos incisos I a IV do caput\ndeste artigo farão jus ao benefício até o prazo de conclusão previsto no\nprojeto aprovado."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Operação expressamente listada nos incisos, vinculada a projeto aprovado conforme art. 163."
+    ],
+    "duvida": [],
+    "excluido": [
+      "Operação não listada ou desvinculada de projeto aprovado."
+    ],
+    "gates": [
+      "Confirmar correspondência com um inciso do artigo e vínculo documental com o projeto aprovado.",
+      "Para locação do inciso VI, aplicar a regra específica do parágrafo único do art. 158."
+    ],
+    "estado": "auditado_com_rol_taxativo_e_prazos"
+  },
+  "pdf": {
+    "resumo_curto": "Delimita os projetos, obras, serviços, fornecimentos e locações que podem receber a redução urbana.",
+    "explicacao_cliente": "Somente as operações listadas e vinculadas ao projeto aprovado recebem o tratamento. Serviços, primeira venda e locação têm limites próprios.",
+    "documentos_para_confirmar": [
+      "Projeto aprovado",
+      "Contrato e documento fiscal da operação",
+      "Habite-se para os incisos V e VI",
+      "Prova de primeira alienação para o inciso V"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada, art. 162",
+      "LC 227/2026, conferência das alterações"
+    ],
+    "decisoes": [
+      "Incisos I a IV: redução de 60% até o prazo de conclusão do projeto",
+      "Inciso V: redução de 60% na primeira alienação, até 5 anos do habite-se",
+      "Inciso VI: redução de 80% na locação, durante 5 anos do habite-se",
+      "Sem ampliação automática por CNAE/NBS"
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar inciso aplicável, projeto aprovado, prazo e documento fiscal.",
+    "Integração ao motor bloqueada até autorização expressa."
+  ]
+}

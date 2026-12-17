@@ -1,0 +1,113 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "298",
+  "metadata": {
+    "bloco_normativo": "missoes_tratados",
+    "tema": "Tratados e missões diplomáticas",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "reembolso_missoes_reciprocidade",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Autoriza reembolso de IBS e CBS pagos por missões, consulados permanentes e funcionários acreditados, sujeito a regulamento, aprovação do MRE e reciprocidade."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "298",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 298. Os\nvalores de IBS e CBS pagos em operações com bens ou serviços destinados\na missões diplomáticas e repartições consulares de caráter permanente e\nrespectivos funcionários acreditados, poderão ser reembolsados, nos\ntermos do regulamento, mediante aprovação pelo Ministério das Relações\nExteriores após verificação do regime tributário aplicado às\nrepresentações diplomáticas brasileiras e respectivos funcionários\nnaquele país."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra cumulativamente os requisitos materiais do art. 298."
+    ],
+    "duvida": [
+      "Operação sem prova documental suficiente, conflito entre regimes ou dependência de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo material ou que descumpra gate expresso do art. 298."
+    ],
+    "gates": [
+      "Destinação a missão diplomática ou repartição consular permanente, ou a funcionário acreditado.",
+      "Aprovação pelo Ministério das Relações Exteriores.",
+      "Verificação do tratamento tributário recíproco aplicado pelo outro país às representações brasileiras.",
+      "Observância do regulamento e prova do IBS/CBS efetivamente pagos."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Autoriza reembolso de IBS e CBS pagos por missões, consulados permanentes e funcionários acreditados, sujeito a regulamento, aprovação do MRE e reciprocidade.",
+    "explicacao_cliente": "Autoriza reembolso de IBS e CBS pagos por missões, consulados permanentes e funcionários acreditados, sujeito a regulamento, aprovação do MRE e reciprocidade. A aplicação exige validar os requisitos e documentos do caso concreto.",
+    "documentos_para_confirmar": [],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e sanções"
+    ],
+    "decisoes": [
+      "O mecanismo é reembolso posterior, não desoneração automática na origem.",
+      "A reciprocidade internacional é condição expressa."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar regulamento, procedimento de aprovação do MRE e documentação exigida para reembolso.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Permite reembolso de IBS e CBS pagos por missões diplomáticas, repartições consulares e pessoas acreditadas, sob reciprocidade e regulamento.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "Destinação a missão diplomática ou repartição consular permanente, ou a funcionário acreditado.",
+      "Aprovação pelo Ministério das Relações Exteriores.",
+      "Verificação do tratamento tributário recíproco aplicado pelo outro país às representações brasileiras.",
+      "Observância do regulamento e prova do IBS/CBS efetivamente pagos."
+    ],
+    "remissoes_expressas": [],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

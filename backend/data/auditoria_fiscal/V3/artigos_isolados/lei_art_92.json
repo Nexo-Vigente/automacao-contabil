@@ -1,0 +1,104 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "92",
+  "metadata": {
+    "bloco_normativo": "aduaneiro_capital",
+    "tema": "Exportação, regimes aduaneiros e bens de capital",
+    "papel": "complementar_gate",
+    "camada": "excepcional",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "base_reimportacao_aperfeicoamento_passivo",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "No retorno de bem temporariamente exportado para beneficiamento ou reparo, a base corresponde ao valor agregado ou aos bens e serviços empregados.",
+    "producao_efeitos": "Observar o cronograma constitucional e legal do IBS/CBS e os marcos específicos expressos no artigo; não há data autônoma inferida neste arquivo.",
+    "efeito_credito": "Sem efeito autônomo sobre créditos; aplicar as regras gerais dos arts. 47 a 57 conforme o tratamento efetivo da operação."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "92",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 92.\nNo caso de os bens nacionais ou nacionalizados saírem,\ntemporariamente, do País para operação de transformação, elaboração,\nbeneficiamento ou montagem ou, ainda, para processo de conserto, reparo\nou restauração, o IBS e a CBS devidos no retorno dos bens ao País serão\ncalculados:\nI - sobre a\ndiferença entre o valor do IBS e da CBS incidentes sobre o produto da\noperação de transformação, elaboração, beneficiamento ou montagem e o\nvalor do IBS e da CBS que incidiriam, na mesma data, sobre os bens\nobjeto da saída, se estes estivessem sendo importados do mesmo país em\nque se deu a operação de exportação temporária; ou\nII - sobre o\nvalor dos bens e serviços empregados no processo de conserto, reparo ou\nrestauração.\nParágrafo\núnico. O regulamento poderá estabelecer outras operações de\nindustrialização a que se aplicará o disposto no caput\ndeste artigo.\nSeção V\nDo Regime Aduaneiro Especial Aplicável ao Setor de Petróleo e Gás (Repetro)"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Usar a diferença tributária no beneficiamento/montagem.",
+      "Usar o valor dos bens e serviços no conserto, reparo ou restauração."
+    ],
+    "duvida": [
+      "Identificar a natureza da operação no exterior e documentar os valores comparáveis.",
+      "Observar outras industrializações incluídas por regulamento."
+    ],
+    "excluido": [
+      "Aplicação automática por CNAE, NCM, NBS, descrição genérica ou analogia sem confirmação da operação e dos requisitos legais."
+    ],
+    "gates": [
+      "Identificar a natureza da operação no exterior e documentar os valores comparáveis.",
+      "Observar outras industrializações incluídas por regulamento."
+    ],
+    "estado": "auditado_com_duvidas_deliberadas"
+  },
+  "pdf": {
+    "resumo_curto": "No retorno de bem temporariamente exportado para beneficiamento ou reparo, a base corresponde ao valor agregado ou aos bens e serviços empregados.",
+    "explicacao_cliente": "No retorno de bem temporariamente exportado para beneficiamento ou reparo, a base corresponde ao valor agregado ou aos bens e serviços empregados. A aplicação depende da operação real, dos documentos e dos requisitos expressos na lei.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e descrição completa da operação.",
+      "Identificar a natureza da operação no exterior e documentar os valores comparáveis.",
+      "Observar outras industrializações incluídas por regulamento."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada localmente.",
+      "LC 227/2026 e fontes oficiais indicadas no arquivo."
+    ],
+    "decisoes": [
+      "Usar a diferença tributária no beneficiamento/montagem.",
+      "Usar o valor dos bens e serviços no conserto, reparo ou restauração."
+    ],
+    "ultima_revisao": "2026-08-19",
+    "status": "auditado_com_duvidas_deliberadas",
+    "certeza": {
+      "texto_normativo": "conferido",
+      "aplicacao_automatica": "bloqueada",
+      "aplicacao_empresa": "depende_da_operacao_documentos_competencia_e_regulamentacao"
+    }
+  },
+  "pendencias": [
+    "Confirmar atos, listas, habilitações e documentação vigentes na competência quando exigidos.",
+    "Integração ao motor bloqueada; nenhum código, alíquota ou enquadramento foi inferido."
+  ]
+}

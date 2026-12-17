@@ -1,0 +1,101 @@
+PLP nº 274/2026
+Fonte: inteiro teor oficial
+URL: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3186494
+Página oficial: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649050
+Data: 2026-10-27
+
+Apresentação: 27/10/2026 17:16:20.413 - Mesa
+PLP n.274/2026
+PROJETO DE LEI COMPLEMENTAR Nº , DE 2026
+(Do Sr. ARNALDO JARDIM)
+Altera a Lei Complementar nº 214, de 16 de
+janeiro de 2025, para assegurar a
+correspondência entre o crédito presumido de
+estoque e a carga tributária efetivamente
+suportada na aquisição de medicamentos
+sujeitos ao regime monofásico durante o
+período de transição do IBS e da CBS.
+O CONGRESSO NACIONAL decreta:
+Art. 1 º A Lei Complementar nº 214, de 16 de janeiro de 2025,
+passa a vigorar acrescida do seguinte dispositivo:
+“Art. 383-A Para os casos de produtos farmacêuticos em
+estoque sujeitos, na aquisição, à incidência monofásica da
+Contribuição para o PIS/Pasep e da COFINS de que trata a
+alínea “a” do inciso I do art. 1º da Lei nº 10.147, de 21 de
+dezembro de 2000, em substituição ao percentual previsto no
+inciso I do parágrafo terceiro do art. 381 desta Lei
+Complementar, o crédito presumido será calculado mediante
+a aplicação do percentual de 12% (doze por cento) sobre o
+valor do estoque, correspondente à soma das alíquotas
+concentradas de 2,1% (dois inteiros e um décimo por cento)
+da Contribuição para o PIS/Pasep e de 9,9% (nove inteiros e
+nove décimos por cento) da COFINS efetivamente incidentes
+na operação de produção ou importação dos referidos
+produtos.
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD263249082500
+Assinado eletronicamente pelo(a) Dep. Arnaldo Jardim
+Apresentação: 27/10/2026 17:16:20.413 - Mesa
+PLP n.274/2026
+Parágrafo único. O disposto nos arts. 381, § 1º, II e 383 desta Lei
+Complementar não se aplica em relação ao crédito presumido
+atinente aos produtos em estoque citados no caput. " (NR)
+Art. 2º Esta Lei Complementar entra em vigor na data de sua
+publicação, produzindo efeitos desde a data de início da transição prevista na Lei
+Complementar nº 214, de 2025, exclusivamente para fins de recomposição dos
+créditos presumidos de estoque de que trata esta Lei.
+JUSTIFICAÇÃO
+A proposição busca corrigir uma distorção decorrente do
+tratamento tributário conferido pela Lei Complementar nº 214, de 2025 (LC
+214/2025) aos estoques existentes em 1º de janeiro de 2027, no contexto da
+transição para a Contribuição sobre Bens e Serviços (CBS). A medida é
+necessária para evitar que a tributação produza efeitos sobre as decisões de
+organização da atividade econômica, em linha com o princípio da neutralidade
+que orienta o IBS e a CBS.
+O problema alcança os medicamentos da Lista Negativa, cuja
+tributação da Contribuição para o PIS/Pasep e da Contribuição para o
+Financiamento da Seguridade Social (Cofins) ocorre de forma monofásica,
+com carga de 12% na origem. A LC 214/2025 prevê crédito presumido sobre os
+estoques existentes em 1º de janeiro de 2027, porém em valor inferior à
+carga efetivamente suportada. Assim, gerando uma distorção econômica que
+pode desestimular a manutenção de estoques.
+A diferença entre a tributação efetivamente recolhida e o crédito
+previsto pode gerar impacto econômico estimado em cerca de R$ 2,4 bilhões,
+em cenário conservador. O impacto é especialmente relevante porque os
+medicamentos da Lista Negativa representam aproximadamente 34% do
+mercado farmacêutico. Diante desse cenário, distribuidores e varejistas serão
+desestimulados a preservar seus estoques ao final de 2026, em razão da
+parcela da tributação que não será recuperável. Essa redução pode
+comprometer a regularidade do abastecimento de medicamentos,
+especialmente diante da necessidade de manutenção de estoques e de
+distribuição regional em um país de dimensões continentais.
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD263249082500
+Assinado eletronicamente pelo(a) Dep. Arnaldo Jardim
+Apresentação: 27/10/2026 17:16:20.413 - Mesa
+PLP n.274/2026
+O problema aumenta diante de dois outros fatores:
+ limitação temporal trazida pelo art. 383 da LC 214/2026: o crédito
+presumido de CBS tem de ser utilizado em até 5 anos da sua apropriação
+(o que permite o seu perecimento a depender de particularidades do
+detentor do estoque ao final de 2026); e, principalmente,
+ vedação total ao crédito presumido de CBS se, na mesma cadeia de
+distribuição do medicamento, tivermos dois distintos distribuidores, cenário
+em que o primeiro adquire do fabricante ou importador e o revende ao
+segundo. Nessa operação (revenda entre distribuidores) o PIS e a COFINS
+possuem alíquota zero (art. 2º da Lei 10.147/2000), situação que impediria
+a tomada de crédito presumido de CBS pelo segundo distribuidor (regra
+posta no art. 381, § 1º, II, LC 214/2026). Aqui, portanto, o impacto
+financeiro é ainda maior.
+O parágrafo único do regramento sugerido tem a exclusiva
+pretensão de afastar estes pontos negativos adicionais.
+A proposta tem caráter pontual e transitório e não altera o
+tratamento tributário definitivo dos medicamentos. Busca apenas assegurar
+que a transição não transforme a tributação já recolhida em custo adicional,
+permitindo a recuperação da tributação efetivamente suportada,
+preservando a neutralidade e contribuindo para a manutenção dos estoques
+e a continuidade do abastecimento de medicamentos à população .
+Diante do exposto, contamos com o apoio dos nobres Pares
+para a aprovação da presente proposição.
+Sala das Sessões, em de de 2026.
+Deputado ARNALDO JARDIM
+Para verificar a assinatura, acesse https://infoleg-autenticidade-assinatura.camara.leg.br/CD263249082500
+Assinado eletronicamente pelo(a) Dep. Arnaldo Jardim

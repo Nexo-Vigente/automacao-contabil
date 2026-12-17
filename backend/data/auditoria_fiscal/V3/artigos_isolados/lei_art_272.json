@@ -1,0 +1,126 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "272",
+  "metadata": {
+    "bloco_normativo": "cooperativas",
+    "tema": "Sociedades cooperativas",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "transferencia_creditos_associado_cooperativa",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Regra auditada contra a redação compilada da LC 214/2025, com alterações da LC 227/2026. Aplicação depende dos gates documentais e regulamentares expressos."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "272",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 272.\nO associado sujeito ao regime regular do IBS e da CBS, inclusive as\ncooperativas singulares, que realizar operações com a redução de\nalíquota de que trata o inciso I do caput do art. 271\npoderá transferir os créditos das operações antecedentes às operações em\nque fornece bens e serviços e os créditos presumidos à cooperativa de\nque participa, não se aplicando o disposto no art. 55 desta Lei\nComplementar.\nParágrafo\núnico. A transferência de créditos de que trata o caput\ndeste artigo alcança apenas os bens e serviços utilizados para produção\ndo bem ou prestação do serviço fornecidos pelo associado à cooperativa\nde que participa, nos termos do regulamento.\nCAPÍTULO VII\nDOS BARES, RESTAURANTES, HOTELARIA, PARQUES DE DIVERSÃO E PARQUES\nTEMÁTICOS, TRANSPORTE COLETIVO DE PASSAGEIROS E AGÊNCIAS DE TURISMO\nSeção I\nDos Bares e Restaurantes"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "271",
+        "origem": "remissao_expressa_no_texto"
+      },
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "55",
+        "origem": "remissao_expressa_no_texto"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "Associado no regime regular, inclusive cooperativa singular.",
+      "Operação com redução a zero do art. 271 I.",
+      "Transferir apenas créditos antecedentes e presumidos ligados aos bens/serviços usados na produção ou prestação fornecida à cooperativa.",
+      "Transferência conforme regulamento, afastando o art. 55 nesta hipótese."
+    ],
+    "estado": "auditado_com_duvidas_deliberadas"
+  },
+  "pdf": {
+    "resumo_curto": "Permite ao associado transferir à cooperativa créditos vinculados às operações com alíquota zero do regime cooperativo.",
+    "explicacao_cliente": "Permite ao associado transferir à cooperativa créditos vinculados às operações com alíquota zero do regime cooperativo. A aplicação depende da leitura conjunta das condições e remissões expressas, com validação do contador responsável.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e memória de cálculo da operação"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "Texto compilado local preservado integralmente",
+      "Resumo, gates e remissões derivados do próprio artigo",
+      "LC 214/2025 compilada com alterações da LC 227/2026",
+      "Fontes oficiais do Planalto registradas na base normativa"
+    ],
+    "decisoes": [
+      "O artigo não concede nova alíquota zero; permite transferência rastreada de créditos para a cooperativa.",
+      "Crédito sem nexo com a produção/prestação fornecida não pode ser transferido."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Regulamento da transferência, documentação, rastreabilidade e escrituração dos créditos.",
+    "Integração ao motor bloqueada até deliberação."
+  ],
+  "leitura_operacional": {
+    "objeto": "Permite ao associado transferir à cooperativa créditos vinculados às operações com alíquota zero do regime cooperativo.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "Associado no regime regular, inclusive cooperativa singular.",
+      "Operação com redução a zero do art. 271 I.",
+      "Transferir apenas créditos antecedentes e presumidos ligados aos bens/serviços usados na produção ou prestação fornecida à cooperativa.",
+      "Transferência conforme regulamento, afastando o art. 55 nesta hipótese."
+    ],
+    "remissoes_expressas": [
+      "271",
+      "55"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": true,
+      "trechos": [
+        "O associado sujeito ao regime regular do IBS e da CBS, inclusive as cooperativas singulares, que realizar operações com a redução de alíquota de que trata o inciso I do caput do art. 271 poderá transferir os créditos das operações antecedentes às operações em que fornece bens e serviços e os créditos presumidos à cooperativa de que participa, não se aplicando o disposto no art. 55 desta Lei Complementar.",
+        "A transferência de créditos de que trata o caput deste artigo alcança apenas os bens e serviços utilizados para produção do bem ou prestação do serviço fornecidos pelo associado à cooperativa de que participa, nos termos do regulamento."
+      ]
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

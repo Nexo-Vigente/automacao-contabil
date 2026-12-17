@@ -1,0 +1,154 @@
+{
+  "schema": "ncm_art_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "133",
+  "tipo": "CONDICAO",
+  "status": "pronto_para_auditoria_humana",
+  "plugado_no_motor": false,
+  "nao_inventar_ncm": true,
+  "gerado_em": "2026-08-12",
+  "gerado_como": "stub condição — decisoes § 147/138/137/133 · SEM lista NCM",
+  "fonte_decisoes": "decisoes_estudo_enquadramento.md § 0-NCM-ART",
+  "ideia": {
+    "o_que": "Medicamentos Anvisa / manipulação — SEM lista NCM fechada",
+    "porque_arquivo_separado": "Mesmo padrão ncm_art_*; tipo CONDIÇÃO sem inventar NCM.",
+    "camada": "PRODUTO (condição) — não lista fechada de NCM.",
+    "nao_confundir": [
+      "130 serviço",
+      "135 Anexo VII",
+      "Anexo VI = 133 §1º"
+    ]
+  },
+  "lei": {
+    "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+    "caput": "Art. 133 — redução de 60% sobre medicamentos registrados na Anvisa ou de manipulação (condição). Anexo VI = §1º / art.134 — não confundir com 135.",
+    "paragrafos": [],
+    "artigos_relacionados": [
+      {
+        "artigo": "130",
+        "papel": "Serviço saúde ≠ medicamento 133."
+      },
+      {
+        "artigo": "135",
+        "papel": "Anexo VI não é 135."
+      },
+      {
+        "artigo": "146",
+        "papel": "Ressalva zero quando couber."
+      }
+    ]
+  },
+  "regra_operacional": {
+    "entra": "Condição Anvisa/manipulação comprovada → 0,4 (não por CNAE farmácia sozinho).",
+    "duvida": "Sem registro / tipificação fraca → dúvida + flag.",
+    "excluido": "Só CNAE farmácia; serviço 130.",
+    "prioridade": "nao_inventar_ncm; Q1 retag VI no redutor ainda aberta."
+  },
+  "anexos": [],
+  "totais_artigo": {
+    "ncms_8dig_unicos": 0,
+    "anexos": []
+  },
+  "metadata": {
+    "tipo": "PRODUTO_COM_CONDICAO_LEGAL",
+    "tema": "Medicamentos Anvisa / manipulação — SEM lista NCM fechada",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "ultima_auditoria": "2026-08-19",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "origem_migracao": "Envelope auditável aplicado sobre extração determinística preexistente; itens e cruzamentos preservados."
+  },
+  "regra_tributaria": {
+    "tipo": "reducao",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "objeto": "Medicamentos Anvisa / manipulação — SEM lista NCM fechada",
+    "condicoes": [],
+    "regra_operacional": {
+      "entra": "Condição Anvisa/manipulação comprovada → 0,4 (não por CNAE farmácia sozinho).",
+      "duvida": "Sem registro / tipificação fraca → dúvida + flag.",
+      "excluido": "Só CNAE farmácia; serviço 130.",
+      "prioridade": "nao_inventar_ncm; Q1 retag VI no redutor ainda aberta."
+    }
+  },
+  "base_normativa": {
+    "principal": {
+      "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+      "caput": "Art. 133 — redução de 60% sobre medicamentos registrados na Anvisa ou de manipulação (condição). Anexo VI = §1º / art.134 — não confundir com 135.",
+      "paragrafos": [],
+      "artigos_relacionados": [
+        {
+          "artigo": "130",
+          "papel": "Serviço saúde ≠ medicamento 133."
+        },
+        {
+          "artigo": "135",
+          "papel": "Anexo VI não é 135."
+        },
+        {
+          "artigo": "146",
+          "papel": "Ressalva zero quando couber."
+        }
+      ]
+    },
+    "fontes_oficiais": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    ],
+    "data_consulta": "2026-08-19",
+    "correlacionada": [
+      {
+        "artigo": "130",
+        "papel": "Serviço saúde ≠ medicamento 133."
+      },
+      {
+        "artigo": "135",
+        "papel": "Anexo VI não é 135."
+      },
+      {
+        "artigo": "146",
+        "papel": "Ressalva zero quando couber."
+      }
+    ],
+    "anexos": []
+  },
+  "pdf": {
+    "resumo_cliente": "Medicamentos Anvisa / manipulação — SEM lista NCM fechada",
+    "mostrar": [
+      "artigo e percentual",
+      "produto/NCM e descrição",
+      "anexo legal",
+      "condições e documentos de confirmação"
+    ],
+    "alerta": "NCM é evidência do produto; descrição, destinação, regularização e demais gates legais devem ser confirmados."
+  },
+  "auditoria": {
+    "status": "extracao_deterministica_preservada_aguarda_auditoria_humana",
+    "data_consulta_fontes": "2026-08-19",
+    "fontes_oficiais": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    ],
+    "limites": [
+      "Expansão de prefixo para NCM de 8 dígitos deve ser amostrada.",
+      "A presença do NCM não substitui gates de destinação, registro ou adquirente."
+    ]
+  },
+  "pendencias": [
+    {
+      "id": "legado_1",
+      "status": "pendente",
+      "descricao": "Manter nao_inventar_ncm."
+    },
+    {
+      "id": "legado_2",
+      "status": "pendente",
+      "descricao": "133: Q1 retag Anexo VI no ncm_redutor (135→133) ainda aberta."
+    },
+    {
+      "id": "legado_3",
+      "status": "pendente",
+      "descricao": "Ainda NÃO plugado no motor."
+    }
+  ]
+}

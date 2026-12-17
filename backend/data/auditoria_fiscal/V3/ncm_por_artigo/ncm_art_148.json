@@ -1,0 +1,747 @@
+{
+  "schema": "ncm_art_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "148",
+  "tipo": "LISTA",
+  "status": "auditado_com_duvidas_deliberadas",
+  "plugado_no_motor": false,
+  "gerado_em": "2026-08-12",
+  "gerado_como": "gerar-ncm-art-por-artigo.js — LC_214 + helpers reforma-gerar-ncm-redutor-v2 + universo Siscomex + cruzamento ncm_redutor_v2 — SEM OpenAI",
+  "fonte_decisoes": "decisoes_estudo_enquadramento.md § 0-NCM-ART",
+  "ideia": {
+    "o_que": "Hortícolas, frutas e ovos — Anexo XV",
+    "porque_arquivo_separado": "Um JSON por artigo de produto para auditar e, depois, plugar sem misturar com atividade/CNAE.",
+    "camada": "PRODUTO (NCM) — CNAE não concede o redutor.",
+    "nao_confundir": [
+      "125/I",
+      "135/VII",
+      "137 in natura"
+    ]
+  },
+  "lei": {
+    "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+    "caput": "Art. 148 — zero sobre hortícolas, frutas e ovos do Anexo XV (NCM/SH).",
+    "paragrafos": [],
+    "artigos_relacionados": [
+      {
+        "artigo": "125",
+        "papel": "Anexo I exclusive XV — não misturar."
+      },
+      {
+        "artigo": "135",
+        "papel": "Zero 148 vence −60% 135."
+      }
+    ]
+  },
+  "regra_operacional": {
+    "entra": "NCM no lookup Anexo XV → fator 0.",
+    "duvida": "Apresentação / tipificação limítrofe → dúvida + flag.",
+    "excluido": "Fora do XV; cogumelos e exclusões da lei; itens só do I.",
+    "prioridade": "Zero (125/148) vence −60% (135)."
+  },
+  "anexos": [
+    {
+      "anexo": "XV",
+      "titulo": "Hortícolas / frutas / ovos — zero",
+      "artigo_caput": "148",
+      "redutor": "zero",
+      "fator": 0,
+      "itens": [
+        {
+          "item": 1,
+          "descricao": "Ovos da subposição 0407.2",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "148",
+          "condicao": "Produto do Anexo XV (caput art.148). Apresentação conforme § único quando couber. Cogumelos e exclusões nominais fora.",
+          "ncm_sh_lei": [
+            "04072"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "04072100",
+            "04072900"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "04072",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "04072100",
+              "descricao": "-- De aves da espécie <i>Gallus domesticus</i>"
+            },
+            {
+              "ncm": "04072900",
+              "descricao": "-- Outros"
+            }
+          ]
+        },
+        {
+          "item": 2,
+          "descricao": "Produtos hortícolas das posições 07.01, 07.02.00.00, 07.03, 07.04, 07.05, 07.06, 0707.00.00, 07.08, 07.09 e 07.10, exceto os cogumelos e trufas classificados na subposição 0709.5 e no código 0710.8…",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "148",
+          "condicao": "Produto do Anexo XV (caput art.148). Apresentação conforme § único quando couber. Cogumelos e exclusões nominais fora.",
+          "ncm_sh_lei": [
+            "0701",
+            "07020000",
+            "0703",
+            "0704",
+            "0705",
+            "0706",
+            "07070000",
+            "0708",
+            "0709",
+            "0710"
+          ],
+          "ncm_excluidos_lei": [
+            "07108000",
+            "07095"
+          ],
+          "ncm_universo_expandidos": [
+            "07011000",
+            "07019000",
+            "07020000",
+            "07031011",
+            "07031019",
+            "07031021",
+            "07031029",
+            "07032010",
+            "07032090",
+            "07039010",
+            "07039090",
+            "07041000",
+            "07042000",
+            "07049000",
+            "07051100",
+            "07051900",
+            "07052100",
+            "07052900",
+            "07061000",
+            "07069000",
+            "07070000",
+            "07081000",
+            "07082000",
+            "07089000",
+            "07092000",
+            "07093000",
+            "07094000",
+            "07096000",
+            "07097000",
+            "07099100",
+            "07099200",
+            "07099300",
+            "07099911",
+            "07099919",
+            "07099990",
+            "07101000",
+            "07102100",
+            "07102200",
+            "07102900",
+            "07103000",
+            "07104000",
+            "07109000"
+          ],
+          "totais": {
+            "prefixos_lei": 10,
+            "ncms_8dig": 42,
+            "no_redutor_v2": 12
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "07020000",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "07070000",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0701",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0703",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0704",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0705",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0706",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0708",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0709",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0710",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "07108000",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "07095",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "07011000",
+              "descricao": "- Batata-semente"
+            },
+            {
+              "ncm": "07019000",
+              "descricao": "- Outras"
+            },
+            {
+              "ncm": "07020000",
+              "descricao": "Tomates, frescos ou refrigerados."
+            },
+            {
+              "ncm": "07031011",
+              "descricao": "Para semeadura (sementeira)"
+            },
+            {
+              "ncm": "07031019",
+              "descricao": "Outras"
+            },
+            {
+              "ncm": "07031021",
+              "descricao": "Para semeadura (sementeira)"
+            },
+            {
+              "ncm": "07031029",
+              "descricao": "Outras"
+            },
+            {
+              "ncm": "07032010",
+              "descricao": "Para semeadura (sementeira)"
+            }
+          ]
+        },
+        {
+          "item": 3,
+          "descricao": "Frutas frescas ou refrigeradas e frutas congeladas sem adição de açúcar ou de outros edulcorantes classificadas nas posições 08.03, 08.04, 08.05, 08.06, 08.07, 08.08, 08.09, 08.10 e 08.11",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "148",
+          "condicao": "Produto do Anexo XV (caput art.148). Apresentação conforme § único quando couber. Cogumelos e exclusões nominais fora.",
+          "ncm_sh_lei": [
+            "0803",
+            "0804",
+            "0805",
+            "0806",
+            "0807",
+            "0808",
+            "0809",
+            "0810",
+            "0811"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "08031000",
+            "08039000",
+            "08041010",
+            "08041020",
+            "08042010",
+            "08042020",
+            "08043000",
+            "08044000",
+            "08045010",
+            "08045020",
+            "08045030",
+            "08051000",
+            "08052100",
+            "08052200",
+            "08052900",
+            "08054000",
+            "08055000",
+            "08059000",
+            "08061000",
+            "08062000",
+            "08071100",
+            "08071900",
+            "08072000",
+            "08081000",
+            "08083000",
+            "08084000",
+            "08091000",
+            "08092100",
+            "08092900",
+            "08093010",
+            "08093020",
+            "08094000",
+            "08101000",
+            "08102000",
+            "08103000",
+            "08104000",
+            "08105000",
+            "08106000",
+            "08107000",
+            "08109011",
+            "08109012",
+            "08109013",
+            "08109014",
+            "08109015",
+            "08109016",
+            "08109017",
+            "08109090",
+            "08111000",
+            "08112000",
+            "08119000"
+          ],
+          "totais": {
+            "prefixos_lei": 9,
+            "ncms_8dig": 50,
+            "no_redutor_v2": 9
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "0803",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0804",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0805",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0806",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0807",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0808",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0809",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0810",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            },
+            {
+              "prefixo": "0811",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "08031000",
+              "descricao": "- Bananas-da-terra (Bananas-pão*) (Plátanos*)"
+            },
+            {
+              "ncm": "08039000",
+              "descricao": "- Outras"
+            },
+            {
+              "ncm": "08041010",
+              "descricao": "Frescas"
+            },
+            {
+              "ncm": "08041020",
+              "descricao": "Secas"
+            },
+            {
+              "ncm": "08042010",
+              "descricao": "Frescos"
+            },
+            {
+              "ncm": "08042020",
+              "descricao": "Secos"
+            },
+            {
+              "ncm": "08043000",
+              "descricao": "- Abacaxis (ananases)"
+            },
+            {
+              "ncm": "08044000",
+              "descricao": "- Abacates"
+            }
+          ]
+        },
+        {
+          "item": 4,
+          "descricao": "Plantas e produtos de floricultura relativos à horticultura e cultivados para fins alimentares, ornamentais ou medicinais classificados no Capítulo 6",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "148",
+          "condicao": "Produto do Anexo XV (caput art.148). Apresentação conforme § único quando couber. Cogumelos e exclusões nominais fora.",
+          "ncm_sh_lei": [
+            "06"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "06011000",
+            "06012000",
+            "06021000",
+            "06022000",
+            "06023000",
+            "06024000",
+            "06029010",
+            "06029021",
+            "06029029",
+            "06029081",
+            "06029082",
+            "06029083",
+            "06029089",
+            "06029090",
+            "06031100",
+            "06031200",
+            "06031300",
+            "06031400",
+            "06031500",
+            "06031900",
+            "06039000",
+            "06042000",
+            "06049000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 23,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "06",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "06011000",
+              "descricao": "- Bulbos, tubérculos, raízes tuberosas, cormos, coroas e rizomas, em repouso vegetativo"
+            },
+            {
+              "ncm": "06012000",
+              "descricao": "- Bulbos, tubérculos, raízes tuberosas, cormos, coroas e rizomas, em vegetação ou em flor; mudas, plantas e raízes de chicória"
+            },
+            {
+              "ncm": "06021000",
+              "descricao": "- Estacas não enraizadas e enxertos"
+            },
+            {
+              "ncm": "06022000",
+              "descricao": "- Árvores, arbustos e silvados, de fruta, enxertados ou não"
+            },
+            {
+              "ncm": "06023000",
+              "descricao": "- Rododendros e azaleias, enxertados ou não"
+            },
+            {
+              "ncm": "06024000",
+              "descricao": "- Roseiras, enxertadas ou não"
+            },
+            {
+              "ncm": "06029010",
+              "descricao": "Micélios de cogumelos"
+            },
+            {
+              "ncm": "06029021",
+              "descricao": "De orquídea"
+            }
+          ]
+        },
+        {
+          "item": 5,
+          "descricao": "Raízes e tubérculos da posição 07.14",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "148",
+          "condicao": "Produto do Anexo XV (caput art.148). Apresentação conforme § único quando couber. Cogumelos e exclusões nominais fora.",
+          "ncm_sh_lei": [
+            "0714"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "07141000",
+            "07142000",
+            "07143000",
+            "07144000",
+            "07145000",
+            "07149000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 6,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "0714",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "07141000",
+              "descricao": "- Raízes de mandioca"
+            },
+            {
+              "ncm": "07142000",
+              "descricao": "- Batatas-doces"
+            },
+            {
+              "ncm": "07143000",
+              "descricao": "- Inhames (<i>Dioscorea</i> spp.)"
+            },
+            {
+              "ncm": "07144000",
+              "descricao": "- Taros (inhames-brancos) (<i>Colocasia</i> spp.)"
+            },
+            {
+              "ncm": "07145000",
+              "descricao": "- Mangaritos (Orelhas-de-elefante*) (<i>Xanthosoma</i> spp.)"
+            },
+            {
+              "ncm": "07149000",
+              "descricao": "- Outros"
+            }
+          ]
+        },
+        {
+          "item": 6,
+          "descricao": "Cocos da subposição 0801.1",
+          "redutor": "zero",
+          "fator": 0,
+          "rotulo": "Zero",
+          "artigo_efeito": "148",
+          "condicao": "Produto do Anexo XV (caput art.148). Apresentação conforme § único quando couber. Cogumelos e exclusões nominais fora.",
+          "ncm_sh_lei": [
+            "08011"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "08011100",
+            "08011200",
+            "08011900"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 3,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "08011",
+              "redutor": "zero",
+              "fator": 0,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "08011100",
+              "descricao": "-- Dessecados"
+            },
+            {
+              "ncm": "08011200",
+              "descricao": "-- Na casca interna (endocarpo)"
+            },
+            {
+              "ncm": "08011900",
+              "descricao": "-- Outros"
+            }
+          ]
+        }
+      ],
+      "totais": {
+        "itens_lei": 6,
+        "ncms_8dig_unicos": 126,
+        "prefixos_redutor_v2": 25
+      }
+    }
+  ],
+  "totais_artigo": {
+    "prefixos_no_redutor_v2_tag": 25,
+    "ncms_8dig_unicos": 126,
+    "anexos": [
+      {
+        "anexo": "XV",
+        "itens": 6,
+        "ncms": 126
+      }
+    ]
+  },
+  "metadata": {
+    "tipo": "PRODUTO_NCM_LISTA_LEGAL",
+    "tema": "Hortícolas, frutas e ovos — Anexo XV",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "auditado_em": "2026-08-19",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "origem_migracao": "Envelope auditável aplicado sobre extração determinística preexistente; itens e cruzamentos preservados."
+  },
+  "regra_tributaria": {
+    "tipo": "aliquota_zero",
+    "reducao_percentual": 100,
+    "fator": 0,
+    "objeto": "Hortícolas, frutas e ovos — Anexo XV",
+    "condicoes": [
+      {
+        "anexo": "XV",
+        "artigo_efeito": "148",
+        "condicao": "Produto do Anexo XV (caput art.148). Apresentação conforme § único quando couber. Cogumelos e exclusões nominais fora."
+      }
+    ],
+    "regra_operacional": {
+      "entra": "NCM no lookup Anexo XV → fator 0.",
+      "duvida": "Apresentação / tipificação limítrofe → dúvida + flag.",
+      "excluido": "Fora do XV; cogumelos e exclusões da lei; itens só do I.",
+      "prioridade": "Zero (125/148) vence −60% (135)."
+    }
+  },
+  "base_normativa": {
+    "principal": {
+      "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+      "caput": "Art. 148 — zero sobre hortícolas, frutas e ovos do Anexo XV (NCM/SH).",
+      "paragrafos": [],
+      "artigos_relacionados": [
+        {
+          "artigo": "125",
+          "papel": "Anexo I exclusive XV — não misturar."
+        },
+        {
+          "artigo": "135",
+          "papel": "Zero 148 vence −60% 135."
+        }
+      ]
+    },
+    "fontes_oficiais": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    ],
+    "data_consulta": "2026-08-19",
+    "correlacionada": [
+      {
+        "artigo": "125",
+        "papel": "Anexo I exclusive XV — não misturar."
+      },
+      {
+        "artigo": "135",
+        "papel": "Zero 148 vence −60% 135."
+      }
+    ],
+    "anexos": [
+      "XV"
+    ]
+  },
+  "pdf": {
+    "resumo_cliente": "Hortícolas, frutas e ovos — Anexo XV",
+    "mostrar": [
+      "artigo e percentual",
+      "produto/NCM e descrição",
+      "anexo legal",
+      "condições e documentos de confirmação"
+    ],
+    "alerta": "NCM é evidência do produto; descrição, destinação, regularização e demais gates legais devem ser confirmados."
+  },
+  "auditoria": {
+    "status": "auditado_com_duvidas_deliberadas",
+    "data_consulta_fontes": "2026-08-19",
+    "fontes_oficiais": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    ],
+    "decisoes": ["NCM do Anexo XV e descrição material são cumulativos; exclusões literais prevalecem.", "O parágrafo único admite apenas as formas de apresentação enumeradas, inclusive mistura de produtos alcançados.", "Adquirente sem crédito da saída zerada; fornecedor mantém créditos anteriores."],
+    "limites": [
+      "Expansão de prefixo para NCM de 8 dígitos deve ser amostrada.",
+      "A presença do NCM não substitui gates de destinação, registro ou adquirente."
+    ]
+  },
+  "pendencias": [
+    {
+      "id": "legado_1",
+      "status": "pendente",
+      "descricao": "Validar amostra de itens × TXT do anexo."
+    },
+    {
+      "id": "legado_2",
+      "status": "pendente",
+      "descricao": "Integração técnica futura somente após autorização expressa do revisor."
+    }
+  ]
+}

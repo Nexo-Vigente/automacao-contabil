@@ -1,0 +1,79 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "133",
+  "metadata": {
+    "bloco_normativo": "regimes_diferenciados",
+    "tema": "Medicamentos e composições nutricionais — redução de 60%",
+    "papel": "ancora",
+    "camada": "beneficio_setorial",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "reducao",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "objeto": "Medicamentos registrados na Anvisa ou produzidos por farmácias de manipulação e composições nutricionais específicas do Anexo VI.",
+    "efeito_credito": "O artigo não prevê crédito presumido, estorno ou vedação próprios; aplica-se a disciplina geral, sem confundir redução de alíquota com redução automática do crédito.",
+    "producao_efeitos": "Segue o cronograma geral da LC 214/2025; confirmar a competência analisada.",
+    "anexos": [
+      "VI"
+    ],
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Medicamentos do art. 146 têm prioridade de alíquota zero. O gate CMED/compromisso do § 2º alcança medicamentos industrializados ou importados por pessoas jurídicas; não deve ser estendido automaticamente à manipulação ou às composições do § 1º."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "133",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 133.\nFicam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da\nCBS incidentes sobre o fornecimento dos medicamentos registrados na\nAnvisa ou produzidos por farmácias de manipulação, ressalvados os\nmedicamentos sujeitos à alíquota zero de que trata o art. 146 desta Lei\nComplementar.\n§ 1º A\nredução de alíquotas prevista no caput deste artigo\naplica-se também às operações de fornecimento das composições para\nnutrição enteral e parenteral, composições especiais e fórmulas\nnutricionais destinadas às pessoas com erros inatos do metabolismo\nrelacionadas no Anexo VI desta Lei Complementar, com a especificação das\nrespectivas classificações da NCM/SH.\n§ 2º Para\nfins de assegurar a repercussão nos preços da redução da carga\ntributária, a redução de que trata este artigo somente se aplica aos\nmedicamentos industrializados ou importados pelas pessoas jurídicas que\ntenham firmado, com a União e o Comitê Gestor do IBS, compromisso de\najustamento de conduta ou cumpram a sistemática estabelecida pela Câmara\nde Regulação do Mercado de Medicamentos (CMED), na forma da lei."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [{"artigo":"126","papel":"regras gerais"},{"artigo":"128","papel":"âncora da redução de 60%"},{"artigo":"134","papel":"revisão periódica do Anexo VI"},{"artigo":"146","papel":"zero prioritário para medicamentos e hipóteses próprias"}],
+    "regulamentar": ["Sistemática CMED ou compromisso de ajustamento firmado com União e Comitê Gestor do IBS, na forma da lei."]
+  },
+  "codigos_expressos": {
+    "ncm": ["Para as composições do § 1º, referências literais no catálogo anexos_isolados/anexo_VI_art_133.json"],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Medicamento registrado na Anvisa ou produzido por farmácia de manipulação.", "Composição para nutrição enteral ou parenteral, composição especial ou fórmula para erro inato do metabolismo relacionada no Anexo VI."],
+    "duvida": ["Medicamento sem evidência suficiente de registro Anvisa, manipulação ou cumprimento do § 2º.", "Composição cuja finalidade nutricional ou correspondência ao Anexo VI não esteja comprovada.", "Alcance operacional da sistemática CMED/compromisso ainda depende de regulamentação e prova por fornecedor."],
+    "excluido": ["Medicamento sujeito à alíquota zero do art. 146."],
+    "gates": ["Testar primeiro o art. 146: zero prevalece sobre redução de 60%.", "Medicamento: confirmar registro Anvisa ou produção por farmácia de manipulação.", "Composição do § 1º: confirmar espécie, finalidade para erro inato do metabolismo e NCM/SH literal no Anexo VI.", "Industrializado ou importado por pessoa jurídica: confirmar compromisso com União/CGIBS ou sistemática CMED."],
+    "estado": "documentado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Reduz em 60% IBS e CBS de medicamentos elegíveis e das composições nutricionais do Anexo VI, com controles de preço.",
+    "explicacao_cliente": "A redução aplica 40% da alíquota-padrão aos medicamentos elegíveis e às composições específicas do Anexo VI. Antes, deve-se verificar se o medicamento está na regra prioritária de alíquota zero do art. 146 e comprovar Anvisa, manipulação e, quando aplicável, CMED ou compromisso de ajustamento.",
+    "documentos_para_confirmar": ["registro Anvisa", "NF-e e identificação do medicamento", "prova de produção por farmácia de manipulação", "prova CMED ou compromisso aplicável", "NCM e finalidade da composição do Anexo VI"],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material documental"],
+    "evidencias": ["LC 214/2025 compilada, arts. 133, 134 e 146 e Anexo VI", "redação da LC 227/2026 incorporada ao art. 146"],
+    "decisoes": ["zero do art. 146 prioritário", "gate do § 2º não ampliado além de industrializados/importados por PJ", "Anexo VI somente para as composições do § 1º"],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar regulamentação e evidência operacional da sistemática CMED/compromisso.",
+    "Confirmar atos conjuntos posteriores que tenham alterado o Anexo VI.",
+    "Auditar o art. 146 vigente como regra prioritária antes de plugar o art. 133."
+  ]
+}

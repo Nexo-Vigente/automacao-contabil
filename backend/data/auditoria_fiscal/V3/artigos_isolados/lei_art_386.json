@@ -1,0 +1,89 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "386",
+  "metadata": {
+    "bloco_normativo": "estoque_abertura",
+    "tema": "Transição e estoque de abertura",
+    "papel": "complementar_gate",
+    "camada": "transicao",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19", "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "competencias_rfb_compensacao_beneficios_icms",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "ICMS"
+    ],
+    "observacao": "Atribui à RFB regulamentação, habilitação, processamento, revisão, reconhecimento e pagamento dos créditos de compensação do art. 384."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "386",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 386.\nEm relação às compensações dos benefícios onerosos de que trata o\nart. 384 desta Lei Complementar, compete a RFB, observando o disposto\nnesta Lei Complementar:\nI -\nestabelecer a forma e as informações dos requerimentos de habilitação;\nII - expedir\nnormas complementares relativas ao cumprimento das exigências a que\nestão sujeitos os requerentes para sua habilitação;\nIII -\nanalisar os requerimentos de habilitação efetuados pelos titulares de\nbenefícios onerosos e, se preenchidos os requisitos legais, deferi-los;\nIV -\nestabelecer as informações a serem prestadas na escrituração fiscal e\ncontábil-fiscal e o formato da demonstração de apuração do crédito;\nV - processar\ne revisar as apurações de crédito transmitidas pelos titulares de\nbenefícios onerosos habilitados perante o órgão e, se não constatada\nirregularidade, reconhecer os respectivos créditos, autorizando os seus\npagamentos;\nVI -\nestabelecer parâmetros de riscos com a finalidade de automatizar o\nreconhecimento do crédito e a autorização de pagamento;\nVII -\nestabelecer critérios de análise para serem aplicados nos procedimentos\nde revisão;\nVIII -\ndisciplinar a forma de retificação das informações prestadas e o\ntratamento de suas consequências;\nIX -\ndisciplinar a forma de devolução do pagamento indevido em função do\ncrédito irregularmente apurado e sobre a retenção de créditos\nsubsequentes para compensar pagamentos indevidos;\nX -\ndisciplinar a padronização da representação por unidade federada de que\ntrata o art. 398 desta Lei Complementar;\nXI -\nregulamentar prazos que não estejam previstos neste Capítulo;\nXII -\nregulamentar outros aspectos procedimentais não previstos acima,\nespecialmente os concernentes à garantia do direito à ampla defesa e ao\ncontraditório.\nParágrafo\núnico. Para fins deste Capítulo, aplica-se subsidiariamente a\nregulamentação do processo administrativo prevista na\nLei nº 9.784, de\n29 de janeiro de 1999."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "artigo": "384",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "398",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Procedimentos de compensação dos benefícios onerosos do art. 384."],
+    "duvida": ["Formato, informações, prazos não previstos, parâmetros de risco e procedimentos dependem de regulamentação da RFB."],
+    "excluido": ["Créditos e compensações fora do Capítulo."],
+    "gates": ["Habilitação deferida pela RFB.", "Escrituração e demonstração no formato regulamentado.", "Crédito processado, revisado e reconhecido antes do pagamento.", "Retificação, devolução e contraditório conforme disciplina aplicável."],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Define as competências da RFB para habilitar, revisar, reconhecer e pagar a compensação de benefícios onerosos de ICMS.",
+    "explicacao_cliente": "O direito material não gera pagamento automático. A empresa deverá seguir o procedimento da RFB, prestar informações fiscais e contábeis e obter reconhecimento do crédito.",
+    "documentos_para_confirmar": ["Requerimento e decisão de habilitação", "Escrituração fiscal e contábil-fiscal", "Demonstração de apuração do crédito", "Comunicações, revisões e retificações perante a RFB"],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material artigo a artigo"],
+    "evidencias": [
+      {
+        "tipo": "texto_legal_local_versionado",
+        "artigo": "386",
+        "total_ocorrencias": 1
+      }
+    ],
+    "decisoes": ["Tratar o reconhecimento e pagamento como fluxo dependente da RFB, nunca automático pela plataforma.", "Registrar a Lei 9.784/1999 como processo administrativo subsidiário."],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Aguardar e validar a regulamentação procedimental da RFB.",
+    "Manter desligado do motor até teste documental e deliberação."
+  ],
+  "leitura_operacional": {"objeto":"Competências e fluxo administrativo da RFB para a compensação.","papel_no_bloco":"gate procedimental","condicoes_e_gates":["Habilitação.","Escrituração e demonstração regulamentadas.","Processamento, revisão e reconhecimento pela RFB."],"remissoes_expressas":["384","398"],"efeito_sobre_creditos":{"expresso":true,"nota":"Disciplina reconhecimento e pagamento dos créditos de compensação, não créditos de IBS/CBS."},"producao_de_efeitos":{"expressa":false,"nota":"Operacionalização depende de regulamentação e procedimento da RFB."}}
+}

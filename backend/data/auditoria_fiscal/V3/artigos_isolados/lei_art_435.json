@@ -1,0 +1,78 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "435",
+  "metadata": {
+    "bloco_normativo": "imposto_seletivo",
+    "tema": "Imposto Seletivo — exceções relevantes",
+    "papel": "complementar_gate",
+    "camada": "imposto_seletivo",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19", "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "isencao_is_importacao_bagagem_remessa",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IS"
+    ],
+    "observacao": "Isenção de IS na importação de bagagens sob regime de tributação especial e remessas internacionais sob regime de tributação simplificada."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "435",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 435.\nSão isentas do pagamento do Imposto Seletivo na importação de bens\nmateriais:\nI - as\nbagagens de viajantes e de tripulantes, acompanhadas ou desacompanhadas,\nquando submetidas ao regime de tributação especial; e\nII - as\nremessas internacionais, quando submetidas ao regime de tributação\nsimplificada.\nTÍTULO IV\nDISPOSIÇÕES FINAIS"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Bagagem de viajante ou tripulante, acompanhada ou desacompanhada, submetida ao regime de tributação especial.", "Remessa internacional submetida ao regime de tributação simplificada."],
+    "duvida": ["A comprovação dos regimes e seus limites materiais depende da legislação aduaneira/regulamentação aplicável."],
+    "excluido": ["Importações fora das duas hipóteses ou não submetidas ao respectivo regime."],
+    "gates": ["Confirmar o tipo de importação e o enquadramento formal no regime especial ou simplificado.", "Não estender a isenção a tributos diversos do IS."],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Isenta de IS determinadas bagagens e remessas internacionais enquadradas nos regimes aduaneiros indicados.",
+    "explicacao_cliente": "A isenção é exclusiva do Imposto Seletivo e exige que a bagagem ou remessa esteja formalmente submetida ao regime de tributação previsto na lei.",
+    "documentos_para_confirmar": ["Declaração aduaneira ou documento da remessa", "Comprovante de enquadramento no regime especial ou simplificado", "Identificação do viajante, tripulante ou destinatário e descrição dos bens"],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material artigo a artigo"],
+    "evidencias": [
+      {
+        "tipo": "texto_legal_local_versionado",
+        "artigo": "435",
+        "total_ocorrencias": 1
+      }
+    ],
+    "decisoes": ["Distinguir isenção de IS de não incidência e de benefícios de IBS/CBS.", "Não criar códigos NCM: o artigo define a hipótese pelo regime aduaneiro, não por lista de mercadorias."],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Validar os requisitos atuais dos regimes aduaneiros especial e simplificado.",
+    "Manter desligado do motor até teste e deliberação."
+  ],
+  "leitura_operacional": {"objeto":"Isenção de IS em importações qualificadas como bagagem ou remessa internacional.","papel_no_bloco":"isenção aduaneira","condicoes_e_gates":["Bagagem sob regime de tributação especial; ou remessa internacional sob regime simplificado."],"remissoes_expressas":[],"efeito_sobre_creditos":{"expresso":false,"nota":"O artigo não disciplina créditos."},"producao_de_efeitos":{"expressa":false,"nota":"Confirmar cronograma do IS e os regimes aduaneiros vigentes antes da automação."}}
+}

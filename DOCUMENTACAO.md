@@ -1,0 +1,2154 @@
+# Nexo Automação Contábil
+
+Mapa técnico do repositório. A apresentação do sistema, a história e como começar estão no [`README.md`](README.md); a instalação passo a passo, no [`INSTALACAO.md`](INSTALACAO.md).
+
+## Índice de arquivos
+
+Mapa do repositório. Cada linha nomeia um arquivo e diz o que ele faz.
+
+## Repositório
+
+- `.gitignore` — lista o que o Git não versiona: dependências, compilação, arquivos de ambiente, recibos, guias, logs, backups e o diário da limpeza.
+- `.node-version` — fixa a versão do Node em 24.22.1.
+- `.npmrc` — obriga a versão do Node declarada no projeto e aceita dependências com peer antigo.
+- `.nvmrc` — repete a versão do Node, 24.22.1, para quem usa nvm.
+- `README.md` — apresentação: de onde veio a Nexo, o que resolve, o que o sistema faz e como começar.
+- `INSTALACAO.md` — instalação do zero, no Mac ou no Windows, até o primeiro login.
+- `AGENTS.md` — instruções para a IA que ajuda o escritório: seguir o `INSTALACAO.md` e as regras que não se quebram (segredos fora do chat, nunca `--recriar`, ficar no Simulado).
+- `CLAUDE.md` — só aponta para o `AGENTS.md`, para o Claude Code ler as mesmas regras.
+- `LICENSE` — licença de uso do código: cada escritório baixa a própria cópia, cita a fonte e não vende nem passa o sistema adiante.
+- `package.json` — declara o pacote, os scripts e as dependências. O nome do pacote é `nexo-automacao-contabil`.
+- `package-lock.json` — trava as versões instaladas pelo npm.
+- `jsconfig.json` — aponta o alias `@` para a pasta `src`.
+- `next.config.js` — configura o Next.js, inclusive redirecionamentos e o build standalone.
+- `eslint.undef.config.mjs` — liga a checagem que barra variável inexistente na tela.
+- `.gitattributes` — fixa o fim de linha dos scripts: `.sh` em LF (Mac/Linux e Git Bash) e `.ps1` em CRLF (Windows).
+
+## Público
+
+- `public/logo-nexo.svg` — logo da marca.
+- `public/logo-nexo-claro.svg` — logo claro da marca.
+- `public/icone-nexo.svg` — ícone quadrado "N." da aba do navegador (o logo comprido some ali).
+- `public/favicon.ico` e `public/apple-touch-icon.png` — o mesmo ícone para navegadores antigos e para o atalho no iPhone.
+- `public/noticias/editorial/contabilidade-01.webp` — imagem editorial do tema contabilidade.
+- `public/noticias/editorial/documentos-01.webp` — imagem editorial do tema documentos.
+- `public/noticias/editorial/economia-01.webp` — imagem editorial do tema economia.
+- `public/noticias/editorial/empresas-01.webp` — imagem editorial do tema empresas.
+- `public/noticias/editorial/governo-01.webp` — imagem editorial do tema governo.
+- `public/noticias/editorial/legislacao-01.webp` — imagem editorial do tema legislação.
+- `public/robots.txt` — diz aos buscadores o que podem indexar.
+- `public/sitemap.xml` — mapa do site para buscadores. Hoje está vazio.
+
+## Scripts
+
+Comandos que ficaram para instalar, subir e carregar dados.
+
+Na raiz:
+
+- `npm run dev` — sobe a tela em desenvolvimento.
+- `npm run dev:turbo` — sobe a tela com Turbopack.
+- `npm run dev:full` — sobe a tela com mais memória.
+- `npm run dev:light` — sobe a tela com menos memória.
+- `npm run build` — gera o build de produção e a pasta standalone.
+- `npm run build:standalone` — copia os arquivos públicos e os estáticos para o standalone.
+- `npm run start` — sobe a tela já compilada.
+- `scripts/next-dev.js` — liga a tela com limite de memória do mesmo jeito no Mac, Linux e Windows; os `npm run dev*` passam por ele.
+- `npm run clean` — apaga a compilação (`.next`) e o cache, em Node, para funcionar também no Windows.
+- `npm run check:undef` — procura variável inexistente na tela.
+- `npm run clean:all` — apaga a compilação, o cache do Next e o cache do npm.
+- `npm run restart` — limpa a compilação e sobe a tela de novo.
+
+Ícone de uso diário (`scripts/iniciar/`), explicado na etapa 7 do `INSTALACAO.md`:
+
+- `scripts/iniciar/nexo-iniciar.sh` — Mac/Linux: liga o servidor (1201) e a tela do build (3000) escondidos, anota em `backend/logs/servidor.log` e `tela.log`, espera responder e abre o navegador. O que já estiver ligado não liga de novo.
+- `scripts/iniciar/nexo-iniciar.ps1` — o mesmo para o Windows.
+- `scripts/iniciar/nexo-parar.sh` e `nexo-parar.ps1` — desligam o que estiver nas portas 1201 e 3000.
+- `scripts/iniciar/criar-icone-mac.sh` — cria o `Nexo.app` na Área de Trabalho, que chama o `nexo-iniciar.sh`.
+- `scripts/iniciar/criar-icone-windows.ps1` — cria o atalho `Nexo` na Área de Trabalho do Windows, que chama o `nexo-iniciar.ps1`.
+- `scripts/iniciar/nexo.icns` e `nexo.ico` — o desenho do ícone, para Mac e Windows.
+
+No backend (`cd backend` e depois o comando):
+
+- `npm run start` — sobe a API.
+- `npm run dev` — sobe a API e recarrega ao salvar.
+- `npm run casca:multi-tenant` — cria os bancos central e de referência.
+- `npm run setup:multi-tenant` — cria os mesmos dois bancos. O escritório entra no comando seguinte.
+- `npm run provisionar:escritorio` — cria o banco de um escritório.
+- `npm run popular:referencia` — carrega CNAE, agenda, leis e notícias no banco de referência, sem usar banco antigo.
+- `npm run cnae:popular` — baixa o CNAE do IBGE e grava no banco.
+- `npm run popular:texto-leis` — grava o texto das leis federais no banco.
+- `npm run leis-imobiliarias:popular` — grava as leis imobiliárias no banco.
+- `npm run agenda:fetch-oficial` — baixa a agenda oficial do mês e grava no banco.
+- `npm run agenda:job` — tenta a agenda oficial a partir do dia 25, até a Receita publicar.
+- `npm run migrate:agenda` — cria as tabelas da agenda no banco de referência.
+- `npm run migrate:leis-imobiliarias` — cria a tabela de leis imobiliárias.
+- `npm run migrate:leis-imobiliarias:estudo` — acrescenta as colunas de estudo nessa tabela.
+- `npm run migrate:leis-imobiliarias:chat` — cria as tabelas de conversa das leis imobiliárias.
+- `npm run migrate:consultor` — aplica a migration do consultor no banco do escritório.
+- `npm run seguranca:criar-secrets` — gera o arquivo de chaves.
+- `npm run seguranca:importar-env` — copia os segredos do .env para o arquivo de chaves.
+- `npm run seguranca:validar` — confere se as chaves cifram e decifram.
+- `npm run seguranca:revogar` — aposenta o arquivo de chaves e derruba as sessões. Uso manual.
+
+Carga e manutenção sem atalho no npm, ainda em `backend/scripts`:
+
+- `node scripts/popular-base-juridica.js` — inclui as leis federais na base jurídica.
+- `node scripts/popular-cnae-simples.js` — grava a tabela do CNAE no Simples Nacional.
+- `bash scripts/popular-referencia.sh` — copia tabelas de referência de um banco de origem local. Na instalação nova, use `npm run popular:referencia`.
+- `node scripts/seed-ncm-base.js` — carrega a tabela de NCM.
+- `node scripts/seed-obrigacoes-regime.js` — carrega as obrigações por regime.
+- `node scripts/seed-st-sp.js` — carrega a substituição tributária de São Paulo.
+- `node scripts/seed-st-uf.js` — carrega a substituição tributária de outra UF a partir do JSON que já está na pasta de classificação.
+- `node scripts/fetch-esocial-docs.js` — baixa a documentação oficial do eSocial para a pasta de dados.
+- `node scripts/fetch-nfse-docs.js` — baixa a documentação da NFS-e nacional para a pasta de dados.
+- `node scripts/fetch-serpro-docs.js` — baixa a documentação do Integra Contador para a pasta de dados.
+- `node scripts/fetch-pgdas-manual.js` — baixa o manual do PGDAS e gera os trechos usados pelo consultor.
+- `node scripts/legal/fetch-legal-content.js` — baixa o texto das leis federais no Planalto.
+- `node scripts/legal/populate-matrix.js` — grava a matriz de obrigações a partir do JSON local.
+- `node scripts/seguranca/recifrar-hkdf.js` — passa dados já gravados para a cifra nova.
+
+## Base legal
+
+Textos oficiais usados pelo leitor de lei. A redação publicada não foi reescrita.
+
+- `backend/data/base_legal/atualizacoes-oficiais.json` — Índice das normas já importadas na base legal, com ementa, data e página oficial.
+- `backend/data/base_legal/federal/CF_1988.txt` — Guarda na base legal o texto da Constituição da República de 1988.
+- `backend/data/base_legal/federal/DECRETO_LEI_1598_1977.txt` — Guarda na base legal o Decreto-Lei nº 1.598/1977, sobre o imposto de renda das pessoas jurídicas.
+- `backend/data/base_legal/federal/DECRETO_LEI_5452_1943.txt` — Guarda na base legal a Consolidação das Leis do Trabalho.
+- `backend/data/base_legal/federal/EC_132_2023.txt` — Guarda na base legal a Emenda Constitucional nº 132/2023, que institui o IBS e a CBS.
+- `backend/data/base_legal/federal/LC_116_2003.txt` — Guarda na base legal a Lei Complementar nº 116/2003, da lista do ISS.
+- `backend/data/base_legal/federal/LC_123_2006.txt` — Guarda na base legal a Lei Complementar nº 123/2006, do Simples Nacional.
+- `backend/data/base_legal/federal/LC_214_2025.txt` — Guarda na base legal a Lei Complementar nº 214/2025, lei geral do IBS e da CBS.
+- `backend/data/base_legal/federal/LC_227_2026.txt` — Guarda na base legal a Lei Complementar nº 227/2026, do Comitê Gestor do IBS e do processo administrativo desses tributos.
+- `backend/data/base_legal/federal/LC_235_2026.txt` — Guarda na base legal a Lei Complementar nº 235/2026.
+- `backend/data/base_legal/federal/LC_236_2026.txt` — Guarda na base legal a Lei Complementar nº 236/2026, que altera o Código Tributário Nacional sobre controvérsias e processo tributário.
+- `backend/data/base_legal/federal/LC_237_2026.txt` — Guarda na base legal a Lei Complementar nº 237/2026.
+- `backend/data/base_legal/federal/LC_239_2026.txt` — Guarda na base legal a Lei Complementar nº 239/2026, de ajuste fiscal e corte linear de benefícios.
+- `backend/data/base_legal/federal/LC_87_1996.txt` — Guarda na base legal a Lei Complementar nº 87/1996, a Lei Kandir do ICMS.
+- `backend/data/base_legal/federal/LEI_10406_2002.txt` — Guarda na base legal o Código Civil (Lei nº 10.406/2002).
+- `backend/data/base_legal/federal/LEI_10833_2003.txt` — Guarda na base legal a Lei nº 10.833/2003, de PIS, Cofins e outras contribuições.
+- `backend/data/base_legal/federal/LEI_10865_2004.txt` — Guarda na base legal a Lei nº 10.865/2004, de PIS/Cofins-Importação.
+- `backend/data/base_legal/federal/LEI_5172_1966.txt` — Guarda na base legal o Código Tributário Nacional (Lei nº 5.172/1966).
+- `backend/data/base_legal/federal/LEI_8212_1991.txt` — Guarda na base legal a Lei nº 8.212/1991, do custeio da Seguridade Social.
+- `backend/data/base_legal/federal/LEI_8213_1991.txt` — Guarda na base legal a Lei nº 8.213/1991, dos benefícios da Previdência Social.
+- `backend/data/base_legal/federal/LEI_9249_1995.txt` — Guarda na base legal a Lei nº 9.249/1995, do imposto de renda das pessoas jurídicas.
+- `backend/data/base_legal/federal/LEI_9430_1996.txt` — Guarda na base legal a Lei nº 9.430/1996, da legislação tributária federal e das contribuições.
+- `backend/data/base_legal/infralegais/ADE_COCAD_94_2026.txt` — Guarda na base legal o texto oficial: ADE Cocad nº 94/2026 — cadastro de imóvel rural no Requerimentos Web.
+- `backend/data/base_legal/infralegais/ADE_CODAR_99_2026.txt` — Guarda na base legal o texto oficial: ADE CODAR nº 99/2026 — código de receita 1878 no DAS para complemento da contribuição previdenciária do MEI Caminhoneiro.
+- `backend/data/base_legal/infralegais/ADE_CORAT_92_2026.txt` — Guarda na base legal o texto oficial: ADE CORAT nº 92/2026 — cancelamento do Selo Sintonia.
+- `backend/data/base_legal/infralegais/ATO_CONJUNTO_RFB_CGIBS_1_2025.txt` — Guarda na base legal o texto oficial: ATO CONJUNTO RFB/CGIBS Nº 1, DE 22 DE DEZEMBRO DE 2025.
+- `backend/data/base_legal/infralegais/ATO_CONJUNTO_RFB_CGIBS_2_2026.txt` — Guarda na base legal o texto oficial: ATO CONJUNTO RFB/CGIBS Nº 2, DE 27 DE MAIO DE 2026..
+- `backend/data/base_legal/infralegais/ATO_CONJUNTO_RFB_CGIBS_3_2026.txt` — Guarda na base legal o texto oficial: ATO CONJUNTO RFB/CGIBS Nº 3, DE 19 DE JUNHO DE 2026.
+- `backend/data/base_legal/infralegais/ATO_CONJUNTO_RFB_CGIBS_4_2026.txt` — Guarda na base legal o texto oficial: ATO CONJUNTO RFB/CGIBS Nº 4, DE 30 DE JULHO DE 2026.
+- `backend/data/base_legal/infralegais/ATO_CONJUNTO_RFB_CGIBS_5_2026.txt` — Guarda na base legal o texto oficial: ATO CONJUNTO RFB/CGIBS Nº 5, DE 12 DE AGOSTO DE 2026.
+- `backend/data/base_legal/infralegais/ATO_CONJUNTO_RFB_CGIBS_6_2026.txt` — Guarda na base legal o texto oficial: MINUTA DO ATO CONJUNTO RFB/CGIBS Nº 6, DE 28 DE AGOSTO DE 2026..
+- `backend/data/base_legal/infralegais/ATO_CONJUNTO_RFB_CGIBS_7_2026.txt` — Guarda na base legal o texto oficial: ATO CONJUNTO RFB/CGIBS Nº 7, DE 11 DE NOVEMBRO DE 2026.
+- `backend/data/base_legal/infralegais/ATO_CONJUNTO_RFB_CGIBS_8_2026.txt` — Guarda na base legal o texto oficial: Ato Conjunto RFB/CGIBS nº 8/2026.
+- `backend/data/base_legal/infralegais/ATO_CONJUNTO_RFB_CGIBS_9_2026.txt` — Guarda na base legal o texto oficial: ATO CONJUNTO RFB/CGIBS Nº 9, DE 1º DE DEZEMBRO DE 2026.
+- `backend/data/base_legal/infralegais/ATO_COTEPE_ICMS_117_2026.txt` — Guarda na base legal o texto oficial: Ato COTEPE/ICMS nº 117/2026 — redução de base de material aeronáutico.
+- `backend/data/base_legal/infralegais/ATO_COTEPE_ICMS_118_2026.txt` — Guarda na base legal o texto oficial: Ato COTEPE/ICMS nº 118/2026 — suspensão de ICMS de combustível em São Paulo.
+- `backend/data/base_legal/infralegais/ATO_COTEPE_ICMS_119_2026.txt` — Guarda na base legal o texto oficial: Ato COTEPE/ICMS nº 119/2026 — credenciados do gasoduto.
+- `backend/data/base_legal/infralegais/ATO_COTEPE_ICMS_128_2026.txt` — Guarda na base legal o texto oficial: Ato COTEPE/ICMS 128/2026 — manuais do SIGAS.
+- `backend/data/base_legal/infralegais/ATO_COTEPE_PMPF_31_2026.txt` — Guarda na base legal o texto oficial: Ato COTEPE/PMPF nº 31/2026 — preços médios ponderados de combustíveis.
+- `backend/data/base_legal/infralegais/ATO_TECNICO_CONJUNTO_RFB_CGIBS_13_2026.txt` — Guarda na base legal o texto oficial: Ato Técnico Conjunto RFB/CGIBS 13/2026 — versões de DF-e, NFS-e e DeRE.
+- `backend/data/base_legal/infralegais/ATO_TECNICO_CONJUNTO_RFB_CGIBS_1_2026.txt` — Guarda na base legal o texto oficial: ATO TÉCNICO CONJUNTO RFB/CGIBS Nº 1, DE 31 DE JULHO DE 2026.
+- `backend/data/base_legal/infralegais/ATO_TECNICO_CONJUNTO_RFB_CGIBS_2_2026.txt` — Guarda na base legal o texto oficial: 1 de 3.
+- `backend/data/base_legal/infralegais/ATO_TECNICO_CONJUNTO_RFB_CGIBS_3_2026.txt` — Guarda na base legal o texto oficial: ATO TÉCNICO CONJUNTO RFB/CGIBS 3/2026.
+- `backend/data/base_legal/infralegais/ATO_TECNICO_CONJUNTO_RFB_CGIBS_4_2026.txt` — Guarda na base legal o texto oficial: ATO TÉCNICO CONJUNTO RFB/CGIBS 4/2026.
+- `backend/data/base_legal/infralegais/ATO_TECNICO_CONJUNTO_RFB_CGIBS_5_2026.txt` — Guarda na base legal o texto oficial: ATO TÉCNICO CONJUNTO RFB/CGIBS 5/2026.
+- `backend/data/base_legal/infralegais/ATO_TECNICO_CONJUNTO_RFB_CGIBS_6_2026.txt` — Guarda na base legal o texto oficial: ATO TÉCNICO CONJUNTO RFB/CGIBS 6/2026.
+- `backend/data/base_legal/infralegais/ATO_TECNICO_CONJUNTO_RFB_CGIBS_7_2026.txt` — Guarda na base legal o texto oficial: ATO TÉCNICO CONJUNTO RFB/CGIBS 7/2026.
+- `backend/data/base_legal/infralegais/ATO_TECNICO_CONJUNTO_RFB_CGIBS_8_2026.txt` — Guarda na base legal o texto oficial: ATO TÉCNICO CONJUNTO RFB/CGIBS 8/2026.
+- `backend/data/base_legal/infralegais/CARAGUATATUBA_DEC_2641_2026.txt` — Guarda na base legal o texto oficial: Caraguatatuba — Decreto nº 2.641/2026: retomada da cobrança da Taxa de Manejo de Resíduos Sólidos (TMRSU) de 2026.
+- `backend/data/base_legal/infralegais/CFC_RES_1807_2026.txt` — Guarda na base legal o texto oficial: Resolução CFC nº 1.807/2026 — anuidades, taxas e multas dos CRCs para 2027.
+- `backend/data/base_legal/infralegais/CGIBS_RES_23_2026.txt` — Guarda na base legal o texto oficial: Resolução CGIBS nº 23/2026 — altera o Regulamento do IBS.
+- `backend/data/base_legal/infralegais/CGSN_196_2026.txt` — Guarda na base legal o texto oficial: Resolução CGSN nº 196/2026 — Simples Nacional na transição do IBS/CBS (regime de caixa, Defis 2026, novos Anexos 2027-2028).
+- `backend/data/base_legal/infralegais/CONFAZ_AD_28_2026.txt` — Guarda na base legal o texto oficial: Ato Declaratório CONFAZ nº 28/2026 — ratificação do Convênio ICMS 125.
+- `backend/data/base_legal/infralegais/CONFAZ_AD_29_2026.txt` — Guarda na base legal o texto oficial: Ato Declaratório CONFAZ nº 29/2026 — ratificação dos Convênios ICMS 129, 130 e 131.
+- `backend/data/base_legal/infralegais/CONFAZ_CONVENIO_ICMS_132_2026.txt` — Guarda na base legal o texto oficial: Convênio ICMS nº 132/2026 — condicionantes de PIS/Cofins/IPI em convênios ICMS a partir de 2027.
+- `backend/data/base_legal/infralegais/CONFAZ_CONVENIO_ICMS_133_2026.txt` — Guarda na base legal o texto oficial: Convênio ICMS nº 133/2026 — prorrogação até 31/12/2027 e condicionantes de PIS/Cofins/IPI.
+- `backend/data/base_legal/infralegais/CONFAZ_CONVENIO_ICMS_134_2026.txt` — Guarda na base legal o texto oficial: Convênio ICMS nº 134/2026 — prorrogação até 31/12/2028 dos Convênios ICMS 71/2024 e 116/2025.
+- `backend/data/base_legal/infralegais/CONFAZ_CONVENIO_ICMS_135_2026.txt` — Guarda na base legal o texto oficial: Convênio ICMS nº 135/2026 — altera o Convênio ICMS 87/2002 (fármacos e medicamentos para a Administração Pública).
+- `backend/data/base_legal/infralegais/CONFAZ_CONVENIO_ICMS_136_2026.txt` — Guarda na base legal o texto oficial: Convênio ICMS nº 136/2026 — altera o Convênio ICMS 140/2001 (isenção de medicamentos).
+- `backend/data/base_legal/infralegais/CONFAZ_CONVENIO_ICMS_137_2026.txt` — Guarda na base legal o texto oficial: Convênio ICMS nº 137/2026 — crédito outorgado no transporte intermunicipal de passageiros (AC e MS).
+- `backend/data/base_legal/infralegais/CONFAZ_CONVENIO_ICMS_138_2026.txt` — Guarda na base legal o texto oficial: Convênio ICMS nº 138/2026 — altera o Convênio ICMS 4/2026 (Copa do Mundo Feminina 2027).
+- `backend/data/base_legal/infralegais/CONFAZ_CONVENIO_ICMS_139_2026.txt` — Guarda na base legal o texto oficial: Convênio ICMS nº 139/2026 — altera o Convênio ICMS 77/2011 (ST de energia elétrica no ambiente livre).
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_129_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 129/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_130_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 130/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_131_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 131/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_132_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 132/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_135_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 135/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_136_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 136/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_137_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 137/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_138_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 138/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_139_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 139/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_140_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 140/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_141_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 141/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_142_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 142/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_143_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 143/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_144_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 144/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_145_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 145/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_146_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 146/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_147_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 147/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_148_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 148/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_149_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 149/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_150_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 150/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_151_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 151/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_152_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 152/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_153_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 153/2026.
+- `backend/data/base_legal/infralegais/CONFAZ_PROTOCOLO_ICMS_156_2026.txt` — Guarda na base legal o texto oficial: Protocolo ICMS nº 156/2026.
+- `backend/data/base_legal/infralegais/CVM_RES_250_2026.txt` — Guarda na base legal o texto oficial: Resolução CVM nº 250, de 5 de novembro de 2026.
+- `backend/data/base_legal/infralegais/CVM_RES_251_2026.txt` — Guarda na base legal o texto oficial: Resolução CVM nº 251, de 5 de novembro de 2026.
+- `backend/data/base_legal/infralegais/DECRETO_12955_2026.txt` — Guarda na base legal o texto oficial: Presidência da República Casa Civil Secretaria Especial para Assuntos Jurídicos.
+- `backend/data/base_legal/infralegais/DECRETO_13075_2026.txt` — Guarda na base legal o texto oficial: DECRETO Nº 13.075, DE 21 DE JULHO DE 2026.
+- `backend/data/base_legal/infralegais/DECRETO_13173_2026.txt` — Guarda na base legal o texto oficial: Decreto nº 13.173/2026 — jornada e repouso da EC 141.
+- `backend/data/base_legal/infralegais/DECRETO_13194_2026.txt` — Guarda na base legal o texto oficial: Decreto nº 13.194/2026 — altera o regulamento da CBS (Decreto 12.955/2026).
+- `backend/data/base_legal/infralegais/DECRETO_9580_2018.txt` — Guarda na base legal o texto oficial: ANEXO.
+- `backend/data/base_legal/infralegais/DEC_12861_2026.txt` — Guarda na base legal o texto oficial: Decreto nº 12.861, de 27 de fevereiro de 2026.
+- `backend/data/base_legal/infralegais/DEC_12862_2026.txt` — Guarda na base legal o texto oficial: Decreto nº 12.862, de 2 de março de 2026.
+- `backend/data/base_legal/infralegais/DEC_12863_2026.txt` — Guarda na base legal o texto oficial: Decreto nº 12.863, de 2 de março de 2026.
+- `backend/data/base_legal/infralegais/DEC_12865_2026.txt` — Guarda na base legal o texto oficial: Decreto nº 12.865, de 2 de março de 2026.
+- `backend/data/base_legal/infralegais/DEC_12884_2026.txt` — Guarda na base legal o texto oficial: Decreto nº 12.884, de 19 de março de 2026.
+- `backend/data/base_legal/infralegais/DEC_12922_2026.txt` — Guarda na base legal o texto oficial: Decreto nº 12.922, de 7 de abril de 2026.
+- `backend/data/base_legal/infralegais/DEC_12923_2026.txt` — Guarda na base legal o texto oficial: Decreto nº 12.923, de 7 de abril de 2026.
+- `backend/data/base_legal/infralegais/DEC_12924_2026.txt` — Guarda na base legal o texto oficial: Decreto nº 12.924, de 8 de abril de 2026.
+- `backend/data/base_legal/infralegais/DEC_13044_2026.txt` — Guarda na base legal o texto oficial: Decreto nº 13.044, de 30 de junho de 2026.
+- `backend/data/base_legal/infralegais/DEC_13054_2026.txt` — Guarda na base legal o texto oficial: Decreto nº 13.054, de 3 de julho de 2026.
+- `backend/data/base_legal/infralegais/DEC_13133_2026.txt` — Guarda na base legal o texto oficial: Decreto nº 13.133, de 9 de outubro de 2026.
+- `backend/data/base_legal/infralegais/DEC_13134_2026.txt` — Guarda na base legal o texto oficial: Decreto nº 13.134, de 9 de outubro de 2026.
+- `backend/data/base_legal/infralegais/DEC_13140_2026.txt` — Guarda na base legal o texto oficial: Decreto nº 13.140, de 21 de outubro de 2026.
+- `backend/data/base_legal/infralegais/DEC_13159_2026.txt` — Guarda na base legal o texto oficial: Decreto nº 13.159, de 9 de novembro de 2026.
+- `backend/data/base_legal/infralegais/DEC_13196_2026.txt` — Guarda na base legal o texto oficial: DECRETO Nº 13.196, DE 2 DE DEZEMBRO DE 2026.
+- `backend/data/base_legal/infralegais/EC_141_2026.txt` — Guarda na base legal o texto oficial: Emenda Constitucional nº 141, de 16 de outubro de 2026.
+- `backend/data/base_legal/infralegais/EFD_CONTRIBUICOES_NT_13_2026.txt` — Guarda na base legal o texto oficial: Nota Técnica EFD-Contribuições nº 013/2026 — adequações para a transição à CBS.
+- `backend/data/base_legal/infralegais/ESOCIAL_NT_S_1_3_07_2026_REV_2026_10_20.txt` — Guarda na base legal o texto oficial: Nota Técnica eSocial S-1.3 nº 07/2026 — revisão de 20/10/2026.
+- `backend/data/base_legal/infralegais/ESOCIAL_NT_S_1_3_08_2026.txt` — Guarda na base legal o texto oficial: eSocial NT S-1.3 08/2026 — novos códigos de jornada e atualização dos vínculos.
+- `backend/data/base_legal/infralegais/ES_SIMPLES_TERMOS_EXCLUSAO_2026.txt` — Guarda na base legal o texto oficial: Sefaz-ES — reabertura de prazo nos Termos de Exclusão do Simples Nacional.
+- `backend/data/base_legal/infralegais/LC_228_2026.txt` — Guarda na base legal o texto oficial: Lei Complementar nº 228, de 19 de março de 2026.
+- `backend/data/base_legal/infralegais/LC_229_2026.txt` — Guarda na base legal o texto oficial: Lei Complementar nº 229, de 30 de março de 2026.
+- `backend/data/base_legal/infralegais/LC_238_2026.txt` — Guarda na base legal o texto oficial: Lei Complementar nº 238, de 21 de outubro de 2026.
+- `backend/data/base_legal/infralegais/LEI_15329_2026.txt` — Guarda na base legal o texto oficial: Lei nº 15.329, de 7 de janeiro de 2026.
+- `backend/data/base_legal/infralegais/LEI_15371_2026.txt` — Guarda na base legal o texto oficial: Lei nº 15.371, de 31 de março de 2026.
+- `backend/data/base_legal/infralegais/LEI_15394_2026.txt` — Guarda na base legal o texto oficial: Lei nº 15.394, de 22 de abril de 2026.
+- `backend/data/base_legal/infralegais/LEI_15415_2026.txt` — Guarda na base legal o texto oficial: Lei nº 15.415, de 25 de maio de 2026.
+- `backend/data/base_legal/infralegais/LEI_15485_2026.txt` — Guarda na base legal o texto oficial: Lei nº 15.485, de 5 de agosto de 2026.
+- `backend/data/base_legal/infralegais/LEI_15504_2026.txt` — Guarda na base legal o texto oficial: Lei nº 15.504, de 15 de setembro de 2026.
+- `backend/data/base_legal/infralegais/LEI_15525_2026.txt` — Guarda na base legal o texto oficial: Lei nº 15.525, de 28 de setembro de 2026.
+- `backend/data/base_legal/infralegais/LEI_PA_11797_2026.txt` — Guarda na base legal o texto oficial: Lei nº 11.797/2026 do Pará — autorização do PROREFIS.
+- `backend/data/base_legal/infralegais/MG_DEC_49325_2026.txt` — Guarda na base legal o texto oficial: Minas Gerais — Decreto nº 49.325/2026 — exclui São Paulo do âmbito interestadual da ST de autopeças (Protocolo ICMS 93/26).
+- `backend/data/base_legal/infralegais/MPV_1399_2026.txt` — Guarda na base legal o texto oficial: Medida Provisória nº 1.399, de 4 de novembro de 2026.
+- `backend/data/base_legal/infralegais/MPV_1404_2026.txt` — Guarda na base legal o texto oficial: Medida Provisória nº 1.404, de 3 de dezembro de 2026 — crédito às companhias aéreas, adiamento de tarifas de navegação aérea e IRRF de 3% sobre leasing de aeronaves.
+- `backend/data/base_legal/infralegais/MS_DEC_16817_2026.txt` — Guarda na base legal o texto oficial: Mato Grosso do Sul — Decreto nº 16.817/2026 — regulamenta a Lei 6.663/2026.
+- `backend/data/base_legal/infralegais/MS_LEI_6663_2026.txt` — Guarda na base legal o texto oficial: Mato Grosso do Sul — Lei nº 6.663/2026 — regularização de ICMS e ITCD.
+- `backend/data/base_legal/infralegais/NFE_NT_2026_010.txt` — Guarda na base legal o texto oficial: NF-e — Nota Técnica 2026.010 v1.00: leiaute do DANFE da reforma tributária.
+- `backend/data/base_legal/infralegais/NO_FGTS_DIGITAL_13_2026.txt` — Guarda na base legal o texto oficial: Nota Orientativa FGTS Digital nº 13/2026 — FGTS do 13º nas rescisões.
+- `backend/data/base_legal/infralegais/NT_CGNFSE_009_2026.txt` — Guarda na base legal o texto oficial: Nota Técnica SE/CGNFS-e nº 009, versão 1.01.
+- `backend/data/base_legal/infralegais/PORTARIA_CGSN_56_2026.txt` — Guarda na base legal o texto oficial: PORTARIA CGSN Nº 56, DE 3 DE MARÇO DE 2026.
+- `backend/data/base_legal/infralegais/PORTARIA_CGSN_57_2026.txt` — Guarda na base legal o texto oficial: PORTARIA CGSN Nº 57, DE 11 DE MARÇO DE 2026 (*).
+- `backend/data/base_legal/infralegais/PORTARIA_CGSN_58_2026.txt` — Guarda na base legal o texto oficial: PORTARIA CGSN Nº 58, DE 2 DE SETEMBRO DE 2026.
+- `backend/data/base_legal/infralegais/PORTARIA_CONJUNTA_MF_CGIBS_7_2026.txt` — Guarda na base legal o texto oficial: PORTARIA CONJUNTA MF/CGIBS Nº 7, DE 30 DE ABRIL DE 2026.
+- `backend/data/base_legal/infralegais/PORTARIA_CONJUNTA_RFB_SUSEP_748_2026.txt` — Guarda na base legal o texto oficial: Portaria Conjunta RFB/SUSEP nº 748/2026 — CNPJ de Letra de Risco de Seguro.
+- `backend/data/base_legal/infralegais/PORTARIA_MTE_2041_2026.txt` — Guarda na base legal o texto oficial: Portaria MTE nº 2.041/2026 — regras complementares da jornada da EC 141 (42h, dois repousos, divisores e eSocial).
+- `backend/data/base_legal/infralegais/PORTARIA_MTE_2141_2026.txt` — Guarda na base legal o texto oficial: Portaria MTE nº 2.141/2026 — jornada da EC 141 nos regimes especiais, repousos diferidos fora da base e telemarketing (NR-17).
+- `backend/data/base_legal/infralegais/PORTARIA_PGFN_3458_2026.txt` — Guarda na base legal o texto oficial: Portaria PGFN/MF nº 3.458/2026 — alívio de dívida ativa em Tupanciretã/RS.
+- `backend/data/base_legal/infralegais/PORTARIA_PGFN_3546_2026.txt` — Guarda na base legal o texto oficial: Portaria PGFN/MF nº 3.546/2026 — desistência de execuções fiscais na Justiça Estadual e intimações pelo Domicílio Judicial Eletrônico.
+- `backend/data/base_legal/infralegais/PORTARIA_RFB_750_2026.txt` — Guarda na base legal o texto oficial: Portaria RFB nº 750/2026 — despacho de granéis de combustível.
+- `backend/data/base_legal/infralegais/PORTARIA_RFB_760_2026.txt` — Guarda na base legal o texto oficial: Portaria RFB nº 760/2026 — execução do procedimento de devedor contumaz.
+- `backend/data/base_legal/infralegais/PORTARIA_RFB_763_2026.txt` — Guarda na base legal o texto oficial: Portaria RFB nº 763/2026 — Piloto RTC-CBS.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_10_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGIBS 10/2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_11_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGIBS 11/2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_12_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGIBS 12/2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_13_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGIBS Nº 13, DE 22 DE JULHO DE 2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_14_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGIBS 14/2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_15_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGIBS 15/2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_16_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGIBS 16/2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_17_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGIBS 17/2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_18_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGIBS 18/2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_1_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGIBS 1/2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_23_2026.txt` — Guarda na base legal o texto oficial: Resolução CGIBS nº 23/2026 — altera o Regulamento do IBS.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_2_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGIBS 2/2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_3_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGIBS 3/2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_4_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGIBS 4/2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_5_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGIBS 5/2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_6_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGIBS Nº 6, DE 30 DE ABRIL DE 2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_7_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGIBS 7/2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_8_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGIBS 8/2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_9_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGIBS 9/2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGSN_140_2018.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGSN Nº 140, DE 22 DE MAIO DE 2018.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGSN_176_2024.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGSN 176/2024.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGSN_177_2024.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGSN 177/2024.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGSN_178_2024.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGSN 178/2024.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGSN_179_2025.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGSN 179/2025.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGSN_180_2025.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGSN 180/2025.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGSN_181_2025.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGSN 181/2025.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGSN_182_2025.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGSN 182/2025.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGSN_183_2025.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGSN 183/2025.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGSN_184_2025.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGSN Nº 184, DE 4 DE NOVEMBRO DE 2025.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGSN_185_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGSN 185/2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGSN_186_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGSN Nº 186, DE 9 DE ABRIL DE 2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGSN_187_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGSN Nº 187, 9 DE ABRIL DE 2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGSN_190_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGSN Nº 190, DE 4 DE AGOSTO DE 2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGSN_191_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGSN Nº 191, DE 4 DE AGOSTO DE 2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGSN_192_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGSN Nº 192, DE 4 DE AGOSTO DE 2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGSN_193_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGSN Nº 193, DE 4 DE AGOSTO DE 2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGSN_194_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO CGSN Nº 194, DE 25 DE SETEMBRO DE 2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_CGSN_198_2026.txt` — Guarda na base legal o texto oficial: Resolução CGSN nº 198/2026 — limite do MEI e contratação de até dois empregados.
+- `backend/data/base_legal/infralegais/RESOLUCAO_GECEX_994_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO GECEX Nº 994, DE 2 DE DEZEMBRO DE 2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_GECEX_995_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO GECEX Nº 995, DE 2 DE DEZEMBRO DE 2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_GECEX_996_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO GECEX Nº 996, DE 2 DE DEZEMBRO DE 2026.
+- `backend/data/base_legal/infralegais/RESOLUCAO_GECEX_997_2026.txt` — Guarda na base legal o texto oficial: RESOLUÇÃO GECEX Nº 997, DE 2 DE DEZEMBRO DE 2026.
+- `backend/data/base_legal/infralegais/RFB_GUIA_CNPJ_PF_1_0_2026.txt` — Guarda na base legal o texto oficial: CNPJ para pessoas físicas — guia PFAE e PRPF versão 1.0.
+- `backend/data/base_legal/infralegais/RN_DEC_36083_2026.txt` — Guarda na base legal o texto oficial: Rio Grande do Norte — Decreto nº 36.083/2026 — prorroga até 18/12/2026 a adesão ao Refis do ICMS (Lei 11.546/2023).
+- `backend/data/base_legal/infralegais/RO_DEC_32311_2026.txt` — Guarda na base legal o texto oficial: Rondônia — Decreto nº 32.311/2026 torna sem efeito o Decreto 31.964/2026 (estorno de crédito de ICMS).
+- `backend/data/base_legal/infralegais/SC_DEC_1816_2026.txt` — Guarda na base legal o texto oficial: Santa Catarina — Decreto nº 1.816/2026 prorroga por 180 dias os efeitos dos arts. 1º a 4º do Decreto 1.477/2026 (não exigência do ICMS por metas de benefícios não cumpridas).
+- `backend/data/base_legal/infralegais/SC_DISIT_4043_2026.txt` — Guarda na base legal o texto oficial: Solução de Consulta SRRF04/Disit nº 4.043/2026 — bônus de adimplência da CSLL.
+- `backend/data/base_legal/infralegais/SP_DEC_70960_2026.txt` — Guarda na base legal o texto oficial: Decreto nº 70.960, de 6 de novembro de 2026.
+- `backend/data/base_legal/infralegais/SP_DEC_70960_2026.txt.pre-cleanup-20261109` — Guarda a cópia anterior à limpeza do mesmo decreto paulista, ainda com a casca da página da Fazenda de São Paulo.
+- `backend/data/base_legal/infralegais/SP_DEC_70961_2026.txt` — Guarda na base legal o texto oficial: Decreto nº 70.961, de 6 de novembro de 2026.
+- `backend/data/base_legal/infralegais/SP_DEC_70961_2026.txt.pre-cleanup-20261109` — Guarda a cópia anterior à limpeza do mesmo decreto paulista, ainda com a casca da página da Fazenda de São Paulo.
+- `backend/data/base_legal/infralegais/SP_PORTARIA_SRE_52_2026.txt` — Guarda na base legal o texto oficial: SP — Portaria SRE 52/2026: exclusão de mercadorias do ICMS-ST a partir de 01/02/2027.
+- `backend/data/base_legal/infralegais/SP_PORTARIA_SRE_54_2026.txt` — Guarda na base legal o texto oficial: SP — Portaria SRE 54/2026: exclusões do ICMS-ST a partir de 01/04/2027.
+- `backend/data/base_legal/infralegais/TST_TEMA_112_2026.txt` — Guarda na base legal o texto oficial: TST — Tema 112 — validade de aportes empresariais para benefícios assistenciais previstos em norma coletiva.
+- `backend/data/base_legal/manuais/RFB_MANUAL_COOPERATIVAS_V1_1_2026.txt` — Guarda na base legal o texto oficial: Receita Federal — Manual de adesão das cooperativas ao regime específico do IBS e da CBS, versão 1.1.
+- `backend/data/base_legal/manuais/RFB_ROTEIRO_PGDAS_D_RECEITAS_ANTERIORES_2027.txt` — Guarda na base legal o texto oficial: Receita Federal — Roteiro do módulo "Receitas Brutas Anteriores à Opção" do PGDAS-D 2027 (publicado em 01/12/2026, atualizado em 02/12/2026).
+- `backend/data/base_legal/manuais/SVRS_AVISO_3008_2026.txt` — Guarda na base legal o texto oficial: Aviso SVRS de 12 de novembro de 2026 — alteração em datas de implantação de Notas Técnicas.
+- `backend/data/base_legal/normas_rfb/IN_RFB_1700_2017.txt` — Guarda na base legal o texto oficial: Instrução Normativa RFB nº 1700, de 14 de março de 2017.
+- `backend/data/base_legal/normas_rfb/IN_RFB_2342_2026.txt` — Guarda na base legal o texto oficial: INSTRUÇÃO NORMATIVA RFB Nº 2.342, DE 15 DE SETEMBRO DE 2026.
+- `backend/data/base_legal/normas_rfb/IN_RFB_2343_2026.txt` — Guarda na base legal o texto oficial: INSTRUÇÃO NORMATIVA RFB Nº 2.343, DE 17 DE SETEMBRO DE 2026.
+- `backend/data/base_legal/normas_rfb/IN_RFB_2344_2026.txt` — Guarda na base legal o texto oficial: INSTRUÇÃO NORMATIVA RFB Nº 2.344, DE 18 DE SETEMBRO DE 2026.
+- `backend/data/base_legal/normas_rfb/SC_COSIT_225_2026.txt` — Guarda na base legal o texto oficial: Solução de Consulta Cosit nº 225/2026 — SaaS: retenção como "demais serviços" (IN RFB 1.234) e presunção de 32% no lucro presumido.
+- `backend/data/base_legal/normas_rfb/SC_DISIT_3060_2026.txt` — Guarda na base legal o texto oficial: Solução de Consulta Disit 3.060/2026 — parceria de sociedade de advogados no Simples Nacional.
+- `backend/data/base_legal/normas_rfb/SC_DISIT_4046_2026.txt` — Guarda na base legal o texto oficial: Solução de Consulta Disit 4.046/2026 — serviços de saúde no lucro presumido.
+- `backend/data/base_legal/normas_rfb/SC_DISIT_8024_2026.txt` — Guarda na base legal o texto oficial: Solução de Consulta Disit nº 8.024/2026 — RET em condomínio de lotes.
+- `backend/data/base_legal/normas_rfb/SC_DISIT_8030_2026.txt` — Guarda na base legal o texto oficial: Solução de Consulta Disit 8.030/2026 — CNAEs, Cadastur e períodos históricos do Perse.
+- `backend/data/base_legal/normas_rfb/SC_DISIT_8031_2026.txt` — Guarda na base legal o texto oficial: Solução de Consulta Disit 8.031/2026 — CNAEs, Cadastur e períodos históricos do Perse.
+- `backend/data/base_legal/projetos/PEC_22_2026.txt` — Guarda na base legal o texto oficial: PEC nº 22/2026.
+- `backend/data/base_legal/projetos/PLP_108_2021.txt` — Guarda na base legal o texto oficial: PLP nº 108/2021 — limite de receita e empregados do MEI.
+- `backend/data/base_legal/projetos/PLP_209_2025.txt` — Guarda na base legal o texto oficial: PLP nº 209/2025 — faixa de isenção no Simples Nacional.
+- `backend/data/base_legal/projetos/PLP_236_2026.txt` — Guarda na base legal o texto oficial: PLP nº 236/2026 — IBS e CBS nas entidades sem fins lucrativos.
+- `backend/data/base_legal/projetos/PLP_245_2025.txt` — Guarda na base legal o texto oficial: PLP nº 245/2025 — compensação de créditos no Simples Nacional.
+- `backend/data/base_legal/projetos/PLP_248_2026.txt` — Guarda na base legal o texto oficial: PLP nº 248/2026 — ressarcimento instantâneo de IBS e CBS.
+- `backend/data/base_legal/projetos/PLP_250_2025.txt` — Guarda na base legal o texto oficial: PLP nº 250/2025 — apuração da receita bruta no Simples Nacional.
+- `backend/data/base_legal/projetos/PLP_265_2026.txt` — Guarda na base legal o texto oficial: PLP nº 265/2026.
+- `backend/data/base_legal/projetos/PLP_266_2026.txt` — Guarda na base legal o texto oficial: PLP nº 266/2026.
+- `backend/data/base_legal/projetos/PLP_269_2026.txt` — Guarda na base legal o texto oficial: PLP nº 269/2026.
+- `backend/data/base_legal/projetos/PLP_271_2026.txt` — Guarda na base legal o texto oficial: PLP nº 271/2026.
+- `backend/data/base_legal/projetos/PLP_272_2025.txt` — Guarda na base legal o texto oficial: PLP nº 272/2025.
+- `backend/data/base_legal/projetos/PLP_272_2026.txt` — Guarda na base legal o texto oficial: PLP nº 272/2026.
+- `backend/data/base_legal/projetos/PLP_274_2026.txt` — Guarda na base legal o texto oficial: PLP nº 274/2026.
+- `backend/data/base_legal/projetos/PLP_281_2026.txt` — Guarda na base legal o texto oficial: PLP nº 281/2026.
+- `backend/data/base_legal/projetos/PLP_282_2026.txt` — Guarda na base legal o texto oficial: PLP nº 282/2026.
+- `backend/data/base_legal/projetos/PLP_285_2025.txt` — Guarda na base legal o texto oficial: PLP nº 285/2025 — advogados autônomos e pequenos escritórios no Simples.
+- `backend/data/base_legal/projetos/PLP_285_2026.txt` — Guarda na base legal o texto oficial: PLP nº 285/2026.
+- `backend/data/base_legal/projetos/PLP_286_2026.txt` — Guarda na base legal o texto oficial: PLP nº 286/2026.
+- `backend/data/base_legal/projetos/PLP_294_2026.txt` — Guarda na base legal o texto oficial: PLP nº 294/2026 — redução de alíquotas e simplificação do Simples Nacional.
+- `backend/data/base_legal/projetos/PLP_297_2026.txt` — Guarda na base legal o texto oficial: PLP nº 297/2026 — Imposto sobre Grandes Fortunas.
+- `backend/data/base_legal/projetos/PLP_299_2026.txt` — Guarda na base legal o texto oficial: PLP nº 299/2026 — ampliação do corte de benefícios federais, inclusive IRPJ e CSLL.
+- `backend/data/base_legal/projetos/PLP_300_2026.txt` — Guarda na base legal o texto oficial: PLP nº 300/2026 — diferimento de IBS e CBS no agro.
+- `backend/data/base_legal/projetos/PLP_301_2026.txt` — Guarda na base legal o texto oficial: PLP nº 301/2026 — crédito presumido de CBS sobre estoque.
+- `backend/data/base_legal/projetos/PLP_303_2026.txt` — Guarda na base legal o texto oficial: PLP nº 303/2026 — redução de 60% de IBS e CBS para serviços médico-veterinários.
+- `backend/data/base_legal/projetos/PLP_304_2026.txt` — Guarda na base legal o texto oficial: PLP nº 304/2026 — devolução progressiva de CBS e IBS por renda domiciliar.
+- `backend/data/base_legal/projetos/PLP_307_2026.txt` — Guarda na base legal o texto oficial: PLP nº 307/2026 — Imposto sobre Grandes Fortunas.
+- `backend/data/base_legal/projetos/PLP_308_2026.txt` — Guarda na base legal o texto oficial: PLP nº 308/2026 — contribuição sobre serviços digitais.
+- `backend/data/base_legal/projetos/PLP_311_2026.txt` — Guarda na base legal o texto oficial: PLP nº 311/2026 — limite municipal para eventos.
+- `backend/data/base_legal/projetos/PLP_317_2026.txt` — Guarda na base legal o texto oficial: PLP nº 317/2026 — ISS e IBS de data centers, colocation e nuvem (subitem 1.03 da LC 116).
+- `backend/data/base_legal/projetos/PLP_321_2026.txt` — Guarda na base legal o texto oficial: PLP nº 321/2026 — crédito presumido e diferimento de IBS/CBS na cadeia de resíduos.
+- `backend/data/base_legal/projetos/PLP_324_2026.txt` — Guarda na base legal o texto oficial: PLP 324/2026 — securitização de créditos tributários federais.
+- `backend/data/base_legal/projetos/PLP_325_2026.txt` — Guarda na base legal o texto oficial: PLP 325/2026 — subvenções ao biodiesel e alteração da LC 214/2025.
+- `backend/data/base_legal/projetos/PLP_328_2026.txt` — Guarda na base legal o texto oficial: PLP 328/2026 — exclui incentivos sociais, culturais, esportivos e de saúde do corte linear da LC 224.
+- `backend/data/base_legal/projetos/PLP_329_2026.txt` — Guarda na base legal o texto oficial: PLP 329/2026 — exceções ao corte linear de benefícios fiscais.
+- `backend/data/base_legal/projetos/PLP_330_2026.txt` — Guarda na base legal o texto oficial: PLP 330/2026 — alíquota zero de IBS/CBS nos serviços financeiros de cooperativas de crédito a todos os associados (art. 271, § 2º, da LC 214).
+- `backend/data/base_legal/projetos/PLP_331_2026.txt` — Guarda na base legal o texto oficial: PLP 331/2026 — veda o Simples Nacional e o MEI a quem cria animais domésticos de estimação para venda.
+- `backend/data/base_legal/projetos/PL_1666_2025.txt` — Guarda na base legal o texto oficial: PL 1666/2025 — extingue adicional da CSLL ligado às regras GloBE.
+- `backend/data/base_legal/projetos/PL_2091_2023.txt` — Guarda na base legal o texto oficial: PL nº 2.091/2023 — fraude contábil e crimes no mercado de valores mobiliários.
+- `backend/data/base_legal/projetos/PL_2458_2025.txt` — Guarda na base legal o texto oficial: PL nº 2458/2025 — redução de jornada sem corte de salário.
+- `backend/data/base_legal/projetos/PL_272_2026.txt` — Guarda na base legal o texto oficial: PL nº 272/2026.
+- `backend/data/base_legal/projetos/PL_3261_2026.txt` — Guarda na base legal o texto oficial: PL nº 3.261/2026 — adaptação econômica à redução da jornada.
+- `backend/data/base_legal/projetos/PL_3555_2026.txt` — Guarda na base legal o texto oficial: PL nº 3.555/2026 — Programa PRIMEI.
+- `backend/data/base_legal/projetos/PL_3942_2024.txt` — Guarda na base legal o texto oficial: PL nº 3942/2024 — benefício fiscal do pagamento por serviços ambientais.
+- `backend/data/base_legal/projetos/PL_4332_2024.txt` — Guarda na base legal o texto oficial: PL nº 4332/2024 — hora-aula na jornada do magistério.
+- `backend/data/base_legal/projetos/PL_462_2011_APROVADO_CAMARA.txt` — Guarda na base legal o texto oficial: PROJETO DE LEI Nº 462, DE 2011.
+- `backend/data/base_legal/projetos/PL_5507_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.507/2026.
+- `backend/data/base_legal/projetos/PL_5514_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.514/2026.
+- `backend/data/base_legal/projetos/PL_5522_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.522/2026.
+- `backend/data/base_legal/projetos/PL_5524_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.524/2026.
+- `backend/data/base_legal/projetos/PL_5530_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.530/2026.
+- `backend/data/base_legal/projetos/PL_5533_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.533/2026.
+- `backend/data/base_legal/projetos/PL_5559_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.559/2026.
+- `backend/data/base_legal/projetos/PL_5653_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.653/2026.
+- `backend/data/base_legal/projetos/PL_5668_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.668/2026.
+- `backend/data/base_legal/projetos/PL_5674_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.674/2026.
+- `backend/data/base_legal/projetos/PL_5675_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.675/2026.
+- `backend/data/base_legal/projetos/PL_5701_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.701/2026.
+- `backend/data/base_legal/projetos/PL_5742_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.742/2026.
+- `backend/data/base_legal/projetos/PL_5755_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.755/2026.
+- `backend/data/base_legal/projetos/PL_5762_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.762/2026.
+- `backend/data/base_legal/projetos/PL_5783_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.783/2026.
+- `backend/data/base_legal/projetos/PL_5852_2026.txt` — Guarda na base legal o texto oficial: PL nº 5852/2026 — institui o Imposto sobre Grandes Fortunas.
+- `backend/data/base_legal/projetos/PL_5853_2026.txt` — Guarda na base legal o texto oficial: PL nº 5853/2026 — IRRF sobre rendimentos de títulos e valores mobiliários.
+- `backend/data/base_legal/projetos/PL_5854_2026.txt` — Guarda na base legal o texto oficial: PL nº 5854/2026 — IRPF 15% sobre lucros e dividendos sem piso de R$ 50 mil.
+- `backend/data/base_legal/projetos/PL_5855_2026.txt` — Guarda na base legal o texto oficial: PL nº 5855/2026 — eleva o IRRF sobre juros sobre o capital próprio.
+- `backend/data/base_legal/projetos/PL_5866_2026.txt` — Guarda na base legal o texto oficial: PL nº 5866/2026 — limita dedução de despesas com saúde no IRPF.
+- `backend/data/base_legal/projetos/PL_5889_2026.txt` — Guarda na base legal o texto oficial: PL nº 5889/2026 — IRPF sobre lucros e dividendos.
+- `backend/data/base_legal/projetos/PL_5906_2026.txt` — Guarda na base legal o texto oficial: PL nº 5906/2026 — assédio moral no trabalho.
+- `backend/data/base_legal/projetos/PL_5957_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.957/2026 — transação por capacidade de pagamento, bônus de conformidade e grandes devedores.
+- `backend/data/base_legal/projetos/PL_5963_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.963/2026 — ausência para cuidado e dedução de contribuição patronal de cuidador.
+- `backend/data/base_legal/projetos/PL_5967_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.967/2026 — limite do lucro presumido para R$ 157,56 milhões.
+- `backend/data/base_legal/projetos/PL_5977_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.977/2026 — benefício de afastamento preventivo e 15 dias do empregador.
+- `backend/data/base_legal/projetos/PL_5982_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.982/2026 — gratuidade de atos de registro de organizações sem fins lucrativos.
+- `backend/data/base_legal/projetos/PL_5983_2026.txt` — Guarda na base legal o texto oficial: PL nº 5.983/2026 — permanência do trabalhador com deficiência na função.
+- `backend/data/base_legal/projetos/PL_5989_2025.txt` — Guarda na base legal o texto oficial: PL nº 5.989/2025 — redução da jornada semanal e trabalho aos sábados.
+- `backend/data/base_legal/projetos/PL_6005_2026.txt` — Guarda na base legal o texto oficial: PL 6005/2026 — proteção do trabalhador contra calor excessivo.
+- `backend/data/base_legal/projetos/PL_6018_2026.txt` — Guarda na base legal o texto oficial: PL 6.018/2026 — adicional de periculosidade para terceirizados.
+- `backend/data/base_legal/projetos/PL_6019_2026.txt` — Guarda na base legal o texto oficial: PL 6.019/2026 — convocação para perícia do RGPS e BPC.
+- `backend/data/base_legal/projetos/PL_6022_2026.txt` — Guarda na base legal o texto oficial: PL 6.022/2026 — comprovante eletrônico de quitação individual de faturas.
+- `backend/data/base_legal/projetos/PL_6026_2026.txt` — Guarda na base legal o texto oficial: PL 6.026/2026 — FGTS para fertilização e criopreservação.
+- `backend/data/base_legal/projetos/PL_6034_2026.txt` — Guarda na base legal o texto oficial: PL 6.034/2026 — prorrogação da licença-maternidade por deficiência.
+- `backend/data/base_legal/projetos/PL_6046_2026.txt` — Guarda na base legal o texto oficial: PL 6.046/2026 — restituição em até dez dias no cancelamento de eventos.
+- `backend/data/base_legal/projetos/PL_6072_2026.txt` — Guarda na base legal o texto oficial: PL 6072/2026 — renegociação de dívidas rurais.
+- `backend/data/base_legal/projetos/PL_6075_2026.txt` — Guarda na base legal o texto oficial: PL 6075/2026 — autosserviço em postos aos fins de semana e feriados.
+- `backend/data/base_legal/projetos/PL_6077_2026.txt` — Guarda na base legal o texto oficial: PL 6077/2026 — IPI e IOF para veículo de oficial de justiça.
+- `backend/data/base_legal/projetos/PL_6094_2026.txt` — Guarda na base legal o texto oficial: PL 6094/2026 — dedução no IR de doações a projetos de atenção psiquiátrica de hospitais do SUS.
+- `backend/data/leitor_lei/ato-conjunto-rfb-cgibs-4-2026/art-001.json` — Ficha do leitor de lei que explica «Cronograma de documentos fiscais», com o texto do dispositivo, a aplicação e um exemplo.
+- `backend/data/leitor_lei/ato-conjunto-rfb-cgibs-5-2026/art-001.json` — Ficha do leitor de lei que explica «Regulamenta PNCT 2026», com o texto do dispositivo, a aplicação e um exemplo.
+- `backend/data/leitor_lei/ato-conjunto-rfb-cgibs-5-2026/art-003.json` — Ficha do leitor de lei que explica «Comunicações fiscais ao contador», com o texto do dispositivo, a aplicação e um exemplo.
+- `backend/data/leitor_lei/ato-conjunto-rfb-cgibs-6-2026/art-001.json` — Ficha do leitor de lei que explica «Dispensa de cadastro e documentos fiscais», com o texto do dispositivo, a aplicação e um exemplo.
+- `backend/data/leitor_lei/ato-conjunto-rfb-cgibs-6-2026/art-002.json` — Ficha do leitor de lei que explica «Dispensa de CNPJ e DF-e», com o texto do dispositivo, a aplicação e um exemplo.
+- `backend/data/leitor_lei/ato-conjunto-rfb-cgibs-6-2026/art-003.json` — Ficha do leitor de lei que explica «Vigência e prazo de efeitos», com o texto do dispositivo, a aplicação e um exemplo.
+- `backend/data/leitor_lei/correlacoes.json` — Liga dispositivos da base legal entre si para o leitor de lei mostrar fundamento, definição e regulamentação.
+- `backend/data/leitor_lei/decreto-12955-2026/art-004.json` — Ficha do leitor de lei que explica «Incidência da CBS nas operações», com o texto do dispositivo, a aplicação e um exemplo.
+- `backend/data/leitor_lei/lc-214-2025/art-001.json` — Ficha do leitor de lei que explica «Instituição do IBS e CBS», com o texto do dispositivo, a aplicação e um exemplo.
+- `backend/data/leitor_lei/lc-214-2025/art-127.json` — Ficha do leitor de lei que explica «Redução de IBS e CBS», com o texto do dispositivo, a aplicação e um exemplo.
+- `backend/data/leitor_lei/lc-214-2025/art-273.json` — Ficha do leitor de lei que explica «Regime de bares e restaurantes», com o texto do dispositivo, a aplicação e um exemplo.
+- `backend/data/leitor_lei/pl-462-2011-aprovado-camara/art-003.json` — Ficha do leitor de lei que explica «Aluguel consignado na folha de pagamento», com o texto do dispositivo, a aplicação e um exemplo.
+- `backend/data/leitor_lei/resolucao-cgibs-6-2026/art-396.json` — Ficha do leitor de lei que explica «IBS em bares e restaurantes», com o texto do dispositivo, a aplicação e um exemplo.
+
+## Dados
+
+- `backend/data/PESQUISA_OBRIGACOES_ACESSORIAS.txt` — Registra a pesquisa de fontes para as obrigações acessórias por regime.
+- `backend/data/classificacao/SP_planilha_ST_v0064.xlsx` — Planilha de referência de substituição tributária de São Paulo.
+- `backend/data/classificacao/cbenef_sp_universo_oficial.json` — Base de referência da classificação fiscal indicada pelo nome do arquivo.
+- `backend/data/classificacao/cest_universo_oficial.json` — Base de referência da classificação fiscal indicada pelo nome do arquivo.
+- `backend/data/classificacao/conflitos_pis.json` — Registra divergências entre a tabela SPED e o gabarito manual de PIS/COFINS.
+- `backend/data/classificacao/fontes/CV142_18.html` — Fonte oficial local do Convênio ICMS 142/2018 e seus anexos.
+- `backend/data/classificacao/fontes/convenio_icms_142_2018_anexos.txt` — Fonte oficial local do Convênio ICMS 142/2018 e seus anexos.
+- `backend/data/classificacao/ncm_base_seed.json` — Base de referência da classificação fiscal indicada pelo nome do arquivo.
+- `backend/data/classificacao/ncm_nomenclatura_tec.json` — Base de referência da classificação fiscal indicada pelo nome do arquivo.
+- `backend/data/classificacao/pis_cofins_especial.json` — Base de referência da classificação fiscal indicada pelo nome do arquivo.
+- `backend/data/classificacao/pis_cofins_monofasico_complemento.json` — Base de referência da classificação fiscal indicada pelo nome do arquivo.
+- `backend/data/classificacao/pis_cofins_universo_oficial.json` — Base de referência da classificação fiscal indicada pelo nome do arquivo.
+- `backend/data/classificacao/st_ba_cests.json` — Base de referência da classificação fiscal indicada pelo nome do arquivo.
+- `backend/data/classificacao/st_go_cests.json` — Base de referência da classificação fiscal indicada pelo nome do arquivo.
+- `backend/data/classificacao/st_ms_cests.json` — Base de referência da classificação fiscal indicada pelo nome do arquivo.
+- `backend/data/classificacao/st_pa_cests.json` — Base de referência da classificação fiscal indicada pelo nome do arquivo.
+- `backend/data/classificacao/st_pe_cests.json` — Base de referência da classificação fiscal indicada pelo nome do arquivo.
+- `backend/data/classificacao/st_pr_cests.json` — Base de referência da classificação fiscal indicada pelo nome do arquivo.
+- `backend/data/classificacao/st_se_cests.json` — Base de referência da classificação fiscal indicada pelo nome do arquivo.
+- `backend/data/classificacao/st_sp_cests.json` — Base de referência da classificação fiscal indicada pelo nome do arquivo.
+- `backend/data/cnaes_permitidos_sn/anexo_III_servicos_locacao.json` — Base de CNAEs, anexos e permissões do Simples Nacional indicada pelo nome do arquivo.
+- `backend/data/cnaes_permitidos_sn/anexo_II_industria.json` — Base de CNAEs, anexos e permissões do Simples Nacional indicada pelo nome do arquivo.
+- `backend/data/cnaes_permitidos_sn/anexo_IV_servicos.json` — Base de CNAEs, anexos e permissões do Simples Nacional indicada pelo nome do arquivo.
+- `backend/data/cnaes_permitidos_sn/anexo_I_comercio.json` — Base de CNAEs, anexos e permissões do Simples Nacional indicada pelo nome do arquivo.
+- `backend/data/cnaes_permitidos_sn/anexo_V_servicos_especializados.json` — Base de CNAEs, anexos e permissões do Simples Nacional indicada pelo nome do arquivo.
+- `backend/data/cnaes_permitidos_sn/cnae_anexos.json` — Base de CNAEs, anexos e permissões do Simples Nacional indicada pelo nome do arquivo.
+- `backend/data/cnaes_permitidos_sn/cnae_contabilizei_tabela.json` — Base de CNAEs, anexos e permissões do Simples Nacional indicada pelo nome do arquivo.
+- `backend/data/cnaes_permitidos_sn/cnae_permitido_simples.json` — Base de CNAEs, anexos e permissões do Simples Nacional indicada pelo nome do arquivo.
+- `backend/data/cnaes_permitidos_sn/cnae_simples_completo.json` — Base de CNAEs, anexos e permissões do Simples Nacional indicada pelo nome do arquivo.
+- `backend/data/cnaes_permitidos_sn/cnaes_com_fator_r.json` — Base de CNAEs, anexos e permissões do Simples Nacional indicada pelo nome do arquivo.
+- `backend/data/cnaes_permitidos_sn/cnaes_impedidos.json` — Base de CNAEs, anexos e permissões do Simples Nacional indicada pelo nome do arquivo.
+- `backend/data/cnpj_tecnico/catalogo_cnae.json` — Catálogo ou parâmetro do simulador de CNPJ técnico indicado pelo nome do arquivo.
+- `backend/data/cnpj_tecnico/catalogo_mei.json` — Catálogo ou parâmetro do simulador de CNPJ técnico indicado pelo nome do arquivo.
+- `backend/data/cnpj_tecnico/catalogo_nbs.json` — Catálogo ou parâmetro do simulador de CNPJ técnico indicado pelo nome do arquivo.
+- `backend/data/cnpj_tecnico/parametros.json` — Catálogo ou parâmetro do simulador de CNPJ técnico indicado pelo nome do arquivo.
+- `backend/data/consultor-docs/.gitkeep` — Mantém no Git a pasta vazia destinada a dados gerados ou privados.
+- `backend/data/contabilidade/plano_referencial_sped.json` — Plano referencial contábil do SPED usado na classificação e nos relatórios.
+- `backend/data/cps/tenants/.gitkeep` — Mantém no Git a pasta vazia destinada a dados gerados ou privados.
+- `backend/data/declaracoes_agenda_por_regime.json` — Base da agenda e das regras de obrigações declarativas por regime.
+- `backend/data/declaracoes_regras_dashboard.json` — Base da agenda e das regras de obrigações declarativas por regime.
+- `backend/data/demo/tenant-demo-v1.json` — Carteira inteiramente sintética usada na demonstração local.
+- `backend/data/esocial/2026-04-27_esquemas_xsd_v_s_01_03_00.zip` — Pacote oficial de leiautes, esquemas ou nota técnica do eSocial.
+- `backend/data/esocial/AMBIENTE_PRODUCAO_RESTRITA.txt` — Espelho local da documentação técnica oficial do eSocial indicado no nome.
+- `backend/data/esocial/ASSINATURA_DIGITAL_PROCURACAO.txt` — Espelho local da documentação técnica oficial do eSocial indicado no nome.
+- `backend/data/esocial/CERTIFICADO_SECTIGO_2026.txt` — Espelho local da documentação técnica oficial do eSocial indicado no nome.
+- `backend/data/esocial/EMPRESAS_FAQ.txt` — Espelho local da documentação técnica oficial do eSocial indicado no nome.
+- `backend/data/esocial/EMPRESAS_ORIENTACOES.txt` — Espelho local da documentação técnica oficial do eSocial indicado no nome.
+- `backend/data/esocial/INDICE_DOCUMENTACAO.txt` — Espelho local da documentação técnica oficial do eSocial indicado no nome.
+- `backend/data/esocial/INTRO_DOCUMENTACAO_TECNICA.txt` — Espelho local da documentação técnica oficial do eSocial indicado no nome.
+- `backend/data/esocial/MENSAGENS_SISTEMA_v2_5.pdf` — Manual oficial do eSocial preservado em PDF.
+- `backend/data/esocial/MENSAGENS_SISTEMA_v2_5.txt` — Espelho local da documentação técnica oficial do eSocial indicado no nome.
+- `backend/data/esocial/MOD_MANUAL_DESENVOLVEDOR_v1_15.pdf` — Manual oficial do eSocial preservado em PDF.
+- `backend/data/esocial/MOD_MANUAL_DESENVOLVEDOR_v1_15.txt` — Espelho local da documentação técnica oficial do eSocial indicado no nome.
+- `backend/data/esocial/MOS_S_1_3_NO_11_2026.pdf` — Manual oficial do eSocial preservado em PDF.
+- `backend/data/esocial/MOS_S_1_3_NO_11_2026.txt` — Espelho local da documentação técnica oficial do eSocial indicado no nome.
+- `backend/data/esocial/WEBSERVICES_ENDPOINTS.txt` — Espelho local da documentação técnica oficial do eSocial indicado no nome.
+- `backend/data/esocial/certs/ICP-Brasilv10.pem` — Certificado público da cadeia de confiança TLS do eSocial.
+- `backend/data/esocial/certs/SectigoCAVR36.pem` — Certificado público da cadeia de confiança TLS do eSocial.
+- `backend/data/esocial/certs/SectigoRootR4.pem` — Certificado público da cadeia de confiança TLS do eSocial.
+- `backend/data/esocial/certs/SerproChain-0.pem` — Certificado público da cadeia de confiança TLS do eSocial.
+- `backend/data/esocial/certs/SerproChain-1.pem` — Certificado público da cadeia de confiança TLS do eSocial.
+- `backend/data/esocial/certs/SerproSSL-chain.pem` — Certificado público da cadeia de confiança TLS do eSocial.
+- `backend/data/esocial/dctfweb/.gitkeep` — Mantém no Git a pasta vazia destinada a dados gerados ou privados.
+- `backend/data/esocial/nota-tecnica-s-1-3-06-2026-rev-pdf.zip` — Pacote oficial de leiautes, esquemas ou nota técnica do eSocial.
+- `backend/data/esocial/pacote-de-comunicacao-esocial-v1-6.zip` — Pacote oficial de leiautes, esquemas ou nota técnica do eSocial.
+- `backend/data/esocial/tabela04-fpas-terceiros.json` — Tabela oficial de FPAS e códigos de terceiros do eSocial.
+- `backend/data/esocial/xsd_extract/evtAdmPrelim.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtAdmissao.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtAfastTemp.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtAltCadastral.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtAltContratual.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtAnotJud.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtBaixa.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtBasesFGTS.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtBasesTrab.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtBenPrRP.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtCAT.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtCS.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtCdBenAlt.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtCdBenIn.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtCdBenTerm.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtCdBenefAlt.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtCdBenefIn.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtCessao.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtComProd.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtConsolidContProc.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtContProc.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtContratAvNP.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtDeslig.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtExcProcTrab.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtExclusao.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtExpRisco.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtFGTS.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtFGTSProcTrab.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtFechaEvPer.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtInfoComplPer.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtInfoEmpregador.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtIrrf.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtIrrfBenef.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtMonit.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtPgtos.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtProcTrab.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtReabreEvPer.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtReativBen.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtReintegr.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtRemun.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtRmnRPPS.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtTSVAltContr.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtTSVInicio.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtTSVTermino.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtTabEstab.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtTabLotacao.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtTabProcesso.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtTabRubrica.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtToxic.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/evtTribProcTrab.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/tipos.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/esocial/xsd_extract/xmldsig-core-schema.xsd` — Esquema XML oficial do eSocial para o evento ou tipo indicado no nome.
+- `backend/data/ins-para-links.csv` — Índice auxiliar de instruções normativas para ligação com as fontes.
+- `backend/data/nfse/MANUAL_ADN_MUNICIPIOS.txt` — Espelho local da documentação oficial da NFS-e Nacional.
+- `backend/data/nfse/MANUAL_API_ADN_CONTRIBUINTE.txt` — Espelho local da documentação oficial da NFS-e Nacional.
+- `backend/data/nfse/MANUAL_API_CONTRIBUINTES.txt` — Espelho local da documentação oficial da NFS-e Nacional.
+- `backend/data/nfse/manual-adn-municipios-v1-2-out2025.pdf` — Manual oficial da NFS-e Nacional preservado em PDF.
+- `backend/data/nfse/manual-api-contribuintes-v1-2-out2025.pdf` — Manual oficial da NFS-e Nacional preservado em PDF.
+- `backend/data/nfse/manual-contribuintes-apis-adn.pdf` — Manual oficial da NFS-e Nacional preservado em PDF.
+- `backend/data/nfse/nfse-esquemas_xsd-v1-01-20260209.zip` — Pacote oficial de esquemas da NFS-e Nacional.
+- `backend/data/nfse/sample_sp_emitidas_202605.txt` — Amostra sintética, em largura fixa, de NFS-e emitidas em São Paulo.
+- `backend/data/nfse/xsd-v1-01/Schemas/1.00/CNC_v1.00.xsd` — Esquema XML oficial da NFS-e Nacional para a versão indicada no caminho.
+- `backend/data/nfse/xsd-v1-01/Schemas/1.00/DPS_v1.00.xsd` — Esquema XML oficial da NFS-e Nacional para a versão indicada no caminho.
+- `backend/data/nfse/xsd-v1-01/Schemas/1.00/NFSe_v1.00.xsd` — Esquema XML oficial da NFS-e Nacional para a versão indicada no caminho.
+- `backend/data/nfse/xsd-v1-01/Schemas/1.00/evento_v1.00.xsd` — Esquema XML oficial da NFS-e Nacional para a versão indicada no caminho.
+- `backend/data/nfse/xsd-v1-01/Schemas/1.00/pedRegEvento_v1.00.xsd` — Esquema XML oficial da NFS-e Nacional para a versão indicada no caminho.
+- `backend/data/nfse/xsd-v1-01/Schemas/1.00/tiposCnc_v1.00.xsd` — Esquema XML oficial da NFS-e Nacional para a versão indicada no caminho.
+- `backend/data/nfse/xsd-v1-01/Schemas/1.00/tiposComplexos_v1.00.xsd` — Esquema XML oficial da NFS-e Nacional para a versão indicada no caminho.
+- `backend/data/nfse/xsd-v1-01/Schemas/1.00/tiposEventos_v1.00.xsd` — Esquema XML oficial da NFS-e Nacional para a versão indicada no caminho.
+- `backend/data/nfse/xsd-v1-01/Schemas/1.00/tiposSimples_v1.00.xsd` — Esquema XML oficial da NFS-e Nacional para a versão indicada no caminho.
+- `backend/data/nfse/xsd-v1-01/Schemas/1.00/xmldsig-core-schema.xsd` — Esquema XML oficial da NFS-e Nacional para a versão indicada no caminho.
+- `backend/data/nfse/xsd-v1-01/Schemas/1.01/CNC_v1.00.xsd` — Esquema XML oficial da NFS-e Nacional para a versão indicada no caminho.
+- `backend/data/nfse/xsd-v1-01/Schemas/1.01/DPS_v1.01.xsd` — Esquema XML oficial da NFS-e Nacional para a versão indicada no caminho.
+- `backend/data/nfse/xsd-v1-01/Schemas/1.01/NFSe_v1.01.xsd` — Esquema XML oficial da NFS-e Nacional para a versão indicada no caminho.
+- `backend/data/nfse/xsd-v1-01/Schemas/1.01/evento_v1.01.xsd` — Esquema XML oficial da NFS-e Nacional para a versão indicada no caminho.
+- `backend/data/nfse/xsd-v1-01/Schemas/1.01/pedRegEvento_v1.01.xsd` — Esquema XML oficial da NFS-e Nacional para a versão indicada no caminho.
+- `backend/data/nfse/xsd-v1-01/Schemas/1.01/tiposCnc_v1.00.xsd` — Esquema XML oficial da NFS-e Nacional para a versão indicada no caminho.
+- `backend/data/nfse/xsd-v1-01/Schemas/1.01/tiposComplexos_v1.01.xsd` — Esquema XML oficial da NFS-e Nacional para a versão indicada no caminho.
+- `backend/data/nfse/xsd-v1-01/Schemas/1.01/tiposEventos_v1.01.xsd` — Esquema XML oficial da NFS-e Nacional para a versão indicada no caminho.
+- `backend/data/nfse/xsd-v1-01/Schemas/1.01/tiposSimples_v1.01.xsd` — Esquema XML oficial da NFS-e Nacional para a versão indicada no caminho.
+- `backend/data/nfse/xsd-v1-01/Schemas/1.01/xmldsig-core-schema.xsd` — Esquema XML oficial da NFS-e Nacional para a versão indicada no caminho.
+- `backend/data/reforma_tributaria/CBS.json` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/reforma_tributaria/IBS.json` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/reforma_tributaria/IS_imposto_seletivo.json` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/reforma_tributaria/catalogo_enquadramento.json` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/reforma_tributaria/cnae_ibge_catalogo.json` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/reforma_tributaria/cnae_x_codigo_servico.json` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/reforma_tributaria/cnae_x_ncm.json` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/reforma_tributaria/cnae_x_ncm_ibge.json` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/reforma_tributaria/codigos_servico_lc116.json` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/reforma_tributaria/documento.css` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/reforma_tributaria/lucro_presumido_parametros_simulacao.json` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/reforma_tributaria/nao_credita.json` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/reforma_tributaria/natureza_juridica_credito.json` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/reforma_tributaria/nbs_redutor.json` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/reforma_tributaria/nbs_x_codigo_servico.json` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/reforma_tributaria/ncm_redutor.json` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/reforma_tributaria/ncm_universo_oficial.json` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/reforma_tributaria/parametros_motor.json` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/reforma_tributaria/referencias_legais.json` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/reforma_tributaria/transicao.json` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/reforma_tributaria/visao_geral.json` — Catálogo, parâmetro ou estilo do motor da Reforma Tributária indicado no nome.
+- `backend/data/regimes/lucro_presumido.json` — Parâmetro ou fórmula de simulação do regime tributário indicado no nome.
+- `backend/data/regimes/lucro_presumido_formulas_cenarios.json` — Parâmetro ou fórmula de simulação do regime tributário indicado no nome.
+- `backend/data/regimes/lucro_real.json` — Parâmetro ou fórmula de simulação do regime tributário indicado no nome.
+- `backend/data/regimes/lucro_real_formulas_cenarios.json` — Parâmetro ou fórmula de simulação do regime tributário indicado no nome.
+- `backend/data/regimes/mei.json` — Parâmetro ou fórmula de simulação do regime tributário indicado no nome.
+- `backend/data/regimes/simples_nacional.json` — Parâmetro ou fórmula de simulação do regime tributário indicado no nome.
+- `backend/data/regimes/simples_nacional_formulas_cenarios.json` — Parâmetro ou fórmula de simulação do regime tributário indicado no nome.
+- `backend/data/regimes/simples_nacional_reparticao.json` — Parâmetro ou fórmula de simulação do regime tributário indicado no nome.
+- `backend/data/regimes/simples_nacional_tabela.json` — Parâmetro ou fórmula de simulação do regime tributário indicado no nome.
+- `backend/data/serpro-fixtures/CONSDECLARACAO13.json` — Resposta simulada da API Integra Contador para testes sem chamada real.
+- `backend/data/serpro-fixtures/CONSEXTRATO16.json` — Resposta simulada da API Integra Contador para testes sem chamada real.
+- `backend/data/serpro-fixtures/GERARDAS12.json` — Resposta simulada da API Integra Contador para testes sem chamada real.
+- `backend/data/serpro-fixtures/SOLICITARPROTOCOLO91.json` — Resposta simulada da API Integra Contador para testes sem chamada real.
+- `backend/data/serpro/CATALOGO_SERVICOS.txt` — Espelho local da documentação do Simples Nacional e do Integra Contador indicado no nome.
+- `backend/data/serpro/CATALOGO_SERVICOS_URL.txt` — Espelho local da documentação do Simples Nacional e do Integra Contador indicado no nome.
+- `backend/data/serpro/FAQ.txt` — Espelho local da documentação do Simples Nacional e do Integra Contador indicado no nome.
+- `backend/data/serpro/INDICE_DOCUMENTACAO_SIMPLES.txt` — Espelho local da documentação do Simples Nacional e do Integra Contador indicado no nome.
+- `backend/data/serpro/INTRO.txt` — Espelho local da documentação do Simples Nacional e do Integra Contador indicado no nome.
+- `backend/data/serpro/MANUAL_PGDAS_D_2018.txt` — Espelho local da documentação do Simples Nacional e do Integra Contador indicado no nome.
+- `backend/data/serpro/MANUAL_PGDAS_D_2018_V4.pdf` — Manual oficial do PGDAS-D preservado em PDF.
+- `backend/data/serpro/PAINEL_SIMPLES_NACIONAL.txt` — Espelho local da documentação do Simples Nacional e do Integra Contador indicado no nome.
+- `backend/data/serpro/PGDASD_SERVICOS.txt` — Espelho local da documentação do Simples Nacional e do Integra Contador indicado no nome.
+- `backend/data/serpro/PGDAS_DECISAO_ATIVIDADE.txt` — Espelho local da documentação do Simples Nacional e do Integra Contador indicado no nome.
+- `backend/data/serpro/PGDAS_MANUAL_ATIVIDADES_EXCERPT.txt` — Espelho local da documentação do Simples Nacional e do Integra Contador indicado no nome.
+- `backend/data/serpro/PGDAS_MANUAL_ATIVIDADES_FULL.txt` — Espelho local da documentação do Simples Nacional e do Integra Contador indicado no nome.
+- `backend/data/serpro/PGDAS_REGRAS_ATIVIDADE.txt` — Espelho local da documentação do Simples Nacional e do Integra Contador indicado no nome.
+- `backend/data/serpro/QUICK_START_AUTENTICACAO.txt` — Espelho local da documentação do Simples Nacional e do Integra Contador indicado no nome.
+- `backend/data/serpro/SERVICOS_VS_PROCURACOES.txt` — Espelho local da documentação do Simples Nacional e do Integra Contador indicado no nome.
+- `backend/data/serpro/SITFIS_SOLICITAR_PROTOCOLO.txt` — Espelho local da documentação do Simples Nacional e do Integra Contador indicado no nome.
+- `backend/data/serpro/SOLUCOES_VISAO_GERAL.txt` — Espelho local da documentação do Simples Nacional e do Integra Contador indicado no nome.
+- `backend/data/testes/.gitkeep` — Mantém no Git a pasta vazia destinada a dados gerados ou privados.
+
+### Dados — auditoria fiscal bloco 04-A
+
+- `backend/data/auditoria_fiscal/LP_TRIBUTOS_V1/regras_uso_documental.json` — Base técnica estruturada da auditoria fiscal (regras_uso_documental.json).
+- `backend/data/auditoria_fiscal/LP_V1/INDEX.json` — Base estruturada do motor de Lucro Presumido (INDEX.json).
+- `backend/data/auditoria_fiscal/LP_V1/categorias_presuncao.json` — Base estruturada do motor de Lucro Presumido (categorias_presuncao.json).
+- `backend/data/auditoria_fiscal/LP_V1/mapa_operacional.json` — Base estruturada do motor de Lucro Presumido (mapa_operacional.json).
+- `backend/data/auditoria_fiscal/LP_V1/modificadores_temporais.json` — Base estruturada do motor de Lucro Presumido (modificadores_temporais.json).
+- `backend/data/auditoria_fiscal/LP_V1/regras_empresa.json` — Base estruturada do motor de Lucro Presumido (regras_empresa.json).
+- `backend/data/auditoria_fiscal/V2/catalogo_enquadramento_v2.json` — Catálogo mestre de enquadramentos, condições, teses e fatores usados pelo motor fiscal V2.
+- `backend/data/auditoria_fiscal/V2/cfop_natureza_v2.json` — Base técnica estruturada da auditoria fiscal (cfop_natureza_v2.json).
+- `backend/data/auditoria_fiscal/V2/cnae_ibge_catalogo.json` — Base técnica estruturada da auditoria fiscal (cnae_ibge_catalogo.json).
+- `backend/data/auditoria_fiscal/V2/cnae_simples_completo.json` — Catálogo CNAE do Simples Nacional com anexos, Fator R, fontes e notas de auditoria.
+- `backend/data/auditoria_fiscal/V2/cnae_x_codigo_servico.json` — Mapa técnico entre CNAE e itens da lista de serviços da LC 116/2003.
+- `backend/data/auditoria_fiscal/V2/cnae_x_codigo_servico_v2.json` — Base técnica estruturada da auditoria fiscal (cnae_x_codigo_servico_v2.json).
+- `backend/data/auditoria_fiscal/V2/cnae_x_ncm.json` — Mapa principal entre NCM, famílias de CFOP e CNAEs candidatos.
+- `backend/data/auditoria_fiscal/V2/cnae_x_ncm_ibge.json` — Satélite de correlação NCM–CNAE derivado de referências públicas do IBGE/CONCLA.
+- `backend/data/auditoria_fiscal/V2/cnae_x_ncm_ibge_v2.json` — Base técnica estruturada da auditoria fiscal (cnae_x_ncm_ibge_v2.json).
+- `backend/data/auditoria_fiscal/V2/cnae_x_ncm_v2.json` — Versão promovida do mapa entre NCM, famílias de CFOP e CNAEs candidatos.
+- `backend/data/auditoria_fiscal/V2/codigos_servico_lc116.json` — Base técnica estruturada da auditoria fiscal (codigos_servico_lc116.json).
+- `backend/data/auditoria_fiscal/V2/nbs_x_codigo_servico.json` — Base técnica estruturada da auditoria fiscal (nbs_x_codigo_servico.json).
+- `backend/data/auditoria_fiscal/V2/ncm_redutor_v2.json` — Base técnica estruturada da auditoria fiscal (ncm_redutor_v2.json).
+- `backend/data/auditoria_fiscal/V2/ncm_universo_oficial.json` — Base técnica estruturada da auditoria fiscal (ncm_universo_oficial.json).
+- `backend/data/auditoria_fiscal/V2/ncm_universo_oficial_v2.json` — Base técnica estruturada da auditoria fiscal (ncm_universo_oficial_v2.json).
+- `backend/data/auditoria_fiscal/V2/sp_codigo_municipal_x_lc116.json` — Base técnica estruturada da auditoria fiscal (sp_codigo_municipal_x_lc116.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/INDEX.json` — Base técnica estruturada da auditoria fiscal (INDEX.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_III_art_130.json` — Base técnica estruturada da auditoria fiscal (anexo_III_art_130.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_II_art_129.json` — Base técnica estruturada da auditoria fiscal (anexo_II_art_129.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_IV_art_131.json` — Base técnica estruturada da auditoria fiscal (anexo_IV_art_131.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_IV_art_144.json` — Base técnica estruturada da auditoria fiscal (anexo_IV_art_144.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_IX_art_138.json` — Base técnica estruturada da auditoria fiscal (anexo_IX_art_138.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_I_art_125.json` — Base técnica estruturada da auditoria fiscal (anexo_I_art_125.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_VIII_art_136.json` — Base técnica estruturada da auditoria fiscal (anexo_VIII_art_136.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_VII_art_135.json` — Base técnica estruturada da auditoria fiscal (anexo_VII_art_135.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_VI_art_133.json` — Base técnica estruturada da auditoria fiscal (anexo_VI_art_133.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_VI_art_146.json` — Base técnica estruturada da auditoria fiscal (anexo_VI_art_146.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_V_art_132.json` — Base técnica estruturada da auditoria fiscal (anexo_V_art_132.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_V_art_145.json` — Base técnica estruturada da auditoria fiscal (anexo_V_art_145.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_XIII_art_145.json` — Base técnica estruturada da auditoria fiscal (anexo_XIII_art_145.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_XII_art_144.json` — Base técnica estruturada da auditoria fiscal (anexo_XII_art_144.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_XIV_art_146.json` — Base técnica estruturada da auditoria fiscal (anexo_XIV_art_146.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_XI_art_142.json` — Base técnica estruturada da auditoria fiscal (anexo_XI_art_142.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_XVII_art_409.json` — Base técnica estruturada da auditoria fiscal (anexo_XVII_art_409.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_XVI_art_371.json` — Base técnica estruturada da auditoria fiscal (anexo_XVI_art_371.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_XV_art_148.json` — Base técnica estruturada da auditoria fiscal (anexo_XV_art_148.json).
+- `backend/data/auditoria_fiscal/V3/anexos_isolados/anexo_X_art_139.json` — Base técnica estruturada da auditoria fiscal (anexo_X_art_139.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/INDEX.json` — Base técnica estruturada da auditoria fiscal (INDEX.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_100.json` — Base técnica estruturada da auditoria fiscal (lei_art_100.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_101.json` — Base técnica estruturada da auditoria fiscal (lei_art_101.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_102.json` — Base técnica estruturada da auditoria fiscal (lei_art_102.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_103.json` — Base técnica estruturada da auditoria fiscal (lei_art_103.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_105.json` — Base técnica estruturada da auditoria fiscal (lei_art_105.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_106.json` — Base técnica estruturada da auditoria fiscal (lei_art_106.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_107.json` — Base técnica estruturada da auditoria fiscal (lei_art_107.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_109.json` — Base técnica estruturada da auditoria fiscal (lei_art_109.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_110.json` — Base técnica estruturada da auditoria fiscal (lei_art_110.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_125.json` — Base técnica estruturada da auditoria fiscal (lei_art_125.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_126.json` — Base técnica estruturada da auditoria fiscal (lei_art_126.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_127.json` — Base técnica estruturada da auditoria fiscal (lei_art_127.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_128.json` — Base técnica estruturada da auditoria fiscal (lei_art_128.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_129.json` — Base técnica estruturada da auditoria fiscal (lei_art_129.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_130.json` — Base técnica estruturada da auditoria fiscal (lei_art_130.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_131.json` — Base técnica estruturada da auditoria fiscal (lei_art_131.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_132.json` — Base técnica estruturada da auditoria fiscal (lei_art_132.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_133.json` — Base técnica estruturada da auditoria fiscal (lei_art_133.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_134.json` — Base técnica estruturada da auditoria fiscal (lei_art_134.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_135.json` — Base técnica estruturada da auditoria fiscal (lei_art_135.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_136.json` — Base técnica estruturada da auditoria fiscal (lei_art_136.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_137.json` — Base técnica estruturada da auditoria fiscal (lei_art_137.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_138.json` — Base técnica estruturada da auditoria fiscal (lei_art_138.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_139.json` — Base técnica estruturada da auditoria fiscal (lei_art_139.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_140.json` — Base técnica estruturada da auditoria fiscal (lei_art_140.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_141.json` — Base técnica estruturada da auditoria fiscal (lei_art_141.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_142.json` — Base técnica estruturada da auditoria fiscal (lei_art_142.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_143.json` — Base técnica estruturada da auditoria fiscal (lei_art_143.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_144.json` — Base técnica estruturada da auditoria fiscal (lei_art_144.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_145.json` — Base técnica estruturada da auditoria fiscal (lei_art_145.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_146.json` — Base técnica estruturada da auditoria fiscal (lei_art_146.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_147.json` — Base técnica estruturada da auditoria fiscal (lei_art_147.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_148.json` — Base técnica estruturada da auditoria fiscal (lei_art_148.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_149.json` — Base técnica estruturada da auditoria fiscal (lei_art_149.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_150.json` — Base técnica estruturada da auditoria fiscal (lei_art_150.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_151.json` — Base técnica estruturada da auditoria fiscal (lei_art_151.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_152.json` — Base técnica estruturada da auditoria fiscal (lei_art_152.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_153.json` — Base técnica estruturada da auditoria fiscal (lei_art_153.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_154.json` — Base técnica estruturada da auditoria fiscal (lei_art_154.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_155.json` — Base técnica estruturada da auditoria fiscal (lei_art_155.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_156.json` — Base técnica estruturada da auditoria fiscal (lei_art_156.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_157.json` — Base técnica estruturada da auditoria fiscal (lei_art_157.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_158.json` — Base técnica estruturada da auditoria fiscal (lei_art_158.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_159.json` — Base técnica estruturada da auditoria fiscal (lei_art_159.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_160.json` — Base técnica estruturada da auditoria fiscal (lei_art_160.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_161.json` — Base técnica estruturada da auditoria fiscal (lei_art_161.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_162.json` — Base técnica estruturada da auditoria fiscal (lei_art_162.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_163.json` — Base técnica estruturada da auditoria fiscal (lei_art_163.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_164.json` — Base técnica estruturada da auditoria fiscal (lei_art_164.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_165.json` — Base técnica estruturada da auditoria fiscal (lei_art_165.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_166.json` — Base técnica estruturada da auditoria fiscal (lei_art_166.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_167.json` — Base técnica estruturada da auditoria fiscal (lei_art_167.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_168.json` — Base técnica estruturada da auditoria fiscal (lei_art_168.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_169.json` — Base técnica estruturada da auditoria fiscal (lei_art_169.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_170.json` — Base técnica estruturada da auditoria fiscal (lei_art_170.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_171.json` — Base técnica estruturada da auditoria fiscal (lei_art_171.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_172.json` — Base técnica estruturada da auditoria fiscal (lei_art_172.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_173.json` — Base técnica estruturada da auditoria fiscal (lei_art_173.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_174.json` — Base técnica estruturada da auditoria fiscal (lei_art_174.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_175.json` — Base técnica estruturada da auditoria fiscal (lei_art_175.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_176.json` — Base técnica estruturada da auditoria fiscal (lei_art_176.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_177.json` — Base técnica estruturada da auditoria fiscal (lei_art_177.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_178.json` — Base técnica estruturada da auditoria fiscal (lei_art_178.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_179.json` — Base técnica estruturada da auditoria fiscal (lei_art_179.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_180.json` — Base técnica estruturada da auditoria fiscal (lei_art_180.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_181.json` — Base técnica estruturada da auditoria fiscal (lei_art_181.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_182.json` — Base técnica estruturada da auditoria fiscal (lei_art_182.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_183.json` — Base técnica estruturada da auditoria fiscal (lei_art_183.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_184.json` — Base técnica estruturada da auditoria fiscal (lei_art_184.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_185.json` — Base técnica estruturada da auditoria fiscal (lei_art_185.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_186.json` — Base técnica estruturada da auditoria fiscal (lei_art_186.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_187.json` — Base técnica estruturada da auditoria fiscal (lei_art_187.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_188.json` — Base técnica estruturada da auditoria fiscal (lei_art_188.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_189.json` — Base técnica estruturada da auditoria fiscal (lei_art_189.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_190.json` — Base técnica estruturada da auditoria fiscal (lei_art_190.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_191.json` — Base técnica estruturada da auditoria fiscal (lei_art_191.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_192.json` — Base técnica estruturada da auditoria fiscal (lei_art_192.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_193.json` — Base técnica estruturada da auditoria fiscal (lei_art_193.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_194.json` — Base técnica estruturada da auditoria fiscal (lei_art_194.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_195.json` — Base técnica estruturada da auditoria fiscal (lei_art_195.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_196.json` — Base técnica estruturada da auditoria fiscal (lei_art_196.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_197.json` — Base técnica estruturada da auditoria fiscal (lei_art_197.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_198.json` — Base técnica estruturada da auditoria fiscal (lei_art_198.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_199.json` — Base técnica estruturada da auditoria fiscal (lei_art_199.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_200.json` — Base técnica estruturada da auditoria fiscal (lei_art_200.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_201.json` — Base técnica estruturada da auditoria fiscal (lei_art_201.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_202.json` — Base técnica estruturada da auditoria fiscal (lei_art_202.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_203.json` — Base técnica estruturada da auditoria fiscal (lei_art_203.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_204.json` — Base técnica estruturada da auditoria fiscal (lei_art_204.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_205.json` — Base técnica estruturada da auditoria fiscal (lei_art_205.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_206.json` — Base técnica estruturada da auditoria fiscal (lei_art_206.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_207.json` — Base técnica estruturada da auditoria fiscal (lei_art_207.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_208.json` — Base técnica estruturada da auditoria fiscal (lei_art_208.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_209.json` — Base técnica estruturada da auditoria fiscal (lei_art_209.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_210.json` — Base técnica estruturada da auditoria fiscal (lei_art_210.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_211.json` — Base técnica estruturada da auditoria fiscal (lei_art_211.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_212.json` — Base técnica estruturada da auditoria fiscal (lei_art_212.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_213.json` — Base técnica estruturada da auditoria fiscal (lei_art_213.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_214.json` — Base técnica estruturada da auditoria fiscal (lei_art_214.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_215.json` — Base técnica estruturada da auditoria fiscal (lei_art_215.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_216.json` — Base técnica estruturada da auditoria fiscal (lei_art_216.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_217.json` — Base técnica estruturada da auditoria fiscal (lei_art_217.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_218.json` — Base técnica estruturada da auditoria fiscal (lei_art_218.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_218_A.json` — Base técnica estruturada da auditoria fiscal (lei_art_218_A.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_219.json` — Base técnica estruturada da auditoria fiscal (lei_art_219.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_219_A.json` — Base técnica estruturada da auditoria fiscal (lei_art_219_A.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_220.json` — Base técnica estruturada da auditoria fiscal (lei_art_220.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_221.json` — Base técnica estruturada da auditoria fiscal (lei_art_221.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_222.json` — Base técnica estruturada da auditoria fiscal (lei_art_222.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_223.json` — Base técnica estruturada da auditoria fiscal (lei_art_223.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_224.json` — Base técnica estruturada da auditoria fiscal (lei_art_224.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_225.json` — Base técnica estruturada da auditoria fiscal (lei_art_225.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_226.json` — Base técnica estruturada da auditoria fiscal (lei_art_226.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_227.json` — Base técnica estruturada da auditoria fiscal (lei_art_227.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_228.json` — Base técnica estruturada da auditoria fiscal (lei_art_228.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_229.json` — Base técnica estruturada da auditoria fiscal (lei_art_229.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_230.json` — Base técnica estruturada da auditoria fiscal (lei_art_230.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_231.json` — Base técnica estruturada da auditoria fiscal (lei_art_231.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_232.json` — Base técnica estruturada da auditoria fiscal (lei_art_232.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_233.json` — Base técnica estruturada da auditoria fiscal (lei_art_233.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_234.json` — Base técnica estruturada da auditoria fiscal (lei_art_234.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_235.json` — Base técnica estruturada da auditoria fiscal (lei_art_235.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_236.json` — Base técnica estruturada da auditoria fiscal (lei_art_236.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_237.json` — Base técnica estruturada da auditoria fiscal (lei_art_237.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_238.json` — Base técnica estruturada da auditoria fiscal (lei_art_238.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_239.json` — Base técnica estruturada da auditoria fiscal (lei_art_239.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_240.json` — Base técnica estruturada da auditoria fiscal (lei_art_240.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_241.json` — Base técnica estruturada da auditoria fiscal (lei_art_241.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_242.json` — Base técnica estruturada da auditoria fiscal (lei_art_242.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_243.json` — Base técnica estruturada da auditoria fiscal (lei_art_243.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_244.json` — Base técnica estruturada da auditoria fiscal (lei_art_244.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_245.json` — Base técnica estruturada da auditoria fiscal (lei_art_245.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_246.json` — Base técnica estruturada da auditoria fiscal (lei_art_246.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_247.json` — Base técnica estruturada da auditoria fiscal (lei_art_247.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_248.json` — Base técnica estruturada da auditoria fiscal (lei_art_248.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_249.json` — Base técnica estruturada da auditoria fiscal (lei_art_249.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_250.json` — Base técnica estruturada da auditoria fiscal (lei_art_250.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_251.json` — Base técnica estruturada da auditoria fiscal (lei_art_251.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_252.json` — Base técnica estruturada da auditoria fiscal (lei_art_252.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_253.json` — Base técnica estruturada da auditoria fiscal (lei_art_253.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_254.json` — Base técnica estruturada da auditoria fiscal (lei_art_254.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_255.json` — Base técnica estruturada da auditoria fiscal (lei_art_255.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_256.json` — Base técnica estruturada da auditoria fiscal (lei_art_256.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_257.json` — Base técnica estruturada da auditoria fiscal (lei_art_257.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_258.json` — Base técnica estruturada da auditoria fiscal (lei_art_258.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_259.json` — Base técnica estruturada da auditoria fiscal (lei_art_259.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_260.json` — Base técnica estruturada da auditoria fiscal (lei_art_260.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_261.json` — Base técnica estruturada da auditoria fiscal (lei_art_261.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_262.json` — Base técnica estruturada da auditoria fiscal (lei_art_262.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_263.json` — Base técnica estruturada da auditoria fiscal (lei_art_263.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_264.json` — Base técnica estruturada da auditoria fiscal (lei_art_264.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_265.json` — Base técnica estruturada da auditoria fiscal (lei_art_265.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_266.json` — Base técnica estruturada da auditoria fiscal (lei_art_266.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_267.json` — Base técnica estruturada da auditoria fiscal (lei_art_267.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_268.json` — Base técnica estruturada da auditoria fiscal (lei_art_268.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_269.json` — Base técnica estruturada da auditoria fiscal (lei_art_269.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_270.json` — Base técnica estruturada da auditoria fiscal (lei_art_270.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_271.json` — Base técnica estruturada da auditoria fiscal (lei_art_271.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_272.json` — Base técnica estruturada da auditoria fiscal (lei_art_272.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_273.json` — Base técnica estruturada da auditoria fiscal (lei_art_273.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_274.json` — Base técnica estruturada da auditoria fiscal (lei_art_274.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_275.json` — Base técnica estruturada da auditoria fiscal (lei_art_275.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_276.json` — Base técnica estruturada da auditoria fiscal (lei_art_276.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_277.json` — Base técnica estruturada da auditoria fiscal (lei_art_277.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_278.json` — Base técnica estruturada da auditoria fiscal (lei_art_278.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_279.json` — Base técnica estruturada da auditoria fiscal (lei_art_279.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_280.json` — Base técnica estruturada da auditoria fiscal (lei_art_280.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_281.json` — Base técnica estruturada da auditoria fiscal (lei_art_281.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_282.json` — Base técnica estruturada da auditoria fiscal (lei_art_282.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_283.json` — Base técnica estruturada da auditoria fiscal (lei_art_283.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_284.json` — Base técnica estruturada da auditoria fiscal (lei_art_284.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_285.json` — Base técnica estruturada da auditoria fiscal (lei_art_285.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_286.json` — Base técnica estruturada da auditoria fiscal (lei_art_286.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_287.json` — Base técnica estruturada da auditoria fiscal (lei_art_287.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_288.json` — Base técnica estruturada da auditoria fiscal (lei_art_288.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_289.json` — Base técnica estruturada da auditoria fiscal (lei_art_289.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_290.json` — Base técnica estruturada da auditoria fiscal (lei_art_290.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_291.json` — Base técnica estruturada da auditoria fiscal (lei_art_291.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_292.json` — Base técnica estruturada da auditoria fiscal (lei_art_292.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_293.json` — Base técnica estruturada da auditoria fiscal (lei_art_293.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_294.json` — Base técnica estruturada da auditoria fiscal (lei_art_294.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_295.json` — Base técnica estruturada da auditoria fiscal (lei_art_295.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_296.json` — Base técnica estruturada da auditoria fiscal (lei_art_296.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_297.json` — Base técnica estruturada da auditoria fiscal (lei_art_297.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_298.json` — Base técnica estruturada da auditoria fiscal (lei_art_298.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_299.json` — Base técnica estruturada da auditoria fiscal (lei_art_299.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_300.json` — Base técnica estruturada da auditoria fiscal (lei_art_300.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_301.json` — Base técnica estruturada da auditoria fiscal (lei_art_301.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_302.json` — Base técnica estruturada da auditoria fiscal (lei_art_302.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_303.json` — Base técnica estruturada da auditoria fiscal (lei_art_303.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_304.json` — Base técnica estruturada da auditoria fiscal (lei_art_304.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_305.json` — Base técnica estruturada da auditoria fiscal (lei_art_305.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_306.json` — Base técnica estruturada da auditoria fiscal (lei_art_306.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_307.json` — Base técnica estruturada da auditoria fiscal (lei_art_307.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_308.json` — Base técnica estruturada da auditoria fiscal (lei_art_308.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_309.json` — Base técnica estruturada da auditoria fiscal (lei_art_309.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_310.json` — Base técnica estruturada da auditoria fiscal (lei_art_310.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_311.json` — Base técnica estruturada da auditoria fiscal (lei_art_311.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_312.json` — Base técnica estruturada da auditoria fiscal (lei_art_312.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_313.json` — Base técnica estruturada da auditoria fiscal (lei_art_313.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_314.json` — Base técnica estruturada da auditoria fiscal (lei_art_314.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_315.json` — Base técnica estruturada da auditoria fiscal (lei_art_315.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_381.json` — Base técnica estruturada da auditoria fiscal (lei_art_381.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_382.json` — Base técnica estruturada da auditoria fiscal (lei_art_382.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_383.json` — Base técnica estruturada da auditoria fiscal (lei_art_383.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_384.json` — Base técnica estruturada da auditoria fiscal (lei_art_384.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_385.json` — Base técnica estruturada da auditoria fiscal (lei_art_385.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_386.json` — Base técnica estruturada da auditoria fiscal (lei_art_386.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_413.json` — Base técnica estruturada da auditoria fiscal (lei_art_413.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_420.json` — Base técnica estruturada da auditoria fiscal (lei_art_420.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_423.json` — Base técnica estruturada da auditoria fiscal (lei_art_423.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_435.json` — Base técnica estruturada da auditoria fiscal (lei_art_435.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_443.json` — Base técnica estruturada da auditoria fiscal (lei_art_443.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_444.json` — Base técnica estruturada da auditoria fiscal (lei_art_444.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_445.json` — Base técnica estruturada da auditoria fiscal (lei_art_445.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_446.json` — Base técnica estruturada da auditoria fiscal (lei_art_446.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_447.json` — Base técnica estruturada da auditoria fiscal (lei_art_447.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_448.json` — Base técnica estruturada da auditoria fiscal (lei_art_448.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_449.json` — Base técnica estruturada da auditoria fiscal (lei_art_449.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_450.json` — Base técnica estruturada da auditoria fiscal (lei_art_450.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_451.json` — Base técnica estruturada da auditoria fiscal (lei_art_451.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_452.json` — Base técnica estruturada da auditoria fiscal (lei_art_452.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_453.json` — Base técnica estruturada da auditoria fiscal (lei_art_453.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_454.json` — Base técnica estruturada da auditoria fiscal (lei_art_454.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_455.json` — Base técnica estruturada da auditoria fiscal (lei_art_455.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_461.json` — Base técnica estruturada da auditoria fiscal (lei_art_461.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_462.json` — Base técnica estruturada da auditoria fiscal (lei_art_462.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_463.json` — Base técnica estruturada da auditoria fiscal (lei_art_463.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_464.json` — Base técnica estruturada da auditoria fiscal (lei_art_464.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_465.json` — Base técnica estruturada da auditoria fiscal (lei_art_465.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_466.json` — Base técnica estruturada da auditoria fiscal (lei_art_466.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_472.json` — Base técnica estruturada da auditoria fiscal (lei_art_472.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_473.json` — Base técnica estruturada da auditoria fiscal (lei_art_473.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_474.json` — Base técnica estruturada da auditoria fiscal (lei_art_474.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_49.json` — Base técnica estruturada da auditoria fiscal (lei_art_49.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_50.json` — Base técnica estruturada da auditoria fiscal (lei_art_50.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_51.json` — Base técnica estruturada da auditoria fiscal (lei_art_51.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_52.json` — Base técnica estruturada da auditoria fiscal (lei_art_52.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_79.json` — Base técnica estruturada da auditoria fiscal (lei_art_79.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_7_A.json` — Base técnica estruturada da auditoria fiscal (lei_art_7_A.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_82.json` — Base técnica estruturada da auditoria fiscal (lei_art_82.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_84.json` — Base técnica estruturada da auditoria fiscal (lei_art_84.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_85.json` — Base técnica estruturada da auditoria fiscal (lei_art_85.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_86.json` — Base técnica estruturada da auditoria fiscal (lei_art_86.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_87.json` — Base técnica estruturada da auditoria fiscal (lei_art_87.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_88.json` — Base técnica estruturada da auditoria fiscal (lei_art_88.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_89.json` — Base técnica estruturada da auditoria fiscal (lei_art_89.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_90.json` — Base técnica estruturada da auditoria fiscal (lei_art_90.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_91.json` — Base técnica estruturada da auditoria fiscal (lei_art_91.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_92.json` — Base técnica estruturada da auditoria fiscal (lei_art_92.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_93.json` — Base técnica estruturada da auditoria fiscal (lei_art_93.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_94.json` — Base técnica estruturada da auditoria fiscal (lei_art_94.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_98_B.json` — Base técnica estruturada da auditoria fiscal (lei_art_98_B.json).
+- `backend/data/auditoria_fiscal/V3/artigos_isolados/lei_art_99.json` — Base técnica estruturada da auditoria fiscal (lei_art_99.json).
+- `backend/data/auditoria_fiscal/V3/ncm_por_artigo/INDEX.json` — Base técnica estruturada da auditoria fiscal (INDEX.json).
+
+### Dados — auditoria fiscal bloco 04-B
+
+- `backend/data/auditoria_fiscal/V3/ncm_por_artigo/ncm_art_125.json` — Catálogo de NCM do artigo 125 da LC 214 na auditoria fiscal de mercadorias.
+- `backend/data/auditoria_fiscal/V3/ncm_por_artigo/ncm_art_131.json` — Catálogo de NCM do artigo 131 da LC 214 na auditoria fiscal de mercadorias.
+- `backend/data/auditoria_fiscal/V3/ncm_por_artigo/ncm_art_132.json` — Catálogo de NCM do artigo 132 da LC 214 na auditoria fiscal de mercadorias.
+- `backend/data/auditoria_fiscal/V3/ncm_por_artigo/ncm_art_133.json` — Catálogo de NCM do artigo 133 da LC 214 na auditoria fiscal de mercadorias.
+- `backend/data/auditoria_fiscal/V3/ncm_por_artigo/ncm_art_135.json` — Catálogo de NCM do artigo 135 da LC 214 na auditoria fiscal de mercadorias.
+- `backend/data/auditoria_fiscal/V3/ncm_por_artigo/ncm_art_136.json` — Catálogo de NCM do artigo 136 da LC 214 na auditoria fiscal de mercadorias.
+- `backend/data/auditoria_fiscal/V3/ncm_por_artigo/ncm_art_137.json` — Catálogo de NCM do artigo 137 da LC 214 na auditoria fiscal de mercadorias.
+- `backend/data/auditoria_fiscal/V3/ncm_por_artigo/ncm_art_138.json` — Catálogo de NCM do artigo 138 da LC 214 na auditoria fiscal de mercadorias.
+- `backend/data/auditoria_fiscal/V3/ncm_por_artigo/ncm_art_142.json` — Catálogo de NCM do artigo 142 da LC 214 na auditoria fiscal de mercadorias.
+- `backend/data/auditoria_fiscal/V3/ncm_por_artigo/ncm_art_144.json` — Catálogo de NCM do artigo 144 da LC 214 na auditoria fiscal de mercadorias.
+- `backend/data/auditoria_fiscal/V3/ncm_por_artigo/ncm_art_145.json` — Catálogo de NCM do artigo 145 da LC 214 na auditoria fiscal de mercadorias.
+- `backend/data/auditoria_fiscal/V3/ncm_por_artigo/ncm_art_146.json` — Catálogo de NCM do artigo 146 da LC 214 na auditoria fiscal de mercadorias.
+- `backend/data/auditoria_fiscal/V3/ncm_por_artigo/ncm_art_147.json` — Catálogo de NCM do artigo 147 da LC 214 na auditoria fiscal de mercadorias.
+- `backend/data/auditoria_fiscal/V3/ncm_por_artigo/ncm_art_148.json` — Catálogo de NCM do artigo 148 da LC 214 na auditoria fiscal de mercadorias.
+- `backend/data/auditoria_fiscal/V3/ncm_por_artigo/ncm_art_273.json` — Catálogo de NCM do artigo 273 da LC 214 na auditoria fiscal de mercadorias.
+- `backend/data/auditoria_fiscal/V3/ncm_universo_oficial_v2.json` — Universo oficial de NCM de 8 dígitos baixado do Siscomex para a auditoria de mercadorias.
+- `backend/data/auditoria_fiscal/V3/operacoes_mercantis/catalogo_operacional.json` — Regras de estudo das operações mercantis (comércio, indústria, importação e prestação), ainda fora do motor.
+- `backend/data/auditoria_fiscal/V3/operacoes_servicos/codigo_servico_x_cnae_municipios.json` — Mapa de código de serviço da LC 116 para CNAE, reunido por município.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/INDEX.json` — Índice dos catálogos de serviço por artigo da auditoria fiscal.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_126.json` — Catálogo de enquadramento do artigo 126 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_127.json` — Catálogo de enquadramento do artigo 127 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_128.json` — Catálogo de enquadramento do artigo 128 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_129.json` — Catálogo de enquadramento do artigo 129 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_130.json` — Catálogo de enquadramento do artigo 130 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_134.json` — Catálogo de enquadramento do artigo 134 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_137.json` — Catálogo de enquadramento do artigo 137 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_138.json` — Catálogo de enquadramento do artigo 138 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_139.json` — Catálogo de enquadramento do artigo 139 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_140.json` — Catálogo de enquadramento do artigo 140 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_141.json` — Catálogo de enquadramento do artigo 141 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_142.json` — Catálogo de enquadramento do artigo 142 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_143.json` — Catálogo de enquadramento do artigo 143 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_156.json` — Catálogo de enquadramento do artigo 156 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_157.json` — Catálogo de enquadramento do artigo 157 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_158.json` — Catálogo de enquadramento do artigo 158 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_181.json` — Catálogo de enquadramento do artigo 181 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_234.json` — Catálogo de enquadramento do artigo 234 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_244.json` — Catálogo de enquadramento do artigo 244 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_252.json` — Catálogo de enquadramento do artigo 252 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_253.json` — Catálogo de enquadramento do artigo 253 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_271.json` — Catálogo de enquadramento do artigo 271 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_273.json` — Catálogo de enquadramento do artigo 273 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_277.json` — Catálogo de enquadramento do artigo 277 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_284.json` — Catálogo de enquadramento do artigo 284 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_288.json` — Catálogo de enquadramento do artigo 288 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_292.json` — Catálogo de enquadramento do artigo 292 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_297.json` — Catálogo de enquadramento do artigo 297 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_308.json` — Catálogo de enquadramento do artigo 308 da LC 214 na auditoria fiscal de serviços.
+- `backend/data/auditoria_fiscal/V3/serv_por_artigo/serv_art_sem_redutor_atividade.json` — Catálogo residual de comércio, indústria e serviço comum sem redutor de atividade.
+
+## Tela
+
+- `src/components/Dashboard/Dashboard.js` — Renderiza a agenda de obrigações do mês no dashboard.
+- `src/components/Dashboard/DashboardEntregas.js` — Carrega a agenda mensal de declarações, pede importação à Receita e monta o texto para compartilhar.
+- `src/components/DeleteModal/DeleteModal.css` — Estilos do modal de confirmação de exclusão.
+- `src/components/DeleteModal/DeleteModal.js` — Modal que confirma a exclusão de uma empresa ou de um cartão.
+- `src/components/DocumentPreviewFrame.js` — Mostra a prévia HTML de um documento em iframe e ajusta a altura.
+- `src/components/EmpresaCardDetail/AtualizarReceitaPanel.js` — Compara o cadastro da empresa com a Receita e aplica só o que o contador marcar.
+- `src/components/EmpresaCardDetail/CartaMigracaoModals.js` — Modal da carta para o cliente pedir documentação ao contador anterior.
+- `src/components/EmpresaCardDetail/CertificadoModal.css` — Estilos do modal de certificado digital A1.
+- `src/components/EmpresaCardDetail/CertificadoModal.js` — Envia, substitui ou remove o certificado A1 da empresa.
+- `src/components/EmpresaCardDetail/CpsModals.css` — Estilos do modal de geração de contrato (CPS), distrato e carta.
+- `src/components/EmpresaCardDetail/CpsModals.js` — Modal de geração de CPS com planos, representante, variantes e prévia em PDF. Chaves internas cps_3d, cps_ci, cps_co e cps_plataforma ficaram.
+- `src/components/EmpresaCardDetail/DadosEmpresaPanel.js` — Formulário dos dados cadastrais, endereço, CNAE, regime e quadro de sócios da empresa.
+- `src/components/EmpresaCardDetail/DistratoModals.js` — Modal do distrato entre a empresa e o contador anterior, com prévia e PDF.
+- `src/components/EmpresaCardDetail/EmpresaAnexosSnPanel.js` — Define e confere os anexos do Simples Nacional a partir dos CNAEs da empresa.
+- `src/components/EmpresaCardDetail/EmpresaCardDetail.css` — Estilos do cartão da empresa, comentários, CNAE, anexos e faixa de configuração.
+- `src/components/EmpresaCardDetail/EmpresaCardDetail.js` — Overlay do cartão da empresa com dados, comentários, etiquetas, CPS, distrato, carta e certificado. Chaves cps_ci, ci-hub-comentarios-recolhido e ci-empresa-acao ficaram.
+- `src/components/EmpresaCardDetail/EmpresaConfigCard.js` — Card padrão dos blocos de configuração da empresa.
+- `src/components/EmpresaCardDetail/cpsStorage.js` — Grava no navegador o rascunho e o estado de gerado/assinado da CPS por empresa. Prefixos 3dcont_cps_meta_, 3dcont_cps_draft_ e 3dcont_cps_return_socio_ ficaram.
+- `src/components/EmpresaHub/AuditoriaHubPanel.js` — Aba de auditoria do hub, escolhendo o card conforme o regime da empresa.
+- `src/components/EmpresaHub/EmpresaHub.css` — Estilos da casca do hub (explorer, abas, faixas, pipeline e visão geral).
+- `src/components/EmpresaHub/EmpresaHub.js` — Casca do hub da empresa: carteira, módulos, quadro e pipeline. Chave cps_co e evento ci-breadcrumb ficaram.
+- `src/components/EmpresaHub/EmpresaVisaoGeral.js` — Visão geral da empresa com rotinas do mês, prazos, faturamento e quadros.
+- `src/components/EmpresaHub/HubCompetenciaContext.js` — Guarda a competência e o status mensal da carteira para as bolinhas do hub.
+- `src/components/EmpresaHub/HubEmpresaBolinhasRail.js` — Mostra os doze meses da empresa no cabeçalho do hub e troca a competência ao clicar.
+- `src/components/EmpresaHub/HubExplorer.js` — Lista a carteira agrupada por regime, status e contadores. A chave cps_co ficou.
+- `src/components/EmpresaHub/HubFileTabs.js` — Abas das empresas abertas no hub, com busca e escolha do módulo ao abrir outra.
+- `src/components/EmpresaHub/HubFiscalChromeContext.js` — Registra bolinhas, sub-abas e controles da faixa fiscal no cabeçalho do hub.
+- `src/components/EmpresaHub/HubLoadingCentro.js` — Spinner centralizado de carregamento do hub e dos módulos embutidos.
+- `src/components/EmpresaHub/HubStripControls.js` — Pílulas de ano/mês e botões chip da faixa de controles do hub.
+- `src/components/EmpresaHub/PipelineBoard.js` — Quadro do fluxo mensal de faturamento, apuração, entregas e conclusão.
+- `src/components/EmpresasQuadro/CartaoLivreChip.css` — Estilos do chip minimizado do cartão livre flutuante.
+- `src/components/EmpresasQuadro/CartaoLivreChip.js` — Chip arrastável que reabre ou fecha o cartão livre minimizado.
+- `src/components/EmpresasQuadro/CartaoLivreModal.css` — Estilos da janela flutuante de notas e comentários do cartão livre.
+- `src/components/EmpresasQuadro/CartaoLivreModal.js` — Janela para editar título, notas, etiquetas e comentários de um cartão livre.
+- `src/components/EmpresasQuadro/EmpresasQuadroBoard.js` — Quadro de colunas e cartões da carteira, com arrastar, criar e excluir.
+- `src/components/EmpresasQuadro/EtiquetasCartaoPicker.js` — Cria, vincula e remove etiquetas de um cartão do quadro.
+- `src/components/EmpresasQuadro/cartaoLivreLayout.js` — Calcula e grava no navegador a posição e o tamanho do cartão livre.
+- `src/components/Escritorio/Escritorio.css` — Estilos da navegação e da visão geral do escritório.
+- `src/components/Fiscal/ApuracaoAuditoriaCard.js` — Lista os comprovantes da apuração do lucro presumido e permite enviar, baixar e fechar o mês.
+- `src/components/Fiscal/CaixaPostalGateModal.js` — Avisa mensagens não lidas da Caixa Postal da Receita e exige abrir a leitura.
+- `src/components/Fiscal/CaixaPostalHub.css` — Estilos da caixa postal no hub e do aviso de leitura obrigatória.
+- `src/components/Fiscal/CaixaPostalPanel.js` — Lista, abre e confirma a leitura das mensagens da Caixa Postal da empresa.
+- `src/components/Fiscal/CarteiraRail.css` — Estilos do trilho da carteira fiscal, com cards, bolinhas e competência.
+- `src/components/Fiscal/CarteiraRail.js` — Lista as empresas do regime com o status mês a mês da competência de referência.
+- `src/components/Fiscal/ConfirmarTransmissaoModal.js` — Pede confirmação antes de transmitir um documento fiscal, mostrando empresa, competência e valores.
+- `src/components/Fiscal/FaturamentoAnalitico.js` — Mostra o resumo, os indicadores e os gráficos do faturamento do período.
+- `src/components/Fiscal/FaturamentoApiNfseView.js` — Consulta NFS-e no Portal Nacional e importa só as competências escolhidas.
+- `src/components/Fiscal/FaturamentoCharts.js` — Desenha os gráficos de faturamento mensal e de receita acumulada.
+- `src/components/Fiscal/FaturamentoEmbed.css` — Estilos da consulta e da prévia de NFS-e embutidas no faturamento.
+- `src/components/Fiscal/FaturamentoEmpresaRail.js` — Trilho de empresas do faturamento, separado em Simples Nacional e lucro presumido.
+- `src/components/Fiscal/FaturamentoHistorico.js` — Lista os lançamentos de faturamento por ano, mês e tipo, com o detalhe de cada nota.
+- `src/components/Fiscal/FaturamentoHub.css` — Estilos do faturamento quando ele abre dentro do hub da empresa.
+- `src/components/Fiscal/FaturamentoLogsView.css` — Estilos do histórico de sessões e arquivos de importação do faturamento.
+- `src/components/Fiscal/FaturamentoLogsView.js` — Mostra as sessões de importação e o resultado de cada arquivo, com download do XML.
+- `src/components/Fiscal/FaturamentoPanel.js` — Painel de faturamento: consulta, importação de XML/TXT, API NFS-e, SIEG, PGDAS e relatório.
+- `src/components/Fiscal/FaturamentoRevisaoXml.js` — Revisa a importação de XML antes de gravar, com decisões de receita, aviso e erro.
+- `src/components/Fiscal/FaturamentoSiegView.css` — Estilos da importação SIEG em lote e por empresa dentro do faturamento.
+- `src/components/Fiscal/FaturamentoSiegView.js` — Troca entre o lote SIEG do escritório e a importação só da empresa aberta.
+- `src/components/Fiscal/FaturamentoSubviewControls.js` — Botão para voltar de uma subvista ao faturamento.
+- `src/components/Fiscal/FaturamentoXmlView.css` — Estilos da importação de XML embutida, da confirmação de pasta e da revisão.
+- `src/components/Fiscal/FaturamentoXmlView.js` — Moldura da importação de XML ou TXT/CSV, com título, resumo e o fluxo interno.
+- `src/components/Fiscal/FiscalModulePage.js` — Casca dos módulos fiscais, com login obrigatório e seletor de empresa.
+- `src/components/Fiscal/FiscalToolbar.js` — Barra compacta de filtros fiscais (empresa, ano, mês e ações).
+- `src/components/Fiscal/ImpedimentoGuia.css` — Estilos do registro de impedimento de emissão de guia.
+- `src/components/Fiscal/ImpedimentoGuia.js` — Registra ou revoga a justificativa de guia não emitida e guarda o histórico.
+- `src/components/Fiscal/ParcelamentosAuditoria.js` — Cadastra e edita parcelamentos da empresa a partir da auditoria do mês.
+- `src/components/Fiscal/PgdasAuditoriaCard.js` — Confere recibo, declaração, DAS, e-Social e parcelamento do Simples e sincroniza com a Receita.
+
+### Tela — bloco 01-A
+
+- `src/app/agenda/agenda.css` — Define estilos da interface de agenda.
+- `src/app/agenda/page.js` — Implementa a página da rota agenda.
+- `src/app/apuracao/apuracao.css` — Define estilos da interface de apuracao.
+- `src/app/apuracao/page.js` — Implementa a página da rota apuracao.
+- `src/app/cadastro/cadastro.css` — Define estilos da interface de cadastro.
+- `src/app/cadastro/page.js` — Implementa a página da rota cadastro.
+- `src/app/caixa-postal-rfb/page.js` — Implementa a página da rota caixa-postal-rfb.
+- `src/app/calculadora-tributos/calculadora-tributos.css` — Define estilos da interface de calculadora-tributos.
+- `src/app/calculadora-tributos/components/CalculadoraLucroPresumido.js` — Implementa o componente de interface CalculadoraLucroPresumido.
+- `src/app/calculadora-tributos/components/CalculadoraSimples.js` — Implementa o componente de interface CalculadoraSimples.
+- `src/app/calculadora-tributos/components/CardFormulas.css` — Define estilos da interface de CardFormulas.
+- `src/app/calculadora-tributos/components/CardFormulas.js` — Implementa o componente de interface CardFormulas.
+- `src/app/calculadora-tributos/components/InputMonetario.js` — Implementa o componente de interface InputMonetario.
+- `src/app/calculadora-tributos/page.js` — Implementa a página da rota calculadora-tributos.
+- `src/app/calculadora-tributos/utils/calcLucroPresumido.js` — Fornece funções utilitárias da calculadora tributária.
+- `src/app/calculadora-tributos/utils/calcSimplesNacional.js` — Fornece funções utilitárias da calculadora tributária.
+- `src/app/calculadora-tributos/utils/format.js` — Fornece funções utilitárias da calculadora tributária.
+- `src/app/calculadora-tributos/utils/tabelasSimplesNacional.js` — Fornece funções utilitárias da calculadora tributária.
+- `src/app/cnae/cnae.css` — Define estilos da interface de cnae.
+- `src/app/cnae/page.js` — Implementa a página da rota cnae.
+- `src/app/config-escritorio/page.js` — Implementa a página da rota config-escritorio.
+- `src/app/consultor/page.js` — Implementa a página da rota consultor.
+- `src/app/contabilidade/contabilidade.css` — Define estilos da interface de contabilidade.
+- `src/app/contabilidade/contabilidadeMock.js` — Fornece dados sintéticos locais usados pela interface de contabilidade.
+- `src/app/contabilidade/page.js` — Implementa a página da rota contabilidade.
+- `src/app/dctf-web/page.js` — Implementa a página da rota dctf-web.
+- `src/app/defis/page.js` — Implementa a página da rota defis.
+- `src/app/emissao-nota/EmissaoNotaHub.css` — Define estilos da interface de EmissaoNotaHub.
+- `src/app/emissao-nota/EmissaoNotaPanel.js` — Implementa lógica e interface do módulo EmissaoNotaPanel.
+- `src/app/emissao-nota/emissao-nota.css` — Define estilos da interface de emissao-nota.
+- `src/app/emissao-nota/nfseFormDefaults.js` — Implementa lógica e interface do módulo nfseFormDefaults.
+- `src/app/emissao-nota/page.js` — Implementa a página da rota emissao-nota.
+- `src/app/empresas-hub/page.js` — Implementa a página da rota empresas-hub.
+- `src/app/empresas-quadro/empresas-quadro.css` — Define estilos da interface de empresas-quadro.
+- `src/app/empresas-quadro/page.js` — Implementa a página da rota empresas-quadro.
+- `src/app/empresas/empresas.css` — Define estilos da interface de empresas.
+- `src/app/empresas/page.js` — Implementa a página da rota empresas.
+- `src/app/escritorio/page.js` — Implementa a página da rota escritorio.
+- `src/app/esocial/EmpregadorFpasTercs.js` — Implementa lógica e interface do módulo EmpregadorFpasTercs.
+- `src/app/esocial/EsocialAvisos.js` — Implementa lógica e interface do módulo EsocialAvisos.
+- `src/app/esocial/EsocialCalculoProlabore.js` — Implementa lógica e interface do módulo EsocialCalculoProlabore.
+- `src/app/esocial/EsocialEmpresaCadastro.js` — Implementa lógica e interface do módulo EsocialEmpresaCadastro.
+- `src/app/esocial/EsocialEnvioView.js` — Implementa lógica e interface do módulo EsocialEnvioView.
+- `src/app/esocial/EsocialEventoCadastro.js` — Implementa lógica e interface do módulo EsocialEventoCadastro.
+- `src/app/esocial/EsocialGuiaFolha.js` — Implementa lógica e interface do módulo EsocialGuiaFolha.
+- `src/app/esocial/EsocialHistoricoFolha.js` — Implementa lógica e interface do módulo EsocialHistoricoFolha.
+- `src/app/esocial/EsocialHub.css` — Define estilos da interface de EsocialHub.
+- `src/app/esocial/EsocialPanel.js` — Implementa lógica e interface do módulo EsocialPanel.
+- `src/app/esocial/EsocialPipelinePanel.js` — Implementa lógica e interface do módulo EsocialPipelinePanel.
+- `src/app/esocial/EsocialProlaboreLista.js` — Implementa lógica e interface do módulo EsocialProlaboreLista.
+- `src/app/esocial/EsocialSemMovimentoView.js` — Implementa lógica e interface do módulo EsocialSemMovimentoView.
+- `src/app/esocial/InputReais.js` — Implementa lógica e interface do módulo InputReais.
+- `src/app/esocial/SocioEditorPanel.js` — Implementa lógica e interface do módulo SocioEditorPanel.
+- `src/app/esocial/esocial.css` — Define estilos da interface de esocial.
+- `src/app/esocial/page.js` — Implementa a página da rota esocial.
+- `src/app/exclusaodecontas/exclusao.css` — Define estilos da interface de exclusao.
+- `src/app/exclusaodecontas/layout.js` — Define metadados e estrutura visual compartilhada da rota.
+- `src/app/exclusaodecontas/page.js` — Implementa a página da rota exclusaodecontas.
+- `src/app/faturamento/faturamento.css` — Define estilos da interface de faturamento.
+- `src/app/faturamento/page.js` — Implementa a página da rota faturamento.
+- `src/app/ferramentas/ferramentas.css` — Define estilos da interface de ferramentas.
+- `src/app/ferramentas/page.js` — Implementa a página da rota ferramentas.
+- `src/app/financeiro/financeiro.css` — Define estilos da interface de financeiro.
+- `src/app/financeiro/page.js` — Implementa a página da rota financeiro.
+- `src/app/fiscal-modulos.css` — Define estilos da interface de fiscal-modulos.
+- `src/app/geracao-das/PgdasDebitosPanel.js` — Implementa lógica e interface do módulo PgdasDebitosPanel.
+- `src/app/geracao-das/PgdasDeclararPanel.js` — Implementa lógica e interface do módulo PgdasDeclararPanel.
+- `src/app/geracao-das/PgdasFolhaFooter.js` — Implementa lógica e interface do módulo PgdasFolhaFooter.
+- `src/app/geracao-das/geracao-das.css` — Define estilos da interface de geracao-das.
+- `src/app/geracao-das/page.js` — Implementa a página da rota geracao-das.
+- `src/app/geracao-das/pgdasAtividades.js` — Implementa lógica e interface do módulo pgdasAtividades.
+- `src/app/geracao-das/pgdasDraftStorage.js` — Implementa lógica e interface do módulo pgdasDraftStorage.
+- `src/app/globals.css` — Define estilos da interface de globals.
+- `src/app/layout.js` — Define metadados e estrutura visual compartilhada da rota.
+- `src/app/leis/leis.css` — Define estilos da interface de leis.
+- `src/app/leis/page.js` — Implementa a página da rota leis.
+- `src/app/leitor-lei/leitor-lei.css` — Define estilos da interface de leitor-lei.
+- `src/app/leitor-lei/page.js` — Implementa a página da rota leitor-lei.
+- `src/app/mei/page.js` — Implementa a página da rota mei.
+- `src/app/mit/page.js` — Implementa a página da rota mit.
+- `src/app/noticias/noticias.css` — Define estilos da interface de noticias.
+- `src/app/noticias/page.js` — Implementa a página da rota noticias.
+- `src/app/obrigacoes-mes/obrigacoes-mes.css` — Define estilos da interface de obrigacoes-mes.
+- `src/app/obrigacoes-mes/page.js` — Implementa a página da rota obrigacoes-mes.
+- `src/app/pagamentos-rfb/page.js` — Implementa a página da rota pagamentos-rfb.
+- `src/app/page.js` — Implementa a página da rota page.js.
+- `src/app/privacidade/layout.js` — Define metadados e estrutura visual compartilhada da rota.
+- `src/app/privacidade/page.js` — Implementa a página da rota privacidade.
+- `src/app/procuracoes-ecac/page.js` — Implementa a página da rota procuracoes-ecac.
+- `src/app/situacao-fiscal/page.js` — Implementa a página da rota situacao-fiscal.
+- `src/app/suporte/layout.js` — Define metadados e estrutura visual compartilhada da rota.
+- `src/app/suporte/page.js` — Implementa a página da rota suporte.
+- `src/app/suporte/suporte.css` — Define estilos da interface de suporte.
+- `src/app/termos/layout.js` — Define metadados e estrutura visual compartilhada da rota.
+- `src/app/termos/page.js` — Implementa a página da rota termos.
+- `src/app/termos/termos.css` — Define estilos da interface de termos.
+- `src/components/Agenda/AgendaObrigacoesTable.js` — Implementa o componente de interface AgendaObrigacoesTable.
+- `src/components/Agenda/agendaUtils.js` — Implementa o componente de interface agendaUtils.
+- `src/components/AlertModal/AlertModal.css` — Define estilos da interface de AlertModal.
+- `src/components/AlertModal/AlertModal.js` — Implementa o componente de interface AlertModal.
+- `src/components/AuditoriaFiscal/AuditoriaFiscal.css` — Define estilos da interface de AuditoriaFiscal.
+- `src/components/AuditoriaFiscal/AuditoriaFiscalPanel.js` — Implementa o componente de interface AuditoriaFiscalPanel.
+- `src/components/Auth/LoginModal.css` — Define estilos da interface de LoginModal.
+- `src/components/Auth/LoginModal.js` — Implementa o componente de interface LoginModal.
+- `src/components/BaseNcm/BaseNcmTable.css` — Define estilos da interface de BaseNcmTable.
+- `src/components/ClassificacaoProdutos/ClassificacaoProdutosPanel.js` — Implementa o componente de interface ClassificacaoProdutosPanel.
+- `src/components/ClassificacaoProdutos/Classificar.css` — Define estilos da interface de Classificar.
+- `src/components/ClassificacaoProdutos/ClassificarAvisoModal.js` — Implementa o componente de interface ClassificarAvisoModal.
+- `src/components/ClassificacaoProdutos/ClassificarCelula.js` — Implementa o componente de interface ClassificarCelula.
+- `src/components/ClassificacaoProdutos/ClassificarLotesMenu.js` — Implementa o componente de interface ClassificarLotesMenu.
+- `src/components/ClassificacaoProdutos/ClassificarReview.js` — Implementa o componente de interface ClassificarReview.
+- `src/components/ClassificacaoProdutos/ClassificarUpload.js` — Implementa o componente de interface ClassificarUpload.
+- `src/components/ClassificacaoProdutos/campoOpcoes.js` — Implementa o componente de interface campoOpcoes.
+- `src/components/ClassificacaoProdutos/classifApi.js` — Implementa o componente de interface classifApi.
+- `src/components/ClientLayout.js` — Implementa o componente de interface ClientLayout.
+- `src/components/CnaeSearch/CnaeAnexoChips.js` — Implementa o componente de interface CnaeAnexoChips.
+- `src/components/CnaeSearch/CnaeSearch.css` — Define estilos da interface de CnaeSearch.
+- `src/components/CnaeSearch/CnaeSearch.js` — Implementa o componente de interface CnaeSearch.
+- `src/components/CnaeSearch/LinkContabilizeiCnae.js` — Implementa o componente de interface LinkContabilizeiCnae.
+- `src/components/Comunicados/Comunicados.css` — Define estilos da interface de Comunicados.
+- `src/components/Comunicados/ComunicadosPanel.js` — Implementa o componente de interface ComunicadosPanel.
+- `src/components/ConfigEscritorio/ConsultorIACard.js` — Implementa o componente de interface ConsultorIACard.
+- `src/components/ConfigEscritorio/DadosEscritorioCard.js` — Implementa o componente de interface DadosEscritorioCard.
+- `src/components/ConfigEscritorio/EscritorioContratanteCard.js` — Implementa o componente de interface EscritorioContratanteCard.
+- `src/components/ConfigEscritorio/EscritorioContratanteGroup.js` — Implementa o componente de interface EscritorioContratanteGroup.
+- `src/components/ConfigEscritorio/SiegIntegracaoCard.js` — Implementa o componente de interface SiegIntegracaoCard.
+- `src/components/ConfigEscritorio/TelegramIndisponivelCard.js` — Implementa o componente de interface TelegramIndisponivelCard.
+- `src/components/ConfigEscritorio/TelegramRoboCard.js` — Implementa o componente de interface TelegramRoboCard.
+- `src/components/ConfigEscritorio/config-escritorio.css` — Define estilos da interface de config-escritorio.
+- `src/components/ConfigEscritorio/escritorio-form-utils.js` — Implementa o componente de interface escritorio-form-utils.
+- `src/components/ConfirmExclusaoModal/ConfirmExclusaoModal.css` — Define estilos da interface de ConfirmExclusaoModal.
+- `src/components/ConfirmExclusaoModal/ConfirmExclusaoModal.js` — Implementa o componente de interface ConfirmExclusaoModal.
+- `src/components/ConfirmModal/ConfirmModal.css` — Define estilos da interface de ConfirmModal.
+- `src/components/ConfirmModal/ConfirmModal.js` — Implementa o componente de interface ConfirmModal.
+- `src/components/Consultor/AcoesMensagem.js` — Implementa o componente de interface AcoesMensagem.
+- `src/components/Consultor/BlocoConfirmacao.js` — Implementa o componente de interface BlocoConfirmacao.
+- `src/components/Consultor/BlocoDocumento.js` — Implementa o componente de interface BlocoDocumento.
+- `src/components/Consultor/BlocoErro.js` — Implementa o componente de interface BlocoErro.
+- `src/components/Consultor/BlocoFerramenta.js` — Implementa o componente de interface BlocoFerramenta.
+- `src/components/Consultor/BlocoFerramentaGrupo.js` — Implementa o componente de interface BlocoFerramentaGrupo.
+- `src/components/Consultor/Consultor.css` — Define estilos da interface de Consultor.
+- `src/components/Consultor/Consultor.js` — Implementa o componente de interface Consultor.
+- `src/components/Consultor/ConsultorWelcome.js` — Implementa o componente de interface ConsultorWelcome.
+- `src/components/Consultor/ConsumoHeader.js` — Implementa o componente de interface ConsumoHeader.
+- `src/components/Consultor/ConversasMenu.js` — Implementa o componente de interface ConversasMenu.
+- `src/components/Consultor/DadosPanel.js` — Implementa o componente de interface DadosPanel.
+- `src/components/Consultor/LeiFormatada.js` — Implementa o componente de interface LeiFormatada.
+- `src/components/Consultor/LeisPanel.js` — Implementa o componente de interface LeisPanel.
+- `src/components/Consultor/LimiteConsultorModal.js` — Implementa o componente de interface LimiteConsultorModal.
+- `src/components/Consultor/Markdown.js` — Implementa o componente de interface Markdown.
+- `src/components/Consultor/MicrofoneInput.js` — Implementa o componente de interface MicrofoneInput.
+- `src/components/Consultor/PipelinePesquisa.js` — Implementa o componente de interface PipelinePesquisa.
+- `src/components/Consultor/RodapeMeta.js` — Implementa o componente de interface RodapeMeta.
+- `src/components/Consultor/Transcript.js` — Implementa o componente de interface Transcript.
+- `src/components/Consultor/consultor-api.js` — Implementa o componente de interface consultor-api.
+- `src/components/Consultor/consultor-erro.js` — Implementa o componente de interface consultor-erro.
+- `src/components/Consultor/consultor-fase.js` — Implementa o componente de interface consultor-fase.
+- `src/components/Consultor/consultor-voz.js` — Implementa o componente de interface consultor-voz.
+- `src/components/Consultor/conversas-store.js` — Implementa o componente de interface conversas-store.
+- `src/components/Consultor/icones.js` — Implementa o componente de interface icones.
+- `src/components/Consultor/stream-playback.js` — Implementa o componente de interface stream-playback.
+- `src/components/Consultor/transcript-grupo.js` — Implementa o componente de interface transcript-grupo.
+- `src/components/Consultor/transcript-narracao.js` — Implementa o componente de interface transcript-narracao.
+- `src/components/Consultor/use-minimo-visivel.js` — Implementa o componente de interface use-minimo-visivel.
+- `src/components/Contabilidade/CardLancamento.js` — Implementa o componente de interface CardLancamento.
+- `src/components/Contabilidade/ContabilidadeHub.css` — Define estilos da interface de ContabilidadeHub.
+- `src/components/Contabilidade/ContabilidadePanel.js` — Implementa o componente de interface ContabilidadePanel.
+- `src/components/Contabilidade/ContabilidadeRail.js` — Implementa o componente de interface ContabilidadeRail.
+- `src/components/Contabilidade/CtbSubHeader.js` — Implementa o componente de interface CtbSubHeader.
+- `src/components/Contabilidade/LancamentoOrigem.js` — Implementa o componente de interface LancamentoOrigem.
+- `src/components/Contabilidade/RelatoriosPanel.js` — Implementa o componente de interface RelatoriosPanel.
+- `src/components/Dashboard/CarteiraDashboard.js` — Implementa o componente de interface CarteiraDashboard.
+- `src/components/Dashboard/Dashboard.css` — Define estilos da interface de Dashboard.
+
+### Tela — rodada final de 16/12/2026
+
+- `src/components/Fiscal/PgdasConfirmarEnvioModal.css` — Modal de validação PGDAS-D antes de transmitir — compacto.
+- `src/components/Fiscal/PgdasConfirmarEnvioModal.js` — Portão de validação antes de transmitir o PGDAS-D à Receita. Mostra, num modal pequeno, os dados mais importantes que serão enviados (período, atividade, receita, RBT12, FS12/Fator R, anexo) e o total de imposto a pagar.
+- `src/components/Fiscal/PgdasDefisForm.js` — Formulário da DEFIS: rascunho, fontes de cada valor e campos a conferir.
+- `src/components/Fiscal/PgdasDefisPanel.js` — Painel da DEFIS: lista, geração e download do PDF.
+- `src/components/Fiscal/PgdasFolhaHistoricoPanel.js` — Histórico de folha usado no PGDAS-D por ano, para o Fator R.
+- `src/components/Fiscal/PgdasReceitasOpcaoPanel.js` — Receitas e opção de regime informadas para o PGDAS-D.
+- `src/components/Fiscal/PgdasRegimeApuracaoPanel.js` — Regime de apuração (caixa ou competência) do PGDAS-D e seu demonstrativo.
+- `src/components/Fiscal/SerproConsumoHojeBadge.css` — Badge consumo + ambiente no header — tokens DESIGN §3.
+- `src/components/Fiscal/SerproConsumoHojeBadge.js` — Badge do header: consumo estimado do dia/mês **somente** com Receita configurada. Sem cadastro Serpro → não renderiza (o status "Receita · não configurada" já avisa).
+- `src/components/Fiscal/SerproFeedback.js` — Feedback na pilha global inferior, junto dos avisos de consumo e dos demais módulos.
+- `src/components/Fiscal/SiegImportModal.js` — Importação da SIEG para uma empresa: período, progresso, resumo e sessão que sobrevive à navegação.
+- `src/components/Fiscal/SiegJobWatcher.js` — Observa sessões SIEG vivas e dispara toast ao terminar o job, mesmo com Faturamento/SIEG desmontado. Só polia jobIds que o modal/lote NÃO estão acompanhando (siegJobPollRegistry).
+- `src/components/Fiscal/SiegLotePanel.js` — Lote SIEG. A fila roda no SERVIDOR (sieg-lote.service): uma empresa depois da outra, com ou sem esta tela aberta, e retoma sozinha depois de um reinício do backend. Este painel só mostra o estado do servidor, inicia, par.
+- `src/components/Fiscal/SincronizarReceitaButton.js` — Botão PADRÃO de sincronização com a Receita (Serpro). - Modo padrão: botão azul + texto de última sync (páginas standalone). - Modo compact (hub V4): ícone ghost ↻ — data no tooltip.
+- `src/components/Fiscal/SitfisHub.css` — Situação fiscal — modo Hub.
+- `src/components/Fiscal/SitfisRelatorio.js` — Mostra o relatório da situação fiscal e o PDF devolvido pela Receita.
+- `src/components/Fiscal/SituacaoFiscalPanel.js` — Painel da situação fiscal (SITFIS) por empresa.
+- `src/components/Fiscal/fatImportBlocos.js` — Particiona XML da pasta em blocos de análise/gravação (UX + performance). Dentro de cada bloco, o confirm-import ainda usa fatImportLotes (anti-413).
+- `src/components/Fiscal/fatImportDiag.js` — Diagnóstico do import — sobvive à queda da aba via sessionStorage. No DevTools: filtre por [FAT-IMPORT]. Depois de cair, reabra e veja o aviso "último passo antes da queda".
+- `src/components/Fiscal/fatImportErros.js` — Agrupa e traduz arquivos do preview que não entram como nota nova. Linguagem pro contador: deixar claro o que é esperado vs o que precisa conferir.
+- `src/components/Fiscal/fatImportPasta.js` — Seleção de pasta (File System Access API no Chromium; fallback webkitdirectory).
+- `src/components/Fiscal/fatImportSeguranca.js` — Filtro de segurança do import XML/pasta (só o que parece nota fiscal legível). Não executa arquivo — só decide o que pode ir pro preview.
+- `src/components/Fiscal/fatImportTxtMetas.js` — Metadados por envelope, independentes do tamanho do bloco de revisão.
+- `src/components/Header/CommandPalette.js` — BUSCA GLOBAL (⌘K) — o centro de gravidade do layout B.
+- `src/components/Header/EscritorioHeaderStatus.js` — Status do escritório no header — separado e sem duplicar Serpro. - Pílula 1: Dados / marca (nome) - Pílula 2: Conexão Receita - Menu ···: resumo (Dados, Receita, Robô, Consultor)
+- `src/components/Header/Header.css` — Estilo do topo e da barra de menus global da plataforma.
+- `src/components/Header/Header.js` — Topo utilitário do rebrand. A navegação global fica na sidebar escura. Aqui só entram breadcrumb, busca, escritório, ambiente e avisos.
+- `src/components/Header/ThemeSwitcher.js` — Temas da plataforma: só Claro e Escuro. Personalizado / logo de escritório foram removidos da casca.
+- `src/components/LeitorLei/ContinuarEstudo.js` — Ligações de um artigo para continuar o estudo: cita, citado por, regulamentação e mesmo tema.
+- `src/components/LeitorLei/FichaArtigo.js` — Coluna da direita — o que o artigo quer dizer e como isso aparece no dia a dia.
+- `src/components/LeitorLei/FichaEstudo.js` — Coluna da direita, aba "Estudo" — o documento do estudo.
+- `src/components/LeitorLei/IndiceLei.js` — Coluna da esquerda — o sumário da lei (Livro → Título → Capítulo → Seção) com os artigos pendurados no bloco a que pertencem, e uma busca por número ou assunto.
+- `src/components/LeitorLei/TextoAnexo.js` — Anexo como unidade de leitura: tabela organizada + transcrição oficial sem cortes.
+- `src/components/LeitorLei/TextoArtigo.js` — Coluna do meio — o texto da lei como ela é, só que legível.
+- `src/components/LeitorLei/markdown.js` — Markdown → HTML, para o subconjunto que o estudo emite.
+- `src/components/LoginPrompt/LoginPrompt.css` — Estilo do aviso de login.
+- `src/components/LoginPrompt/LoginPrompt.js` — Aviso para fazer login antes de ver o conteúdo.
+- `src/components/LucroPresumido/LucroPresumidoHub.css` — Lucro Presumido no modo Hub (embedded), com os tokens globais.
+- `src/components/LucroPresumido/LucroPresumidoPanel.js` — Painel do Lucro Presumido: apuração, MIT, DCTFWeb, guias e notas do mês.
+- `src/components/MarketTicker/BcbSourceMark.js` — Selo de fonte do Banco Central nos indicadores.
+- `src/components/MarketTicker/EconomicIndicatorsPanel.css` — Estilo do painel de indicadores econômicos.
+- `src/components/MarketTicker/EconomicIndicatorsPanel.js` — Painel de indicadores econômicos: inflação, juros, câmbio, crédito e expectativas.
+- `src/components/MarketTicker/MarketTicker.css` — Estilo da faixa de cotações.
+- `src/components/MarketTicker/MarketTicker.js` — Faixa de cotações de dólar, euro e bitcoin.
+- `src/components/Mei/MeiAuditoriaCard.js` — Auditoria MEI — guia DAS (PGMEI) + parcelamentos. Validação de PDF (CNPJ/competência) no backend; UI alinhada ao SN.
+- `src/components/Mei/MeiPanel.css` — Sub-abas (modo standalone — no hub vão para a faixa ③)
+- `src/components/Mei/MeiPanel.js` — Painel do MEI: guia DAS, declaração anual e pendências.
+- `src/components/PlatformStatusbar/PlatformStatusbar.css` — Estilo da barra de status do rodapé.
+- `src/components/PlatformStatusbar/PlatformStatusbar.js` — Barra de status do rodapé com a identidade da plataforma.
+- `src/components/Reforma/CnpjTechSimulator.js` — Simulador do CNPJ técnico: pessoa física, MEI, Simples e regime regular.
+- `src/components/Reforma/Reforma.css` — Reforma hub — HTML idêntico ao PDF + tokens da plataforma (DESIGN.md).
+- `src/components/Reforma/ReformaMeiPanel.js` — Comunicado MEI (preview + Gerar PDF). UX espelha ReformaPanel (toolbar Recarregar / Gerar PDF + rt-doc).
+- `src/components/Reforma/ReformaPanel.js` — Painel da Reforma por empresa: análise, versões do documento e geração do PDF.
+- `src/components/Shell/ShellContext.js` — Contexto da casca para as telas encaixarem conteúdo e filtros no topo.
+- `src/components/Sidebar/Sidebar.css` — Estilo da barra lateral.
+- `src/components/Sidebar/Sidebar.js` — Barra lateral de navegação com os grupos da plataforma.
+- `src/components/SimplesNacional/SimplesNacionalHub.css` — Simples Nacional — modo Hub (embedded). Padroniza com documentacao-sistema/DESIGN.md / tokens globais.
+- `src/components/SimplesNacional/SimplesNacionalPanel.js` — Painel do Simples Nacional: PGDAS-D, DAS, DEFIS e pendências do mês.
+- `src/components/Toast/Toast.css` — Toast global — flutua acima do rodapé sem ocupar ou comprimir o layout.
+- `src/components/Toast/Toast.js` — Toast global — aviso flutuante no canto inferior direito, acima do rodapé. API `notificarToast(msg, tipo)` via CustomEvent.
+- `src/contexts/AuthContext.js` — Contexto global de autenticação: usuário, token e janela de login.
+- `src/contexts/CartaoLivreContext.js` — Cartões livres flutuantes — persistem entre páginas (expandido ou minimizado).
+- `src/contexts/ConsultorNotifyContext.js` — Notificações globais do Consultor IA — stream em background, toast e badge na sidebar. Vive no layout (não desmonta ao trocar de página).
+- `src/contexts/PrivacidadeDadosContext.js` — Contexto global — ocultar dados sensíveis na interface (modo print/demo). Persiste em localStorage e aplica atributos no <html>.
+- `src/hooks/useAppAlert.js` — Substitui window.alert com modal do sistema.
+- `src/hooks/useFiscalPage.js` — Empresas da carteira + status Serpro (páginas fiscais autenticadas).
+- `src/hooks/useReceitaConexao.js` — Conexão Receita (Serpro) do escritório — gate para sync/gerar na auditoria. Pronta = cadastro completo + conexão validada (mesmo critério do header verde).
+- `src/hooks/useTenantModulos.js` — Fallback = pacote Cérebro (abas Config/Faturamento/Auditoria/Reforma). Só substitui quando `/api/tenant/info` vem **provisionado** com lista real. Se a API falhar ou vier sem provisionar, NÃO esconde as abas.
+- `src/lib/empresaSandbox.js` — Empresas MOCK/sandbox — toggle na carteira (localStorage). Espelha backend/utils/empresa-sandbox.js para filtro no frontend.
+- `src/lib/entitlements.js` — Entitlements no frontend — espelha backend/nucleo/entitlements/catalogo.js (hubTab ↔ módulo). Fonte: GET /api/tenant/info → modulos + pacote.
+- `src/lib/esocialConstants.js` — Constantes do eSocial: categorias, códigos e formatação de valores.
+- `src/lib/esocialModeloInicial.js` — Modelo inicial cadastro e-Social — pró-labore LP (1 sócio). Máximo pré-preenchido; só campos obrigatórios XSD ficam vazios para o usuário.
+- `src/lib/esocialSocioPayload.js` — Monta payload seguro para PUT /api/esocial/socios/:id — não envia campos read-only nem data_entrada (QSA).
+- `src/lib/hubRoutes.js` — Rota única dos módulos por empresa.
+- `src/lib/issPortalMunicipio.js` — Portais municipais de ISS — links operacionais por município do prestador. Prioridade: código IBGE no cadastro da empresa → nome do município + UF.
+- `src/lib/localStorageEspaco.js` — Liberação de espaço no localStorage (cota do navegador). Auth (auth_token / auth_user) e tema ficam preservados por padrão. Sessões SIEG (lote vivo/arquivo + unitário) NUNCA entram na limpeza — apagar no meio do job/hist.
+- `src/lib/noticiasEditorial.js` — Escolhe a imagem editorial de cada notícia pelo tema.
+- `src/lib/plataforma.js` — Identidade da plataforma na tela. Nome tem padrão. CNPJ, WhatsApp e e-mail só aparecem se estiverem no .env.local.
+- `src/lib/seo.js` — Metadata da Nexo Automação Contábil. A URL pública só entra se NEXT_PUBLIC_SITE_URL estiver preenchida.
+- `src/lib/serproGastoToast.js` — Toast de custo Serpro após cada ação que bateu na Receita (produção). Lê headers X-Serpro-* anexados pelo backend e usa notificarToast.
+- `src/lib/siegFimToast.js` — Toast único ao terminar job SIEG (dedupe por jobId). Usado pelo modal/lote montados e pelo SiegJobWatcher (fora do Faturamento).
+- `src/lib/siegJobPollRegistry.js` — Registra os jobIds já consultados pelo modal ou lote montado. O SiegJobWatcher só polia sessões vivas cujo jobId NÃO está aqui (evita double poll).
+- `src/lib/siegLoteServidor.js` — Espelho do lote SIEG que roda no servidor.
+- `src/lib/siegLoteSessao.js` — Sessão do lote SIEG (sobrevive à navegação SPA). Payload enxuto: preserva linhas de log sanitizadas. TTL 24h. Chave por tenant. Arquivo: histórico de lotes parados (só consulta — sem retomar).
+- `src/lib/siegUnitSessao.js` — Sessão unitária SIEG ("Esta empresa"): sobrevive à navegação SPA. - `importando` + jobId: reanexa poll (em andamento). - `concluido`: mantém resumo + log até "Novo período" / nova importação. TTL 24h. Chave por tenant +.
+- `src/services/cacheRegistry.js` — Registro de namespaces e invalidação do cache de leitura (contabilService). Padrão: stale-while-revalidate — ver documentacao-sistema/CACHE.md.
+- `src/services/contabilService.js` — 🔐 SERVIÇO CENTRALIZADO DE API Todas as requisições passam por aqui Em produção usa same-origin; em dev local usa localhost:1201
+- `src/styles/privacidade-dados.css` — Modo privacidade: esconde ou desfoca dados sensíveis na tela.
+- `src/utils/apiUrl.js` — URL base da API.
+- `src/utils/contabilizeiCnaeUrl.js` — Link Contabilizei — página individual do CNAE (consulta-cnae). `/consulta-cnae/buscar/{7 dígitos}` redireciona para o slug completo.
+- `src/utils/defisPendentes.js` — Campos que o autopreenchimento não resolveu — destaque visual na UI.
+- `src/utils/fiscalAnos.js` — PGDASD no Integra Contador — declarações a partir de 01/2018 (Manual Serpro).
+- `src/utils/nomeArquivoFiscal.js` — Padrão de nomes de arquivo para downloads: {empresa}-{oque}-{mes}-{ano}-{nome}.{ext}.
+
+## Servidor
+
+- `backend/.env.example` — Modelo vazio de variáveis do servidor, banco, JWT, OAuth, Serpro, Sieg e Telegram, sem segredo preenchido.
+- `backend/app.js` — Monta o Express com CORS, rate limit, log, JWT, tenant, demo, Serpro e as rotas /api.
+- `backend/config/conexao.js` — Abre os pools PostgreSQL central, de referência e do tenant.
+- `backend/config/database.js` — Entrega o pool do escritório da requisição, com fallback no tenant de desenvolvimento.
+- `backend/config/index.js` — Lê a porta e o ambiente de execução.
+- `backend/config/openai-leis-assistente-models.js` — Lista os modelos e os preços de referência do assistente de leis.
+- `backend/controllers/agenda.controller.js` — Expõe a agenda tributária e o disparo da busca oficial.
+- `backend/controllers/auditoria-fiscal.controller.js` — Monta o painel e o PDF da auditoria fiscal.
+- `backend/controllers/carta-migracao.controller.js` — Gera a prévia e o PDF da carta de documentação de migração.
+- `backend/controllers/cnae.controller.js` — Pesquisa CNAE, catálogo, anexo do Simples e ficha pública.
+- `backend/controllers/comentarios.controller.js` — Grava, lista e apaga comentários por empresa.
+- `backend/controllers/comunicados.controller.js` — Opera a central de comunicados, com prévia, PDF e sugestão de texto.
+- `backend/controllers/consultor.controller.js` — Atende o chat do consultor, as conversas, os documentos e a auditoria do mês.
+- `backend/controllers/contabilidade.controller.js` — Expõe plano, extrato, lançamentos, relatórios, integração e fluxo de caixa.
+- `backend/controllers/cps.controller.js` — Gera a prévia e o PDF do contrato de prestação de serviços e lista planos e módulos. Comentário cita a chave interna cps_ci, que não foi trocada.
+- `backend/controllers/distrato.controller.js` — Gera a prévia e o PDF do distrato.
+- `backend/controllers/empresa-anexos.controller.js` — Lista e grava anexos da empresa.
+- `backend/controllers/empresa-certificado.controller.js` — Recebe e guarda o certificado A1 da empresa.
+- `backend/controllers/empresa-modulos-implementacao.controller.js` — Lista os módulos de implementação da empresa.
+- `backend/controllers/empresas.controller.js` — Cria, altera, lista e importa empresas em lote.
+- `backend/controllers/escritorio.controller.js` — Grava o escritório responsável, Serpro, Telegram, consultor e marca.
+- `backend/controllers/esocial.controller.js` — Atende sócios, pró-labore, pipeline, DCTFWeb da folha, cadastro do empregador, histórico e comprovante de sem movimento.
+- `backend/controllers/financeiro.controller.js` — Controla honorários, contas a receber e contas a pagar.
+- `backend/controllers/fiscal.controller.js` — Atende Serpro, PGDAS, faturamento, apuração e caixa postal.
+- `backend/controllers/noticias.controller.js` — Entrega notícias, cotações e indicadores.
+- `backend/controllers/notificacoes.controller.js` — Monta a prévia e dispara o digest de notificações.
+- `backend/controllers/pgdas-atividade.controller.js` — Sugere e aprova a atividade do PGDAS.
+- `backend/controllers/pgdas-perfil.controller.js` — Lê e grava o perfil do PGDAS da empresa.
+- `backend/controllers/pipeline.controller.js` — Executa o pipeline mensal de obrigações.
+- `backend/controllers/quadro.controller.js` — Opera o quadro de cartões da execução mensal.
+- `backend/controllers/receita.controller.js` — Consulta CNPJ e gera o PDF do comprovante.
+- `backend/controllers/reforma.controller.js` — Simula a reforma e gera os documentos da empresa.
+- `backend/controllers/reformamei.controller.js` — Monta o comunicado da reforma para o MEI.
+- `backend/controllers/sieg.controller.js` — Liga o escritório ao cofre de XML da SIEG.
+- `backend/controllers/telegram.controller.js` — Grava a configuração do Telegram do escritório.
+- `backend/logs/.gitkeep` — Mantém a pasta de logs no repositório.
+- `backend/middleware/auth.middleware.js` — Valida o JWT da requisição.
+- `backend/middleware/consultorContext.middleware.js` — Monta o contexto do consultor e o fallback de desenvolvimento.
+- `backend/middleware/demoSafety.middleware.js` — Bloqueia integração externa no tenant de demonstração.
+- `backend/middleware/empresaModulo.middleware.js` — Exige o módulo ativo da empresa antes da rota.
+- `backend/middleware/requestLog.middleware.js` — Registra cada requisição em log estruturado.
+- `backend/middleware/security.middleware.js` — Aplica CORS, limite de taxa, segredo da aplicação e bloqueio de agente.
+- `backend/middleware/serproContext.middleware.js` — Carrega a configuração Serpro e os cabeçalhos de custo.
+- `backend/middleware/tenant.middleware.js` — Resolve o tenant e anexa os pools à requisição.
+- `backend/migrations/multi/central-001.js` — Cria o schema central dos escritórios.
+- `backend/migrations/multi/central-002.js` — Acrescenta colunas do cadastro central do escritório.
+- `backend/migrations/multi/central-003.js` — Ajusta o schema central já criado.
+- `backend/migrations/multi/central-004-telegram.js` — Cria a configuração de Telegram no banco central.
+- `backend/migrations/multi/central-005-consultor-limite.js` — Grava o limite de uso do consultor por escritório.
+- `backend/migrations/multi/central-006-consultor-modelo.js` — Grava o modelo de IA do consultor no banco central.
+- `backend/migrations/multi/central-007-fix-users-name-text.js` — Alarga o nome do usuário para texto no banco central.
+- `backend/migrations/multi/central-008-serpro.js` — Cria a configuração Serpro do escritório no banco central.
+- `backend/migrations/multi/central-009-escritorio-chaves-ia.js` — Guarda as chaves de IA do escritório cifradas no banco central.
+- `backend/migrations/multi/central-010-escritorio-pacote.js` — Grava o pacote comercial do escritório e faz o backfill de quem já tem módulos extras.
+- `backend/migrations/multi/central-011-serpro-ambiente.js` — Separa o ambiente Serpro de produção e de homologação.
+- `backend/migrations/multi/central-012-serpro-ultimo-teste.js` — Guarda o resultado do último teste de conexão Serpro.
+- `backend/migrations/multi/central-013-telegram-noticias.js` — Liga o envio de notícias no Telegram do escritório.
+- `backend/migrations/multi/central-014-push-device-tokens.js` — Guarda os tokens de aparelho para notificação push.
+- `backend/migrations/multi/central-015-tenant-demo.js` — Marca o tenant de demonstração no banco central.
+- `backend/migrations/multi/referencia-003-agenda_ato_declaratorio_e_agenda_mensal.js` — Cria as tabelas da agenda de atos e da agenda mensal no banco de referência.
+- `backend/migrations/multi/referencia-004-base_juridica.js` — Cria a base jurídica de referência.
+- `backend/migrations/multi/referencia-005-cnae_tabelas.js` — Cria as tabelas de CNAE no banco de referência.
+- `backend/migrations/multi/referencia-006-cnae_simples_nacional.js` — Liga o CNAE ao anexo do Simples Nacional.
+- `backend/migrations/multi/referencia-012-agenda_origem_aba.js` — Grava a aba de origem de cada item da agenda.
+- `backend/migrations/multi/referencia-014-create_leis_imobiliarias.js` — Cria o acervo de leis imobiliárias no banco de referência.
+- `backend/migrations/multi/referencia-015-leis_imobiliarias_estudo_cols.js` — Acrescenta colunas de estudo nas leis imobiliárias.
+- `backend/migrations/multi/referencia-016-leis_imobiliarias_chat_tables.js` — Cria as tabelas de conversa do estudo das leis imobiliárias.
+- `backend/migrations/multi/referencia-017-leis_imobiliarias_mapa_estudo.js` — Cria o mapa do que já foi estudado em cada lei.
+- `backend/migrations/multi/referencia-018-leis_imobiliarias_treinamentos.js` — Cria os treinamentos ligados às leis imobiliárias.
+- `backend/migrations/multi/referencia-019-leis_imobiliarias_treinamento_rascunhos.js` — Guarda rascunhos dos treinamentos de leis imobiliárias.
+- `backend/migrations/multi/referencia-020-leis_imobiliarias_treinamento_blocos.js` — Quebra o treinamento de leis imobiliárias em blocos.
+- `backend/migrations/multi/referencia-051-noticias.js` — Cria a tabela de notícias no banco de referência.
+- `backend/migrations/multi/referencia-052-noticias_estagio.js` — Acrescenta o estágio de publicação da notícia.
+- `backend/migrations/multi/referencia-053-indicadores-economicos.js` — Cria a tabela de indicadores econômicos.
+- `backend/migrations/multi/tenant-000-create-auth-tables.js` — Cria usuários, sessões e a limpeza de sessão expirada no tenant. O cabeçalho ainda cita Palavra com IA.
+- `backend/migrations/multi/tenant-002-criar_tabela_empresas.js` — Cria a tabela de empresas do tenant.
+- `backend/migrations/multi/tenant-007-trello_quadro.js` — Cria o quadro de cartões da execução no tenant.
+- `backend/migrations/multi/tenant-008-empresa_comentarios.js` — Cria os comentários por empresa.
+- `backend/migrations/multi/tenant-009-obrigacoes_regime.js` — Liga obrigações ao regime tributário da empresa.
+- `backend/migrations/multi/tenant-010-cartoes_limpos.js` — Ajusta os cartões do quadro para o formato limpo.
+- `backend/migrations/multi/tenant-011-fix_users_name_column.js` — Alarga o nome do usuário para texto no tenant.
+- `backend/migrations/multi/tenant-013-empresa_cps_snapshot.js` — Guarda o retrato do contrato de prestação de serviços da empresa.
+- `backend/migrations/multi/tenant-017-empresa_certificados.js` — Cria o armazenamento do certificado digital da empresa.
+- `backend/migrations/multi/tenant-021-openai_token_usage.js` — Registra o consumo de tokens da IA por uso.
+- `backend/migrations/multi/tenant-022-empresa_faturamento_notas.js` — Cria as notas de faturamento da empresa.
+- `backend/migrations/multi/tenant-023-faturamento_situacao.js` — Acrescenta a situação da nota de faturamento.
+- `backend/migrations/multi/tenant-024-empresa_apuracao_lp.js` — Cria a apuração do lucro presumido da empresa.
+- `backend/migrations/multi/tenant-025-empresa_obrigacao_entrega.js` — Registra a entrega de cada obrigação da empresa.
+- `backend/migrations/multi/tenant-026-empresa_pgdas_perfil.js` — Cria o perfil PGDAS da empresa.
+- `backend/migrations/multi/tenant-027-empresa_socios.js` — Cria o cadastro de sócios da empresa.
+- `backend/migrations/multi/tenant-028-esocial_prolabore.js` — Guarda o pró-labore usado no eSocial.
+- `backend/migrations/multi/tenant-029-faturamento_origem_pgdas.js` — Aceita nota de faturamento vinda do PGDAS.
+- `backend/migrations/multi/tenant-030-empresa_pgdas_transmissao.js` — Registra a transmissão do PGDAS da empresa.
+- `backend/migrations/multi/tenant-031-lp_entrega_auditoria.js` — Guarda a auditoria da entrega do lucro presumido.
+- `backend/migrations/multi/tenant-032-dctfweb_apuracao_lp.js` — Liga a DCTFWeb à apuração do lucro presumido.
+- `backend/migrations/multi/tenant-033-contabilidade.js` — Cria o plano, os lançamentos e os períodos contábeis do tenant.
+- `backend/migrations/multi/tenant-033-lp_auditoria_conteudo.js` — Guarda o conteúdo auditado da entrega do lucro presumido.
+- `backend/migrations/multi/tenant-034-contabilidade_integracao.js` — Indexa a origem da integração contábil para não duplicar lançamento.
+- `backend/migrations/multi/tenant-035-contabilidade_sped_oficial.js` — Grava o plano referencial SPED oficial.
+- `backend/migrations/multi/tenant-036-contabilidade_sped_lp.js` — Ajusta o plano SPED usado no lucro presumido.
+- `backend/migrations/multi/tenant-037-contabilidade_referencial_transitoria.js` — Acrescenta contas transitórias ao plano referencial.
+- `backend/migrations/multi/tenant-037-extrato_sugestao_auditoria.js` — Guarda a sugestão e a auditoria da classificação do extrato.
+- `backend/migrations/multi/tenant-038-descricao_simples.js` — Acrescenta a descrição simples nas contas do plano.
+- `backend/migrations/multi/tenant-039-esocial_pipeline.js` — Cria as tabelas do pipeline de eventos do eSocial.
+- `backend/migrations/multi/tenant-040-empresa_parcelamento.js` — Cria o controle de parcelamentos da empresa.
+- `backend/migrations/multi/tenant-041-escritorio_responsavel.js` — Cria o cadastro cifrado do escritório responsável no tenant.
+- `backend/migrations/multi/tenant-042-empresa_pgdas_receitas_opcao.js` — Guarda a opção de receitas usada no PGDAS.
+- `backend/migrations/multi/tenant-042-escritorio_responsavel_multitenant.js` — Ajusta o escritório responsável para o modelo de vários tenants.
+- `backend/migrations/multi/tenant-043-empresa_caixa_postal_leitura.js` — Registra a leitura da caixa postal da empresa.
+- `backend/migrations/multi/tenant-044-esocial_auditoria.js` — Cria a trilha de auditoria dos eventos do eSocial.
+- `backend/migrations/multi/tenant-045-esocial_dctfweb_folha.js` — Liga a DCTFWeb da folha aos eventos do eSocial.
+- `backend/migrations/multi/tenant-046-empresa_iss_aliquota.js` — Guarda a alíquota de ISS da empresa.
+- `backend/migrations/multi/tenant-047-serpro_consumo_e_cache.js` — Registra o consumo e o cache das consultas Serpro.
+- `backend/migrations/multi/tenant-048-notificacao_envios.js` — Registra os envios de notificação do tenant.
+- `backend/migrations/multi/tenant-049-empresa_reforma_config.js` — Cria a configuração da reforma tributária por empresa.
+- `backend/migrations/multi/tenant-050-serpro_auditoria_completa.js` — Guarda a auditoria completa das chamadas Serpro.
+- `backend/migrations/multi/tenant-054-consultor.js` — Cria conversas, mensagens e documentos do consultor no tenant.
+- `backend/migrations/multi/tenant-055-empresa_anexos.js` — Cria os anexos de arquivo da empresa.
+- `backend/migrations/multi/tenant-056-empresa_anexos_simples_manual.js` — Separa o anexo simples lançado à mão.
+- `backend/migrations/multi/tenant-057-empresa_faturamento_importacao.js` — Carimba a importação de faturamento por competência.
+- `backend/migrations/multi/tenant-058-serpro_consumo_origem.js` — Grava a origem de cada consumo Serpro.
+- `backend/migrations/multi/tenant-059-empresa_nfse_sync.js` — Controla a sincronização de NFS-e da empresa.
+- `backend/migrations/multi/tenant-060-consultor-cifrado.js` — Cifra o conteúdo das conversas do consultor.
+- `backend/migrations/multi/tenant-060-escritorio_contador_cifrado_cols.js` — Alarga as colunas do contador para caber o texto cifrado.
+- `backend/migrations/multi/tenant-060-faturamento_apenas_contabil.js` — Marca nota que entra só na contabilidade e fica fora da apuração.
+- `backend/migrations/multi/tenant-061-faturamento_origem_adn.js` — Aceita nota de faturamento vinda do ADN.
+- `backend/migrations/multi/tenant-062-cartoes_nota.js` — Acrescenta nota livre no cartão do quadro.
+- `backend/migrations/multi/tenant-063-empresa_pgdas_folha_anterior.js` — Guarda a folha do mês anterior usada no PGDAS.
+- `backend/migrations/multi/tenant-064-serpro_consumo_cifra.js` — Cifra o detalhe gravado do consumo Serpro.
+- `backend/migrations/multi/tenant-065-serpro_consumo_ambiente.js` — Separa o consumo Serpro por ambiente.
+- `backend/migrations/multi/tenant-066-consultor_plano_memoria.js` — Guarda o plano e a memória da conversa do consultor.
+- `backend/migrations/multi/tenant-067-esocial_log_soappost.js` — Registra o log do envio SOAP do eSocial.
+- `backend/migrations/multi/tenant-068-escritorio_identidade_sem_serpro.js` — Permite a identidade do escritório sem consulta Serpro.
+- `backend/migrations/multi/tenant-069-marca-escritorio.js` — Adiciona marca, cores, PIX, foro e logo do escritório usados nos PDFs.
+- `backend/migrations/multi/tenant-070-empresa_socios_cifrado_cols.js` — Alarga nome, CPF e NIS do sócio para caber o texto cifrado.
+- `backend/migrations/multi/tenant-071-faturamento_origem_nfe.js` — Aceita nota de faturamento com origem NF-e ou NFC-e.
+- `backend/migrations/multi/tenant-072-reforma_perc_b2b_manual.js` — Permite o contador fixar o percentual B2B da reforma à mão.
+- `backend/migrations/multi/tenant-073-faturamento_sentido.js` — Separa nota emitida de nota tomada no faturamento.
+- `backend/migrations/multi/tenant-074-faturamento_origem_sat.js` — Aceita cupom CF-e SAT como origem do faturamento.
+- `backend/migrations/multi/tenant-075-reforma_mes_referencia.js` — Guarda o mês de referência escolhido pelo contador na reforma.
+- `backend/migrations/multi/tenant-076-faturamento_valor_receita.js` — Separa o valor de receita bruta do valor documentado da nota.
+- `backend/migrations/multi/tenant-077-empresa_numero.js` — Guarda o número interno da pasta da empresa no escritório.
+- `backend/migrations/multi/tenant-078-cnpj_consulta_cache.js` — Cacheia consulta de CNPJ usada na reforma.
+- `backend/migrations/multi/tenant-079-faturamento_import_log.js` — Registra cada sessão e cada arquivo da importação de faturamento.
+- `backend/migrations/multi/tenant-080-sieg_integracao.js` — Cria a chave do cofre SIEG e o controle das janelas já varridas.
+- `backend/migrations/multi/tenant-081-fat_import_chave60.js` — Alarga a chave de acesso no log de importação para caber NFS-e.
+- `backend/migrations/multi/tenant-082-pagamento_metodo.js` — Grava se o escritório recebe por PIX, boleto ou cartão.
+- `backend/migrations/multi/tenant-083-pagamento_metodo_cartao.js` — Inclui cartão entre os métodos de recebimento do escritório.
+- `backend/migrations/multi/tenant-084-sieg_audit_passo.js` — Grava cada passo da consulta e da importação SIEG.
+- `backend/migrations/multi/tenant-085-classificacao_produtos.js` — Cria a base de NCM, a ST por UF e os lotes de classificação de produtos.
+- `backend/migrations/multi/tenant-086-classificacao_lote_titulo.js` — Acrescenta o título amigável do lote de classificação.
+- `backend/migrations/multi/tenant-087-contabilidade_plano_079.js` — Recarrega o plano referencial a partir do JSON, sem apagar o plano da empresa.
+- `backend/migrations/multi/tenant-088-extrato_ia_auditoria.js` — Guarda modelo, justificativa e dúvida da classificação do extrato por IA.
+- `backend/migrations/multi/tenant-089-motor_contabil_profissional_sn_lp.js` — Cria lotes, títulos, estoque, CMV, bens e fechamento da escrituração de Simples e lucro presumido.
+- `backend/migrations/multi/tenant-090-reconstrucao_gerencial_ofx.js` — Separa a classificação gerencial do movimento bruto do extrato OFX.
+- `backend/migrations/multi/tenant-094-reforma-auditoria-resumo-cache.js` — Cacheia o resumo da auditoria da reforma por empresa e janela.
+- `backend/migrations/multi/tenant-095-comunicados.js` — Cria modelos, versões e PDFs da central de comunicados no tenant.
+- `backend/migrations/multi/tenant-096-contabilidade-origem-ativa-unica.js` — Garante uma versão ativa por origem de lançamento e preserva o estornado.
+- `backend/migrations/multi/tenant-097-reforma-documento-v3-job.js` — Cria a fila persistente do documento da reforma.
+- `backend/migrations/multi/tenant-098-empresa_modulos_implementacao.js` — Bloqueia por padrão os módulos sensíveis até a implementação da empresa.
+- `backend/migrations/multi/tenant-099-empresa-pessoa-fisica.js` — Permite contratante pessoa física com CPF e CEI ou CAEPF.
+- `backend/migrations/multi/tenant-100-cps-crc-organizacao.js` — Separa o CRC da organização do CRC do responsável técnico.
+- `backend/migrations/multi/tenant-101-status-cliente.js` — Grava se o cliente da carteira está ativo, inativo ou inadimplente.
+- `backend/migrations/multi/tenant-102-faturamento-impacto.js` — Aplica o schema do impacto documental no faturamento.
+- `backend/migrations/multi/tenant-103-importador-fiscal-v2-staging.js` — Cria as tabelas de espera do importador fiscal.
+- `backend/migrations/multi/tenant-104-contabilidade-despesas-fixas.js` — Cria as despesas fixas recorrentes da contabilidade.
+- `backend/migrations/multi/tenant-105-esocial-sem-movimento.js` — Impede duplicar o evento de sem movimento do eSocial na mesma competência.
+- `backend/migrations/multi/tenant-106-faturamento-revisao-xml.js` — Guarda a revisão das notas de XML antes de gravar o faturamento.
+- `backend/migrations/multi/tenant-107-cnpj-tech-simulador.js` — Guarda o questionário cifrado do simulador de CNPJ técnico da pessoa física.
+- `backend/migrations/multi/tenant-108-esocial-historico-folha.js` — Guarda o histórico de folha baixado do eSocial, o progresso e a cota diária.
+- `backend/migrations/multi/tenant-108-financeiro-contas-receber.js` — Cria a configuração de mensalidade e os recebíveis do escritório.
+- `backend/migrations/multi/tenant-109-financeiro-contas-pagar.js` — Cria as despesas e as baixas do contas a pagar do escritório.
+- `backend/migrations/multi/tenant-110-financeiro-recebivel-avulso.js` — Permite recebível avulso sem empresa cadastrada na carteira.
+- `backend/migrations/multi/tenant-111-sieg-lote.js` — Guarda no servidor a fila do lote de importação SIEG.
+- `backend/nodemon.json` — Diz ao nodemon quais pastas do backend observar e quais ignorar.
+- `backend/nucleo/consultor/catalogo-documentos.js` — Gera os PDFs e as planilhas que o consultor pode entregar na conversa.
+- `backend/nucleo/consultor/consultor-maestro-log.js` — Escreve o log didático de cada turno do consultor.
+- `backend/nucleo/consultor/contexto-conversa.js` — Junta a pergunta curta ao contexto recente para o roteamento do consultor.
+- `backend/nucleo/consultor/data-referencia.js` — Calcula a data de hoje e a competência de rotina no fuso de São Paulo.
+
+### Servidor — bloco 07-B
+
+- `backend/nucleo/consultor/estudo-livre-normalizar.js` — Implementa estudo-livre-normalizar no núcleo do consultor.
+- `backend/nucleo/consultor/formato-consultor.js` — Implementa formato-consultor no núcleo do consultor.
+- `backend/nucleo/consultor/intencao-documento.js` — Implementa intencao-documento no núcleo do consultor.
+- `backend/nucleo/consultor/mensagem-social.js` — Implementa mensagem-social no núcleo do consultor.
+- `backend/nucleo/consultor/pesquisa-consultiva.js` — Implementa pesquisa-consultiva no núcleo do consultor.
+- `backend/nucleo/consultor/plano-consultor.js` — Implementa plano-consultor no núcleo do consultor.
+- `backend/nucleo/consultor/prompt-enxuto.js` — Implementa prompt-enxuto no núcleo do consultor.
+- `backend/nucleo/consultor/roteamento-ferramentas.js` — Implementa roteamento-ferramentas no núcleo do consultor.
+- `backend/nucleo/consultor/sanitiza-andaime.js` — Implementa sanitiza-andaime no núcleo do consultor.
+- `backend/nucleo/consultor/validar-documento-template.js` — Implementa validar-documento-template no núcleo do consultor.
+- `backend/nucleo/entitlements/catalogo.js` — Define catalogo no catálogo de módulos e permissões.
+- `backend/nucleo/entitlements/modulos.js` — Define modulos no catálogo de módulos e permissões.
+- `backend/nucleo/ia/cliente-ia-interno.js` — Implementa cliente-ia-interno na integração de inteligência artificial.
+- `backend/nucleo/ia/cliente-ia.js` — Implementa cliente-ia na integração de inteligência artificial.
+- `backend/nucleo/ia/cliente-openai.js` — Implementa cliente-openai na integração de inteligência artificial.
+- `backend/nucleo/ia/consultor-compactacao.js` — Implementa consultor-compactacao na integração de inteligência artificial.
+- `backend/nucleo/ia/ferramentas.js` — Implementa ferramentas na integração de inteligência artificial.
+- `backend/nucleo/ia/modelos-api.js` — Implementa modelos-api na integração de inteligência artificial.
+- `backend/nucleo/ia/modelos-consultor.js` — Implementa modelos-consultor na integração de inteligência artificial.
+- `backend/nucleo/ia/modelos-disponiveis.js` — Implementa modelos-disponiveis na integração de inteligência artificial.
+- `backend/nucleo/ia/modelos-openai-api.js` — Implementa modelos-openai-api na integração de inteligência artificial.
+- `backend/nucleo/ia/registro-conversa.js` — Implementa registro-conversa na integração de inteligência artificial.
+- `backend/nucleo/seguranca/arquivo-seguro.js` — Implementa arquivo-seguro no núcleo de segurança.
+- `backend/nucleo/seguranca/demo-origem-cookie.js` — Implementa demo-origem-cookie no núcleo de segurança.
+- `backend/nucleo/seguranca/email-autorizado.js` — Implementa email-autorizado no núcleo de segurança.
+- `backend/nucleo/seguranca/ip-allowlist.js` — Implementa ip-allowlist no núcleo de segurança.
+- `backend/nucleo/seguranca/login-tenant-por-email.js` — Implementa login-tenant-por-email no núcleo de segurança.
+- `backend/nucleo/seguranca/segredos.js` — Implementa segredos no núcleo de segurança.
+- `backend/nucleo/ambiente/compartimento-simulado.js` — Separa os dados do Simulado dos de Produção. No mesmo banco do escritório, o schema `simulado` guarda cópias das tabelas de entrega e de governo (PGDAS-D, apurações e entregas, eSocial, consumo e cache Serpro, Caixa postal, jobs da Reforma). Com o Ambiente em Simulado, a conexão do escritório lê e grava primeiro nessas cópias; cadastros, notas, faturamento e contabilidade ficam compartilhados. Os arquivos vão para a subpasta `simulado/` de cada módulo. Se o compartimento falhar, a requisição para com erro 503 e nunca cai nos dados de Produção.
+- `backend/nucleo/ambiente/simulacao.js` — Chave única Simulado/Produção do escritório (campo Ambiente em Configuração do escritório). Serpro, eSocial e emissão de NFS-e perguntam aqui; em Simulado, recusa qualquer envio real ao governo.
+- `backend/nucleo/serpro/resolver-serpro-config.js` — Implementa resolver-serpro-config na configuração do Serpro por tenant.
+- `backend/nucleo/tenant/demo-certificado.js` — Implementa demo-certificado na resolução e proteção do tenant.
+- `backend/nucleo/tenant/demo-guard.js` — Implementa demo-guard na resolução e proteção do tenant.
+- `backend/nucleo/tenant/demo-periodo.js` — Implementa demo-periodo na resolução e proteção do tenant.
+- `backend/nucleo/tenant/demo-tenant.js` — Implementa demo-tenant na resolução e proteção do tenant.
+- `backend/nucleo/tenant/resolver-tenant.js` — Implementa resolver-tenant na resolução e proteção do tenant.
+- `backend/nucleo/tenant/tenant-context.js` — Implementa tenant-context na resolução e proteção do tenant.
+- `backend/package-lock.json` — Trava as versões das dependências do backend.
+- `backend/package.json` — Declara scripts e dependências do backend.
+- `backend/routes/agenda.routes.js` — Define as rotas HTTP de agenda.routes.
+- `backend/routes/auditoria-fiscal.routes.js` — Define as rotas HTTP de auditoria-fiscal.routes.
+- `backend/routes/auth.routes.js` — Define as rotas HTTP de auth.routes.
+- `backend/routes/carta-migracao.routes.js` — Define as rotas HTTP de carta-migracao.routes.
+- `backend/routes/classificacao-produtos.routes.js` — Define as rotas HTTP de classificacao-produtos.routes.
+- `backend/routes/cnae.routes.js` — Define as rotas HTTP de cnae.routes.
+- `backend/routes/comunicados.routes.js` — Define as rotas HTTP de comunicados.routes.
+- `backend/routes/consultor.routes.js` — Define as rotas HTTP de consultor.routes.
+- `backend/routes/contabilidade.routes.js` — Define as rotas HTTP de contabilidade.routes.
+- `backend/routes/cps.routes.js` — Define as rotas HTTP de cps.routes.
+- `backend/routes/distrato.routes.js` — Define as rotas HTTP de distrato.routes.
+- `backend/routes/empresas.routes.js` — Define as rotas HTTP de empresas.routes.
+- `backend/routes/escritorio.routes.js` — Define as rotas HTTP de escritorio.routes.
+- `backend/routes/esocial.routes.js` — Define as rotas HTTP de esocial.routes.
+- `backend/routes/financeiro.routes.js` — Define as rotas HTTP de financeiro.routes.
+- `backend/routes/fiscal-auditoria.routes.js` — Define as rotas HTTP de fiscal-auditoria.routes.
+- `backend/routes/fiscal.routes.js` — Define as rotas HTTP de fiscal.routes.
+- `backend/routes/index.js` — Define as rotas HTTP de index.
+- `backend/routes/leis.routes.js` — Define as rotas HTTP de leis.routes.
+- `backend/routes/leitor-lei.routes.js` — Define as rotas HTTP de leitor-lei.routes.
+- `backend/routes/noticias.routes.js` — Define as rotas HTTP de noticias.routes.
+- `backend/routes/notificacoes.routes.js` — Define as rotas HTTP de notificacoes.routes.
+- `backend/routes/pipeline.routes.js` — Define as rotas HTTP de pipeline.routes.
+- `backend/routes/quadro.routes.js` — Define as rotas HTTP de quadro.routes.
+- `backend/routes/receita.routes.js` — Define as rotas HTTP de receita.routes.
+- `backend/routes/reforma.routes.js` — Define as rotas HTTP de reforma.routes.
+- `backend/routes/reformamei.routes.js` — Define as rotas HTTP de reformamei.routes.
+- `backend/routes/telegram.routes.js` — Define as rotas HTTP de telegram.routes.
+- `backend/routes/tenant.routes.js` — Define as rotas HTTP de tenant.routes.
+- `backend/scripts/aplicar-migration-consultor.js` — Script operacional aplicar-migration-consultor do backend.
+- `backend/scripts/criar-casca-multi-tenant.js` — Script operacional criar-casca-multi-tenant do backend.
+- `backend/scripts/fetch-agenda-oficial.js` — Baixa documentação pública para a base local.
+- `backend/scripts/fetch-esocial-docs.js` — Baixa documentação pública para a base local.
+- `backend/scripts/fetch-nfse-docs.js` — Baixa documentação pública para a base local.
+- `backend/scripts/fetch-pgdas-manual.js` — Baixa documentação pública para a base local.
+- `backend/scripts/fetch-serpro-docs.js` — Baixa documentação pública para a base local.
+- `backend/scripts/job-agenda-mensal.js` — Script operacional job-agenda-mensal do backend.
+- `backend/scripts/legal/fetch-legal-content.js` — Baixa documentação pública para a base local.
+- `backend/scripts/legal/populate-matrix.js` — Script operacional populate-matrix do backend.
+- `backend/scripts/lib/migracao-storage.js` — Biblioteca compartilhada pelos scripts de migração e provisionamento.
+- `backend/scripts/lib/migracao-tenant-tabelas.js` — Biblioteca compartilhada pelos scripts de migração e provisionamento.
+- `backend/scripts/lib/migration-manifest.js` — Biblioteca compartilhada pelos scripts de migração e provisionamento.
+- `backend/scripts/lib/migration-runner.js` — Biblioteca compartilhada pelos scripts de migração e provisionamento.
+- `backend/scripts/lib/provisioning.js` — Biblioteca compartilhada pelos scripts de migração e provisionamento.
+- `backend/scripts/popular-base-juridica.js` — Popula a base local de referência.
+- `backend/scripts/popular-cnae-ibge.js` — Popula a base local de referência.
+- `backend/scripts/popular-cnae-simples.js` — Popula a base local de referência.
+- `backend/scripts/popular-leis-imobiliarias.js` — Popula a base local de referência.
+- `backend/scripts/popular-referencia-standalone.js` — Popula a base local de referência.
+- `backend/scripts/popular-referencia.sh` — Popula a base local de referência.
+- `backend/scripts/popular-texto-leis.js` — Popula a base local de referência.
+- `backend/scripts/provisionar-escritorio.js` — Script operacional provisionar-escritorio do backend.
+
+### Servidor — bloco 07-C
+
+- `backend/scripts/seed-ncm-base.js` — Seed ncm_base a partir do dump portado.
+- `backend/scripts/seed-obrigacoes-regime.js` — Seed: popula obrigacoes_regime a partir dos JSONs em data/regimes/.
+- `backend/scripts/seed-st-sp.js` — Seed st_uf_base SP a partir da planilha CONFAZ (Op. Interna = S).
+- `backend/scripts/seed-st-uf.js` — Seed st_uf_base a partir de st_<uf>_cests.json (espelho de seed-st-sp.js).
+- `backend/scripts/seguranca/criar-secrets-file.js` — Gera secrets.json com chaves mestras novas (openssl rand).
+- `backend/scripts/seguranca/importar-secrets-do-env.js` — Migra segredos do .env atual para secrets.json (uma vez, manual).
+- `backend/scripts/seguranca/recifrar-hkdf.js` — Re-cifra dados legados (PBKDF2) → v2 (HKDF) nas tabelas quentes das empresas.
+- `backend/scripts/seguranca/revogar-segredos.js` — Revogação de emergência — APENAS manual pelo dono.
+- `backend/scripts/seguranca/template.secrets.json.example` — Modelo vazio do arquivo externo de segredos.
+- `backend/scripts/seguranca/validar-segredos.js` — Boot check de segredos: arquivo legível, chaves obrigatórias, round-trip encrypt/decrypt.
+- `backend/scripts/setup-multi-tenant.js` — PASSO 1 (legado) — redireciona para a casca pura.
+- `backend/server.js` — Entrada do servidor: carrega a aplicação e inicia a escuta.
+- `backend/services/agenda.service.js` — Service: agenda tributária (ato declaratório + obrigações mensais).
+- `backend/services/apple-auth.service.js` — 🍎 APPLE SIGN-IN SERVICE
+- `backend/services/auth.service.js` — 🔐 AUTH SERVICE
+- `backend/services/carta-migracao.service.js` — Carta modelo: cliente solicita documentação ao contador anterior, com envio/cópia para o e-mail do escritório.
+- `backend/services/cartaoComentarios.service.js` — Serviço: Comentários por cartão (funciona com cartões empresa e cartões vazios).
+- `backend/services/cnae-anexo-simples.service.js` — CNAE → Anexo do Simples — fonte: cnae_simples_completo.json
+- `backend/services/cnae.service.js` — Serviço de pesquisa CNAE (Classificação Nacional de Atividades Econômicas).
+- `backend/services/cnpja.service.js` — Cliente CNPJá (API comercial) — consulta CNPJ com cache ou tempo real.
+- `backend/services/comentarios.service.js` — Serviço: Comentários/notas por empresa.
+- `backend/services/consultor-auditoria.service.js` — Auditoria fiscal para o Consultor — mesma fonte do painel Auditoria e do digest Telegram.
+- `backend/services/consultor-cnae.service.js` — Consulta CNAE para o Consultor IA: busca no catálogo do IBGE + sinônimos de profissão.
+- `backend/services/consultor-contexto.service.js` — Gerenciamento de contexto do Consultor ? estilo Claude Code / Cursor.
+- `backend/services/consultor-conversas.service.js` — Sessões do Consultor — CRUD no banco do tenant (estilo Claude Code).
+- `backend/services/consultor-documento-carteira-html.js` — HTML da simulacao de honorarios da carteira (Consultor Fase 7).
+- `backend/services/consultor-documento-estudo-html.js` — PDF de estudo livre — conteúdo JSON estruturado pelo Consultor (Fase 7B).
+- `backend/services/consultor-documento-estudo-xlsx.js` — Planilha XLSX do estudo livre (mesmo JSON do gerar_estudo).
+- `backend/services/consultor-documento.service.js` — Persistencia e download de documentos gerados pelo Consultor (Fase 7).
+- `backend/services/consultor-memoria.service.js` — Memória do escritório — preferências persistentes por tenant.
+- `backend/services/consultor-uso.service.js` — Consumo do Consultor — acumula uso (tokens/buscas) por escritorio e por modelo.
+- `backend/services/consultor.service.js` — Serviço do Consultor — persona + prompt + roda o loop agêntico com ferramentas.
+- `backend/services/cotacoes.service.js` — Consulta e normaliza cotações usadas pelo sistema.
+- `backend/services/dashboard-agenda.service.js` — Dashboard — agenda Receita (aba Declarações) agrupada por regime.
+- `backend/services/distrato.service.js` — Distrato de prestação de serviços contábeis — apenas CONTRATANTE (empresa) e CONTRATADO (contador anterior).
+- `backend/services/empresa-anexos.service.js` — Servio: anexos gerais por empresa (documentao complementar ao cadastro).
+- `backend/services/empresa-lote.service.js` — Cadastro em lote a partir da "Relação de Empresas" (PDF do escritório).
+- `backend/services/empresa-modulos-implementacao.service.js` — Persiste e consulta o estado de implementação dos módulos por empresa.
+- `backend/services/empresa-parcelamento.service.js` — Parcelamentos tributários por empresa — cadastro na Configuração + regra da auditoria.
+- `backend/services/empresa-socios.service.js` — Serviço: sócios da empresa com dados e-Social (pró-labore).
+- `backend/services/empresas.service.js` — Serviço: cadastro de empresas (persistência no PostgreSQL).
+- `backend/services/google-auth.service.js` — 🔐 GOOGLE OAUTH SERVICE
+- `backend/services/ia/ia-provider.service.js` — IA Provider Service
+- `backend/services/ia/knowledge-base.service.js` — Knowledge Base Service
+- `backend/services/ia/prompt-formatter.service.js` — Prompt Formatter Service
+- `backend/services/indicadores-economicos.service.js` — Consulta, normaliza e consolida indicadores econômicos oficiais.
+- `backend/services/noticias.service.js` — Notícias do ramo contábil/tributário — coleta dos sites oficiais (gov.br) e guarda no banco.
+- `backend/services/notificacoes.service.js` — Notificações — digest de obrigações via Telegram (adaptado do Nexo Automação Contábil).
+- `backend/services/obrigacoes.service.js` — Serviço: obrigações acessórias por regime.
+- `backend/services/openai-usage.service.js` — Registro de uso OpenAI (estimativa de custo alinhada à tabela de preços do projeto)
+- `backend/services/pdf-texto.service.js` — Extração de texto de PDF — camadas: pdf-parse → pdftotext → OCR (tesseract).
+- `backend/services/quadro.service.js` — Serviço: Quadro Kanban (quadros, cartões, etiquetas).
+- `backend/services/receita.service.js` — Serviço de integração com dados da Receita Federal.
+- `backend/services/telegram-config.service.js` — Configuração Telegram por escritório (token) e por usuário (chat_id + opt-ins).
+- `backend/services/telegram.service.js` — Telegram — envio via Bot API (adaptado do Nexo Automação Contábil).
+- `backend/services/tenant-public.service.js` — Dados públicos do tenant (header, Consultor, título) — multi-tenant.
+- `backend/servicos/classificacao/cbenefSp.js` — cBenef SP — tabela SEFAZ-SP × CST (port de classificacaoncm/cbenefSpBase).
+- `backend/servicos/classificacao/cestBase.js` — Fonte da verdade local — CEST (Convênio ICMS 142/2018).
+- `backend/servicos/classificacao/cestSugestao.js` — Sugestão de CEST por descrição.
+- `backend/servicos/classificacao/csosnSimples.js` — CSOSN — Código de Situação da Operação no Simples Nacional.
+- `backend/servicos/classificacao/cstIcmsResidual.js` — CST ICMS residual — Ajuste SINIEF Tabela B (tributação ICMS).
+- `backend/servicos/classificacao/exportParaCliente.js` — Export "Para cliente" — devolve no formato da planilha que o cliente mandou,
+- `backend/servicos/classificacao/exportPlanilhaAtual.js` — Export "Planilha atual" — espelho do de-para na tela
+- `backend/servicos/classificacao/loteArquivo.js` — Guarda o arquivo original do upload em disco (para export "Para cliente").
+- `backend/servicos/classificacao/motor.js` — Motor de Classificação de Produtos.
+- `backend/servicos/classificacao/ncmAuditoria.js` — Descrição NCM + auditoria produto×NCM.
+- `backend/servicos/classificacao/ncmSugestao.js` — Sugestão de NCM pelo nome do produto.
+- `backend/servicos/classificacao/planilhaParse.js` — Parse planilha do cliente → linhas { descricao, ncmBruto, ncm, codigoItem, extras }.
+- `backend/servicos/classificacao/ricmsSpAnexoI.js` — RICMS/SP Anexo I — isenções (CST 40 / CSOSN 400) com amparo objetivo.
+- `backend/servicos/classificacao/ricmsSpArt33.js` — RICMS/SP Anexo II art. 33 — redução de BC (carga 12%) em saída interna
+- `backend/servicos/classificacao/ricmsSpArt39.js` — RICMS/SP Anexo II art. 39 — redução de BC (carga 12%) em saídas internas
+- `backend/servicos/classificacao/ricmsSpArt55.js` — RICMS/SP Anexo II art. 55 — redução de BC (carga 7%) em saída interna
+- `backend/servicos/classificacao/ricmsSpArt61.js` — RICMS/SP Anexo II art. 61 — redução de BC em saídas internas de
+- `backend/storage/.gitkeep` — Mantém no Git a pasta vazia de storage local.
+- `backend/utils/auditoria-pdf-seguro.js` — Validação de segurança do PDF na auditoria fiscal (upload manual).
+- `backend/utils/calcLucroPresumido.js` — Cálculo Lucro Presumido (backend).
+- `backend/utils/carteiraEscritorio.js` — Carteira compartilhada do escritório.
+- `backend/utils/cfeSatXmlParse.js` — Parser de CF-e SAT (modelo 59) — cupom fiscal eletrônico (varejo / comércio).
+- `backend/utils/cpfResponsavel.js` — CPF do responsável pela declaração MIT — extrai do QSA (sócio principal).
+- `backend/utils/dctfXmlParse.js` — Códigos de receita previdenciários (e-Social / INSS) na DCTFWeb v3.
+- `backend/utils/dctfXmlSign.js` — Assina XML DCTFWeb (elemento ConteudoDeclaracao) com certificado A1 da empresa.
+- `backend/utils/defisCalculo.js` — Monta rascunho DEFIS conforme manual PGDAS-D/DEFIS (RFB) e LC 123/2006 art. 14.
+- `backend/utils/defisContabilidade.js` — Totais contábeis para autopreenchimento DEFIS (DRE / lançamentos).
+- `backend/utils/defisPayload.js` — Normaliza rascunho/payload DEFIS para TRANSDECLARACAO141 (Serpro).
+- `backend/utils/efdContribuicoesLp.js` — EFD-Contribuições — LP cumulativo · layout Domínio (F550 consolidado + blocos A/I fechados).
+- `backend/utils/empresa-sandbox.js` — Identifica empresas-modelo SANDBOX (MOCK SN/LP, trial, CNPJ fictício Serpro).
+- `backend/utils/encryptFields.js` — Campos sensíveis por tabela: criptografar ao salvar e descriptografar ao ler.
+- `backend/utils/encryption.js` — Criptografia de dados sensíveis (AES-256-GCM).
+- `backend/utils/faturamentoImportSeguranca.js` — Validação de conteúdo/nome no import de faturamento (XML/TXT).
+- `backend/utils/logger.js` — Logger padronizado — todos os logs entre separadores
+- `backend/utils/logoFaixaPng.js` — Prepara o logo para a faixa do comprovante sem alterar o arquivo oficial.
+- `backend/utils/mapear-receita-empresa.js` — Mapeia resposta da BrasilAPI (Receita) para payload de empresas.service.criar.
+- `backend/utils/mitLpJson.js` — Monta JSON de importação MIT — layout oficial Serpro/RFB (Leiaute 1.0 retificado).
+- `backend/utils/mtlsAgentFromPfx.js` — Agente mTLS a partir de PFX ICP-Brasil (OpenSSL — Node nativo não lê PKCS12 legacy).
+- `backend/utils/nfeMercadoriaXmlParse.js` — Parser de NF-e (mod. 55) e NFC-e (mod. 65) — mercadoria / comércio.
+- `backend/utils/nfseOsascoCsvParse.js` — Parser — exportação CSV NFS-e (Prefeitura de Osasco).
+- `backend/utils/nfseSpCsvParse.js` — O export da Prefeitura de São Paulo usa ponto e vírgula e não envolve
+- `backend/utils/nfseSpTxtParse.js` — Parser — exportação TXT NFS-e emitidas (Prefeitura de São Paulo).
+- `backend/utils/nfseXmlParse.js` — Parser tolerante de XML NFS-e (Nacional v1.x + ABRASF/SIGISS + Prefeitura Ubatuba/nfeubatuba).
+- `backend/utils/nomeArquivoFiscal.js` — Padrão de nomes de arquivo para downloads e storage:
+- `backend/utils/ofxParse.js` — Parser OFX genérico (SGML/XML) — extrato bancário.
+- `backend/utils/pfxParse.js` — Extrai metadados de um arquivo .pfx/.p12 (validação de senha e CNPJ).
+- `backend/utils/pgdasAtividadesDominio.js` — Domínio oficial idAtividade PGDASD — Serpro Integra Contador.
+- `backend/utils/pgdasClassificacaoServico.js` — Classificação genérica serviço NFS-e → LC 116 → item Manual PGDAS-D.
+- `backend/utils/pgdasContextoNotas.js` — Monta contexto completo de notas fiscais para consultor PGDAS (IA).
+- `backend/utils/pgdasDeclaracaoPayload.js` — Monta payload TRANSDECLARACAO11 (PGDAS-D) conforme documentação Serpro.
+- `backend/utils/pgdasFolhaAnterior.js` — Folha de salários do PGDAS-D.
+- `backend/utils/pgdasMemoriaCalculo.js` — Memória de cálculo PGDAS — RBT12, faixa e tabela do Simples Nacional.
+- `backend/utils/pgdasReceitaParser.js` — Extrai receita bruta de texto de declaração/extrato PGDAS-D (PDF → texto).
+- `backend/utils/pgdasReceitasOpcao.js` — Receitas brutas anteriores à opção pelo Simples + janela RBT12 (12 meses antes do PA).
+- `backend/utils/regimeTributario.js` — Helpers de regime tributário (sem dependência de services — evita circular require).
+- `backend/utils/resolveDb.js` — Resolve pool do tenant: request (dbPool) ou fallback dev (migrations/scripts).
+- `backend/utils/sanitize.js` — 🧹 SANITIZAÇÃO DE DADOS
+- `backend/utils/serproRequestContext.js` — Contexto Serpro por requisição (escritório do usuário logado).
+- `backend/utils/storage-paths.js` — Paths de storage fiscal — sempre relativos ao root do módulo.
+- `backend/utils/tabelasSimplesNacional.js` — Tabelas Simples Nacional (Resolução CGSN 140/2018).
+- `backend/utils/xmlFiscalClassificar.js` — Classifica XML fiscal: NFS-e × NF-e/NFC-e e emitida × tomada (pelo CNPJ da empresa).
+- `backend/utils/xmlFiscalModelosExtras.js` — Detectores de DF-e / auxiliares que NÃO entram no faturamento de venda típico
+- `backend/workers/reforma-documento-v3.worker.js` — Worker que gera o documento V3 da Reforma em processo isolado.
+
+### Servidor — módulos bloco 03-B
+
+- `backend/modulos/importador-fiscal-v2/conectores/sieg/fatiar-janelas.js` — Implementa ou valida a importação SIEG correspondente a fatiar-janelas.js.
+- `backend/modulos/importador-fiscal-v2/conectores/sieg/montar-manifesto.js` — Implementa ou valida a importação SIEG correspondente a montar-manifesto.js.
+- `backend/modulos/importador-fiscal-v2/conectores/sieg/retry.js` — Implementa ou valida a importação SIEG correspondente a retry.js.
+- `backend/modulos/importador-fiscal-v2/conectores/sieg/transporte-http.js` — Implementa ou valida a importação SIEG correspondente a transporte-http.js.
+- `backend/modulos/importador-fiscal-v2/consolidar/consolidar-identidades.js` — Implementa a etapa consolidar-identidades.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/consolidar/formar-identidades.js` — Implementa a etapa formar-identidades.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/consolidar/reconciliar-representacoes.js` — Implementa a etapa reconciliar-representacoes.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/contratos/arquivo-identificado.js` — Define e valida o contrato interno arquivo-identificado.js do importador fiscal.
+- `backend/modulos/importador-fiscal-v2/contratos/arquivo-recebido.js` — Define e valida o contrato interno arquivo-recebido.js do importador fiscal.
+- `backend/modulos/importador-fiscal-v2/contratos/comum.js` — Define e valida o contrato interno comum.js do importador fiscal.
+- `backend/modulos/importador-fiscal-v2/contratos/divergencia-sombra.js` — Define e valida o contrato interno divergencia-sombra.js do importador fiscal.
+- `backend/modulos/importador-fiscal-v2/contratos/documento-fiscal.js` — Define e valida o contrato interno documento-fiscal.js do importador fiscal.
+- `backend/modulos/importador-fiscal-v2/contratos/estado-documento.js` — Define e valida o contrato interno estado-documento.js do importador fiscal.
+- `backend/modulos/importador-fiscal-v2/contratos/evento-fiscal.js` — Define e valida o contrato interno evento-fiscal.js do importador fiscal.
+- `backend/modulos/importador-fiscal-v2/contratos/grupo-identidade.js` — Define e valida o contrato interno grupo-identidade.js do importador fiscal.
+- `backend/modulos/importador-fiscal-v2/contratos/lote-staging.js` — Define e valida o contrato interno lote-staging.js do importador fiscal.
+- `backend/modulos/importador-fiscal-v2/contratos/manifesto-estados.js` — Define e valida o contrato interno manifesto-estados.js do importador fiscal.
+- `backend/modulos/importador-fiscal-v2/contratos/manifesto-identidades.js` — Define e valida o contrato interno manifesto-identidades.js do importador fiscal.
+- `backend/modulos/importador-fiscal-v2/contratos/manifesto-identificacao.js` — Define e valida o contrato interno manifesto-identificacao.js do importador fiscal.
+- `backend/modulos/importador-fiscal-v2/contratos/manifesto-normalizacao.js` — Define e valida o contrato interno manifesto-normalizacao.js do importador fiscal.
+- `backend/modulos/importador-fiscal-v2/contratos/manifesto-observacoes-legado.js` — Define e valida o contrato interno manifesto-observacoes-legado.js do importador fiscal.
+- `backend/modulos/importador-fiscal-v2/contratos/manifesto-projecoes.js` — Define e valida o contrato interno manifesto-projecoes.js do importador fiscal.
+- `backend/modulos/importador-fiscal-v2/contratos/manifesto-recebimento.js` — Define e valida o contrato interno manifesto-recebimento.js do importador fiscal.
+- `backend/modulos/importador-fiscal-v2/contratos/observacao-legado.js` — Define e valida o contrato interno observacao-legado.js do importador fiscal.
+- `backend/modulos/importador-fiscal-v2/contratos/projecao-faturamento.js` — Define e valida o contrato interno projecao-faturamento.js do importador fiscal.
+- `backend/modulos/importador-fiscal-v2/contratos/recibo-promocao.js` — Define e valida o contrato interno recibo-promocao.js do importador fiscal.
+- `backend/modulos/importador-fiscal-v2/contratos/relatorio-sombra.js` — Define e valida o contrato interno relatorio-sombra.js do importador fiscal.
+- `backend/modulos/importador-fiscal-v2/estados/consolidar-eventos.js` — Implementa a etapa consolidar-eventos.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/estados/resolver-estados.js` — Implementa a etapa resolver-estados.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/identificar/identificar-manifesto.js` — Implementa a etapa identificar-manifesto.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/identificar/identificar-xml.js` — Implementa a etapa identificar-xml.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/index.js` — Implementa a etapa index.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/integracao/corpus-partes.js` — Implementa a etapa corpus-partes.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/integracao/preparar-importacao-http.js` — Implementa a etapa preparar-importacao-http.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/integracao/referencias-historicas.js` — Implementa a etapa referencias-historicas.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/integracao/revisao-xml.js` — Implementa a etapa revisao-xml.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/integracao/runtime.js` — Implementa a etapa runtime.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/liberacao/executor-controlado.js` — Implementa a etapa executor-controlado.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/liberacao/seletor-liberacao.js` — Implementa a etapa seletor-liberacao.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/liberacao/telemetria.js` — Implementa a etapa telemetria.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/normalizar/adaptadores/cfe-sat.js` — Implementa a etapa cfe-sat.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/normalizar/adaptadores/cte.js` — Implementa a etapa cte.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/normalizar/adaptadores/nfe.js` — Implementa a etapa nfe.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/normalizar/adaptadores/nfse-municipal.js` — Implementa a etapa nfse-municipal.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/normalizar/adaptadores/nfse-nacional.js` — Implementa a etapa nfse-nacional.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/normalizar/extrair-conteudos.js` — Implementa a etapa extrair-conteudos.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/normalizar/normalizar-documento.js` — Implementa a etapa normalizar-documento.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/normalizar/normalizar-evento.js` — Implementa a etapa normalizar-evento.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/normalizar/normalizar-manifesto.js` — Implementa a etapa normalizar-manifesto.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/normalizar/xml-util.js` — Implementa a etapa xml-util.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/projetar/alocar-centavos.js` — Implementa a etapa alocar-centavos.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/projetar/classificar-operacao.js` — Implementa a etapa classificar-operacao.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/projetar/projetar-faturamento.js` — Implementa a etapa projetar-faturamento.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/sombra/comparar-resultados.js` — Implementa a etapa comparar-resultados.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/sombra/observar-legado.js` — Implementa a etapa observar-legado.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/staging/plano-staging.js` — Implementa a etapa plano-staging.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/staging/recibos.js` — Implementa a etapa recibos.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/staging/repositorio-memoria.js` — Implementa a etapa repositorio-memoria.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/staging/repositorio-postgres.js` — Implementa a etapa repositorio-postgres.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/staging/schema-postgres.js` — Implementa a etapa schema-postgres.js do importador fiscal V2.
+- `backend/modulos/importador-fiscal-v2/staging/staging-service.js` — Implementa a etapa staging-service.js do importador fiscal V2.
+- `backend/modulos/leitor-lei/atualizador.js` — Implementa ou valida a etapa jurídica atualizador.js do leitor de leis.
+- `backend/modulos/leitor-lei/catalogo.js` — Implementa ou valida a etapa jurídica catalogo.js do leitor de leis.
+- `backend/modulos/leitor-lei/correlacoes.js` — Implementa ou valida a etapa jurídica correlacoes.js do leitor de leis.
+- `backend/modulos/leitor-lei/estudos/catalogo-estudos.js` — Implementa ou valida a etapa jurídica catalogo-estudos.js do leitor de leis.
+- `backend/modulos/leitor-lei/estudos/clt-estudos.js` — Implementa ou valida a etapa jurídica clt-estudos.js do leitor de leis.
+- `backend/modulos/leitor-lei/estudos/ficha-estudo.js` — Implementa ou valida a etapa jurídica ficha-estudo.js do leitor de leis.
+- `backend/modulos/leitor-lei/estudos/mapa-estudo.js` — Implementa ou valida a etapa jurídica mapa-estudo.js do leitor de leis.
+- `backend/modulos/leitor-lei/estudos/markdown-estudo.js` — Implementa ou valida a etapa jurídica markdown-estudo.js do leitor de leis.
+- `backend/modulos/leitor-lei/estudos/publicar.js` — Implementa ou valida a etapa jurídica publicar.js do leitor de leis.
+- `backend/modulos/leitor-lei/explicacao.js` — Implementa ou valida a etapa jurídica explicacao.js do leitor de leis.
+- `backend/modulos/leitor-lei/grafo-juridico.js` — Implementa ou valida a etapa jurídica grafo-juridico.js do leitor de leis.
+- `backend/modulos/leitor-lei/parser-lei.js` — Implementa ou valida a etapa jurídica parser-lei.js do leitor de leis.
+- `backend/modulos/nfse/nfse-adn.service.js` — Implementa a operação de NFS-e correspondente a nfse-adn.service.js.
+- `backend/modulos/nfse/nfse-dps-build.js` — Implementa a operação de NFS-e correspondente a nfse-dps-build.js.
+- `backend/modulos/nfse/nfse-dps-sign.js` — Implementa a operação de NFS-e correspondente a nfse-dps-sign.js.
+- `backend/modulos/nfse/nfse-emissao.service.js` — Implementa a operação de NFS-e correspondente a nfse-emissao.service.js.
+- `backend/modulos/nfse/nfse-import.service.js` — Implementa a operação de NFS-e correspondente a nfse-import.service.js.
+- `backend/modulos/nfse/nfse-sefin.service.js` — Implementa a operação de NFS-e correspondente a nfse-sefin.service.js.
+- `backend/modulos/reformamei/reformamei-documento.service.js` — Implementa ou valida o documento Reforma MEI correspondente a reformamei-documento.service.js.
+- `backend/modulos/serpro/apuracao-lp-relatorio-pdf.service.js` — Implementa ou valida a integração fiscal correspondente a apuracao-lp-relatorio-pdf.service.js.
+- `backend/modulos/serpro/apuracao-lp.service.js` — Implementa ou valida a integração fiscal correspondente a apuracao-lp.service.js.
+- `backend/modulos/serpro/caixa-postal.service.js` — Implementa ou valida a integração fiscal correspondente a caixa-postal.service.js.
+- `backend/modulos/serpro/dctfweb.service.js` — Implementa ou valida a integração fiscal correspondente a dctfweb.service.js.
+- `backend/modulos/serpro/efd-contribuicoes.service.js` — Implementa ou valida a integração fiscal correspondente a efd-contribuicoes.service.js.
+- `backend/modulos/serpro/empresa-certificado.service.js` — Implementa ou valida a integração fiscal correspondente a empresa-certificado.service.js.
+- `backend/modulos/serpro/fiscal/integra-contador.service.js` — Implementa ou valida a integração fiscal correspondente a integra-contador.service.js.
+- `backend/modulos/serpro/fiscal/pagtoweb-contrato.js` — Implementa ou valida a integração fiscal correspondente a pagtoweb-contrato.js.
+- `backend/modulos/serpro/fiscal/serpro-auth.service.js` — Implementa ou valida a integração fiscal correspondente a serpro-auth.service.js.
+- `backend/modulos/serpro/fiscal/serpro-config.js` — Implementa ou valida a integração fiscal correspondente a serpro-config.js.
+- `backend/modulos/serpro/lp-doc-validacao.service.js` — Implementa ou valida a integração fiscal correspondente a lp-doc-validacao.service.js.
+- `backend/modulos/serpro/lp-entrega.service.js` — Implementa ou valida a integração fiscal correspondente a lp-entrega.service.js.
+- `backend/modulos/serpro/mei-entrega.service.js` — Implementa ou valida a integração fiscal correspondente a mei-entrega.service.js.
+- `backend/modulos/serpro/obrigacoes-mes.service.js` — Implementa ou valida a integração fiscal correspondente a obrigacoes-mes.service.js.
+- `backend/modulos/serpro/pgdas-atividade-agent.service.js` — Implementa ou valida a integração fiscal correspondente a pgdas-atividade-agent.service.js.
+- `backend/modulos/serpro/pgdas-atividade-ia.service.js` — Implementa ou valida a integração fiscal correspondente a pgdas-atividade-ia.service.js.
+- `backend/modulos/serpro/pgdas-defis.service.js` — Implementa ou valida a integração fiscal correspondente a pgdas-defis.service.js.
+- `backend/modulos/serpro/pgdas-folha-anterior.service.js` — Implementa ou valida a integração fiscal correspondente a pgdas-folha-anterior.service.js.
+- `backend/modulos/serpro/pgdas-ia-openai.js` — Implementa ou valida a integração fiscal correspondente a pgdas-ia-openai.js.
+- `backend/modulos/serpro/pgdas-pacote-decisao.service.js` — Implementa ou valida a integração fiscal correspondente a pgdas-pacote-decisao.service.js.
+- `backend/modulos/serpro/pgdas-perfil-ia.service.js` — Implementa ou valida a integração fiscal correspondente a pgdas-perfil-ia.service.js.
+- `backend/modulos/serpro/pgdas-perfil.service.js` — Implementa ou valida a integração fiscal correspondente a pgdas-perfil.service.js.
+- `backend/modulos/serpro/pgdas-previa-pdf.service.js` — Implementa ou valida a integração fiscal correspondente a pgdas-previa-pdf.service.js.
+- `backend/modulos/serpro/pgdas-receitas-opcao.service.js` — Implementa ou valida a integração fiscal correspondente a pgdas-receitas-opcao.service.js.
+- `backend/modulos/serpro/pgdas-regime-apuracao.service.js` — Implementa ou valida a integração fiscal correspondente a pgdas-regime-apuracao.service.js.
+- `backend/modulos/serpro/pgdas-transmissao.service.js` — Implementa ou valida a integração fiscal correspondente a pgdas-transmissao.service.js.
+- `backend/modulos/serpro/pipeline.service.js` — Implementa ou valida a integração fiscal correspondente a pipeline.service.js.
+- `backend/modulos/serpro/serpro-cache.service.js` — Implementa ou valida a integração fiscal correspondente a serpro-cache.service.js.
+- `backend/modulos/serpro/serpro-usage.service.js` — Implementa ou valida a integração fiscal correspondente a serpro-usage.service.js.
+- `backend/modulos/serpro/sn-entrega.service.js` — Implementa ou valida a integração fiscal correspondente a sn-entrega.service.js.
+- `backend/modulos/sieg/sieg-audit.service.js` — Implementa ou valida a importação SIEG correspondente a sieg-audit.service.js.
+- `backend/modulos/sieg/sieg-auth.service.js` — Implementa ou valida a importação SIEG correspondente a sieg-auth.service.js.
+- `backend/modulos/sieg/sieg-client.service.js` — Implementa ou valida a importação SIEG correspondente a sieg-client.service.js.
+- `backend/modulos/sieg/sieg-config.service.js` — Implementa ou valida a importação SIEG correspondente a sieg-config.service.js.
+- `backend/modulos/sieg/sieg-http.js` — Implementa ou valida a importação SIEG correspondente a sieg-http.js.
+- `backend/modulos/sieg/sieg-import.service.js` — Implementa ou valida a importação SIEG correspondente a sieg-import.service.js.
+- `backend/modulos/sieg/sieg-lote.service.js` — Implementa ou valida a importação SIEG correspondente a sieg-lote.service.js.
+- `backend/modulos/storage/.gitkeep` — Mantém a pasta de armazenamento versionada sem conteúdo operacional.
+
+### Servidor — módulos bloco 03-A parcial
+
+- `backend/modulos/README.md` — Índice dos módulos plugáveis por tenant.
+- `backend/modulos/auditoria-fiscal/af-auditoria.service.js` — Orquestra a carga das notas e a tipagem A/B/C.
+- `backend/modulos/auditoria-fiscal/af-cfop-tabela.js` — Tabela da natureza dos CFOP de saída.
+- `backend/modulos/auditoria-fiscal/af-documento.service.js` — Monta o PDF do laudo A/B/C; o CNPJ vem da empresa em tempo de execução.
+- `backend/modulos/auditoria-fiscal/af-fator-r.js` — Calcula o Fator R com o limite legal de 0,28.
+- `backend/modulos/auditoria-fiscal/af-maps.js` — Carrega os mapas de NCM, CNAE, serviço, NBS e anexo.
+- `backend/modulos/auditoria-fiscal/af-tipagem.js` — Classifica mercadoria e serviço em A, B ou C.
+- `backend/modulos/auditoria/impedimento.js` — Conclusão documental manual das guias.
+- `backend/modulos/auditoria/impedimento.service.js` — Persiste o impedimento sem autorizar consulta Serpro.
+- `backend/modulos/auditoria/index.js` — API pública de validar, descobrir tipo e entrega validada.
+- `backend/modulos/auditoria/leitor.js` — Abre PDF, imagem, XML e TXT para a auditoria.
+- `backend/modulos/auditoria/lib/cnpj.js` — Normaliza, calcula o dígito e extrai CNPJ.
+- `backend/modulos/auditoria/lib/competencia.js` — Extrai competência e CNPJ do nome do arquivo.
+- `backend/modulos/auditoria/lib/marcadores.js` — Reconhece recibo, extrato e guia DAS/MEI.
+- `backend/modulos/auditoria/lib/valor.js` — Interpreta valor monetário brasileiro e a tolerância de conferência.
+- `backend/modulos/auditoria/roteador.js` — Escolhe o validador conforme o tipo do documento.
+- `backend/modulos/auditoria/validadores/_guia-das.js` — Núcleo de leitura da guia DAS do Simples e do MEI.
+- `backend/modulos/auditoria/validadores/_lp-delegador.js` — Encaminha ISS, MIT, EFD, parcelamento e eSocial ao validador do Lucro Presumido.
+- `backend/modulos/auditoria/validadores/das-mei.js` — Valida a guia DAS do MEI.
+- `backend/modulos/auditoria/validadores/das-sn.js` — Valida a guia DAS do Simples Nacional.
+- `backend/modulos/auditoria/validadores/efd.js` — Valida o documento de EFD.
+- `backend/modulos/auditoria/validadores/esocial.js` — Valida o documento de eSocial.
+- `backend/modulos/auditoria/validadores/iss.js` — Valida a guia de ISS.
+- `backend/modulos/auditoria/validadores/mit.js` — Valida o MIT.
+- `backend/modulos/auditoria/validadores/parcelamento.js` — Valida a guia de parcelamento.
+- `backend/modulos/auditoria/validadores/pgdas-declaracao.js` — Valida a declaração do PGDAS.
+- `backend/modulos/auditoria/validadores/pgdas-recibo.js` — Valida o recibo do PGDAS.
+- `backend/modulos/auditoria/veredito.js` — Define entrega validada quando a validação é verdadeira.
+- `backend/modulos/comunicados/comunicados-conteudo.js` — Normaliza blocos e variáveis do comunicado.
+- `backend/modulos/comunicados/comunicados-ia.service.js` — Gera rascunho de comunicado por IA; a chave vem do cofre, não do arquivo.
+- `backend/modulos/comunicados/comunicados-pesquisa.service.js` — Pesquisa jurídica somente leitura para o comunicado.
+- `backend/modulos/comunicados/comunicados.service.js` — CRUD, prévia e PDF dos comunicados.
+- `backend/modulos/contabilidade/calibracao-contabil.service.js` — Diagnóstico somente leitura e simulação sombra de partidas.
+- `backend/modulos/contabilidade/ciclos/depreciacao.js` — Calcula depreciação linear em centavos.
+- `backend/modulos/contabilidade/ciclos/depreciacao.service.js` — Persiste bens e a depreciação mensal.
+- `backend/modulos/contabilidade/ciclos/diagnostico-mensal.service.js` — Avalia os gates mensais por SQL.
+- `backend/modulos/contabilidade/ciclos/encerramento-anual.js` — Zera contas de resultado e transfere lucro ou prejuízo.
+- `backend/modulos/contabilidade/ciclos/encerramento-anual.service.js` — Persiste o encerramento anual e a reversão.
+- `backend/modulos/contabilidade/ciclos/fechamento-gates.js` — Define os sete gates do fechamento, com tolerância de 0,01.
+- `backend/modulos/contabilidade/ciclos/index.js` — Reexporta o módulo de ciclos.
+- `backend/modulos/contabilidade/ciclos/obrigacoes.js` — Provisiona e baixa tributo e folha.
+- `backend/modulos/contabilidade/classificar-entrada.js` — Classifica a nota de entrada por CFOP e rateia acessórios.
+- `backend/modulos/contabilidade/conciliacao.service.js` — Concilia o extrato com tolerância de R$ 0,05.
+- `backend/modulos/contabilidade/conta-bancaria.service.js` — Cadastra a conta bancária ligada ao plano.
+- `backend/modulos/contabilidade/contabilidade-relatorio-pdf.service.js` — Gera PDF e HTML de balancete, DRE, balanço e razão.
+- `backend/modulos/contabilidade/contabilidade.helpers.js` — Competência, conferência da empresa e arredondamento.
+- `backend/modulos/contabilidade/data-contabil.js` — Converte a data do banco para ISO.
+- `backend/modulos/contabilidade/despesa-fixa.service.js` — Cadastra despesas fixas e honorários.
+- `backend/modulos/contabilidade/estoque/estoque.motor.js` — Calcula custo médio móvel e CMV periódico.
+- `backend/modulos/contabilidade/estoque/estoque.service.js` — Persiste movimentos, inventário e CMV.
+- `backend/modulos/contabilidade/extrato-classificar-job.js` — Job em memória da classificação do OFX.
+- `backend/modulos/contabilidade/extrato-favorecido.helpers.js` — Extrai o favorecido do memo do OFX e normaliza marcas conhecidas.
+- `backend/modulos/contabilidade/extrato-ia-classificar.js` — Classifica o residual do extrato com IA só para as empresas 79 e 240; o conjunto e a regra de arma e munição identificam clientes e o teste espera esses números.
+- `backend/modulos/contabilidade/extrato-planilha.parser.js` — Lê a planilha Asaas e converte os movimentos em OFX.
+- `backend/modulos/contabilidade/extrato.service.js` — Importa o OFX, classifica os movimentos e gera os lançamentos.
+- `backend/modulos/contabilidade/governanca-contabil.service.js` — Grava perfil, saldos de abertura e implantação patrimonial.
+- `backend/modulos/contabilidade/integracao-contabil.service.js` — Fachada da integração contábil por regime, do faturamento à conciliação.
+- `backend/modulos/contabilidade/integracao/integracao-auditoria.js` — Leva a auditoria documental local ao razão, sem chamar a Serpro.
+- `backend/modulos/contabilidade/integracao/integracao-das-base.js` — Lê a base local do PGDAS e da guia DAS.
+- `backend/modulos/contabilidade/integracao/integracao-entradas.js` — Lança notas tomadas no razão e no título a pagar.
+- `backend/modulos/contabilidade/integracao/integracao-estimativas.js` — Estima DAS e pró-labore quando falta o documento oficial.
+- `backend/modulos/contabilidade/integracao/integracao-faturamento.js` — Lança a receita das notas emitidas no razão.
+- `backend/modulos/contabilidade/integracao/integracao-fiscal-lucro-presumido.js` — Provisiona PIS, COFINS, ISS, IRPJ e CSLL da apuração do Lucro Presumido.
+- `backend/modulos/contabilidade/integracao/integracao-fiscal-simples.js` — Provisiona o DAS do Simples a partir da base local.
+- `backend/modulos/contabilidade/integracao/integracao-fontes.js` — Deduplica notas pela proveniência XML, SIEG, TXT e CSV.
+- `backend/modulos/contabilidade/integracao/integracao-prolabore-configurado.js` — Provisiona o pró-labore cadastrado nas configurações.
+- `backend/modulos/contabilidade/integracao/integracao.helpers.js` — Mapeia contas, partidas de DAS e pró-labore e o período da integração.
+- `backend/modulos/contabilidade/integracao/patronal-esocial-documentado.js` — Lê o INSS patronal do S-5011 aceito, pelo código de receita oficial.
+- `backend/modulos/contabilidade/integracao/prolabore-esocial-documentado.js` — Lê o pró-labore do XML S-1200 aceito e cruza com o sócio cadastrado.
+- `backend/modulos/contabilidade/lancamento-origem.service.js` — Mostra de qual nota, extrato ou título veio cada lançamento.
+- `backend/modulos/contabilidade/lancamento.service.js` — Grava, substitui, estorna e baixa lançamentos em partidas dobradas.
+- `backend/modulos/contabilidade/periodo-contabil.service.js` — Abre, fecha e reabre o período e monta o pipeline mensal.
+- `backend/modulos/contabilidade/plano-contas-mapa.js` — Mapeia CFOP e item da LC 116 da nota de entrada para a conta.
+- `backend/modulos/contabilidade/plano-contas.service.js` — Cria e sincroniza o plano referencial e as regras de extrato.
+- `backend/modulos/contabilidade/plano-reconstrucao-gerencial.js` — Traduz o palpite do OFX para uma conta provisória a reclassificar.
+- `backend/modulos/contabilidade/relatorio-dominio.service.js` — Monta balancete, DRE, balanço e razão no estilo do plano.
+- `backend/modulos/contabilidade/relatorio-periodo.helpers.js` — Interpreta mês, intervalo ou ano dos relatórios.
+- `backend/modulos/contabilidade/relatorio.service.js` — Balancete do cliente, balancete SPED, razão e DRE resumida.
+- `backend/modulos/contabilidade/relatorios-formais/base.js` — HTML base, moeda e marca dos relatórios formais.
+- `backend/modulos/contabilidade/relatorios-formais/dfc-indireta.js` — Monta a demonstração dos fluxos de caixa pelo método indireto.
+- `backend/modulos/contabilidade/relatorios-formais/dmpl-dlpa.js` — Monta a DMPL e a DLPA com rollforward do patrimônio líquido.
+- `backend/modulos/contabilidade/relatorios-formais/index.js` — Reexporta livro diário, DFC e DMPL.
+- `backend/modulos/contabilidade/relatorios-formais/livro-diario.js` — Monta o livro diário com lotes balanceados.
+- `backend/modulos/contabilidade/relatorios-formais/relatorios-formais.service.js` — Busca lançamentos e saldos e gera diário, DFC e DMPL da empresa.
+- `backend/modulos/contabilidade/reset.service.js` — Apaga dados contábeis por mês, ano ou tudo, e pode reiniciar o plano.
+- `backend/modulos/contabilidade/sped-referencial.constants.js` — Códigos do plano referencial e regras padrão de classificação do extrato.
+- `backend/modulos/contabilidade/subledger/match-score.js` — Pontua o casamento entre movimento de OFX e título, sem banco.
+- `backend/modulos/contabilidade/subledger/subledger.service.js` — Persiste títulos a receber e a pagar, aging e baixa idempotente.
+
+### Servidor — rodada final de 16/12/2026
+
+- `backend/modulos/cps/contador-escritorio.service.js` — Contador responsável do escritório — só da marca (Config → Dados). Sem cadastro completo → erro 422. Sem .env, sem inventar nome/CPF/CRC.
+- `backend/modulos/cps/cps-gerar.service.js` — Gera CPS (texto + PDF) reutilizavel pela API e pelo Consultor (agente).
+- `backend/modulos/cps/cps-tenant-config.js` — Compatibilidade: PDFs antigos importavam cps-tenant-config. Fonte real = marca-escritorio.service (banco + logo em data/marca-escritorio/{slug}/).
+- `backend/modulos/cps/cps.service.js` — Contrato de Prestação de Serviços (CPS) — texto + PDF (PDFKit). Planos do pacote portal e contabilidade. Marca do escritório configurável por env.
+- `backend/modulos/cps/escritorio-branding.service.js` — Branding do escritório para PDFs — lê marca do banco (Config).
+- `backend/modulos/cps/escritorio-documento-pdf.service.js` — PDF padronizado do escritório — layout Reforma/CPS/Consultor. Cores, marca e logo vêm da Config (banco + data/marca-escritorio/{slug}/).
+- `backend/modulos/cps/escritorio-ia-config.service.js` — Config Consultor IA por escritório (modelo, limite USD, chaves API no banco central).
+- `backend/modulos/cps/escritorio-responsavel.service.js` — Escritório responsável — contratante Serpro por tenant (1 cert por escritório).
+- `backend/modulos/cps/marca-escritorio.service.js` — Marca do escritório — fonte única para TODOS os PDFs.
+- `backend/modulos/cps/modelos-tenant.js` — Escolhe o modelo de contrato pelo tenant autenticado; o slug nunca vem do pedido do cliente.
+- `backend/modulos/cps/pdf-brand-contrast.js` — Paleta de marca para PDFs — nunca texto/traço claro sumindo no papel branco.
+- `backend/modulos/cps/pdfkit-brand-header.js` — Cabeçalho PDFKit padronizado — igual ao brand HTML dos PDFs CPS/Reforma. Logo altura 52px (object-fit contain) + marca linha 1 (branco) + linha 2 (dourado), texto verticalmente centrado na mesma faixa do logo (align-item.
+- `backend/modulos/esocial/esocial-auditoria.service.js` — Auditoria append-only e-Social — registra TODA interação (envio, resposta, erro interno).
+- `backend/modulos/esocial/esocial-avisos.service.js` — Avisos do eSocial (tela de resolução de pendências). Junta as ocorrências (erros tipo 1 e alertas tipo 2) devolvidas pelo eSocial nos eventos da empresa, sem repetir, e diz como resolver cada uma. Só leitura do banco: nã.
+- `backend/modulos/esocial/esocial-cadastro-campos.js` — Campos de cada evento de cadastro do empregador (S-1000, S-1005, S-1010, S-1020), com a regra do leiaute S-1.3 (XSD + MOS) em linguagem de contador.
+- `backend/modulos/esocial/esocial-comprovante-pdf.service.js` — Comprovante legível do S-1299 gerado pelo Nexo Automação Contábil.
+- `backend/modulos/esocial/esocial-consulta-prefill.service.js` — Pós-consulta nacional: pré-preenche cadastro do sócio e marca passos dispensados. Escritório não responde sim/não — a Receita define o cenário.
+- `backend/modulos/esocial/esocial-consulta.service.js` — Consulta histórico nacional e-Social (MOD §7.7) — somente leitura. Real: SOAP ConsultarIdentificadoresEventosEmpregador (detecta S-1000 existente). Fail-closed: se a consulta real falhar (certificado, rede, HTTP 500 do e.
+- `backend/modulos/esocial/esocial-dctfweb.service.js` — DCTFWeb da FOLHA (previdenciária) — pós eventos e-Social (S-1299).
+- `backend/modulos/esocial/esocial-empregador.service.js` — Config e-Social do empregador.
+- `backend/modulos/esocial/esocial-historico-folha.service.js` — Histórico de folha baixado do eSocial — somente leitura, grátis (webservice do eSocial).
+- `backend/modulos/esocial/esocial-https-agent.js` — Agente HTTPS mTLS para WebServices e-Social (certificado A1 da empresa).
+- `backend/modulos/esocial/esocial-pipeline-def.js` — Definição do pipeline e-Social — pró-labore LP (1 sócio, cat. 721/722/723). FGTS: categorias 722/723 → NÃO incide FGTS no pró-labore (MOS).
+- `backend/modulos/esocial/esocial-pipeline.service.js` — Orquestrador pipeline e-Social — gates, persistência, ações por passo.
+- `backend/modulos/esocial/esocial-prolabore-calc.service.js` — Cálculo estimado INSS/IRRF pró-labore (sócio diretor/empresário). Tabelas 2026: teto INSS — Portaria MPS/MF nº 13/2026 (R$ 8.475,55); IRRF — Lei 15.270/2025: isenção efetiva até R$ 5.000/mês + redutor até R$ 7.350.
+- `backend/modulos/esocial/esocial-s1000-periodo.service.js` — S-1000 "novo período": inclusão do Empregador com início escolhido (ex.: mudança de regime Simples → Lucro Presumido a partir de 01/2025) quando o eSocial já tem um S-1000 antigo.
+- `backend/modulos/esocial/esocial-sem-movimento.service.js` — Fechamento eSocial sem movimento — S-1299 por empresa/competência.
+- `backend/modulos/esocial/esocial-transmissao.service.js` — Transmissão SOAP e-Social — EnviarLoteEventos / ConsultarLoteEventos. Manual MOD v1.15: SOAP 1.1, Content-Type text/xml, header SOAPAction.
+- `backend/modulos/esocial/esocial-xml-lp.service.js` — Gerador XML e-Social — pró-labore LP (S-1.3 v_01_03_00). Calibrado com eventos aceitos pela Receita (set/2025–fev/2026).
+- `backend/modulos/esocial/esocial-xml-sign.service.js` — Assinatura XML e-Social — enveloped no documento eSocial (Reference URI="" vazio). Manual MOD v1.15 §6.7: assinar todo o Xml, URI vazio, rsa-sha256 + sha256.
+- `backend/modulos/esocial/esocial.service.js` — Serviço e-Social — sócios da carteira + pró-labore mensal.
+- `backend/modulos/financeiro/contas-pagar.service.js` — Contas a pagar do escritório.
+- `backend/modulos/financeiro/contas-receber.service.js` — Contas a receber do escritório: honorários previstos e recebidos por competência.
+- `backend/modulos/financeiro/faturamento-impacto-schema.js` — Coluna documental que distingue direção (emitida/tomada) do efeito na receita. NULL preserva o legado: emitida impacta, tomada não impacta.
+- `backend/modulos/financeiro/faturamento-import-log.service.js` — Histórico de importações do Faturamento (chip "Logs").
+- `backend/modulos/financeiro/faturamento-importacao.service.js` — Confirmação de importação de faturamento por competência. Apuração LP só pode rodar após import confirmado (mesmo zerado).
+- `backend/modulos/financeiro/faturamento-pgdas-sync.service.js` — Importa faturamento mensal a partir das declarações PGDAS-D transmitidas (Serpro).
+- `backend/modulos/financeiro/faturamento-proveniencia.js` — Modelo fiscal não é canal de ingestão. Histórico ausente permanece ausente.
+- `backend/modulos/financeiro/faturamento-relatorio.service.js` — Relatório de faturamento — PDF no padrão visual da Reforma (HTML + Puppeteer). Só receita (sem impostos). Marca do escritório via Config.
+- `backend/modulos/financeiro/faturamento-user-fk.js` — JWT traz user_id do banco CENTRAL; várias FKs do tenant apontam para `users` local (ids diferentes). Se o id não existir no tenant → NULL.
+- `backend/modulos/financeiro/faturamento.service.js` — Faturamento mensal por empresa — import XML NFS-e e lançamentos manuais.
+- `backend/modulos/financeiro/financeiro.service.js` — Financeiro — receita recorrente do escritório a partir do CPS de cada empresa.
+- `backend/modulos/financeiro/receita-pdf.service.js` — Extrai dados do "Comprovante de Inscrição e de Situação Cadastral" (PDF da Receita).
+- `backend/modulos/importador-fiscal-v2/conectores/manual/expandir-pacote.js` — Abre pacotes ZIP do envio manual com caminho seguro, sem sair da pasta e com limite de profundidade.
+- `backend/modulos/importador-fiscal-v2/conectores/manual/receber-arquivos.js` — Recebe arquivos do envio manual, aplica limites de quantidade e tamanho e calcula o hash de cada um.
+- `backend/modulos/importador-fiscal-v2/conectores/manual/receber-conteudos.js` — Recebe conteúdos que já chegaram autenticados pela rota HTTP e monta o manifesto da recepção.
+- `backend/modulos/importador-fiscal-v2/conectores/sieg/baixar-eventos.js` — Baixa da SIEG os eventos fiscais do período, página a página.
+- `backend/modulos/importador-fiscal-v2/conectores/sieg/baixar-paginas.js` — Paginação da SIEG com repetição em falha transitória e marca de cada página.
+- `backend/modulos/importador-fiscal-v2/conectores/sieg/consultar-contagem.js` — Consulta na SIEG quantos documentos de cada tipo existem no período.
+
+## Reforma
+
+- `backend/modulos/reforma/camada-fiscal-v3/adaptadores/comum.js` — Adapta um item bruto de dados_parseados para o contrato de item fiscal.
+- `backend/modulos/reforma/camada-fiscal-v3/adaptadores/generico.js` — Adaptador genérico de itens; sem itens, cai no item sintético de serviço.
+- `backend/modulos/reforma/camada-fiscal-v3/adaptadores/nfe.js` — Adapta os itens de NF-e, NFC-e e SAT para o contrato fiscal.
+- `backend/modulos/reforma/camada-fiscal-v3/adaptadores/nfse.js` — Adapta os itens de NFS-e para o contrato fiscal.
+- `backend/modulos/reforma/camada-fiscal-v3/agregar-emissao.js` — Consolida as saídas por NCM, código de serviço, NBS e LC 116, sem inferir CNAE.
+- `backend/modulos/reforma/camada-fiscal-v3/agregar-fornecedores.js` — Agrupa as notas de entrada pelo emitente, separando compra e serviço.
+- `backend/modulos/reforma/camada-fiscal-v3/agregar-periodo.js` — Agrega e recorta o período fiscal pelas competências pedidas.
+- `backend/modulos/reforma/camada-fiscal-v3/agregar-segregacao-icms.js` — Separa a receita comercial com e sem ICMS-ST pelo CSOSN ou CST da nota.
+- `backend/modulos/reforma/camada-fiscal-v3/agregar-tomadores.js` — Monta o ranking de tomadores das saídas e mascara CPF.
+- `backend/modulos/reforma/camada-fiscal-v3/agregar-tributos-documentais.js` — Soma ISS, ICMS e IPI só quando o valor está no documento.
+- `backend/modulos/reforma/camada-fiscal-v3/carregar-documentos.js` — Carrega as notas do banco e reprocessa o XML quando falta CSOSN ou CST.
+- `backend/modulos/reforma/camada-fiscal-v3/classificar.js` — Normaliza sentido, tipo e família (mercadoria ou serviço) do documento.
+- `backend/modulos/reforma/camada-fiscal-v3/contratos/documento-fiscal.js` — Define o contrato congelado do documento fiscal.
+- `backend/modulos/reforma/camada-fiscal-v3/contratos/item-fiscal.js` — Define o contrato do item fiscal em centavos, com componentes e tributos.
+- `backend/modulos/reforma/camada-fiscal-v3/contratos/periodo-fiscal.js` — Agrega documentos num período fiscal com totais por sentido e família.
+- `backend/modulos/reforma/camada-fiscal-v3/financeiro/ratear-centavos.js` — Rateia centavos pelo maior resto de modo que a soma feche no total.
+- `backend/modulos/reforma/camada-fiscal-v3/financeiro/reconciliar-documento.js` — Concilia o total do documento com os itens elegíveis.
+- `backend/modulos/reforma/camada-fiscal-v3/index.js` — Fachada pública da camada fiscal v3.
+- `backend/modulos/reforma/camada-fiscal-v3/natureza-operacao.js` — Classifica o efeito de receita ou crédito pelo CFOP, sem decidir redutor da LC 214.
+- `backend/modulos/reforma/camada-fiscal-v3/normalizar-documento.js` — Normaliza a linha do banco em documento fiscal, inclusive devolução de venda recebida.
+- `backend/modulos/reforma/camada-fiscal-v3/perfil-cnpj.js` — Classifica se o CNPJ parece apto a crédito e aplica o regime ao fornecedor.
+- `backend/modulos/reforma/camada-fiscal-v3/ponte-motor-v3.js` — Converte o período fiscal para o formato de entrada do Motor V3.
+- `backend/modulos/reforma/camada-fiscal-v3/texto-publico-condicao.js` — Catálogo da linguagem pública das condições da LC 214.
+- `backend/modulos/reforma/cnpj-consulta-cache.service.js` — Lê e grava no tenant o cache da consulta de CNPJ na BrasilAPI.
+- `backend/modulos/reforma/cnpj-tech-config.service.js` — Normaliza e persiste, criptografado, o questionário do simulador de CNPJ técnico.
+- `backend/modulos/reforma/cnpj-tecnico-simulador.service.js` — Simula MEI, CNPJ técnico, Simples, híbrido e Lucro Presumido a partir dos parâmetros oficiais.
+- `backend/modulos/reforma/documento-anexo-lc214-v2/blocos-ativos.js` — Lista os blocos ativos do anexo da LC 214 (H1 e L1).
+- `backend/modulos/reforma/documento-anexo-lc214-v2/blocos/L1-texto-lei.js` — Monta o HTML do artigo, da tese, das condições e do relato de como se chegou ao veredito.
+- `backend/modulos/reforma/documento-anexo-lc214-v2/como-chegamos-v2.js` — Relato didático do método de enquadramento, por artigo.
+- `backend/modulos/reforma/documento-anexo-lc214-v2/condicoes-catalogo-v2.js` — Monta o checklist de condições do catálogo v2 e marca a zona de condição no texto da lei.
+- `backend/modulos/reforma/documento-anexo-lc214-v2/hub.js` — Junta empresa, tese, condições e HTML do anexo da LC 214.
+- `backend/modulos/reforma/documento-anexo-lc214-v2/index.js` — API pública do anexo da LC 214.
+- `backend/modulos/reforma/documento-anexo-lc214-v2/lei-lc214-texto.js` — Extrai artigos do arquivo local da LC 214 por caminho relativo do projeto.
+- `backend/modulos/reforma/documento-anexo-lc214-v2/montar.js` — Monta as páginas HTML e o CSS do anexo da LC 214.
+- `backend/modulos/reforma/documento-anexo-lc214-v2/tese-catalogo-v2.js` — Busca a tese do CNAE no JSON do catálogo v2.
+- `backend/modulos/reforma/documento-auditoria-v2/af-leve-v2.js` — Carga leve da tipagem A, B e C da auditoria fiscal para o PDF.
+- `backend/modulos/reforma/documento-auditoria-v2/blocos-ativos.js` — Lista os blocos ativos da auditoria fiscal (H1 e P0).
+- `backend/modulos/reforma/documento-auditoria-v2/blocos/P0-base.js` — Renderiza o HTML da auditoria fiscal no PDF.
+- `backend/modulos/reforma/documento-auditoria-v2/hub.js` — Orquestra o PDF de auditoria fiscal da versão 2.
+- `backend/modulos/reforma/documento-auditoria-v2/index.js` — API pública do documento de auditoria fiscal v2.
+- `backend/modulos/reforma/documento-auditoria-v2/montar.js` — Monta o HTML e o CSS do documento de auditoria fiscal.
+- `backend/modulos/reforma/documento-v2/blocos-ativos.js` — Define a ordem dos blocos do documento da Reforma na versão 2.
+- `backend/modulos/reforma/documento-v2/blocos/A1-intro.js` — Abre o documento com título e texto de apresentação.
+- `backend/modulos/reforma/documento-v2/blocos/A2-dados-empresa.js` — Monta o card da empresa a partir dos dados carregados em tempo de execução.
+- `backend/modulos/reforma/documento-v2/blocos/A3-timeline.js` — Mostra o mapa PIS/COFINS para CBS, ICMS/ISS para IBS e o cronograma de 2026 a 2033.
+- `backend/modulos/reforma/documento-v2/blocos/B0-base-analise.js` — Tabela da receita bruta dos doze meses anteriores (RBT12).
+- `backend/modulos/reforma/documento-v2/blocos/B1-como-esta-hoje.js` — Cards de faturamento do mês, alíquota efetiva e DAS.
+- `backend/modulos/reforma/documento-v2/blocos/B2-composicao-das.js` — Partilha o DAS do mês por tributo.
+- `backend/modulos/reforma/documento-v2/blocos/B3-tabela-simples.js` — Mostra as faixas do Simples e marca a faixa da empresa.
+- `backend/modulos/reforma/documento-v2/blocos/C0-base-simulacao.js` — Expõe a partilha do DAS e a progressão estimada de CBS e IBS.
+- `backend/modulos/reforma/documento-v2/blocos/C0D-emissao-cnae.js` — Tabela da emissão por CNAE na janela de doze meses.
+- `backend/modulos/reforma/documento-v2/blocos/C0N-notas-entrada.js` — Mostra as notas tomadas e a razão entre entradas e saídas.
+- `backend/modulos/reforma/documento-v2/blocos/C0T-tomadores.js` — Lista os dez maiores tomadores da janela.
+- `backend/modulos/reforma/documento-v2/blocos/C0e-enquadramento.js` — Cards de base legal e fator de redução por atividade.
+- `backend/modulos/reforma/documento-v2/blocos/C1-o-que-muda.js` — Ilustra, com o DAS já calculado, o que sai do guia e o que passa para CBS e IBS.
+- `backend/modulos/reforma/documento-v2/blocos/C2-simulacao.js` — Casca HTML da simulação Simples normal contra híbrido, reaproveitada pelo crédito de compras.
+- `backend/modulos/reforma/documento-v2/blocos/C3-fornecedores.js` — Lista os dez maiores fornecedores com o regime cadastral.
+- `backend/modulos/reforma/documento-v2/blocos/C4-credito-compras.js` — Estima o crédito nas compras e explica a metodologia.
+- `backend/modulos/reforma/documento-v2/blocos/H1-header.js` — Cabeçalho do documento com a marca do tema do escritório.
+- `backend/modulos/reforma/documento-v2/catalogo-cnae-status-v2.js` — Índice de CNAE para entra, dúvida ou excluído no catálogo v2.
+- `backend/modulos/reforma/documento-v2/classificar-cnae-v2.js` — Classifica o CNAE somente pelo catálogo v2.
+- `backend/modulos/reforma/documento-v2/composicao-das-v2.js` — Calcula a partilha do DAS por anexo e faixa.
+- `backend/modulos/reforma/documento-v2/credito-compras-leve-v2.js` — Carga leve dos dados de crédito nas compras para o documento.
+- `backend/modulos/reforma/documento-v2/dados-v2.js` — Lê os JSON da versão 2 por caminho relativo do projeto.
+- `backend/modulos/reforma/documento-v2/emissao-cnae-leve-v2.js` — Agrega a emissão por CNAE e pelo fator de redução.
+- `backend/modulos/reforma/documento-v2/empresa-leve-v2.js` — Carga leve da empresa para o documento da versão 2.
+- `backend/modulos/reforma/documento-v2/enquadramento-leve-v2.js` — Monta os ramos de enquadramento somente pelo catálogo v2.
+- `backend/modulos/reforma/documento-v2/evidencia-art240-v2.js` — Procura evidência de intermediação de planos de saúde no art. 240.
+- `backend/modulos/reforma/documento-v2/familia-receita-v2.js` — Classifica a família da receita (mercadoria ou serviço) pelo identificador interno do perfil.
+- `backend/modulos/reforma/documento-v2/faturamento-leve-v2.js` — Monta o RBT12 leve a partir do serviço de receita.
+- `backend/modulos/reforma/documento-v2/fornecedores-leve-v2.js` — Monta o ranking de fornecedores da janela de doze meses.
+- `backend/modulos/reforma/documento-v2/hub.js` — Orquestra HTML, PDF, cache e anexos do documento da versão 2.
+- `backend/modulos/reforma/documento-v2/index.js` — API pública do documento da Reforma na versão 2.
+- `backend/modulos/reforma/documento-v2/montar.js` — Monta o HTML e o CSS dos blocos do documento v2.
+- `backend/modulos/reforma/documento-v2/notas-projecao-v2.js` — Consulta as notas de projeção, decifra o que está cifrado e lê o XML em lote.
+- `backend/modulos/reforma/documento-v2/resumo-hoje-v2.js` — Resume faturamento mensal, DAS e alíquota para o card da situação atual.
+- `backend/modulos/reforma/documento-v2/simulacao-fatos-v2.js` — Extrai os fatos do mês e o perfil que escolhe o caso da simulação.
+- `backend/modulos/reforma/documento-v2/simulacao-mesclar-v2.js` — Soma, ano a ano, as séries de várias simulações.
+- `backend/modulos/reforma/documento-v2/simulacao-motor-v2.js` — Motor que monta fatias e caminhos da simulação a partir dos fatos do mês.
+- `backend/modulos/reforma/documento-v2/simulacao-v2.js` — Encaminha a simulação v2 para o motor por fatos.
+- `backend/modulos/reforma/documento-v2/tabela-simples-v2.js` — Monta as tabelas de faixa do Simples a partir da tabela oficial carregada.
+- `backend/modulos/reforma/documento-v2/tema.js` — Resolve cores e logo do tema do PDF do escritório.
+- `backend/modulos/reforma/documento-v2/tomadores-leve-v2.js` — Carga leve dos maiores tomadores para o documento v2.
+- `backend/modulos/reforma/documento-v3/apresentacao-v3.js` — Resolve a apresentação editorial do documento por tenant.
+- `backend/modulos/reforma/documento-v3/base-simulacao-v3.js` — Monta partilha e progressão a partir dos JSON de parâmetros.
+- `backend/modulos/reforma/documento-v3/blocos/A1-intro.js` — Abertura editorial do documento v3.
+- `backend/modulos/reforma/documento-v3/blocos/A2-dados-empresa.js` — Card da empresa com os dados que chegam no contexto.
+- `backend/modulos/reforma/documento-v3/blocos/A3-timeline.js` — Mapa da troca de tributos e o cronograma de 2026 a 2033.
+- `backend/modulos/reforma/documento-v3/blocos/A4-como-ler.js` — Guia editorial de como ler o estudo.
+- `backend/modulos/reforma/documento-v3/blocos/B0-base-analise.js` — Tabela do RBT12 em centavos, com matriz e filial.
+- `backend/modulos/reforma/documento-v3/blocos/B1-como-esta-hoje.js` — Cards de faturamento, alíquota e DAS da situação atual.
+- `backend/modulos/reforma/documento-v3/blocos/B2-composicao-das.js` — Partilha do DAS por tributo, com o ISS limitado a 5% quando a nota legal manda.
+- `backend/modulos/reforma/documento-v3/blocos/B3-tabela-simples.js` — Faixas do Simples ligadas à situação do B1.
+- `backend/modulos/reforma/documento-v3/blocos/C0-base-simulacao.js` — Progressão estimada de CBS e IBS a partir do serviço de simulação.
+- `backend/modulos/reforma/documento-v3/blocos/C0D-emissao-cnae.js` — Emissão por evidência fiscal, sem inferir CNAE.
+- `backend/modulos/reforma/documento-v3/blocos/C0E-enquadramento.js` — Traduz o veredito do Motor V3 em cards de enquadramento.
+- `backend/modulos/reforma/documento-v3/blocos/C0N-notas-entrada.js` — Compara entradas e saídas e a razão, sem estimar crédito.
+- `backend/modulos/reforma/documento-v3/blocos/C0T-tomadores.js` — Lista os dez maiores tomadores com os nomes que vêm dos documentos.
+- `backend/modulos/reforma/documento-v3/blocos/C1-o-que-muda.js` — Ilustra a passagem do hoje para o depois usando a partilha do B2.
+- `backend/modulos/reforma/documento-v3/blocos/C2-simulacao.js` — Casca HTML da simulação Simples normal contra híbrido.
+- `backend/modulos/reforma/documento-v3/blocos/C3-fornecedores.js` — Lista os dez maiores fornecedores.
+- `backend/modulos/reforma/documento-v3/blocos/C4-credito-compras.js` — Estima o crédito nas compras e o híbrido, reusando a casca do C2.
+- `backend/modulos/reforma/documento-v3/blocos/C5-lucro-presumido.js` — Abre o capítulo de Lucro Presumido, só com o título.
+- `backend/modulos/reforma/documento-v3/blocos/C5B0-rbt12.js` — Reusa o HTML do B0 no capítulo de Lucro Presumido.
+- `backend/modulos/reforma/documento-v3/blocos/C5D-emissao-atividade.js` — Reusa o HTML da emissão por atividade no capítulo de Lucro Presumido.
+- `backend/modulos/reforma/documento-v3/blocos/C5LP-simulacao-lucro-presumido.js` — Simula o Lucro Presumido como está hoje e como fica na Reforma.
+- `backend/modulos/reforma/documento-v3/blocos/H1-header.js` — Cabeçalho com a marca do tema do escritório.
+- `backend/modulos/reforma/documento-v3/blocos/L1-texto-lei.js` — Um estudo por CNAE com o texto da LC 214 lido do arquivo local e a tese da base auditada.
+- `backend/modulos/reforma/documento-v3/blocos/N1-resumo-normal.js` — Síntese executiva do mesmo contrato tributário do relatório detalhado.
+- `backend/modulos/reforma/documento-v3/blocos/R1-regimes-especiais.js` — Lista hipóteses de regime especial só para análise, sem aplicar nada no cálculo.
+- `backend/modulos/reforma/documento-v3/composicao-das-v3.js` — Reparte o DAS calculado no B1 por anexo e faixa, em centavos.
+- `backend/modulos/reforma/documento-v3/contexto.js` — Junta o retrato do banco com o veredito do motor no contexto que os blocos desenham.
+- `backend/modulos/reforma/documento-v3/dados-v3.js` — Lê empresa, competência e notas no banco do tenant, sem calcular imposto.
+- `backend/modulos/reforma/documento-v3/enquadramento-legal-v3.js` — Transforma o resultado cadastral do Motor V3 em cards de enquadramento.
+- `backend/modulos/reforma/documento-v3/estilos-compartilhados-v3.js` — CSS compartilhado de tipografia, tabela e painéis do documento v3.
+- `backend/modulos/reforma/documento-v3/index.js` — Porta pública do documento 3.001 para HTML e PDF.
+- `backend/modulos/reforma/documento-v3/job-cache.js` — Fila persistente do documento v3, com o pacote cifrado no banco.
+- `backend/modulos/reforma/documento-v3/montar.js` — Monta o fragmento da tela e o documento completo do PDF a partir dos blocos.
+- `backend/modulos/reforma/documento-v3/servico.js` — Serviço que o controller usa para gerar HTML, PDF e a simulação de Lucro Presumido.
+- `backend/modulos/reforma/documento-v3/simulacao-v3.js` — Monta os caminhos da simulação Simples normal contra híbrido, ano a ano, a partir do Motor V3.
+
+### Reforma — bloco 02-B
+
+- `backend/modulos/reforma/documento-v3/situacao-atual-v3.js` — Implementa situacao atual v3 no módulo da reforma tributária.
+- `backend/modulos/reforma/documento-v3/tabela-simples-v3.js` — Implementa tabela simples v3 no módulo da reforma tributária.
+- `backend/modulos/reforma/documento-v3/tema-v3.js` — Implementa tema v3 no módulo da reforma tributária.
+- `backend/modulos/reforma/documento-v3/transicao-v3.js` — Implementa transicao v3 no módulo da reforma tributária.
+- `backend/modulos/reforma/identificacao-operacional-v3/fonte-servicos.js` — Implementa fonte servicos no módulo da reforma tributária.
+- `backend/modulos/reforma/identificacao-operacional-v3/index.js` — Implementa index no módulo da reforma tributária.
+- `backend/modulos/reforma/lucro-presumido-v3/calculadora.js` — Implementa ou valida calculadora no cálculo de Lucro Presumido v3.
+- `backend/modulos/reforma/lucro-presumido-v3/classificador.js` — Implementa ou valida classificador no cálculo de Lucro Presumido v3.
+- `backend/modulos/reforma/lucro-presumido-v3/index.js` — Implementa ou valida index no cálculo de Lucro Presumido v3.
+- `backend/modulos/reforma/motor-v3/constituicao.js` — Implementa constituicao no motor v3 da reforma tributária.
+- `backend/modulos/reforma/motor-v3/contrato.js` — Implementa contrato no motor v3 da reforma tributária.
+- `backend/modulos/reforma/motor-v3/contratos-internos.js` — Implementa contratos internos no motor v3 da reforma tributária.
+- `backend/modulos/reforma/motor-v3/credito-compras.js` — Implementa credito compras no motor v3 da reforma tributária.
+- `backend/modulos/reforma/motor-v3/fatos/coletor.js` — Implementa coletor no motor v3 da reforma tributária.
+- `backend/modulos/reforma/motor-v3/fatos/ncm-oficial.js` — Implementa ncm oficial no motor v3 da reforma tributária.
+- `backend/modulos/reforma/motor-v3/fatos/vocabulario.json` — Fornece dados estruturados de vocabulario para o módulo da reforma.
+- `backend/modulos/reforma/motor-v3/fonte/camadas.json` — Fornece dados estruturados de camadas para o módulo da reforma.
+- `backend/modulos/reforma/motor-v3/fonte/carregar.js` — Implementa carregar no motor v3 da reforma tributária.
+- `backend/modulos/reforma/motor-v3/fonte/cobertura.js` — Implementa cobertura no motor v3 da reforma tributária.
+- `backend/modulos/reforma/motor-v3/fonte/compilar-norma.js` — Implementa compilar norma no motor v3 da reforma tributária.
+- `backend/modulos/reforma/motor-v3/fonte/evidencia-cnae.js` — Implementa evidencia cnae no motor v3 da reforma tributária.
+- `backend/modulos/reforma/motor-v3/fonte/exigencias.js` — Implementa exigencias no motor v3 da reforma tributária.
+- `backend/modulos/reforma/motor-v3/fonte/indices.js` — Implementa indices no motor v3 da reforma tributária.
+- `backend/modulos/reforma/motor-v3/index.js` — Implementa index no motor v3 da reforma tributária.
+- `backend/modulos/reforma/motor-v3/metadados-publicos.js` — Implementa metadados publicos no motor v3 da reforma tributária.
+- `backend/modulos/reforma/motor-v3/nucleo/avaliar.js` — Implementa avaliar no motor v3 da reforma tributária.
+- `backend/modulos/reforma/motor-v3/nucleo/estado.js` — Implementa estado no motor v3 da reforma tributária.
+- `backend/modulos/reforma/motor-v3/nucleo/exclusao.js` — Implementa exclusao no motor v3 da reforma tributária.
+- `backend/modulos/reforma/motor-v3/nucleo/precedencia.js` — Implementa precedencia no motor v3 da reforma tributária.
+- `backend/modulos/reforma/motor-v3/nucleo/resolver.js` — Implementa resolver no motor v3 da reforma tributária.
+- `backend/modulos/reforma/motor-v3/politica.js` — Implementa politica no motor v3 da reforma tributária.
+- `backend/modulos/reforma/nome-arquivo-reforma.js` — Implementa nome arquivo reforma no módulo da reforma tributária.
+- `backend/modulos/reforma/reforma-anexo-cfop.service.js` — Implementa reforma anexo cfop.service no módulo da reforma tributária.
+- `backend/modulos/reforma/reforma-auditoria-diagnostico.service.js` — Implementa reforma auditoria diagnostico.service no módulo da reforma tributária.
+- `backend/modulos/reforma/reforma-auditoria-job.service.js` — Implementa reforma auditoria job.service no módulo da reforma tributária.
+- `backend/modulos/reforma/reforma-cfop-tabela.service.js` — Implementa reforma cfop tabela.service no módulo da reforma tributária.
+- `backend/modulos/reforma/reforma-codigo-servico.service.js` — Implementa reforma codigo servico.service no módulo da reforma tributária.
+- `backend/modulos/reforma/reforma-comunicado.service.js` — Implementa reforma comunicado.service no módulo da reforma tributária.
+- `backend/modulos/reforma/reforma-documento.service.js` — Implementa reforma documento.service no módulo da reforma tributária.
+- `backend/modulos/reforma/reforma-enquadramento.service.js` — Implementa reforma enquadramento.service no módulo da reforma tributária.
+- `backend/modulos/reforma/reforma-ncm.service.js` — Implementa reforma ncm.service no módulo da reforma tributária.
+- `backend/modulos/reforma/reforma-perfil.service.js` — Implementa reforma perfil.service no módulo da reforma tributária.
+- `backend/modulos/reforma/reforma-receita.service.js` — Implementa reforma receita.service no módulo da reforma tributária.
+- `backend/modulos/reforma/reforma-simulacao.service.js` — Implementa reforma simulacao.service no módulo da reforma tributária.

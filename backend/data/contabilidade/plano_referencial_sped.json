@@ -1,0 +1,850 @@
+[
+  {
+    "codigo": "1",
+    "descricao": "ATIVO",
+    "tipo": "A",
+    "nivel": 1,
+    "analitica": false,
+    "pai": null
+  },
+  {
+    "codigo": "1.01",
+    "descricao": "ATIVO CIRCULANTE",
+    "tipo": "A",
+    "nivel": 2,
+    "analitica": false,
+    "pai": "1"
+  },
+  {
+    "codigo": "1.01.01",
+    "descricao": "DISPONIBILIDADES",
+    "tipo": "A",
+    "nivel": 3,
+    "analitica": false,
+    "pai": "1.01"
+  },
+  {
+    "codigo": "1.01.01.01",
+    "descricao": "CAIXA GERAL",
+    "tipo": "A",
+    "nivel": 4,
+    "analitica": false,
+    "pai": "1.01.01"
+  },
+  {
+    "codigo": "1.01.01.01.01",
+    "descricao": "Caixa Geral",
+    "tipo": "A",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "1.01.01.01"
+  },
+  {
+    "codigo": "1.01.01.02",
+    "descricao": "DEPÓSITOS BANCÁRIOS - NO PAÍS",
+    "tipo": "A",
+    "nivel": 4,
+    "analitica": false,
+    "pai": "1.01.01"
+  },
+  {
+    "codigo": "1.01.01.02.01",
+    "descricao": "Bancos Conta Movimento",
+    "tipo": "A",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "1.01.01.02"
+  },
+  {
+    "codigo": "1.01.01.03",
+    "descricao": "VALORES EM TRÂNSITO",
+    "tipo": "A",
+    "nivel": 4,
+    "analitica": false,
+    "pai": "1.01.01"
+  },
+  {
+    "codigo": "1.01.01.03.01",
+    "descricao": "Contas transitórias",
+    "tipo": "A",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "1.01.01.03"
+  },
+  {
+    "codigo": "1.01.01.05",
+    "descricao": "VALORES MOBILIÁRIOS - NO PAÍS",
+    "tipo": "A",
+    "nivel": 4,
+    "analitica": false,
+    "pai": "1.01.01"
+  },
+  {
+    "codigo": "1.01.01.05.01",
+    "descricao": "Aplicações Financeiras (CDB)",
+    "tipo": "A",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "1.01.01.05"
+  },
+  {
+    "codigo": "1.01.02",
+    "descricao": "CRÉDITOS",
+    "tipo": "A",
+    "nivel": 3,
+    "analitica": false,
+    "pai": "1.01"
+  },
+  {
+    "codigo": "1.01.02.02",
+    "descricao": "VALORES A RECEBER",
+    "tipo": "A",
+    "nivel": 4,
+    "analitica": false,
+    "pai": "1.01.02"
+  },
+  {
+    "codigo": "1.01.02.02.07",
+    "descricao": "Clientes",
+    "tipo": "A",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "1.01.02.02"
+  },
+  {
+    "codigo": "1.01.02.02.08",
+    "descricao": "Sócios – Conta Corrente",
+    "tipo": "A",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "1.01.02.02"
+  },
+  {
+    "codigo": "1.01.02.03",
+    "descricao": "ADIANTAMENTO A EMPREGADOS",
+    "tipo": "A",
+    "nivel": 4,
+    "analitica": false,
+    "pai": "1.01.02"
+  },
+  {
+    "codigo": "1.01.02.03.01",
+    "descricao": "Adiantamento de Salário",
+    "tipo": "A",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "1.01.02.03"
+  },
+  {
+    "codigo": "1.01.04",
+    "descricao": "ESTOQUES",
+    "tipo": "A",
+    "nivel": 3,
+    "analitica": false,
+    "pai": "1.01"
+  },
+  {
+    "codigo": "1.01.04.01",
+    "descricao": "Mercadorias para Revenda",
+    "tipo": "A",
+    "nivel": 4,
+    "analitica": true,
+    "pai": "1.01.04"
+  },
+  {
+    "codigo": "1.02",
+    "descricao": "ATIVO NÃO-CIRCULANTE",
+    "tipo": "A",
+    "nivel": 2,
+    "analitica": false,
+    "pai": "1"
+  },
+  {
+    "codigo": "1.02.03",
+    "descricao": "IMOBILIZADO",
+    "tipo": "A",
+    "nivel": 3,
+    "analitica": false,
+    "pai": "1.02"
+  },
+  {
+    "codigo": "1.02.03.01",
+    "descricao": "Máquinas, equipamentos e ferramentas",
+    "tipo": "A",
+    "nivel": 4,
+    "analitica": true,
+    "pai": "1.02.03"
+  },
+  {
+    "codigo": "1.02.03.07",
+    "descricao": "(-) Depreciações acumuladas",
+    "tipo": "A",
+    "nivel": 4,
+    "analitica": true,
+    "pai": "1.02.03"
+  },
+  {
+    "codigo": "1.09",
+    "descricao": "CONTAS DE CONTROLE",
+    "tipo": "A",
+    "nivel": 2,
+    "analitica": false,
+    "pai": "1"
+  },
+  {
+    "codigo": "1.09.01",
+    "descricao": "ENTRADAS SEM CONTRAPRESTAÇÃO",
+    "tipo": "A",
+    "nivel": 3,
+    "analitica": false,
+    "pai": "1.09"
+  },
+  {
+    "codigo": "1.09.01.01",
+    "descricao": "Entradas por bonificação (CFOP 910/911)",
+    "tipo": "A",
+    "nivel": 4,
+    "analitica": true,
+    "pai": "1.09.01"
+  },
+  {
+    "codigo": "1.09.01.02",
+    "descricao": "Devoluções (CFOP 410/411)",
+    "tipo": "A",
+    "nivel": 4,
+    "analitica": true,
+    "pai": "1.09.01"
+  },
+  {
+    "codigo": "1.09.01.03",
+    "descricao": "Remessa e retorno (CFOP 9xx)",
+    "tipo": "A",
+    "nivel": 4,
+    "analitica": true,
+    "pai": "1.09.01"
+  },
+  {
+    "codigo": "2",
+    "descricao": "PASSIVO",
+    "tipo": "P",
+    "nivel": 1,
+    "analitica": false,
+    "pai": null
+  },
+  {
+    "codigo": "2.01",
+    "descricao": "PASSIVO CIRCULANTE",
+    "tipo": "P",
+    "nivel": 2,
+    "analitica": false,
+    "pai": "2"
+  },
+  {
+    "codigo": "2.01.01",
+    "descricao": "OBRIGAÇÕES DO CIRCULANTE",
+    "tipo": "P",
+    "nivel": 3,
+    "analitica": false,
+    "pai": "2.01"
+  },
+  {
+    "codigo": "2.01.01.01",
+    "descricao": "SALÁRIOS E ENCARGOS SOCIAIS - CIRCULANTE",
+    "tipo": "P",
+    "nivel": 4,
+    "analitica": false,
+    "pai": "2.01.01"
+  },
+  {
+    "codigo": "2.01.01.01.01",
+    "descricao": "Salários e Ordenados a Pagar",
+    "tipo": "P",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "2.01.01.01"
+  },
+  {
+    "codigo": "2.01.01.01.02",
+    "descricao": "13º Salário a Pagar",
+    "tipo": "P",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "2.01.01.01"
+  },
+  {
+    "codigo": "2.01.01.01.03",
+    "descricao": "Férias a Pagar",
+    "tipo": "P",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "2.01.01.01"
+  },
+  {
+    "codigo": "2.01.01.01.04",
+    "descricao": "Rescisão a Pagar",
+    "tipo": "P",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "2.01.01.01"
+  },
+  {
+    "codigo": "2.01.01.01.05",
+    "descricao": "Pró-labore a Pagar",
+    "tipo": "P",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "2.01.01.01"
+  },
+  {
+    "codigo": "2.01.01.01.06",
+    "descricao": "INSS a Recolher",
+    "tipo": "P",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "2.01.01.01"
+  },
+  {
+    "codigo": "2.01.01.01.07",
+    "descricao": "FGTS a Recolher",
+    "tipo": "P",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "2.01.01.01"
+  },
+  {
+    "codigo": "2.01.01.03",
+    "descricao": "FORNECEDORES - CIRCULANTE",
+    "tipo": "P",
+    "nivel": 4,
+    "analitica": false,
+    "pai": "2.01.01"
+  },
+  {
+    "codigo": "2.01.01.03.01",
+    "descricao": "Fornecedores - No País - Circulante",
+    "tipo": "P",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "2.01.01.03"
+  },
+  {
+    "codigo": "2.01.01.09",
+    "descricao": "OBRIGAÇÕES FISCAIS - CIRCULANTE",
+    "tipo": "P",
+    "nivel": 4,
+    "analitica": false,
+    "pai": "2.01.01"
+  },
+  {
+    "codigo": "2.01.01.09.01",
+    "descricao": "Tributos Federais a Recolher",
+    "tipo": "P",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "2.01.01.09"
+  },
+  {
+    "codigo": "2.01.01.09.02",
+    "descricao": "Tributos Estaduais a Recolher",
+    "tipo": "P",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "2.01.01.09"
+  },
+  {
+    "codigo": "2.01.01.09.03",
+    "descricao": "Tributos Municipais a Recolher",
+    "tipo": "P",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "2.01.01.09"
+  },
+  {
+    "codigo": "2.01.01.09.04",
+    "descricao": "Simples Nacional a Recolher (DAS)",
+    "tipo": "P",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "2.01.01.09"
+  },
+  {
+    "codigo": "2.03",
+    "descricao": "PATRIMÔNIO LÍQUIDO",
+    "tipo": "PL",
+    "nivel": 2,
+    "analitica": false,
+    "pai": "2"
+  },
+  {
+    "codigo": "2.03.01",
+    "descricao": "CAPITAL SOCIAL",
+    "tipo": "PL",
+    "nivel": 3,
+    "analitica": false,
+    "pai": "2.03"
+  },
+  {
+    "codigo": "2.03.01.01",
+    "descricao": "Capital Social",
+    "tipo": "PL",
+    "nivel": 4,
+    "analitica": true,
+    "pai": "2.03.01"
+  },
+  {
+    "codigo": "2.03.05",
+    "descricao": "LUCROS OU PREJUÍZOS ACUMULADOS",
+    "tipo": "PL",
+    "nivel": 3,
+    "analitica": false,
+    "pai": "2.03"
+  },
+  {
+    "codigo": "2.03.05.01",
+    "descricao": "Lucros ou Prejuízos Acumulados",
+    "tipo": "PL",
+    "nivel": 4,
+    "analitica": true,
+    "pai": "2.03.05"
+  },
+  {
+    "codigo": "3",
+    "descricao": "RESULTADO DO EXERCÍCIO",
+    "tipo": "R",
+    "nivel": 1,
+    "analitica": false,
+    "pai": null
+  },
+  {
+    "codigo": "3.01",
+    "descricao": "RECEITAS OPERACIONAIS",
+    "tipo": "R",
+    "nivel": 2,
+    "analitica": false,
+    "pai": "3"
+  },
+  {
+    "codigo": "3.01.01",
+    "descricao": "RECEITA BRUTA",
+    "tipo": "R",
+    "nivel": 3,
+    "analitica": false,
+    "pai": "3.01"
+  },
+  {
+    "codigo": "3.01.01.01",
+    "descricao": "Receita de Venda de Mercadorias",
+    "tipo": "R",
+    "nivel": 4,
+    "analitica": true,
+    "pai": "3.01.01"
+  },
+  {
+    "codigo": "3.01.01.02",
+    "descricao": "Receita de Serviços Prestados",
+    "tipo": "R",
+    "nivel": 4,
+    "analitica": true,
+    "pai": "3.01.01"
+  },
+  {
+    "codigo": "3.01.01.09",
+    "descricao": "OUTRAS RECEITAS OPERACIONAIS",
+    "tipo": "R",
+    "nivel": 4,
+    "analitica": false,
+    "pai": "3.01.01"
+  },
+  {
+    "codigo": "3.01.01.09.01",
+    "descricao": "Receita/bonificações/brindes",
+    "tipo": "R",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "3.01.01.09"
+  },
+  {
+    "codigo": "3.01.02",
+    "descricao": "(-) DEDUÇÕES DA RECEITA BRUTA",
+    "tipo": "DR",
+    "nivel": 3,
+    "analitica": false,
+    "pai": "3.01"
+  },
+  {
+    "codigo": "3.01.02.03",
+    "descricao": "(-) Impostos sobre Vendas e Serviços",
+    "tipo": "DR",
+    "nivel": 4,
+    "analitica": false,
+    "pai": "3.01.02"
+  },
+  {
+    "codigo": "3.01.02.03.01",
+    "descricao": "(-) ISS",
+    "tipo": "DR",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "3.01.02.03"
+  },
+  {
+    "codigo": "3.01.02.03.02",
+    "descricao": "(-) PIS",
+    "tipo": "DR",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "3.01.02.03"
+  },
+  {
+    "codigo": "3.01.02.03.03",
+    "descricao": "(-) COFINS",
+    "tipo": "DR",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "3.01.02.03"
+  },
+  {
+    "codigo": "3.01.02.03.04",
+    "descricao": "(-) Simples Nacional (DAS)",
+    "tipo": "DR",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "3.01.02.03"
+  },
+  {
+    "codigo": "3.01.03",
+    "descricao": "RECEITAS FINANCEIRAS",
+    "tipo": "R",
+    "nivel": 3,
+    "analitica": false,
+    "pai": "3.01"
+  },
+  {
+    "codigo": "3.01.03.01",
+    "descricao": "Receitas de Aplicações Financeiras",
+    "tipo": "R",
+    "nivel": 4,
+    "analitica": true,
+    "pai": "3.01.03"
+  },
+  {
+    "codigo": "3.05",
+    "descricao": "(-) PROVISÃO PARA IR E CSLL",
+    "tipo": "D",
+    "nivel": 2,
+    "analitica": false,
+    "pai": "3"
+  },
+  {
+    "codigo": "3.05.01",
+    "descricao": "Provisão para IRPJ",
+    "tipo": "D",
+    "nivel": 3,
+    "analitica": true,
+    "pai": "3.05"
+  },
+  {
+    "codigo": "3.05.02",
+    "descricao": "Provisão para CSLL",
+    "tipo": "D",
+    "nivel": 3,
+    "analitica": true,
+    "pai": "3.05"
+  },
+  {
+    "codigo": "4",
+    "descricao": "CUSTOS E DESPESAS",
+    "tipo": "D",
+    "nivel": 1,
+    "analitica": false,
+    "pai": null
+  },
+  {
+    "codigo": "4.01",
+    "descricao": "CUSTOS",
+    "tipo": "D",
+    "nivel": 2,
+    "analitica": false,
+    "pai": "4"
+  },
+  {
+    "codigo": "4.01.01",
+    "descricao": "CUSTOS DIRETOS DA PRODUÇÃO DE SERVIÇOS",
+    "tipo": "D",
+    "nivel": 3,
+    "analitica": false,
+    "pai": "4.01"
+  },
+  {
+    "codigo": "4.01.01.01",
+    "descricao": "Material utilizado na prestação de serviço",
+    "tipo": "D",
+    "nivel": 4,
+    "analitica": true,
+    "pai": "4.01.01"
+  },
+  {
+    "codigo": "4.01.02",
+    "descricao": "CUSTO DAS MERCADORIAS VENDIDAS",
+    "tipo": "D",
+    "nivel": 3,
+    "analitica": false,
+    "pai": "4.01"
+  },
+  {
+    "codigo": "4.01.02.01",
+    "descricao": "Custo das mercadorias vendidas (CMV)",
+    "tipo": "D",
+    "nivel": 4,
+    "analitica": true,
+    "pai": "4.01.02"
+  },
+  {
+    "codigo": "4.02",
+    "descricao": "DESPESAS OPERACIONAIS",
+    "tipo": "D",
+    "nivel": 2,
+    "analitica": false,
+    "pai": "4"
+  },
+  {
+    "codigo": "4.02.01",
+    "descricao": "DESPESAS COM RECURSOS HUMANOS",
+    "tipo": "D",
+    "nivel": 3,
+    "analitica": false,
+    "pai": "4.02"
+  },
+  {
+    "codigo": "4.02.01.03",
+    "descricao": "DESPESAS COM PESSOAS SEM VÍNCULO EMPREGATÍCIO",
+    "tipo": "D",
+    "nivel": 4,
+    "analitica": false,
+    "pai": "4.02.01"
+  },
+  {
+    "codigo": "4.02.01.03.01",
+    "descricao": "Pró-labore",
+    "tipo": "D",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "4.02.01.03"
+  },
+  {
+    "codigo": "4.02.02",
+    "descricao": "DESPESAS ADMINISTRATIVAS",
+    "tipo": "D",
+    "nivel": 3,
+    "analitica": false,
+    "pai": "4.02"
+  },
+  {
+    "codigo": "4.02.02.01",
+    "descricao": "DESPESAS COM PESSOAL",
+    "tipo": "D",
+    "nivel": 4,
+    "analitica": false,
+    "pai": "4.02.02"
+  },
+  {
+    "codigo": "4.02.02.01.01",
+    "descricao": "Salários e Ordenados",
+    "tipo": "D",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "4.02.02.01"
+  },
+  {
+    "codigo": "4.02.02.01.02",
+    "descricao": "13º Salário",
+    "tipo": "D",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "4.02.02.01"
+  },
+  {
+    "codigo": "4.02.02.01.03",
+    "descricao": "Férias",
+    "tipo": "D",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "4.02.02.01"
+  },
+  {
+    "codigo": "4.02.02.01.04",
+    "descricao": "FGTS",
+    "tipo": "D",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "4.02.02.01"
+  },
+  {
+    "codigo": "4.02.02.01.05",
+    "descricao": "Rescisão",
+    "tipo": "D",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "4.02.02.01"
+  },
+  {
+    "codigo": "4.02.02.02",
+    "descricao": "ALUGUÉIS E ARRENDAMENTOS",
+    "tipo": "D",
+    "nivel": 4,
+    "analitica": false,
+    "pai": "4.02.02"
+  },
+  {
+    "codigo": "4.02.02.02.01",
+    "descricao": "Despesas de Aluguéis",
+    "tipo": "D",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "4.02.02.02"
+  },
+  {
+    "codigo": "4.02.02.03",
+    "descricao": "IMPOSTOS, TAXAS E CONTRIBUIÇÕES",
+    "tipo": "D",
+    "nivel": 4,
+    "analitica": false,
+    "pai": "4.02.02"
+  },
+  {
+    "codigo": "4.02.02.03.01",
+    "descricao": "Impostos, Taxas e Contribuições (despesa)",
+    "tipo": "D",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "4.02.02.03"
+  },
+  {
+    "codigo": "4.02.02.04",
+    "descricao": "DESPESAS GERAIS",
+    "tipo": "D",
+    "nivel": 4,
+    "analitica": false,
+    "pai": "4.02.02"
+  },
+  {
+    "codigo": "4.02.02.04.01",
+    "descricao": "Despesas de Consumo (água/energia/comunicação)",
+    "tipo": "D",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "4.02.02.04"
+  },
+  {
+    "codigo": "4.02.02.04.02",
+    "descricao": "Despesas com Veículos e Transporte",
+    "tipo": "D",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "4.02.02.04"
+  },
+  {
+    "codigo": "4.02.02.04.03",
+    "descricao": "Despesas c/ Serviços de Terceiros - Pessoa Jurídica",
+    "tipo": "D",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "4.02.02.04"
+  },
+  {
+    "codigo": "4.02.02.04.04",
+    "descricao": "Despesas c/ Depreciações e Amortizações",
+    "tipo": "D",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "4.02.02.04"
+  },
+  {
+    "codigo": "4.02.02.04.19",
+    "descricao": "Outras Despesas Gerais",
+    "tipo": "D",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "4.02.02.04"
+  },
+  {
+    "codigo": "4.02.02.05",
+    "descricao": "OUTRAS DESPESAS OPERACIONAIS",
+    "tipo": "D",
+    "nivel": 4,
+    "analitica": false,
+    "pai": "4.02.02"
+  },
+  {
+    "codigo": "4.02.02.05.01",
+    "descricao": "Outras Despesas Operacionais",
+    "tipo": "D",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "4.02.02.05"
+  },
+  {
+    "codigo": "4.02.03",
+    "descricao": "DESPESAS FINANCEIRAS",
+    "tipo": "D",
+    "nivel": 3,
+    "analitica": false,
+    "pai": "4.02"
+  },
+  {
+    "codigo": "4.02.03.01",
+    "descricao": "DESPESAS FINANCEIRAS",
+    "tipo": "D",
+    "nivel": 4,
+    "analitica": false,
+    "pai": "4.02.03"
+  },
+  {
+    "codigo": "4.02.03.01.09",
+    "descricao": "Tarifas e despesas financeiras",
+    "tipo": "D",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "4.02.03.01"
+  },
+  {
+    "codigo": "4.02.03.02",
+    "descricao": "DESPESAS TRIBUTÁRIAS (provisão DAS — Simples)",
+    "tipo": "D",
+    "nivel": 4,
+    "analitica": false,
+    "pai": "4.02.03"
+  },
+  {
+    "codigo": "4.02.03.02.01",
+    "descricao": "Despesas com Tributos (provisão)",
+    "tipo": "D",
+    "nivel": 5,
+    "analitica": true,
+    "pai": "4.02.03.02"
+  },
+  {
+    "codigo": "4.02.04",
+    "descricao": "DESPESAS NÃO OPERACIONAIS",
+    "tipo": "D",
+    "nivel": 3,
+    "analitica": false,
+    "pai": "4.02"
+  },
+  {
+    "codigo": "4.02.04.01",
+    "descricao": "Despesas c/ Juros",
+    "tipo": "D",
+    "nivel": 4,
+    "analitica": true,
+    "pai": "4.02.04"
+  },
+  {
+    "codigo": "4.02.04.02",
+    "descricao": "Despesas c/ Multas",
+    "tipo": "D",
+    "nivel": 4,
+    "analitica": true,
+    "pai": "4.02.04"
+  }
+]

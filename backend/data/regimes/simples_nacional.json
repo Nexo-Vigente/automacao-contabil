@@ -1,0 +1,166 @@
+{
+  "regime": "SIMPLES_NACIONAL",
+  "nome": "Simples Nacional (ME e EPP)",
+  "atualizado_em": "2026-02-11",
+  "descricao": "Regime simplificado que unifica 8 tributos em guia única (DAS)",
+  "limite_faturamento_anual": "R$ 4.800.000,00",
+  "limite_empregados": "Sem limite fixo (varia por atividade)",
+  "tributacao": "Alíquotas progressivas de 4% a 33% conforme faixa de faturamento e anexo",
+  "quando_se_aplica": "ME e EPP com faturamento até R$ 4,8 milhões/ano e atividades permitidas",
+  "obrigacoes": [
+    {
+      "codigo": "PGDAS_D",
+      "nome": "PGDAS-D (Programa Gerador do Documento de Arrecadação do Simples Nacional)",
+      "periodicidade": "mensal",
+      "prazo": "até dia 20 do mês seguinte ao período de apuração",
+      "sistema": "PGDAS-D (Portal do Simples Nacional)",
+      "documento_arrecadacao": "DAS",
+      "quando_se_aplica": "sempre, mesmo sem movimento (apuração zerada)",
+      "fonte": "Resolução CGSN nº 183/2025 | Portal do Simples Nacional | Novas multas desde 01/01/2026",
+      "fonte_url": "http://www8.receita.fazenda.gov.br/SimplesNacional/"
+    },
+    {
+      "codigo": "DAS",
+      "nome": "DAS (Documento de Arrecadação do Simples Nacional)",
+      "periodicidade": "mensal",
+      "prazo": "até dia 20 do mês seguinte ao período de apuração",
+      "sistema": "PGDAS-D / Portal do Simples Nacional",
+      "documento_arrecadacao": "DAS",
+      "quando_se_aplica": "sempre que houver tributos devidos (apurados no PGDAS-D)",
+      "fonte": "Lei Complementar nº 123/2006 | Resolução CGSN nº 183/2025",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm"
+    },
+    {
+      "codigo": "DEFIS",
+      "nome": "DEFIS (Declaração de Informações Socioeconômicas e Fiscais)",
+      "periodicidade": "anual",
+      "prazo": "até 31/03 do ano seguinte ao ano-calendário (exercício 2025: até 31/03/2026)",
+      "sistema": "Portal do Simples Nacional",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "sempre (declaração anual obrigatória)",
+      "fonte": "Resolução CGSN nº 183/2025 | Multa mínima R$200 + R$100 por grupo de 10 erros/omissões desde 01/01/2026",
+      "fonte_url": "http://www8.receita.fazenda.gov.br/SimplesNacional/"
+    },
+    {
+      "codigo": "DESTDA",
+      "nome": "DeSTDA (Declaração de Substituição Tributária, Diferencial de Alíquota e Antecipação)",
+      "periodicidade": "mensal",
+      "prazo": "até dia 28 do mês seguinte (prorroga se dia 28 não for útil)",
+      "sistema": "SEDIF-SN (Sistema Eletrônico de Documentos e Informações Fiscais do Simples Nacional) / SEFAZ estadual",
+      "documento_arrecadacao": "DARE/GNRE (conforme estado)",
+      "quando_se_aplica": "se contribuinte do ICMS sujeito a Substituição Tributária, Antecipação ou Diferencial de Alíquotas (obrigatoriedade varia por UF)",
+      "fonte": "Ajuste SINIEF nº 12/2015 | Ato COTEPE nº 47/2015 | SEFAZ estaduais",
+      "fonte_url": "https://www.confaz.fazenda.gov.br/legislacao/ajustes/2015/ajuste-sinief-12-15"
+    },
+    {
+      "codigo": "NF_E_NFC_E",
+      "nome": "NF-e (Nota Fiscal Eletrônica) / NFC-e (Nota Fiscal do Consumidor Eletrônica)",
+      "periodicidade": "por operação",
+      "prazo": "emissão obrigatória a cada operação de venda/circulação de mercadorias",
+      "sistema": "Sistema da SEFAZ estadual (emissor próprio ou gratuito)",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "comércio e indústria: NF-e para PJ e órgãos públicos; NFC-e para consumidor final (obrigatoriedade varia por estado e atividade)",
+      "fonte": "Ajuste SINIEF nº 07/2005 e alterações | SEFAZ estaduais | Nota Técnica NF-e/NFC-e",
+      "fonte_url": "https://www.nfe.fazenda.gov.br/"
+    },
+    {
+      "codigo": "NFS_E_MUNICIPAL",
+      "nome": "NFS-e (Nota Fiscal de Serviços Eletrônica) / Declarações municipais (DES, DME)",
+      "periodicidade": "por operação/mensal",
+      "prazo": "emissão a cada prestação de serviço; declarações mensais conforme município",
+      "sistema": "Sistema da prefeitura municipal (portal único ou próprio)",
+      "documento_arrecadacao": "guia ISS municipal (quando devido)",
+      "quando_se_aplica": "prestadores de serviços sujeitos ao ISS (obrigatoriedade e forma variam por município)",
+      "fonte": "Lei Complementar nº 116/2003 | Legislação municipal específica",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm"
+    },
+    {
+      "codigo": "ESOCIAL",
+      "nome": "eSocial (Sistema de Escrituração Digital das Obrigações Fiscais, Previdenciárias e Trabalhistas)",
+      "periodicidade": "por evento/mensal",
+      "prazo": "eventos não periódicos: conforme prazo específico (ex.: admissão até 1 dia antes); eventos periódicos: até dia 15 do mês seguinte (fechamento S-1299)",
+      "sistema": "eSocial (Portal Gov.br)",
+      "documento_arrecadacao": "DAE (gerado automaticamente pelo eSocial para INSS + FGTS + outras contribuições)",
+      "quando_se_aplica": "se tiver empregados, contribuintes individuais ou cooperados",
+      "fonte": "Decreto nº 8.373/2014 | MOS (Manual de Orientação do eSocial) S-1.3 consolidado até IN 2.181/2024",
+      "fonte_url": "https://www.gov.br/esocial/pt-br"
+    },
+    {
+      "codigo": "EFD_REINF",
+      "nome": "EFD-Reinf (Escrituração Fiscal Digital de Retenções e Outras Informações Fiscais)",
+      "periodicidade": "mensal",
+      "prazo": "até dia 15 do mês seguinte ao período de apuração (prorroga se não for dia útil)",
+      "sistema": "SPED (Programa EFD-Reinf / Ambiente Nacional - Gov.br)",
+      "documento_arrecadacao": "DARF (quando houver retenções de IRRF, INSS, PIS/COFINS/CSLL)",
+      "quando_se_aplica": "se houver eventos de retenções na fonte, serviços tomados/prestados com retenção, ou receitas de espetáculos (série R-4000)",
+      "fonte": "IN RFB nº 2.043/2021 e alterações (IN 2.163/2023, IN 2.181/2024) | Substitui a DIRF desde 2025",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/sped-sistema-publico-de-escrituracao-digital/escrituracao-fiscal-digital-da-retencao-de-tributos-efd-reinf"
+    },
+    {
+      "codigo": "DCTFWEB",
+      "nome": "DCTFWeb (Declaração de Débitos e Créditos Tributários Federais)",
+      "periodicidade": "mensal",
+      "prazo": "transmissão automática pelo eSocial (S-1299) ou manual até o último dia útil do mês seguinte",
+      "sistema": "DCTFWeb (Receita Federal - e-CAC) integrado com eSocial/EFD-Reinf/MIT",
+      "documento_arrecadacao": "DARF (confissão de débitos federais)",
+      "quando_se_aplica": "empresas com empregados (integração automática com eSocial); outras situações via MIT (Módulo de Inclusão de Tributos)",
+      "fonte": "IN RFB nº 2.237/2024 e alterações (IN 2.248/2025) | Prazo alterado desde competência 02/2025",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/DCTFWeb"
+    },
+    {
+      "codigo": "EFD_ICMS_IPI",
+      "nome": "EFD ICMS/IPI (SPED Fiscal - Escrituração Fiscal Digital)",
+      "periodicidade": "mensal",
+      "prazo": "conforme calendário da SEFAZ do estado (geralmente até dia 20 ou 25 do mês seguinte)",
+      "sistema": "SPED Fiscal / PVA EFD ICMS/IPI (versão 4.0.0 vigente desde 01/01/2024) / SEFAZ estadual",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "contribuintes do ICMS e/ou IPI obrigados à escrituração fiscal digital (dispensa varia por UF e enquadramento)",
+      "fonte": "Decreto nº 6.022/2007 | Ajuste SINIEF nº 02/2009 | SEFAZ estaduais | Portal SPED",
+      "fonte_url": "http://sped.rfb.gov.br/pasta/show/1644"
+    },
+    {
+      "codigo": "GIA_ESTADUAL",
+      "nome": "GIA (Guia de Informação e Apuração do ICMS) ou declaração estadual equivalente",
+      "periodicidade": "mensal",
+      "prazo": "conforme SEFAZ do estado (geralmente até dia 20 do mês seguinte)",
+      "sistema": "Sistema estadual (portal da SEFAZ)",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "alguns estados ainda exigem GIA mesmo com EFD ICMS/IPI (consultar legislação local) ou para contribuintes dispensados da EFD",
+      "fonte": "SEFAZ estaduais (obrigatoriedade e prazo variam por UF)",
+      "fonte_url": "https://www.confaz.fazenda.gov.br/"
+    },
+    {
+      "codigo": "RAIS_ESOCIAL",
+      "nome": "RAIS (Relação Anual de Informações Sociais) via eSocial",
+      "periodicidade": "anual",
+      "prazo": "até 31/03 do ano seguinte (exercício 2025: até 31/03/2026) ou automaticamente via eSocial",
+      "sistema": "eSocial (transmissão automática) ou Portal Gov.br RAIS (para não obrigados ao eSocial)",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "empregadores com vínculo empregatício em 31/12 do ano-base",
+      "fonte": "Portaria MTE nº 671/2021 | Ministério do Trabalho e Emprego",
+      "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/rais"
+    },
+    {
+      "codigo": "DIRF_SUBSTITUIDA",
+      "nome": "DIRF (Declaração do Imposto sobre a Renda Retido na Fonte) - EXTINTA desde 2025",
+      "periodicidade": "anual (extinta)",
+      "prazo": "não aplicável - substituída pela EFD-Reinf desde ano-calendário 2024 (declaração 2025)",
+      "sistema": "EFD-Reinf (eventos mensais) + eSocial",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "não aplicável - informações prestadas mensalmente via EFD-Reinf (série R-4000) e eSocial",
+      "fonte": "IN RFB nº 2.163/2023 e alterações | A DIRF foi extinta e substituída pela EFD-Reinf",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/sped-sistema-publico-de-escrituracao-digital/escrituracao-fiscal-digital-da-retencao-de-tributos-efd-reinf"
+    },
+    {
+      "codigo": "LIVROS_E_DOCUMENTOS",
+      "nome": "Escrituração contábil/fiscal e guarda de documentos",
+      "periodicidade": "contínua",
+      "prazo": "guarda mínima de 5 anos (fiscal) e 10 anos (trabalhista); escrituração mensal obrigatória",
+      "sistema": "Livros digitais/físicos / Sistemas contábeis",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "sempre (obrigação acessória geral - nota: dispensa de escrituração contábil formal se receita bruta ≤ R$4,8 milhões/ano)",
+      "fonte": "Lei Complementar nº 123/2006 | Código Civil | CTN | CLT",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm"
+    }
+  ]
+}

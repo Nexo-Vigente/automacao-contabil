@@ -1,0 +1,123 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "263",
+  "metadata": {
+    "bloco_normativo": "imoveis",
+    "tema": "Operações com bens imóveis",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "sujeicao_passiva_imobiliaria",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Regra auditada contra a redação compilada da LC 214/2025, com alterações da LC 227/2026. Aplicação depende dos gates documentais e regulamentares expressos."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "263",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 263. São\ncontribuintes das operações de que trata este Capítulo:\nI - o\nalienante de bem imóvel, na alienação de bem imóvel ou de direito a ele\nrelativo;\nII - aquele\nque cede, institui ou transmite direitos reais sobre bens imóveis, na\ncessão ou no ato oneroso instituidor ou translativo de direitos reais\nsobre bens imóveis, exceto os de garantia;\nIII - o\nlocador, o cedente ou o arrendador, na locação, cessão onerosa ou\narrendamento de bem imóvel;\nIV - o\nadquirente, no caso de adjudicação, remição e arrematação em leilão\njudicial de bem imóvel;\nV - o\nprestador de serviços de construção;\nVI - o\nprestador de serviços de administração e intermediação de bem imóvel.\n§ 1º No caso\ndo inciso IV do caput deste artigo, a operação:\nI - será\ntributada como alienação realizada por contribuinte do regime regular do\nIBS e da CBS, se houver redutor de ajuste vinculado ao imóvel,\naplicando-se o disposto no art. 257, § 1º; ou\nII - será\ntratada como alienação realizada por não contribuinte do regime regular\ndo IBS e da CBS, se não houver redutor de ajuste vinculado ao imóvel.\n§ 2º No caso\nde copropriedade de bem imóvel objeto de condomínio\npro\nindiviso,\npoderão os coproprietários, nos termos do regulamento, optar pelo\nrecolhimento unificado do IBS e da CBS em CNPJ único.\n§ 3º No caso\nde copropriedade, o IBS e a CBS incidirão proporcionalmente sobre a\nparte do imóvel relativa ao coproprietário que se enquadrar na condição\nde contribuinte, nos termos do caput e do § 1º do art. 251\ndesta Lei Complementar."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "257",
+        "origem": "remissao_expressa_no_texto"
+      },
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "251",
+        "origem": "remissao_expressa_no_texto"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "Responsável conforme operação: alienante; cedente/instituidor/transmitente; locador/cedente/arrendador; adquirente em adjudicação/remição/arrematação; construtor; administrador/intermediador.",
+      "Em leilão judicial, existência de redutor define tratamento como alienação de contribuinte regular ou não.",
+      "Coproprietários podem optar por recolhimento unificado em CNPJ; incidência proporcional apenas à parte do coproprietário contribuinte."
+    ],
+    "estado": "auditado_com_duvidas_deliberadas"
+  },
+  "pdf": {
+    "resumo_curto": "Identifica o contribuinte responsável em cada tipo de operação imobiliária.",
+    "explicacao_cliente": "Identifica o contribuinte responsável em cada tipo de operação imobiliária. A aplicação depende da leitura conjunta das condições e remissões expressas, com validação do contador responsável.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e memória de cálculo da operação",
+      "Contrato, matrícula e histórico de aquisição do imóvel"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "Texto compilado local preservado integralmente",
+      "Resumo, gates e remissões derivados do próprio artigo",
+      "LC 214/2025 compilada com alterações da LC 227/2026",
+      "Fontes oficiais do Planalto registradas na base normativa"
+    ],
+    "decisoes": [
+      "O artigo identifica o sujeito passivo e não concede redução.",
+      "Copropriedade não transforma automaticamente todos os coproprietários em contribuintes."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Regulamento da opção e recolhimento unificado da copropriedade.",
+    "Integração ao motor bloqueada até deliberação."
+  ],
+  "leitura_operacional": {
+    "objeto": "Identifica o contribuinte responsável em cada tipo de operação imobiliária.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "Responsável conforme operação: alienante; cedente/instituidor/transmitente; locador/cedente/arrendador; adquirente em adjudicação/remição/arrematação; construtor; administrador/intermediador.",
+      "Em leilão judicial, existência de redutor define tratamento como alienação de contribuinte regular ou não.",
+      "Coproprietários podem optar por recolhimento unificado em CNPJ; incidência proporcional apenas à parte do coproprietário contribuinte."
+    ],
+    "remissoes_expressas": [
+      "257",
+      "251"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

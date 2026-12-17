@@ -1,0 +1,969 @@
+{
+  "schema": "serv_art_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "277",
+  "metadata": {
+    "tipo": "REGIME_CNAE_OPERACAO",
+    "tema": "Hotelaria, parques de diversão e parques temáticos",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "escopo_auditado": "LC 214/2025 arts. 277 a 283 e art. 253; Resolução CGIBS nº 6/2026 e Decreto nº 12.955/2026, arts. 402 a 413.",
+    "escopo_pendente": "Somente integração técnica futura com o motor e o PDF.",
+    "plugado_no_motor": false,
+    "ultima_reauditoria": "2026-08-19",
+    "gerado_em": "2026-08-12",
+    "fonte_decisoes": "decisoes_estudo_enquadramento.md § 0-SERV-ART"
+  },
+  "regra_tributaria": {
+    "tipo": "regime_especifico_hotelaria_parques",
+    "rotulo": "−40%",
+    "fator": 0.6,
+    "reducao_percentual": 40,
+    "base_calculo": "Valor da operação com serviços de hotelaria, parques de diversão e parques temáticos.",
+    "alimentacao_bebidas": "Observar as regras do regime específico de bares e restaurantes.",
+    "segregacao_documento_fiscal": {
+      "obrigatoria": true,
+      "regra": "Segregar os valores por itens de fornecimento para identificar o correto enquadramento tributário.",
+      "consequencia_sem_segregacao_expressa": null,
+      "nota": "Os arts. 404 exigem segregação, mas não repetem a consequência expressa de sujeição total ao regime geral prevista no art. 398 para bares e restaurantes."
+    },
+    "creditos": {
+      "fornecedor": {
+        "permitido": true,
+        "regra": "Fornecedor pode apropriar e utilizar créditos de IBS e CBS das aquisições, observadas as regras gerais."
+      },
+      "adquirente": {
+        "permitido": false,
+        "regra": "Adquirente não pode apropriar créditos de IBS e CBS das operações abrangidas."
+      }
+    }
+  },
+  "base_normativa": {
+    "principal": [
+      {
+        "norma": "LC 214/2025",
+        "artigo": "277",
+        "funcao": "institui o regime específico para hotelaria, parques de diversão e parques temáticos",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt"
+      },
+      {
+        "norma": "LC 214/2025",
+        "artigo": "278",
+        "funcao": "define serviço de hotelaria e unidades de hospedagem abrangidas",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt"
+      },
+      {
+        "norma": "LC 214/2025",
+        "artigo": "279",
+        "funcao": "define parque de diversão e parque temático",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt"
+      },
+      {
+        "norma": "LC 214/2025",
+        "artigo": "280",
+        "funcao": "define a base de cálculo e remete alimentação e bebidas ao regime de bares e restaurantes",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt"
+      },
+      {
+        "norma": "LC 214/2025",
+        "artigo": "281",
+        "funcao": "reduz em 40% as alíquotas do IBS e da CBS",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt"
+      },
+      {
+        "norma": "LC 214/2025",
+        "artigo": "282",
+        "funcao": "permite créditos de IBS e CBS ao fornecedor nas aquisições",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt"
+      },
+      {
+        "norma": "LC 214/2025",
+        "artigo": "283",
+        "funcao": "veda créditos de IBS e CBS ao adquirente",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt"
+      }
+    ],
+    "correlacionada": [
+      {
+        "norma": "LC 214/2025",
+        "artigo": "253",
+        "funcao": "submete locação, cessão onerosa ou arrendamento residencial por até 90 dias, praticados por contribuinte do regime regular, às regras da hotelaria",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+        "nota": "Dispositivo correlacionado fora da Seção dos arts. 277 a 283; redação dada pela LC 227/2026."
+      },
+      {
+        "norma": "Resolução CGIBS nº 6/2026",
+        "tributo": "IBS",
+        "fonte": "backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_6_2026.txt",
+        "dispositivos": [
+          {
+            "artigo": "402",
+            "correlacao_lc": "277",
+            "funcao": "institui o regime específico"
+          },
+          {
+            "artigo": "403",
+            "correlacao_lc": "280",
+            "funcao": "base de cálculo e tratamento da alimentação e bebidas"
+          },
+          {
+            "artigo": "404",
+            "funcao": "segregação por itens no documento fiscal"
+          },
+          {
+            "artigo": "405",
+            "correlacao_lc": "281",
+            "funcao": "redução de 40% do IBS",
+            "fator": 0.6
+          },
+          {
+            "artigo": "406",
+            "correlacao_lc": "282",
+            "funcao": "créditos permitidos ao fornecedor"
+          },
+          {
+            "artigo": "407",
+            "correlacao_lc": "283",
+            "funcao": "crédito vedado ao adquirente"
+          },
+          {
+            "artigo": "408",
+            "correlacao_lc": "278",
+            "funcao": "detalha hotelaria, day use e tipos de estabelecimento"
+          },
+          {
+            "artigo": "409",
+            "funcao": "inclui serviços acessórios no valor da hospedagem quando incluídos no preço"
+          },
+          {
+            "artigo": "410",
+            "correlacao_lc": "253",
+            "funcao": "locação residencial por até 90 dias nas regras da hotelaria"
+          },
+          {
+            "artigo": "411",
+            "correlacao_lc": "279",
+            "funcao": "detalha parques e atrações"
+          },
+          {
+            "artigo": "412",
+            "funcao": "define valores incluídos na operação dos parques"
+          },
+          {
+            "artigo": "413",
+            "funcao": "exclui operações não incluídas no ingresso"
+          }
+        ]
+      },
+      {
+        "norma": "Decreto nº 12.955/2026",
+        "tributo": "CBS",
+        "fonte": "backend/data/base_legal/infralegais/DECRETO_12955_2026.txt",
+        "dispositivos": [
+          {
+            "artigo": "402",
+            "correlacao_lc": "277",
+            "funcao": "institui o regime específico"
+          },
+          {
+            "artigo": "403",
+            "correlacao_lc": "280",
+            "funcao": "base de cálculo e tratamento da alimentação e bebidas"
+          },
+          {
+            "artigo": "404",
+            "funcao": "segregação por itens no documento fiscal"
+          },
+          {
+            "artigo": "405",
+            "correlacao_lc": "281",
+            "funcao": "redução de 40% da CBS",
+            "fator": 0.6
+          },
+          {
+            "artigo": "406",
+            "correlacao_lc": "282",
+            "funcao": "créditos permitidos ao fornecedor"
+          },
+          {
+            "artigo": "407",
+            "correlacao_lc": "283",
+            "funcao": "crédito vedado ao adquirente"
+          },
+          {
+            "artigo": "408",
+            "correlacao_lc": "278",
+            "funcao": "detalha hotelaria, day use e tipos de estabelecimento"
+          },
+          {
+            "artigo": "409",
+            "funcao": "inclui serviços acessórios no valor da hospedagem quando incluídos no preço"
+          },
+          {
+            "artigo": "410",
+            "correlacao_lc": "253",
+            "funcao": "locação residencial por até 90 dias nas regras da hotelaria"
+          },
+          {
+            "artigo": "411",
+            "correlacao_lc": "279",
+            "funcao": "detalha parques e atrações"
+          },
+          {
+            "artigo": "412",
+            "funcao": "define valores incluídos na operação dos parques"
+          },
+          {
+            "artigo": "413",
+            "funcao": "exclui operações não incluídas no ingresso"
+          }
+        ]
+      }
+    ],
+    "anexos": [],
+    "codigos_expressos_na_lei": []
+  },
+  "blocos_operacionais": {
+    "hotelaria": {
+      "status": "auditado_com_duvidas_deliberadas",
+      "base": [
+        "LC 214/2025 arts. 277, 278 e 280 a 283",
+        "Resolução CGIBS nº 6/2026 e Decreto nº 12.955/2026, arts. 402 a 409"
+      ],
+      "definicao": {
+        "regra": "Fornecimento de alojamento temporário e de outros serviços incluídos no valor cobrado pela hospedagem.",
+        "formas": [
+          "Unidade de uso exclusivo dos hóspedes em estabelecimento destinado à hospedagem.",
+          "Imóvel residencial mobiliado, ainda que de uso não exclusivo dos hóspedes."
+        ],
+        "exemplos_regulamento": [
+          "hotel",
+          "motel",
+          "resort",
+          "pousada",
+          "pensão",
+          "hospedaria",
+          "casa de cômodos",
+          "flat",
+          "apart-hotel",
+          "suite service",
+          "condo-hotel",
+          "hotel-residência",
+          "albergue",
+          "day use"
+        ]
+      },
+      "cadeia_documental": {
+        "item_lc116": "09.01",
+        "nbs": [
+          "1.0303.11.00",
+          "1.0303.12.00",
+          "1.0303.13.00",
+          "1.0303.14.00",
+          "1.0303.20.00",
+          "1.0303.90.00"
+        ],
+        "cClassTrib": "200048",
+        "fontes": [
+          "backend/data/reforma_tributaria/nbs_x_codigo_servico.json",
+          "backend/data/auditoria_fiscal/V3/cnae_x_codigo_servico_v2.json"
+        ],
+        "nota": "As NBS 1.0304.* da ponte ampla não foram usadas para conceder o regime, pois tratam hospedagem de estudantes/trabalhadores e exigem análise própria."
+      },
+      "servicos_incluidos_no_preco_hospedagem": {
+        "entram_na_operacao_hotelaria": [
+          "estacionamento",
+          "lavanderia",
+          "limpeza adicional"
+        ],
+        "regra": "Entram quando incluídos no valor cobrado pela hospedagem.",
+        "cobrados_separadamente": "Não presumir inclusão; segregar e aplicar o tratamento próprio da operação.",
+        "alimentacao_bebidas": "Mesmo fornecidas pelo hotel, seguem o regime de bares e restaurantes conforme art. 280, parágrafo único, e art. 403, parágrafo único."
+      },
+      "mapa_operacional": {
+        "entra": [
+          {
+            "cnae": "5510801",
+            "forma": "5510-8/01",
+            "nome_completo": "5510-8/01 — HOTÉIS",
+            "concla": "HOTÉIS",
+            "eixo": "hotelaria_art278",
+            "nbs": [
+              {
+                "codigo": "1.0303.11.00",
+                "descricao": "Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, com serviços diários de faxina"
+              },
+              {
+                "codigo": "1.0303.12.00",
+                "descricao": "Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, sem serviços diários de faxina"
+              },
+              {
+                "codigo": "1.0303.13.00",
+                "descricao": "Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, em propriedades partilhadas"
+              },
+              {
+                "codigo": "1.0303.14.00",
+                "descricao": "Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, em quartos de múltipla ocupação"
+              },
+              {
+                "codigo": "1.0303.20.00",
+                "descricao": "Serviços de acampamentos turísticos (camping)"
+              },
+              {
+                "codigo": "1.0303.90.00",
+                "descricao": "Serviços de hospedagem para visitantes não classificados em subposições anteriores"
+              }
+            ],
+            "item_lc116": "09.01",
+            "item_lc116_nome": "09.01 — Hospedagem de qualquer natureza em hotéis… motéis, pensões…",
+            "cClassTrib": "200048",
+            "cClassTrib_nome": "200048 — Hotelaria, Parques de Diversão e Parques Temáticos (art. 281)",
+            "vira_flag": false,
+            "porque": "ENTRA (nossa posição) — arts. 277–281 (−40% · cClassTrib 200048). Tese completa.\n\nLeis: LC 214/2025 art.277 (regime específico hotelaria/parques); art.278 (hotelaria = alojamento temporário + serviços incluídos na hospedagem, em estabelecimento destinado — inciso I — ou imóvel residencial mobiliado — inciso II); art.280 (base = valor da operação; § único alimentação/bebidas no estabelecimento → regras da Seção I arts. 273–276); art.281 (−40%); art.282 (crédito do fornecedor permitido); art.283 (crédito do adquirente VEDADO — prevalece sobre ficha aberta 200048 que marca crédito sim).\n\n1) Cadeia júri: definição art.278 × item LC 116 09.01 (hospedagem) × NBS 1.0303.* × cClassTrib 200048 → CNAE 5510-8/01 — «HOTÉIS» (proxy estudo 5510/5590 + CONCLA + v2 prefeitura 09.01).\n\n2) CONCLA nomeia atividade de alojamento/hospedagem — bate limpo com art.278 I (estabelecimento destinado a essa finalidade). Motivo específico: estabelecimento hotel — art.278 I; LC116 09.01/090101; CONCLA HOTÉIS.\n\n3) Por que entra: evidência limpa lei + CNAE que descreve hospedagem. Não confundir com art.288 (agências/reservas) nem com art.273 (alimentação avulsa fora do pacote da diária).\n\nRecomendação: simular −40% quando a nota for serviço de hospedagem (200048 + NBS 1.0303.*). Contador confirma natureza efetiva e aplica art.283 (sem crédito ao tomador).\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −40% dos arts. 277/281. O contador (cliente), com o serviço efetivo da nota (NBS de hospedagem/parque + cClassTrib 200048), a natureza da operação (arts. 278–279 e, se locação residencial ≤90 dias, art. 253) e as regras de crédito (art. 282 fornecedor / art. 283 veda adquirente), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+            "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 5510-8/01 — Hotéis pode entrar no redutor de −40% de hotelaria / parques (arts. 277–281).\n\nCadeia (como se liga):\n\nCódigo de serviço 09.01 — Hospedagem de qualquer natureza em hotéis… motéis, pensões….\n  NBS 1.0303.11.00 — Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, com serviços diários de faxina\n  NBS 1.0303.12.00 — Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, sem serviços diários de faxina\n  NBS 1.0303.13.00 — Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, em propriedades partilhadas\n  NBS 1.0303.14.00 — Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, em quartos de múltipla ocupação\n  (+ 2 NBS neste item)\n  cClassTrib 200048 — Hotelaria, Parques de Diversão e Parques Temáticos (art. 281)\n  → liga ao CNAE 5510-8/01 — HOTÉIS\n\nPOR QUE ENTRA\nRegime específico de hotelaria, parques de diversão e parques temáticos.\ncClassTrib 200048 — Hotelaria, Parques de Diversão e Parques Temáticos (art. 281).\nEixo do mapa: hotelaria_art278.\n\nO QUE NÃO É\nNão confundir com locação residencial longa (art. 252) nem com agência de turismo (arts. 288+).\n\nCONTADOR CONFIRMA\n1) A operação é alojamento temporário / hospedagem (ou parque)?\n2) O estabelecimento se enquadra no art. 278 (hotelaria) ou no regime de parques?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+          },
+          {
+            "cnae": "5510802",
+            "forma": "5510-8/02",
+            "nome_completo": "5510-8/02 — APART HOTÉIS",
+            "concla": "APART HOTÉIS",
+            "eixo": "hotelaria_art278",
+            "nbs": [
+              {
+                "codigo": "1.0303.11.00",
+                "descricao": "Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, com serviços diários de faxina"
+              },
+              {
+                "codigo": "1.0303.12.00",
+                "descricao": "Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, sem serviços diários de faxina"
+              },
+              {
+                "codigo": "1.0303.13.00",
+                "descricao": "Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, em propriedades partilhadas"
+              },
+              {
+                "codigo": "1.0303.14.00",
+                "descricao": "Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, em quartos de múltipla ocupação"
+              },
+              {
+                "codigo": "1.0303.20.00",
+                "descricao": "Serviços de acampamentos turísticos (camping)"
+              },
+              {
+                "codigo": "1.0303.90.00",
+                "descricao": "Serviços de hospedagem para visitantes não classificados em subposições anteriores"
+              }
+            ],
+            "item_lc116": "09.01",
+            "item_lc116_nome": "09.01 — Hospedagem de qualquer natureza em hotéis… motéis, pensões…",
+            "cClassTrib": "200048",
+            "cClassTrib_nome": "200048 — Hotelaria, Parques de Diversão e Parques Temáticos (art. 281)",
+            "vira_flag": false,
+            "porque": "ENTRA (nossa posição) — arts. 277–281 (−40% · cClassTrib 200048). Tese completa.\n\nLeis: LC 214/2025 art.277 (regime específico hotelaria/parques); art.278 (hotelaria = alojamento temporário + serviços incluídos na hospedagem, em estabelecimento destinado — inciso I — ou imóvel residencial mobiliado — inciso II); art.280 (base = valor da operação; § único alimentação/bebidas no estabelecimento → regras da Seção I arts. 273–276); art.281 (−40%); art.282 (crédito do fornecedor permitido); art.283 (crédito do adquirente VEDADO — prevalece sobre ficha aberta 200048 que marca crédito sim).\n\n1) Cadeia júri: definição art.278 × item LC 116 09.01 (hospedagem) × NBS 1.0303.* × cClassTrib 200048 → CNAE 5510-8/02 — «APART HOTÉIS» (proxy estudo 5510/5590 + CONCLA + v2 prefeitura 09.01).\n\n2) CONCLA nomeia atividade de alojamento/hospedagem — bate limpo com art.278 I (estabelecimento destinado a essa finalidade). Motivo específico: apart-hotel — art.278 I; LC116 09.01/090104; CONCLA APART HOTÉIS.\n\n3) Por que entra: evidência limpa lei + CNAE que descreve hospedagem. Não confundir com art.288 (agências/reservas) nem com art.273 (alimentação avulsa fora do pacote da diária).\n\nRecomendação: simular −40% quando a nota for serviço de hospedagem (200048 + NBS 1.0303.*). Contador confirma natureza efetiva e aplica art.283 (sem crédito ao tomador).\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −40% dos arts. 277/281. O contador (cliente), com o serviço efetivo da nota (NBS de hospedagem/parque + cClassTrib 200048), a natureza da operação (arts. 278–279 e, se locação residencial ≤90 dias, art. 253) e as regras de crédito (art. 282 fornecedor / art. 283 veda adquirente), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+            "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 5510-8/02 — Apart Hotéis pode entrar no redutor de −40% de hotelaria / parques (arts. 277–281).\n\nCadeia (como se liga):\n\nCódigo de serviço 09.01 — Hospedagem de qualquer natureza em hotéis… motéis, pensões….\n  NBS 1.0303.11.00 — Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, com serviços diários de faxina\n  NBS 1.0303.12.00 — Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, sem serviços diários de faxina\n  NBS 1.0303.13.00 — Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, em propriedades partilhadas\n  NBS 1.0303.14.00 — Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, em quartos de múltipla ocupação\n  (+ 2 NBS neste item)\n  cClassTrib 200048 — Hotelaria, Parques de Diversão e Parques Temáticos (art. 281)\n  → liga ao CNAE 5510-8/02 — APART HOTÉIS\n\nPOR QUE ENTRA\nRegime específico de hotelaria, parques de diversão e parques temáticos.\ncClassTrib 200048 — Hotelaria, Parques de Diversão e Parques Temáticos (art. 281).\nEixo do mapa: hotelaria_art278.\n\nO QUE NÃO É\nNão confundir com locação residencial longa (art. 252) nem com agência de turismo (arts. 288+).\n\nCONTADOR CONFIRMA\n1) A operação é alojamento temporário / hospedagem (ou parque)?\n2) O estabelecimento se enquadra no art. 278 (hotelaria) ou no regime de parques?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+          },
+          {
+            "cnae": "5510803",
+            "forma": "5510-8/03",
+            "nome_completo": "5510-8/03 — MOTÉIS",
+            "concla": "MOTÉIS",
+            "eixo": "hotelaria_art278",
+            "nbs": [
+              {
+                "codigo": "1.0303.11.00",
+                "descricao": "Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, com serviços diários de faxina"
+              },
+              {
+                "codigo": "1.0303.12.00",
+                "descricao": "Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, sem serviços diários de faxina"
+              },
+              {
+                "codigo": "1.0303.13.00",
+                "descricao": "Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, em propriedades partilhadas"
+              },
+              {
+                "codigo": "1.0303.14.00",
+                "descricao": "Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, em quartos de múltipla ocupação"
+              },
+              {
+                "codigo": "1.0303.20.00",
+                "descricao": "Serviços de acampamentos turísticos (camping)"
+              },
+              {
+                "codigo": "1.0303.90.00",
+                "descricao": "Serviços de hospedagem para visitantes não classificados em subposições anteriores"
+              }
+            ],
+            "item_lc116": "09.01",
+            "item_lc116_nome": "09.01 — Hospedagem de qualquer natureza em hotéis… motéis, pensões…",
+            "cClassTrib": "200048",
+            "cClassTrib_nome": "200048 — Hotelaria, Parques de Diversão e Parques Temáticos (art. 281)",
+            "vira_flag": false,
+            "porque": "ENTRA (nossa posição) — arts. 277–281 (−40% · cClassTrib 200048). Tese completa.\n\nLeis: LC 214/2025 art.277 (regime específico hotelaria/parques); art.278 (hotelaria = alojamento temporário + serviços incluídos na hospedagem, em estabelecimento destinado — inciso I — ou imóvel residencial mobiliado — inciso II); art.280 (base = valor da operação; § único alimentação/bebidas no estabelecimento → regras da Seção I arts. 273–276); art.281 (−40%); art.282 (crédito do fornecedor permitido); art.283 (crédito do adquirente VEDADO — prevalece sobre ficha aberta 200048 que marca crédito sim).\n\n1) Cadeia júri: definição art.278 × item LC 116 09.01 (hospedagem) × NBS 1.0303.* × cClassTrib 200048 → CNAE 5510-8/03 — «MOTÉIS» (proxy estudo 5510/5590 + CONCLA + v2 prefeitura 09.01).\n\n2) CONCLA nomeia atividade de alojamento/hospedagem — bate limpo com art.278 I (estabelecimento destinado a essa finalidade). Motivo específico: motel — art.278 I; LC116 09.01/090103; CONCLA MOTÉIS.\n\n3) Por que entra: evidência limpa lei + CNAE que descreve hospedagem. Não confundir com art.288 (agências/reservas) nem com art.273 (alimentação avulsa fora do pacote da diária).\n\nRecomendação: simular −40% quando a nota for serviço de hospedagem (200048 + NBS 1.0303.*). Contador confirma natureza efetiva e aplica art.283 (sem crédito ao tomador).\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −40% dos arts. 277/281. O contador (cliente), com o serviço efetivo da nota (NBS de hospedagem/parque + cClassTrib 200048), a natureza da operação (arts. 278–279 e, se locação residencial ≤90 dias, art. 253) e as regras de crédito (art. 282 fornecedor / art. 283 veda adquirente), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+            "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 5510-8/03 — Motéis pode entrar no redutor de −40% de hotelaria / parques (arts. 277–281).\n\nCadeia (como se liga):\n\nCódigo de serviço 09.01 — Hospedagem de qualquer natureza em hotéis… motéis, pensões….\n  NBS 1.0303.11.00 — Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, com serviços diários de faxina\n  NBS 1.0303.12.00 — Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, sem serviços diários de faxina\n  NBS 1.0303.13.00 — Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, em propriedades partilhadas\n  NBS 1.0303.14.00 — Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, em quartos de múltipla ocupação\n  (+ 2 NBS neste item)\n  cClassTrib 200048 — Hotelaria, Parques de Diversão e Parques Temáticos (art. 281)\n  → liga ao CNAE 5510-8/03 — MOTÉIS\n\nPOR QUE ENTRA\nRegime específico de hotelaria, parques de diversão e parques temáticos.\ncClassTrib 200048 — Hotelaria, Parques de Diversão e Parques Temáticos (art. 281).\nEixo do mapa: hotelaria_art278.\n\nO QUE NÃO É\nNão confundir com locação residencial longa (art. 252) nem com agência de turismo (arts. 288+).\n\nCONTADOR CONFIRMA\n1) A operação é alojamento temporário / hospedagem (ou parque)?\n2) O estabelecimento se enquadra no art. 278 (hotelaria) ou no regime de parques?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+          },
+          {
+            "cnae": "5590601",
+            "forma": "5590-6/01",
+            "nome_completo": "5590-6/01 — ALBERGUES, EXCETO ASSISTENCIAIS",
+            "concla": "ALBERGUES, EXCETO ASSISTENCIAIS",
+            "eixo": "hotelaria_art278",
+            "nbs": [
+              {
+                "codigo": "1.0303.11.00",
+                "descricao": "Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, com serviços diários de faxina"
+              },
+              {
+                "codigo": "1.0303.12.00",
+                "descricao": "Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, sem serviços diários de faxina"
+              },
+              {
+                "codigo": "1.0303.13.00",
+                "descricao": "Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, em propriedades partilhadas"
+              },
+              {
+                "codigo": "1.0303.14.00",
+                "descricao": "Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, em quartos de múltipla ocupação"
+              },
+              {
+                "codigo": "1.0303.20.00",
+                "descricao": "Serviços de acampamentos turísticos (camping)"
+              },
+              {
+                "codigo": "1.0303.90.00",
+                "descricao": "Serviços de hospedagem para visitantes não classificados em subposições anteriores"
+              }
+            ],
+            "item_lc116": "09.01",
+            "item_lc116_nome": "09.01 — Hospedagem de qualquer natureza em hotéis… motéis, pensões…",
+            "cClassTrib": "200048",
+            "cClassTrib_nome": "200048 — Hotelaria, Parques de Diversão e Parques Temáticos (art. 281)",
+            "vira_flag": false,
+            "porque": "ENTRA (nossa posição) — arts. 277–281 (−40% · cClassTrib 200048). Tese completa.\n\nLeis: LC 214/2025 art.277 (regime específico hotelaria/parques); art.278 (hotelaria = alojamento temporário + serviços incluídos na hospedagem, em estabelecimento destinado — inciso I — ou imóvel residencial mobiliado — inciso II); art.280 (base = valor da operação; § único alimentação/bebidas no estabelecimento → regras da Seção I arts. 273–276); art.281 (−40%); art.282 (crédito do fornecedor permitido); art.283 (crédito do adquirente VEDADO — prevalece sobre ficha aberta 200048 que marca crédito sim).\n\n1) Cadeia júri: definição art.278 × item LC 116 09.01 (hospedagem) × NBS 1.0303.* × cClassTrib 200048 → CNAE 5590-6/01 — «ALBERGUES, EXCETO ASSISTENCIAIS» (proxy estudo 5510/5590 + CONCLA + v2 prefeitura 09.01).\n\n2) CONCLA nomeia atividade de alojamento/hospedagem — bate limpo com art.278 I (estabelecimento destinado a essa finalidade). Motivo específico: albergue (não assistencial) — art.278 I; LC116 09.01/090102; CONCLA ALBERGUES.\n\n3) Por que entra: evidência limpa lei + CNAE que descreve hospedagem. Não confundir com art.288 (agências/reservas) nem com art.273 (alimentação avulsa fora do pacote da diária).\n\nRecomendação: simular −40% quando a nota for serviço de hospedagem (200048 + NBS 1.0303.*). Contador confirma natureza efetiva e aplica art.283 (sem crédito ao tomador).\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −40% dos arts. 277/281. O contador (cliente), com o serviço efetivo da nota (NBS de hospedagem/parque + cClassTrib 200048), a natureza da operação (arts. 278–279 e, se locação residencial ≤90 dias, art. 253) e as regras de crédito (art. 282 fornecedor / art. 283 veda adquirente), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+            "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 5590-6/01 — Albergues, Exceto Assistenciais pode entrar no redutor de −40% de hotelaria / parques (arts. 277–281).\n\nCadeia (como se liga):\n\nCódigo de serviço 09.01 — Hospedagem de qualquer natureza em hotéis… motéis, pensões….\n  NBS 1.0303.11.00 — Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, com serviços diários de faxina\n  NBS 1.0303.12.00 — Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, sem serviços diários de faxina\n  NBS 1.0303.13.00 — Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, em propriedades partilhadas\n  NBS 1.0303.14.00 — Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, em quartos de múltipla ocupação\n  (+ 2 NBS neste item)\n  cClassTrib 200048 — Hotelaria, Parques de Diversão e Parques Temáticos (art. 281)\n  → liga ao CNAE 5590-6/01 — ALBERGUES, EXCETO ASSISTENCIAIS\n\nPOR QUE ENTRA\nRegime específico de hotelaria, parques de diversão e parques temáticos.\ncClassTrib 200048 — Hotelaria, Parques de Diversão e Parques Temáticos (art. 281).\nEixo do mapa: hotelaria_art278.\n\nO QUE NÃO É\nNão confundir com locação residencial longa (art. 252) nem com agência de turismo (arts. 288+).\n\nCONTADOR CONFIRMA\n1) A operação é alojamento temporário / hospedagem (ou parque)?\n2) O estabelecimento se enquadra no art. 278 (hotelaria) ou no regime de parques?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+          },
+          {
+            "cnae": "5590603",
+            "forma": "5590-6/03",
+            "nome_completo": "5590-6/03 — PENSÕES(ALOJAMENTO)",
+            "concla": "PENSÕES(ALOJAMENTO)",
+            "eixo": "hotelaria_art278",
+            "nbs": [
+              {
+                "codigo": "1.0303.11.00",
+                "descricao": "Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, com serviços diários de faxina"
+              },
+              {
+                "codigo": "1.0303.12.00",
+                "descricao": "Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, sem serviços diários de faxina"
+              },
+              {
+                "codigo": "1.0303.13.00",
+                "descricao": "Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, em propriedades partilhadas"
+              },
+              {
+                "codigo": "1.0303.14.00",
+                "descricao": "Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, em quartos de múltipla ocupação"
+              },
+              {
+                "codigo": "1.0303.20.00",
+                "descricao": "Serviços de acampamentos turísticos (camping)"
+              },
+              {
+                "codigo": "1.0303.90.00",
+                "descricao": "Serviços de hospedagem para visitantes não classificados em subposições anteriores"
+              }
+            ],
+            "item_lc116": "09.01",
+            "item_lc116_nome": "09.01 — Hospedagem de qualquer natureza em hotéis… motéis, pensões…",
+            "cClassTrib": "200048",
+            "cClassTrib_nome": "200048 — Hotelaria, Parques de Diversão e Parques Temáticos (art. 281)",
+            "vira_flag": false,
+            "porque": "ENTRA (nossa posição) — arts. 277–281 (−40% · cClassTrib 200048). Tese completa.\n\nLeis: LC 214/2025 art.277 (regime específico hotelaria/parques); art.278 (hotelaria = alojamento temporário + serviços incluídos na hospedagem, em estabelecimento destinado — inciso I — ou imóvel residencial mobiliado — inciso II); art.280 (base = valor da operação; § único alimentação/bebidas no estabelecimento → regras da Seção I arts. 273–276); art.281 (−40%); art.282 (crédito do fornecedor permitido); art.283 (crédito do adquirente VEDADO — prevalece sobre ficha aberta 200048 que marca crédito sim).\n\n1) Cadeia júri: definição art.278 × item LC 116 09.01 (hospedagem) × NBS 1.0303.* × cClassTrib 200048 → CNAE 5590-6/03 — «PENSÕES(ALOJAMENTO)» (proxy estudo 5510/5590 + CONCLA + v2 prefeitura 09.01).\n\n2) CONCLA nomeia atividade de alojamento/hospedagem — bate limpo com art.278 I (estabelecimento destinado a essa finalidade). Motivo específico: pensão/alojamento — art.278 I; LC116 09.01/090102; CONCLA PENSÕES.\n\n3) Por que entra: evidência limpa lei + CNAE que descreve hospedagem. Não confundir com art.288 (agências/reservas) nem com art.273 (alimentação avulsa fora do pacote da diária).\n\nRecomendação: simular −40% quando a nota for serviço de hospedagem (200048 + NBS 1.0303.*). Contador confirma natureza efetiva e aplica art.283 (sem crédito ao tomador).\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −40% dos arts. 277/281. O contador (cliente), com o serviço efetivo da nota (NBS de hospedagem/parque + cClassTrib 200048), a natureza da operação (arts. 278–279 e, se locação residencial ≤90 dias, art. 253) e as regras de crédito (art. 282 fornecedor / art. 283 veda adquirente), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+            "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 5590-6/03 — Pensões(alojamento) pode entrar no redutor de −40% de hotelaria / parques (arts. 277–281).\n\nCadeia (como se liga):\n\nCódigo de serviço 09.01 — Hospedagem de qualquer natureza em hotéis… motéis, pensões….\n  NBS 1.0303.11.00 — Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, com serviços diários de faxina\n  NBS 1.0303.12.00 — Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, sem serviços diários de faxina\n  NBS 1.0303.13.00 — Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, em propriedades partilhadas\n  NBS 1.0303.14.00 — Serviços de hospedagem em quartos ou unidades de hospedagem para visitantes, em quartos de múltipla ocupação\n  (+ 2 NBS neste item)\n  cClassTrib 200048 — Hotelaria, Parques de Diversão e Parques Temáticos (art. 281)\n  → liga ao CNAE 5590-6/03 — PENSÕES(ALOJAMENTO)\n\nPOR QUE ENTRA\nRegime específico de hotelaria, parques de diversão e parques temáticos.\ncClassTrib 200048 — Hotelaria, Parques de Diversão e Parques Temáticos (art. 281).\nEixo do mapa: hotelaria_art278.\n\nO QUE NÃO É\nNão confundir com locação residencial longa (art. 252) nem com agência de turismo (arts. 288+).\n\nCONTADOR CONFIRMA\n1) A operação é alojamento temporário / hospedagem (ou parque)?\n2) O estabelecimento se enquadra no art. 278 (hotelaria) ou no regime de parques?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+          }
+        ],
+        "duvida": [
+          {
+            "cnae": "5590699",
+            "forma": "5590-6/99",
+            "nome_completo": "5590-6/99 — OUTROS ALOJAMENTOS NÃO ESPECIFICADOS ANTERIORMENTE",
+            "concla": "OUTROS ALOJAMENTOS NÃO ESPECIFICADOS ANTERIORMENTE",
+            "eixo": "hotelaria_residual",
+            "nbs": [
+              {
+                "codigo": "1.0303.90.00",
+                "descricao": "Serviços de hospedagem para visitantes não classificados em subposições anteriores"
+              }
+            ],
+            "item_lc116": "09.01",
+            "item_lc116_nome": "09.01 — Hospedagem…",
+            "cClassTrib": "200048",
+            "cClassTrib_nome": "200048 — Hotelaria, Parques de Diversão e Parques Temáticos (art. 281)",
+            "vira_flag": true,
+            "flag_texto_contador": "Flag 5590-6/99 — OUTROS ALOJAMENTOS: −40% art.277 só se a operação for alojamento temporário/hospedagem a visitantes (art.278 + NBS 1.0303.* + 200048). Alojamento estudantil/trabalhador/outro = NÃO cravar. Simular com e sem.",
+            "porque": "DÚVIDA + flag (nossa posição) — arts. 277–278. Critério: «na dúvida, suba para CNAE em dúvida» — não excluir o residual inteiro.\n\nLeis: LC 214/2025 art.278 (alojamento temporário / hospedagem). Item LC 116 09.01 + cClassTrib 200048 também listam NBS 1.0303.90 e 1.0304.* (estudantes/trabalhadores).\n\n1) CONCLA 5590-6/99 — «OUTROS ALOJAMENTOS NÃO ESPECIFICADOS ANTERIORMENTE» é residual: pode caber pousada/hostel sem CNAE próprio (→ candidato a hotelaria) OU alojamento de estudante/trabalhador / outros regimes (NBS 1.0304.*) cuja tipicidade de «hóspede/visitante» do art.278 não fecha sozinha.\n\n2) Por que NÃO entra direto: CNAE largo — o «sim» exige evidência da operação (nota NBS 1.0303.* + hospedagem a visitantes). Por que NÃO exclui: é a porta CONCLA residual da família 5590 (proxy da sessão) e aparece no v2 09.01.\n\nRecomendação: flag — simular com e sem −40%; contador documenta se a nota é hospedagem a visitantes (art.278) ou outro alojamento.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −40% dos arts. 277/281. O contador (cliente), com o serviço efetivo da nota (NBS de hospedagem/parque + cClassTrib 200048), a natureza da operação (arts. 278–279 e, se locação residencial ≤90 dias, art. 253) e as regras de crédito (art. 282 fornecedor / art. 283 veda adquirente), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+            "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 5590-6/99 — Outros Alojamentos Não Especificados Anteriormente pode ser hotelaria / parques (arts. 277–281) — mas a prova não fecha. DÚVIDA (−40% COM e SEM).\n\nCadeia (como se liga):\n\nCódigo de serviço 09.01 — Hospedagem….\n  NBS 1.0303.90.00 — Serviços de hospedagem para visitantes não classificados em subposições anteriores\n  cClassTrib 200048 — Hotelaria, Parques de Diversão e Parques Temáticos (art. 281)\n  → liga ao CNAE 5590-6/99 — OUTROS ALOJAMENTOS NÃO ESPECIFICADOS ANTERIORMENTE\n\nPOR QUE É DÚVIDA\nO CNAE aparece no mapa, porém a operação efetiva (NBS/item/contrato) precisa fechar o enquadramento.\nSimular COM e SEM o redutor até o contador confirmar.\n\nO QUE NÃO É\nNão confundir com locação residencial longa (art. 252) nem com agência de turismo (arts. 288+).\n\nCONTADOR CONFIRMA\n1) A operação é alojamento temporário / hospedagem (ou parque)?\n2) O estabelecimento se enquadra no art. 278 (hotelaria) ou no regime de parques?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+          },
+          {
+            "cnae": "5590602",
+            "forma": "5590-6/02",
+            "nome_completo": "5590-6/02 — CAMPINGS",
+            "concla": "CAMPINGS",
+            "vira_flag": true,
+            "nbs": [
+              "1.0303.20.00"
+            ],
+            "item_lc116": "09.01",
+            "cClassTrib": "200048",
+            "flag_texto_contador": "Camping: simular COM e SEM −40%. A NBS 1.0303.20.00 está na ponte de hospedagem, mas o art. 408 não cita camping entre os exemplos e a definição exige enquadramento como alojamento temporário.",
+            "porque": "DÚVIDA + flag (nossa posição) — hotelaria dos arts. 277–283.\n\nO CNAE 5590-6/02 — CAMPINGS possui ponte documental pelo item LC 116 09.01, NBS 1.0303.20.00 (serviços de acampamentos turísticos) e cClassTrib 200048.\n\nEntretanto, o art. 408 do regulamento exemplifica hotéis, motéis, resorts, pousadas, pensões, hospedarias, casas de cômodos, flats, apart-hotéis, condo-hotéis, hotéis-residência e albergues, sem citar camping. Além disso, a definição legal exige alojamento temporário em unidade ou imóvel residencial mobiliado.\n\nRecomendação: manter em dúvida e simular com e sem −40%. Aplicar somente se a operação efetiva puder ser documentada como serviço de hotelaria/alojamento temporário, e não mera cessão de espaço.",
+            "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 5590-6/02 — Campings possui NBS de acampamento turístico na cadeia da hotelaria, mas o enquadramento não fecha apenas pelo CNAE. DÚVIDA (−40% COM e SEM).\n\nCADEIA\nItem 09.01 → NBS 1.0303.20.00 → cClassTrib 200048 → CNAE 5590-6/02.\n\nPOR QUE É DÚVIDA\nA regulamentação não cita camping entre os exemplos do art. 408, e é preciso confirmar se a operação constitui alojamento temporário nas condições do art. 278.\n\nCONTADOR CONFIRMA\nNatureza efetiva da hospedagem, estrutura oferecida, documento fiscal e segregação das receitas. CNAE sozinho não concede o redutor."
+          }
+        ],
+        "excluido": [],
+        "regra": "Entram os CNAEs que nomeiam diretamente estabelecimentos de hospedagem citados no art. 408. Residuais e camping ficam em dúvida; operação efetiva e documentação confirmam."
+      },
+      "teses": {
+        "status": "auditadas",
+        "geral": "A redução de 40% alcança o alojamento temporário e os serviços acessórios incluídos no preço da hospedagem. CNAE identifica o estabelecimento candidato; a operação, a documentação e a segregação confirmam. Alimentação e bebidas seguem o art. 273.",
+        "armazenamento": "Teses individuais em mapa_operacional.entra e duvida, nos campos tesev2 e porque."
+      },
+      "auditoria": {
+        "status": "auditado_com_duvidas_deliberadas",
+        "totais": {
+          "entra": 5,
+          "duvida": 2,
+          "excluido": 0
+        },
+        "observacoes": [
+          "Campings foram reclassificados do entra do catálogo antigo para dúvida por prudência normativa.",
+          "Locação residencial de até 90 dias permanece fora deste bloco e será auditada separadamente.",
+          "Parques permanecem fora deste bloco e serão auditados separadamente."
+        ]
+      }
+    },
+    "locacao_residencial_ate_90_dias": {
+      "status": "auditado_com_condicoes_e_duvida_deliberada",
+      "base": [
+        "LC 214/2025 art. 253",
+        "LC 214/2025 art. 251",
+        "Resolução CGIBS nº 6/2026 e Decreto nº 12.955/2026, arts. 382 e 410"
+      ],
+      "regra": {
+        "operacoes_admitidas": [
+          "locação",
+          "cessão onerosa",
+          "arrendamento"
+        ],
+        "tipo_imovel": "residencial",
+        "prazo_maximo_dias_ininterruptos": 90,
+        "fornecedor": "contribuinte sujeito ao regime regular do IBS e da CBS",
+        "tratamento": "mesmas regras aplicáveis aos serviços de hotelaria",
+        "fator": 0.6,
+        "documento_fiscal_obrigatorio": true,
+        "segregacao_obrigatoria": true
+      },
+      "gates_motor": [
+        {
+          "id": "operacao_admitida",
+          "pergunta": "A operação é locação, cessão onerosa ou arrendamento?",
+          "obrigatorio": true
+        },
+        {
+          "id": "imovel_residencial",
+          "pergunta": "O imóvel é residencial?",
+          "obrigatorio": true
+        },
+        {
+          "id": "prazo_ate_90",
+          "pergunta": "O período é de até 90 dias ininterruptos?",
+          "obrigatorio": true
+        },
+        {
+          "id": "regime_regular",
+          "pergunta": "O fornecedor está sujeito ao regime regular do IBS e da CBS?",
+          "obrigatorio": true
+        },
+        {
+          "id": "documento_fiscal",
+          "pergunta": "Foi emitido documento fiscal da operação?",
+          "obrigatorio": true
+        },
+        {
+          "id": "segregacao",
+          "pergunta": "A receita está segregada das demais operações?",
+          "obrigatorio": true
+        }
+      ],
+      "pessoa_fisica": {
+        "regra_ano_anterior": {
+          "requisitos_cumulativos": true,
+          "receita_superior_a": 240000,
+          "valor_atualizado_ipca": true,
+          "mais_de_imoveis_distintos": 3,
+          "fundamentos": [
+            "LC 214/2025 art. 251, § 1º, I",
+            "Regulamentos art. 382, I"
+          ]
+        },
+        "regra_proprio_ano": {
+          "receita_superior_em_percentual_ao_limite": 20,
+          "observar_quantidade_imoveis": true,
+          "fundamentos": [
+            "LC 214/2025 art. 251, § 2º, II",
+            "Regulamentos art. 382, § 1º, III"
+          ]
+        },
+        "nota": "O valor legal é atualizado mensalmente pelo IPCA e divulgado em ato conjunto; o motor não deve congelar R$ 240 mil como valor vigente permanente."
+      },
+      "pessoa_juridica": {
+        "regra": "Confirmar sujeição ao regime regular e todos os requisitos objetivos da operação; CNAE não substitui a prova."
+      },
+      "mapa_operacional": {
+        "entra": [],
+        "duvida": [
+          {
+            "cnae": "6810202",
+            "forma": "6810-2/02",
+            "nome_completo": "6810-2/02 — ALUGUEL DE IMÓVEIS PRÓPRIOS",
+            "concla": "ALUGUEL DE IMÓVEIS PRÓPRIOS",
+            "vira_flag": true,
+            "flag_texto_contador": "Art. 253: simular COM e SEM regras da hotelaria. Confirmar imóvel residencial, prazo de até 90 dias ininterruptos, fornecedor sujeito ao regime regular, documento fiscal e segregação.",
+            "porque": "DÚVIDA + flag (nossa posição) — art. 253 da LC 214/2025 e art. 410 dos regulamentos.\n\nO CNAE 6810-2/02 — ALUGUEL DE IMÓVEIS PRÓPRIOS pode conter locação residencial por temporada curta, mas também mistura locação longa, comercial e outras modalidades.\n\nO fator 0,6 só pode ser aplicado quando a operação for locação, cessão onerosa ou arrendamento de imóvel residencial por período não superior a 90 dias ininterruptos, praticada por contribuinte sujeito ao regime regular, com documento fiscal e segregação.\n\nPessoa física: confirmar os requisitos do art. 251 e art. 382. Pessoa jurídica: confirmar sujeição ao regime regular e as condições objetivas da operação.\n\nRecomendação: simular com e sem. CNAE sozinho não concede as regras da hotelaria.",
+            "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 6810-2/02 — Aluguel de Imóveis Próprios pode conter operação residencial curta sujeita às regras da hotelaria, mas a prova não fecha pelo CNAE. DÚVIDA (COM e SEM fator 0,6).\n\nCONDIÇÕES\n1) Locação, cessão onerosa ou arrendamento.\n2) Imóvel residencial.\n3) Prazo de até 90 dias ininterruptos.\n4) Fornecedor sujeito ao regime regular.\n5) Documento fiscal e segregação.\n\nPESSOA FÍSICA\nConfirmar os limites e a quantidade de imóveis dos arts. 251 e 382.\n\nIsto é posição técnica para simulação — não concede o regime pelo CNAE sozinho."
+          }
+        ],
+        "excluido": [
+          {
+            "cnae": "6810201",
+            "forma": "6810-2/01",
+            "nome_completo": "6810-2/01 — COMPRA E VENDA DE IMÓVEIS PRÓPRIOS",
+            "concla": "COMPRA E VENDA DE IMÓVEIS PRÓPRIOS",
+            "vira_flag": false,
+            "origem": "incompatibilidade_com_operacao_art253",
+            "rota_correta": "o bloco/regime de alienação de bens imóveis",
+            "porque": "EXCLUÍDO deste bloco (nossa posição). CNAE 6810-2/01 — COMPRA E VENDA DE IMÓVEIS PRÓPRIOS.\n\nO art. 253 trata exclusivamente de locação, cessão onerosa ou arrendamento de imóvel residencial por até 90 dias, praticados por contribuinte do regime regular. O CNAE representa alienação, não locação residencial curta.\n\nEste CNAE não representa o fornecedor da locação residencial curta. Deve seguir o bloco/regime de alienação de bens imóveis.",
+            "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 6810-2/01 — COMPRA E VENDA DE IMÓVEIS PRÓPRIOS fica FORA do bloco de locação residencial curta do art. 253.\n\nPOR QUE\nO CNAE representa alienação, não locação residencial curta.\n\nROTA CORRETA\no bloco/regime de alienação de bens imóveis."
+          },
+          {
+            "cnae": "6810203",
+            "forma": "6810-2/03",
+            "nome_completo": "6810-2/03 — LOTEAMENTO DE IMÓVEIS PRÓPRIOS",
+            "concla": "LOTEAMENTO DE IMÓVEIS PRÓPRIOS",
+            "vira_flag": false,
+            "origem": "incompatibilidade_com_operacao_art253",
+            "rota_correta": "o bloco/regime imobiliário de loteamento",
+            "porque": "EXCLUÍDO deste bloco (nossa posição). CNAE 6810-2/03 — LOTEAMENTO DE IMÓVEIS PRÓPRIOS.\n\nO art. 253 trata exclusivamente de locação, cessão onerosa ou arrendamento de imóvel residencial por até 90 dias, praticados por contribuinte do regime regular. O CNAE representa loteamento, não alojamento ou locação residencial curta.\n\nEste CNAE não representa o fornecedor da locação residencial curta. Deve seguir o bloco/regime imobiliário de loteamento.",
+            "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 6810-2/03 — LOTEAMENTO DE IMÓVEIS PRÓPRIOS fica FORA do bloco de locação residencial curta do art. 253.\n\nPOR QUE\nO CNAE representa loteamento, não alojamento ou locação residencial curta.\n\nROTA CORRETA\no bloco/regime imobiliário de loteamento."
+          },
+          {
+            "cnae": "6821801",
+            "forma": "6821-8/01",
+            "nome_completo": "6821-8/01 — CORRETAGEM NA COMPRA E VENDA E AVALIAÇÃO DE IMÓVEIS",
+            "concla": "CORRETAGEM NA COMPRA E VENDA E AVALIAÇÃO DE IMÓVEIS",
+            "vira_flag": false,
+            "origem": "incompatibilidade_com_operacao_art253",
+            "rota_correta": "o bloco de intermediação imobiliária",
+            "porque": "EXCLUÍDO deste bloco (nossa posição). CNAE 6821-8/01 — CORRETAGEM NA COMPRA E VENDA E AVALIAÇÃO DE IMÓVEIS.\n\nO art. 253 trata exclusivamente de locação, cessão onerosa ou arrendamento de imóvel residencial por até 90 dias, praticados por contribuinte do regime regular. O CNAE representa intermediação/avaliação e não o proprietário ou fornecedor da locação curta.\n\nEste CNAE não representa o fornecedor da locação residencial curta. Deve seguir o bloco de intermediação imobiliária.",
+            "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 6821-8/01 — CORRETAGEM NA COMPRA E VENDA E AVALIAÇÃO DE IMÓVEIS fica FORA do bloco de locação residencial curta do art. 253.\n\nPOR QUE\nO CNAE representa intermediação/avaliação e não o proprietário ou fornecedor da locação curta.\n\nROTA CORRETA\no bloco de intermediação imobiliária."
+          },
+          {
+            "cnae": "6821802",
+            "forma": "6821-8/02",
+            "nome_completo": "6821-8/02 — CORRETAGEM NO ALUGUEL DE IMÓVEIS",
+            "concla": "CORRETAGEM NO ALUGUEL DE IMÓVEIS",
+            "vira_flag": false,
+            "origem": "incompatibilidade_com_operacao_art253",
+            "rota_correta": "o bloco de intermediação imobiliária",
+            "porque": "EXCLUÍDO deste bloco (nossa posição). CNAE 6821-8/02 — CORRETAGEM NO ALUGUEL DE IMÓVEIS.\n\nO art. 253 trata exclusivamente de locação, cessão onerosa ou arrendamento de imóvel residencial por até 90 dias, praticados por contribuinte do regime regular. O CNAE representa intermediação do aluguel e não o locador da operação prevista no art. 253.\n\nEste CNAE não representa o fornecedor da locação residencial curta. Deve seguir o bloco de intermediação imobiliária.",
+            "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 6821-8/02 — CORRETAGEM NO ALUGUEL DE IMÓVEIS fica FORA do bloco de locação residencial curta do art. 253.\n\nPOR QUE\nO CNAE representa intermediação do aluguel e não o locador da operação prevista no art. 253.\n\nROTA CORRETA\no bloco de intermediação imobiliária."
+          }
+        ],
+        "regra": "Não existe CNAE de entrada automática. O CNAE 6810-2/02 abre a análise; todos os gates devem ser verdadeiros para aplicar o fator 0,6."
+      },
+      "teses": {
+        "status": "auditadas",
+        "geral": "A locação, cessão onerosa ou arrendamento de imóvel residencial por até 90 dias segue as regras da hotelaria somente quando praticada por contribuinte do regime regular. O CNAE 6810-2/02 é apenas candidato; operação, prazo, imóvel, condição do fornecedor, documento fiscal e segregação confirmam.",
+        "armazenamento": "Teses individuais no mapa operacional, nos campos tesev2 e porque."
+      },
+      "auditoria": {
+        "status": "auditado_com_condicoes_e_duvida_deliberada",
+        "validado": true,
+        "totais": {
+          "entra": 0,
+          "duvida": 1,
+          "excluido": 4
+        },
+        "observacoes": [
+          "Não há CNAE com entrada automática neste bloco.",
+          "Pessoa física depende de enquadramento como contribuinte do regime regular.",
+          "O valor de R$ 240 mil é base legal sujeita a atualização mensal pelo IPCA."
+        ]
+      }
+    },
+    "parques_diversao_tematicos": {
+      "status": "auditado_com_duvidas_deliberadas",
+      "base": [
+        "LC 214/2025 art. 279",
+        "Regulamentos arts. 411 a 413"
+      ],
+      "definicao": {
+        "parque_diversao": "Empreendimento permanente ou itinerante cuja atividade essencial seja disponibilizar atrações destinadas a entreter pessoas e fruídas presencialmente no local.",
+        "parque_tematico": "Parque de diversão inspirado em tema histórico, cultural, etnográfico, lúdico ou ambiental e destinado a entreter pessoas.",
+        "atracoes_exemplificadas_regulamento": [
+          "brinquedos mecânicos ou não mecânicos",
+          "jogos",
+          "experiências sensoriais",
+          "toboáguas",
+          "piscinas com ondas"
+        ],
+        "gates_cumulativos": [
+          "existência de empreendimento permanente ou itinerante",
+          "atividade essencial de disponibilização de atrações",
+          "finalidade de entretenimento",
+          "fruição presencial das atrações no local"
+        ],
+        "nota": "Tema histórico, cultural, etnográfico, lúdico ou ambiental qualifica o parque temático, mas não dispensa os demais requisitos materiais de parque de diversão."
+      },
+      "composicao_valor_operacao": {
+        "inclui": [
+          "valor cobrado pelo ingresso",
+          "valores cobrados para fruição das atrações",
+          "atrações cobradas separadamente do ingresso"
+        ],
+        "nao_inclui_quando_fora_do_ingresso": [
+          "alimentação e bebidas",
+          "serviços de guia",
+          "fotografia e vídeo",
+          "serviços de instrutores",
+          "acompanhamento de crianças",
+          "guarda-volumes"
+        ],
+        "alimentacao_bebidas": "Segregar e encaminhar ao regime dos arts. 273 a 276, conforme art. 280, parágrafo único, e art. 403, parágrafo único.",
+        "regra_segregacao": "Receitas de ingresso, atrações e operações com tratamento próprio devem ser segregadas por itens no documento fiscal."
+      },
+      "cadeia_documental": {
+        "item_lc116": "12.05",
+        "item_lc116_nome": "Parques de diversões, centros de lazer e congêneres",
+        "nbs": [
+          {
+            "codigo": "1.2507.10.00",
+            "descricao": "Serviços de parques temáticos"
+          },
+          {
+            "codigo": "1.2507.90.00",
+            "descricao": "Serviços de parques de diversão e atrações similares"
+          },
+          {
+            "codigo": "1.2504.21.00",
+            "descricao": "Serviços de jardins botânicos e zoológicos",
+            "uso": "ponte_ampla_nao_concede_regime"
+          },
+          {
+            "codigo": "1.2504.22.00",
+            "descricao": "Serviços de reservas naturais",
+            "uso": "ponte_ampla_nao_concede_regime"
+          }
+        ],
+        "cClassTrib": "200048",
+        "fontes": [
+          "backend/data/auditoria_fiscal/nbs_x_codigo_servico.json",
+          "backend/data/auditoria_fiscal/V3/cnae_x_codigo_servico_v2.json",
+          "backend/data/auditoria_fiscal/cnae_ibge_catalogo.json"
+        ],
+        "nota": "A ponte item 12.05/NBS/cClassTrib é evidência documental auxiliar. Como o item e a NBS também alcançam jardins, zoológicos e reservas, ela não substitui os requisitos materiais dos arts. 279 e 411."
+      },
+      "mapa_operacional": {
+        "entra": [
+          {
+            "cnae": "9321200",
+            "forma": "9321-2/00",
+            "nome_completo": "9321-2/00 — PARQUES DE DIVERSÃO E PARQUES TEMÁTICOS",
+            "concla": "PARQUES DE DIVERSÃO E PARQUES TEMÁTICOS",
+            "item_lc116": "12.05",
+            "nbs": ["1.2507.10.00", "1.2507.90.00"],
+            "cClassTrib": "200048",
+            "vira_flag": false,
+            "porque": "ENTRA como candidato direto (nossa posição) — o CNAE 9321-2/00 nomeia exatamente parques de diversão e parques temáticos e possui ponte pelo item 12.05, NBS 1.2507.10/1.2507.90 e cClassTrib 200048. A aplicação do fator 0,6 permanece vinculada à operação efetiva que cumpra os arts. 279 e 411: empreendimento permanente ou itinerante, atividade essencial de atrações, entretenimento e fruição presencial no local. Ingresso e atrações integram a operação nos termos do art. 412; receitas com tratamento próprio devem ser segregadas.",
+            "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 9321-2/00 — Parques de Diversão e Parques Temáticos é candidato direto ao redutor de 40% dos arts. 277–283.\n\nPOR QUE ENTRA\nO nome CONCLA coincide com a hipótese legal e a cadeia documental é item 12.05 → NBS 1.2507.10/1.2507.90 → cClassTrib 200048.\n\nCONTADOR CONFIRMA\nA operação precisa constituir parque nos arts. 279 e 411: empreendimento permanente ou itinerante, atrações como atividade essencial, entretenimento e fruição presencial no local. Segregar ingresso, atrações, alimentação e demais operações. CNAE sozinho não concede o regime."
+          }
+        ],
+        "duvida": [
+          {
+            "cnae": "9103100",
+            "forma": "9103-1/00",
+            "nome_completo": "9103-1/00 — ATIVIDADES DE JARDINS BOTÂNICOS, ZOOLÓGICOS, PARQUES NACIONAIS, RESERVAS ECOLÓGICAS E ÁREAS DE PROTEÇÃO AMBIENTAL",
+            "concla": "ATIVIDADES DE JARDINS BOTÂNICOS, ZOOLÓGICOS, PARQUES NACIONAIS, RESERVAS ECOLÓGICAS E ÁREAS DE PROTEÇÃO AMBIENTAL",
+            "item_lc116": "12.05",
+            "nbs": ["1.2504.21.00", "1.2504.22.00"],
+            "cClassTrib": "200048",
+            "vira_flag": true,
+            "flag_texto_contador": "Jardim, zoológico ou reserva: simular COM e SEM fator 0,6. A ponte documental existe, mas confirmar se o empreendimento possui atrações como atividade essencial e cumpre integralmente os arts. 279 e 411.",
+            "porque": "DÚVIDA + flag. O item 12.05, as NBS 1.2504.21/1.2504.22 e o cClassTrib 200048 formam ponte documental, e o art. 279 admite tema ambiental. Porém, tema ambiental não transforma automaticamente jardim, zoológico ou reserva em parque temático: ainda é necessário provar empreendimento de parque, atrações como atividade essencial, entretenimento e fruição presencial no local.",
+            "tesev2": "O CNAE 9103-1/00 tem ligação documental com o item 12.05 e pode conter operação ambiental compatível, mas não entra automaticamente. DÚVIDA: simular com e sem fator 0,6 e confirmar todos os requisitos materiais dos arts. 279 e 411. Conservação, visitação ou proteção ambiental sem atividade essencial de atrações fica fora deste bloco."
+          },
+          {
+            "cnae": "9329802",
+            "forma": "9329-8/02",
+            "nome_completo": "9329-8/02 — EXPLORAÇÃO DE BOLICHES",
+            "concla": "EXPLORAÇÃO DE BOLICHES",
+            "vira_flag": true,
+            "flag_texto_contador": "Boliche: o regulamento menciona jogos, mas o estabelecimento não é automaticamente parque. Simular COM e SEM e confirmar os quatro requisitos dos arts. 279 e 411.",
+            "porque": "DÚVIDA + flag. Jogos são exemplos de atrações no art. 411, mas a exploração isolada de boliche não prova, pelo CNAE, a existência de empreendimento de parque cuja atividade essencial seja disponibilizar atrações presenciais.",
+            "tesev2": "O CNAE 9329-8/02 pode envolver jogo presencial, mas isso não basta para caracterizar parque. DÚVIDA: aplicar somente se a operação concreta cumprir integralmente os arts. 279 e 411; caso contrário, segue o tratamento próprio da recreação."
+          },
+          {
+            "cnae": "9329803",
+            "forma": "9329-8/03",
+            "nome_completo": "9329-8/03 — EXPLORAÇÃO DE JOGOS DE SINUCA, BILHAR E SIMILARES",
+            "concla": "EXPLORAÇÃO DE JOGOS DE SINUCA, BILHAR E SIMILARES",
+            "vira_flag": true,
+            "flag_texto_contador": "Sinuca/bilhar: o regulamento menciona jogos, mas o estabelecimento não é automaticamente parque. Simular COM e SEM e confirmar os quatro requisitos dos arts. 279 e 411.",
+            "porque": "DÚVIDA + flag. Jogos são exemplos de atrações no art. 411, mas a exploração isolada de sinuca ou bilhar não prova, pelo CNAE, a existência de empreendimento de parque.",
+            "tesev2": "O CNAE 9329-8/03 pode envolver jogo presencial, mas não caracteriza parque sozinho. DÚVIDA: exigir prova de todos os requisitos dos arts. 279 e 411; sem eles, fica fora deste regime."
+          },
+          {
+            "cnae": "9329804",
+            "forma": "9329-8/04",
+            "nome_completo": "9329-8/04 — EXPLORAÇÃO DE JOGOS ELETRÔNICOS RECREATIVOS",
+            "concla": "EXPLORAÇÃO DE JOGOS ELETRÔNICOS RECREATIVOS",
+            "vira_flag": true,
+            "flag_texto_contador": "Jogos eletrônicos recreativos: podem ser atração, mas o estabelecimento não é automaticamente parque. Simular COM e SEM e confirmar os arts. 279 e 411.",
+            "porque": "DÚVIDA + flag. Jogos são expressamente exemplificados como atrações no art. 411. Ainda assim, um salão de jogos eletrônicos não prova por si só que existe empreendimento de parque com atrações como atividade essencial e fruição presencial no local.",
+            "tesev2": "O CNAE 9329-8/04 é materialmente próximo das atrações citadas no art. 411, mas não entra automaticamente. DÚVIDA: confirmar estrutura e operação de parque nos arts. 279 e 411; sem essa prova, segue o tratamento próprio."
+          },
+          {
+            "cnae": "9329899",
+            "forma": "9329-8/99",
+            "nome_completo": "9329-8/99 — OUTRAS ATIVIDADES DE RECREAÇÃO E LAZER NÃO ESPECIFICADAS ANTERIORMENTE",
+            "concla": "OUTRAS ATIVIDADES DE RECREAÇÃO E LAZER NÃO ESPECIFICADAS ANTERIORMENTE",
+            "vira_flag": true,
+            "flag_texto_contador": "Recreação residual: simular COM e SEM fator 0,6. Identificar as atrações e confirmar se o empreendimento atende integralmente aos arts. 279 e 411.",
+            "porque": "DÚVIDA + flag. O CNAE residual pode abrigar atrações compatíveis ou atividades de lazer estranhas ao regime. A descrição ampla não permite entrada nem exclusão automáticas.",
+            "tesev2": "O CNAE 9329-8/99 é residual. DÚVIDA: identificar a operação real e aplicar o fator 0,6 somente quando houver empreendimento de parque, atrações como atividade essencial, entretenimento e fruição presencial no local."
+          }
+        ],
+        "excluido": [
+          {
+            "cnae": "9329801",
+            "forma": "9329-8/01",
+            "nome_completo": "9329-8/01 — DISCOTECAS, DANCETERIAS, SALÕES DE DANÇA E SIMILARES",
+            "concla": "DISCOTECAS, DANCETERIAS, SALÕES DE DANÇA E SIMILARES",
+            "vira_flag": false,
+            "rota_correta": "tratamento próprio da atividade de diversão e dança",
+            "porque": "EXCLUÍDO deste bloco (nossa posição). Discoteca, danceteria ou salão de dança não descreve empreendimento de parque que disponibiliza atrações nos termos dos arts. 279 e 411. A mera finalidade de entretenimento não satisfaz a definição legal completa.",
+            "tesev2": "O CNAE 9329-8/01 fica fora do bloco de parques. A atividade descrita é dança/diversão, não empreendimento de parque com atrações como atividade essencial. Deve seguir o tratamento próprio da operação."
+          }
+        ],
+        "regra": "CNAE 9321-2/00 é candidato direto; CNAEs materialmente próximos ou residuais ficam em dúvida; entrada definitiva depende dos quatro requisitos dos arts. 279 e 411. A cadeia documental auxilia, mas não concede o regime."
+      },
+      "teses": {
+        "status": "auditadas",
+        "geral": "A redução de 40% alcança ingressos e valores de atrações de empreendimento permanente ou itinerante cuja atividade essencial seja disponibilizar atrações de entretenimento fruídas presencialmente no local. CNAE e cadeia documental apontam candidatos; a operação efetiva confirma. Tema ambiental ou existência de jogos, isoladamente, não basta. Receitas com tratamento próprio devem ser segregadas.",
+        "individuais": "Armazenadas em mapa_operacional, nos campos tesev2 e porque. As teses de exclusão contraditórias do catálogo antigo não foram copiadas."
+      },
+      "auditoria": {
+        "status": "auditado_com_duvidas_deliberadas",
+        "totais": {
+          "entra": 1,
+          "duvida": 5,
+          "excluido": 1
+        },
+        "observacoes": [
+          "O CNAE 9103-1/00 foi reclassificado de excluído no catálogo antigo para dúvida devido à ponte item 12.05/NBS e à possibilidade de tema ambiental, sem presumir o cumprimento da definição legal.",
+          "Boliche, sinuca, jogos eletrônicos e recreação residual permanecem em dúvida porque jogos podem ser atrações, mas esses CNAEs não provam a existência de parque.",
+          "Discotecas e salões de dança ficam fora por não descreverem empreendimento de parque com atrações como atividade essencial."
+        ]
+      }
+    }
+  },
+  "mapa_operacional": {
+    "modelo": "por_blocos_operacionais",
+    "status": "auditado_por_blocos",
+    "regra": "Não criar mapa CNAE único. Cada bloco será auditado separadamente e a operação efetiva confirmará a aplicação."
+  },
+  "teses": {
+    "status": "auditadas",
+    "geral_artigo": "O art. 277 institui regime específico com redução de 40% para operações efetivamente abrangidas de hotelaria, locação residencial curta nas condições do art. 253 e parques definidos no art. 279. CNAE é porta de análise, não concessão automática; operação, documento fiscal, segregação e condições de cada bloco confirmam o tratamento.",
+    "preferencia_pdf": [
+      "tesev2",
+      "porque"
+    ]
+  },
+  "pdf": {
+    "leitura_normativa": {
+      "regra_geral": "Redução de 40% somente sobre operações abrangidas e corretamente segregadas.",
+      "separacoes_obrigatorias": [
+        "hotelaria",
+        "serviços incluídos na hospedagem",
+        "alimentação e bebidas",
+        "ingressos e atrações",
+        "demais operações cobradas separadamente"
+      ]
+    },
+    "exemplos_cliente": []
+  },
+  "auditoria": {
+    "status": "auditado_com_duvidas_deliberadas",
+    "certeza": {
+      "texto_normativo": "100_lei_regulamento",
+      "classificacao_cnae": "auditada_com_duvidas_sinalizadas",
+      "teses": "auditadas",
+      "hotelaria": "auditada_com_duvidas_sinalizadas",
+      "locacao_residencial_ate_90_dias": "auditada_com_gates_operacionais",
+      "parques_diversao_tematicos": "auditada_com_duvidas_sinalizadas"
+    },
+    "limites": [
+      "A lei e os regulamentos não trazem CNAEs ou NBS para o mapa positivo.",
+      "Hotelaria, locação curta e parques possuem fatos geradores e limites diferentes; não devem ser fundidos em uma classificação única.",
+      "Alimentação e bebidas seguem o art. 273, mesmo quando fornecidas por hotel ou parque."
+    ],
+    "conteudo_anterior_preservado": {
+      "schema": "serv_art",
+      "versao": "0.1.0-stub",
+      "artigo": "277",
+      "tipo": "REGIME_CNAE",
+      "status": "pendente_refazer",
+      "plugado_no_motor": false,
+      "gerado_em": "2026-08-12",
+      "gerado_como": "stub — NÃO copiar catálogo às cegas; refazer quando revisor pedir",
+      "fonte_decisoes": "decisoes_estudo_enquadramento.md § 0-SERV-ART",
+      "ideia": {
+        "o_que": "Hotelaria / parques",
+        "rotulo": "−40%",
+        "porque_pendente": "Regime/residual: refazer com regra + mapa CNAE (ou condição) no mesmo schema serv_art — não é o mesmo pipeline B_NBS.",
+        "cadeia": "CNAE mapa (regime)",
+        "fontes_esperadas": [
+          "LC_214_2025.txt (artigo)",
+          "catalogo_enquadramento_v2 sessão atual (só como pista)",
+          "CONCLA"
+        ]
+      },
+      "lei": {
+        "artigo": "277",
+        "rotulo": "−40%"
+      },
+      "regra_operacional": null,
+      "mapas": {
+        "entra": [],
+        "duvida": [],
+        "excluido": []
+      },
+      "totais_artigo": {
+        "entra": 0,
+        "duvida": 0,
+        "excluido": 0
+      },
+      "pendencias_revisao": [
+        "Refazer conteúdo — stub só reserva o slot no inventário."
+      ]
+    }
+  },
+  "pendencias": [
+    {
+      "id": "integracao_motor",
+      "status": "pendente_tecnica",
+      "descricao": "Ainda não plugado; o catálogo v2 continua sendo consumido pelo motor e pelo PDF."
+    }
+  ]
+}

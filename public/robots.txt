@@ -1,0 +1,38 @@
+# robots.txt - Nexo Automação Contábil
+# Permite indexação total para todos os buscadores
+
+# Regras para todos os bots (Google, Bing, ChatGPT, Perplexity, etc.)
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# Bots específicos de IA
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Google e Bing
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+# Bloquear apenas backend/API
+Disallow: /api/
+Disallow: /admin/
+

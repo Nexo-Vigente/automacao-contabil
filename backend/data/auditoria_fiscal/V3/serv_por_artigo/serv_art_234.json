@@ -1,0 +1,140 @@
+{
+  "schema": "serv_art_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "234",
+  "metadata": {
+    "tipo": "REGIME_PROPRIO",
+    "tema": "Planos de assistência à saúde",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "escopo_pre_auditado": "Arts. 234–243: prestadores, base líquida, redução, crédito, intermediação, funeral e planos animais.",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "metodo": "serv_art_v1 — regra legal, cadeia normativa, gates, operação real, mapa entra/duvida/excluido e tratamento no PDF",
+    "aviso": "Arquivo documental. Não consumido pelo motor; CNAE/NBS/cClassTrib são ponte de evidência e não concedem tratamento sem a operação e os requisitos legais."
+  },
+  "regra_tributaria": {
+    "tipo": "regime_especifico_planos_saude",
+    "rotulo": "−60% nas alíquotas de referência",
+    "fator": 0.4,
+    "reducao_percentual": 60,
+    "objeto": "Planos de assistência à saúde prestados pelas entidades dos incisos I–V do art. 234.",
+    "base_calculo": "Receitas e deduções próprias definidas no art. 235; não é faturamento bruto comum.",
+    "gates_cumulativos": [
+      "Prestador em categoria do art. 234.",
+      "Receita efetivamente de plano de assistência à saúde.",
+      "Base e deduções conforme art. 235.",
+      "Separação de serviços não decorrentes da atividade do plano.",
+      "Tratamento específico de funeral, intermediação ou plano animal quando aplicável."
+    ],
+    "credito_adquirente": "Vedado pelo art. 238, ressalvada a hipótese expressa vinculada ao art. 57.",
+    "fronteiras": [
+      "Plano funerário: art. 236.",
+      "Intermediação: art. 240.",
+      "Plano de animal doméstico: art. 243, redução de 30% e crédito vedado.",
+      "Serviço médico/saúde do art. 130 não é plano do art. 234."
+    ]
+  },
+  "base_normativa": {
+    "principal": [
+      {
+        "ato": "LC 214/2025, compilada",
+        "dispositivo": "arts. 234–243",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm",
+        "arquivo_local": "backend/data/auditoria_fiscal/fontes_sessao_regimes_244_234_181/LC214_art234_vizinhos_234_243.txt",
+        "nota": "Regime completo de planos de assistência à saúde."
+      }
+    ],
+    "alteracoes": [
+      {
+        "ato": "LC 227/2026",
+        "dispositivo": "alterações dos arts. 234–243 e correlatas",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
+        "arquivo_local": "backend/data/base_legal/federal/LC_227_2026.txt",
+        "nota": "Conferência da redação compilada vigente."
+      }
+    ],
+    "regulamentacao": [
+      {
+        "ato": "Decreto 12.955/2026",
+        "dispositivo": "arts. 330–344",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm",
+        "arquivo_local": "backend/data/base_legal/infralegais/DECRETO_12955_2026.txt",
+        "nota": "Regulamentação da CBS."
+      },
+      {
+        "ato": "Resolução CGIBS 6/2026",
+        "dispositivo": "dispositivos correspondentes a planos",
+        "url": "https://www.in.gov.br/en/web/dou/-/resolucao-cgibs-n-6-de-2026",
+        "arquivo_local": "backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_6_2026.txt",
+        "nota": "Regulamentação do IBS."
+      }
+    ],
+    "codigos_evidencia": {
+      "observacao": "Registro/autorização da entidade e natureza do contrato são mais fortes que CNAE; código não transforma clínica em operadora de plano."
+    }
+  },
+  "mapa_operacional": {
+    "modelo": "entidade_e_contrato_sem_mapa_cnae_automatico",
+    "status": "auditado_nao_plugado",
+    "regra": "ENTRA somente a receita de plano prestada por entidade abrangida. DÚVIDA quando houver administração/intermediação ou receita acessória. EXCLUÍDO do bloco o atendimento médico comum, que deve ser analisado no art. 130/regime geral.",
+    "classificacoes": {
+      "entra": [],
+      "duvida": [],
+      "excluido": []
+    },
+    "gates_de_duvida": [
+      "Administradora versus mera consultoria.",
+      "Intermediação de plano versus serviço comercial genérico.",
+      "Plano animal versus assistência veterinária avulsa.",
+      "Receitas financeiras sem vínculo com reservas do plano."
+    ]
+  },
+  "teses": {
+    "geral_artigo": "A redução de 60% pertence ao regime específico do plano e à sua base líquida, não a toda atividade de saúde.",
+    "leitura_contador": "Confirmar entidade, contrato, beneficiários, receitas, custos assistenciais/deduções e espécie de plano.",
+    "armazenamento": "Guardar contrato, registro regulatório e memória da base líquida."
+  },
+  "pdf": {
+    "resumo_cliente": "Operadoras e entidades abrangidas calculam IBS/CBS em regime próprio, com redução de 60% e base específica.",
+    "mostrar": [
+      "Tipo de entidade",
+      "Espécie de plano",
+      "Base e deduções",
+      "Crédito do adquirente",
+      "Fronteiras funeral/intermediação/pet"
+    ],
+    "alerta": "Não confundir plano de saúde com prestação médica ou clínica comum."
+  },
+  "auditoria": {
+    "status": "auditado_materialmente",
+    "verificado_em": "2026-08-19",
+    "fontes_primarias": true,
+    "certeza": {
+      "texto_normativo": "conferido_em_fonte_oficial_compilada_e_base_local",
+      "mapa_operacional": "herdado_do_estudo_preexistente_quando_indicado; CNAE permanece proxy",
+      "aplicacao_empresa": "depende_de_documentos_e_operacao_real"
+    },
+    "limites": [
+      "CNAEs de saúde incluem operações fora do regime.",
+      "A base líquida exige dados que não vêm apenas de notas fiscais.",
+      "Plano animal usa percentual diferente."
+    ],
+    "verificacoes_pendentes": [
+      "Confirmar entidade, registro e contrato no caso concreto.",
+      "Obter dados da base líquida e informações regulamentares.",
+      "Manter fora do motor até autorização."
+    ]
+  },
+  "pendencias": [
+    {
+      "id": "dados_base_liquida",
+      "status": "duvida_deliberada",
+      "descricao": "Definir evidências mínimas para eventual cálculo."
+    },
+    {
+      "id": "integracao_motor",
+      "status": "bloqueada",
+      "descricao": "Não plugar."
+    }
+  ]
+}

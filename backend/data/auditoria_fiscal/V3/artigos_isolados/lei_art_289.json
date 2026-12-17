@@ -1,0 +1,98 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "289",
+  "metadata": {
+    "bloco_normativo": "agencias_turismo",
+    "tema": "Agências de turismo",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "base_calculo_intermediacao_e_reducao",
+    "reducao_percentual": 40,
+    "fator": 0.6,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Na intermediação, base é o valor total da operação menos repasses documentados aos fornecedores intermediados; comissões e incentivos de terceiros integram a base. A alíquota acompanha hotelaria/parques: redução de 40%, fator 0,60."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "289",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 289.\nNa intermediação de serviços turísticos realizada por agências de\nturismo:\nI - a base de\ncálculo do IBS e da CBS é o valor da operação, deduzidos os valores\nrepassados para os fornecedores intermediados pela agência com base no\ndocumento que subsidia a operação de agenciamento; e\nII - a\nalíquota é a mesma aplicável aos serviços de hotelaria, parques de\ndiversão e parques temáticos.\n§ 1º O valor\nda operação de que trata o inciso I do caput deste artigo\ncompreende o valor total cobrado do usuário do serviço da agência, nele\nincluídos todos os bens e serviços prestados e usufruídos com a\nintermediação da agência, somados a sua margem de agregação e outros\nacréscimos cobrados do usuário.\n§ 2º Integram\ntambém a base de cálculo e sujeitam-se ao disposto neste artigo os\ndemais valores, comissões e incentivos pagos por terceiros, em virtude\nda atuação da agência."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [],
+    "duvida": [],
+    "excluido": [],
+    "gates": [],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Define a base líquida da intermediação turística e remete à alíquota reduzida de hotelaria e parques.",
+    "explicacao_cliente": "Define a base líquida da intermediação turística e remete à alíquota reduzida de hotelaria e parques. A aplicação depende da leitura conjunta das condições e remissões expressas, com validação do contador responsável.",
+    "documentos_para_confirmar": [
+      "Contrato de agenciamento e documentos fiscais dos fornecedores intermediados"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex - reauditoria material"
+    ],
+    "evidencias": [
+      "Texto compilado local preservado integralmente",
+      "Resumo, gates e remissões derivados do próprio artigo"
+    ],
+    "decisoes": [
+      "Dedução exige coincidência e referência entre documentos fiscais conforme regulamentação.",
+      "Fornecimento direto não usa a base líquida da intermediação.",
+      "Comissões, incentivos e margem integram a base."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Validar documentos fiscais referenciados e coincidência dos valores repassados/deduzidos.",
+    "Integração técnica futura."
+  ],
+  "leitura_operacional": {
+    "objeto": "Define a base líquida da intermediação turística e remete à alíquota reduzida de hotelaria e parques.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [],
+    "remissoes_expressas": [],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

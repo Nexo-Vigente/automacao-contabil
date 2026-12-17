@@ -1,0 +1,279 @@
+{
+  "regime": "SIMPLES_NACIONAL",
+  "nome": "Tabela do Simples Nacional",
+  "atualizado_em": "2024-01-01",
+  "vigencia": "2024-2025",
+  "fonte": "Resolução CGSN nº 140/2018 e alterações | Portal do Simples Nacional",
+  "fonte_url": "http://www8.receita.fazenda.gov.br/SimplesNacional/",
+  
+  "anexos": [
+    {
+      "anexo": "I",
+      "nome": "Comércio",
+      "atividades": "Comércio em geral",
+      "faixas": [
+        {
+          "faixa": 1,
+          "receita_bruta_12_meses_de": "0,00",
+          "receita_bruta_12_meses_ate": "180.000,00",
+          "aliquota_nominal": "4,00%",
+          "valor_deduzir": "0,00"
+        },
+        {
+          "faixa": 2,
+          "receita_bruta_12_meses_de": "180.000,01",
+          "receita_bruta_12_meses_ate": "360.000,00",
+          "aliquota_nominal": "7,30%",
+          "valor_deduzir": "5.940,00"
+        },
+        {
+          "faixa": 3,
+          "receita_bruta_12_meses_de": "360.000,01",
+          "receita_bruta_12_meses_ate": "720.000,00",
+          "aliquota_nominal": "9,50%",
+          "valor_deduzir": "13.860,00"
+        },
+        {
+          "faixa": 4,
+          "receita_bruta_12_meses_de": "720.000,01",
+          "receita_bruta_12_meses_ate": "1.800.000,00",
+          "aliquota_nominal": "10,70%",
+          "valor_deduzir": "22.500,00"
+        },
+        {
+          "faixa": 5,
+          "receita_bruta_12_meses_de": "1.800.000,01",
+          "receita_bruta_12_meses_ate": "3.600.000,00",
+          "aliquota_nominal": "14,30%",
+          "valor_deduzir": "87.300,00"
+        },
+        {
+          "faixa": 6,
+          "receita_bruta_12_meses_de": "3.600.000,01",
+          "receita_bruta_12_meses_ate": "4.800.000,00",
+          "aliquota_nominal": "19,00%",
+          "valor_deduzir": "378.000,00"
+        }
+      ]
+    },
+    {
+      "anexo": "II",
+      "nome": "Indústria",
+      "atividades": "Indústria em geral",
+      "faixas": [
+        {
+          "faixa": 1,
+          "receita_bruta_12_meses_de": "0,00",
+          "receita_bruta_12_meses_ate": "180.000,00",
+          "aliquota_nominal": "4,50%",
+          "valor_deduzir": "0,00"
+        },
+        {
+          "faixa": 2,
+          "receita_bruta_12_meses_de": "180.000,01",
+          "receita_bruta_12_meses_ate": "360.000,00",
+          "aliquota_nominal": "7,80%",
+          "valor_deduzir": "5.940,00"
+        },
+        {
+          "faixa": 3,
+          "receita_bruta_12_meses_de": "360.000,01",
+          "receita_bruta_12_meses_ate": "720.000,00",
+          "aliquota_nominal": "10,00%",
+          "valor_deduzir": "13.860,00"
+        },
+        {
+          "faixa": 4,
+          "receita_bruta_12_meses_de": "720.000,01",
+          "receita_bruta_12_meses_ate": "1.800.000,00",
+          "aliquota_nominal": "11,20%",
+          "valor_deduzir": "22.500,00"
+        },
+        {
+          "faixa": 5,
+          "receita_bruta_12_meses_de": "1.800.000,01",
+          "receita_bruta_12_meses_ate": "3.600.000,00",
+          "aliquota_nominal": "14,70%",
+          "valor_deduzir": "85.500,00"
+        },
+        {
+          "faixa": 6,
+          "receita_bruta_12_meses_de": "3.600.000,01",
+          "receita_bruta_12_meses_ate": "4.800.000,00",
+          "aliquota_nominal": "30,00%",
+          "valor_deduzir": "720.000,00"
+        }
+      ]
+    },
+    {
+      "anexo": "III",
+      "nome": "Serviços e Locação de Bens Móveis",
+      "atividades": "Serviços de instalação, reparos, manutenção, agências de viagens, escritórios contábeis, academias, laboratórios, medicina, odontologia, etc.",
+      "faixas": [
+        {
+          "faixa": 1,
+          "receita_bruta_12_meses_de": "0,00",
+          "receita_bruta_12_meses_ate": "180.000,00",
+          "aliquota_nominal": "6,00%",
+          "valor_deduzir": "0,00"
+        },
+        {
+          "faixa": 2,
+          "receita_bruta_12_meses_de": "180.000,01",
+          "receita_bruta_12_meses_ate": "360.000,00",
+          "aliquota_nominal": "11,20%",
+          "valor_deduzir": "9.360,00"
+        },
+        {
+          "faixa": 3,
+          "receita_bruta_12_meses_de": "360.000,01",
+          "receita_bruta_12_meses_ate": "720.000,00",
+          "aliquota_nominal": "13,50%",
+          "valor_deduzir": "17.640,00"
+        },
+        {
+          "faixa": 4,
+          "receita_bruta_12_meses_de": "720.000,01",
+          "receita_bruta_12_meses_ate": "1.800.000,00",
+          "aliquota_nominal": "16,00%",
+          "valor_deduzir": "35.640,00"
+        },
+        {
+          "faixa": 5,
+          "receita_bruta_12_meses_de": "1.800.000,01",
+          "receita_bruta_12_meses_ate": "3.600.000,00",
+          "aliquota_nominal": "21,00%",
+          "valor_deduzir": "125.640,00"
+        },
+        {
+          "faixa": 6,
+          "receita_bruta_12_meses_de": "3.600.000,01",
+          "receita_bruta_12_meses_ate": "4.800.000,00",
+          "aliquota_nominal": "33,00%",
+          "valor_deduzir": "648.000,00"
+        }
+      ]
+    },
+    {
+      "anexo": "IV",
+      "nome": "Serviços de Limpeza, Vigilância e Obras",
+      "atividades": "Construção de imóveis, obras de engenharia, limpeza, vigilância, serviços advocatícios",
+      "faixas": [
+        {
+          "faixa": 1,
+          "receita_bruta_12_meses_de": "0,00",
+          "receita_bruta_12_meses_ate": "180.000,00",
+          "aliquota_nominal": "4,50%",
+          "valor_deduzir": "0,00"
+        },
+        {
+          "faixa": 2,
+          "receita_bruta_12_meses_de": "180.000,01",
+          "receita_bruta_12_meses_ate": "360.000,00",
+          "aliquota_nominal": "9,00%",
+          "valor_deduzir": "8.100,00"
+        },
+        {
+          "faixa": 3,
+          "receita_bruta_12_meses_de": "360.000,01",
+          "receita_bruta_12_meses_ate": "720.000,00",
+          "aliquota_nominal": "10,20%",
+          "valor_deduzir": "12.420,00"
+        },
+        {
+          "faixa": 4,
+          "receita_bruta_12_meses_de": "720.000,01",
+          "receita_bruta_12_meses_ate": "1.800.000,00",
+          "aliquota_nominal": "14,00%",
+          "valor_deduzir": "39.780,00"
+        },
+        {
+          "faixa": 5,
+          "receita_bruta_12_meses_de": "1.800.000,01",
+          "receita_bruta_12_meses_ate": "3.600.000,00",
+          "aliquota_nominal": "22,00%",
+          "valor_deduzir": "183.780,00"
+        },
+        {
+          "faixa": 6,
+          "receita_bruta_12_meses_de": "3.600.000,01",
+          "receita_bruta_12_meses_ate": "4.800.000,00",
+          "aliquota_nominal": "33,00%",
+          "valor_deduzir": "828.000,00"
+        }
+      ]
+    },
+    {
+      "anexo": "V",
+      "nome": "Serviços Intelectuais, Técnicos e Científicos",
+      "atividades": "Auditoria, jornalismo, tecnologia, publicidade, engenharia, medicina, arquitetura, fisioterapia, serviços de TI, entre outros",
+      "faixas": [
+        {
+          "faixa": 1,
+          "receita_bruta_12_meses_de": "0,00",
+          "receita_bruta_12_meses_ate": "180.000,00",
+          "aliquota_nominal": "15,50%",
+          "valor_deduzir": "0,00"
+        },
+        {
+          "faixa": 2,
+          "receita_bruta_12_meses_de": "180.000,01",
+          "receita_bruta_12_meses_ate": "360.000,00",
+          "aliquota_nominal": "18,00%",
+          "valor_deduzir": "4.500,00"
+        },
+        {
+          "faixa": 3,
+          "receita_bruta_12_meses_de": "360.000,01",
+          "receita_bruta_12_meses_ate": "720.000,00",
+          "aliquota_nominal": "19,50%",
+          "valor_deduzir": "9.900,00"
+        },
+        {
+          "faixa": 4,
+          "receita_bruta_12_meses_de": "720.000,01",
+          "receita_bruta_12_meses_ate": "1.800.000,00",
+          "aliquota_nominal": "20,50%",
+          "valor_deduzir": "17.100,00"
+        },
+        {
+          "faixa": 5,
+          "receita_bruta_12_meses_de": "1.800.000,01",
+          "receita_bruta_12_meses_ate": "3.600.000,00",
+          "aliquota_nominal": "23,00%",
+          "valor_deduzir": "62.100,00"
+        },
+        {
+          "faixa": 6,
+          "receita_bruta_12_meses_de": "3.600.000,01",
+          "receita_bruta_12_meses_ate": "4.800.000,00",
+          "aliquota_nominal": "30,50%",
+          "valor_deduzir": "540.000,00"
+        }
+      ]
+    }
+  ],
+  
+  "formula_calculo": "Alíquota Efetiva = [(RBT12 × Alíquota Nominal) - Valor a Deduzir] ÷ RBT12",
+  "rbt12_definicao": "RBT12 = Receita Bruta Total dos últimos 12 meses",
+  
+  "exemplo_calculo": {
+    "descricao": "Empresa de comércio (Anexo I) com faturamento de R$ 250.000,00 nos últimos 12 meses",
+    "receita_bruta_12_meses": "250.000,00",
+    "anexo_aplicavel": "I",
+    "faixa_aplicavel": 2,
+    "aliquota_nominal": "7,30%",
+    "valor_deduzir": "5.940,00",
+    "calculo": "[(250.000 × 0,073) - 5.940] ÷ 250.000 = 0,0492 = 4,92%",
+    "aliquota_efetiva": "4,92%",
+    "valor_das_mensal_exemplo": "250.000 ÷ 12 × 4,92% = R$ 1.025,00"
+  },
+  
+  "observacoes": [
+    "As alíquotas são aplicadas sobre a receita bruta dos últimos 12 meses",
+    "O cálculo considera a faixa progressiva com dedução",
+    "Empresas com folha de pagamento igual ou superior a 28% da receita bruta podem ter redução adicional (Fator R)",
+    "ISS e ICMS possuem sublimites estaduais e municipais",
+    "Anexo V possui alíquotas mais altas devido à natureza dos serviços"
+  ]
+}

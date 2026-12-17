@@ -1,0 +1,143 @@
+{
+  "schema": "lucro_presumido_base_auditada_index_v1",
+  "versao": "1.2.0",
+  "gerado_em": "2026-09-16",
+  "status_auditoria": "auditado_para_simulacao_por_hipoteses",
+  "plugado_no_runtime": false,
+  "escopo": "Fonte jurídica estruturada das presunções de IRPJ e CSLL no Lucro Presumido, com condições exibíveis ao cliente para simulação simultânea das hipóteses.",
+  "fora_do_escopo": [
+    "classificador de receitas",
+    "cálculo monetário de IRPJ ou CSLL",
+    "PIS, Cofins, ISS, ICMS, IPI ou contribuição previdenciária",
+    "integração com o Organizador LP",
+    "Tela, Preview ou PDF"
+  ],
+  "politica": {
+    "unidade_percentual": "pontos-base; 10000 = 100%",
+    "classificacao": "por receita e atividade efetivamente exercida",
+    "atividade_mista": "segregar cada receita",
+    "cnae_nbs_codigo_servico": "evidências; nunca fundamento isolado",
+    "dados_insuficientes": "pendência; vedado presumir percentual silenciosamente",
+    "maior_percentual": "restrito à omissão de receita sem atividade identificável",
+    "precedencia": "elegibilidade da empresa, categoria específica, regra condicionada, residual legal, modificador temporal e cálculo",
+    "apresentacao": "mostrar cenários possíveis e suas condições; nunca certificar o enquadramento",
+    "condicoes": "cumulativas quando listadas; situações que afastam a hipótese ficam separadas",
+    "indicios": "servem apenas para decidir quais cenários exibir",
+    "confirmacao": "cabe ao cliente e ao contador confirmar fatos e documentos antes de adotar o cenário"
+  },
+  "arquivos": [
+    {
+      "id": "categorias_presuncao",
+      "arquivo": "categorias_presuncao.json",
+      "papel": "Categorias jurídicas, percentuais, condições, exclusões e documentos de confirmação por receita",
+      "registros": 19
+    },
+    {
+      "id": "regras_empresa",
+      "arquivo": "regras_empresa.json",
+      "papel": "Elegibilidade, opção e condições globais exibíveis ao cliente",
+      "registros": 8
+    },
+    {
+      "id": "modificadores_temporais",
+      "arquivo": "modificadores_temporais.json",
+      "papel": "Majoração dos percentuais de presunção a partir de 2026",
+      "registros": 2
+    },
+    {
+      "id": "mapa_operacional",
+      "arquivo": "mapa_operacional.json",
+      "papel": "Mapa de triagem que liga fatos operacionais às categorias jurídicas sem decidir aptidão",
+      "registros": 19
+    }
+  ],
+  "fontes": [
+    {
+      "id": "DL_1598_1977",
+      "nome": "Decreto-Lei nº 1.598/1977",
+      "dispositivos": [
+        "art. 12"
+      ],
+      "arquivo_local": "backend/data/base_legal/federal/DECRETO_LEI_1598_1977.txt",
+      "url_oficial": "https://www2.camara.leg.br/legin/fed/declei/1970-1979/decreto-lei-1598-26-dezembro-1977-367436-norma-pe.html"
+    },
+    {
+      "id": "LEI_9249_1995",
+      "nome": "Lei nº 9.249/1995",
+      "dispositivos": [
+        "art. 15",
+        "art. 20"
+      ],
+      "arquivo_local": "backend/data/base_legal/federal/LEI_9249_1995.txt",
+      "url_oficial": "https://www2.camara.leg.br/legin/fed/lei/1995/lei-9249-26-dezembro-1995-349062-norma-pl.html"
+    },
+    {
+      "id": "LEI_9250_1995",
+      "nome": "Lei nº 9.250/1995",
+      "dispositivos": [
+        "art. 40"
+      ],
+      "arquivo_local": null,
+      "biblioteca_local": "ESTUDOS LEIS/LEIS/06 - Folha Previdência e pró-labore/Lei 9250-1995 - Apuração do IRPF e deduções.pdf",
+      "url_oficial": "https://www2.camara.leg.br/legin/fed/lei/1995/lei-9250-26-dezembro-1995-362566-norma-pl.html"
+    },
+    {
+      "id": "LEI_9430_1996",
+      "nome": "Lei nº 9.430/1996",
+      "dispositivos": [
+        "arts. 25, 26, 28 e 29"
+      ],
+      "arquivo_local": "backend/data/base_legal/federal/LEI_9430_1996.txt",
+      "url_oficial": "https://www2.camara.leg.br/legin/fed/lei/1996/lei-9430-27-dezembro-1996-367738-norma-pl.html"
+    },
+    {
+      "id": "LEI_9718_1998",
+      "nome": "Lei nº 9.718/1998",
+      "dispositivos": [
+        "arts. 13 e 14"
+      ],
+      "arquivo_local": null,
+      "biblioteca_local": "ESTUDOS LEIS/LEIS/05 - PIS Cofins IPI ICMS e ISS/Lei 9718-1998 - PIS Cofins e receitas no regime cumulativo.pdf",
+      "url_oficial": "https://www2.camara.leg.br/legin/fed/lei/1998/lei-9718-27-novembro-1998-372109-norma-pl.html"
+    },
+    {
+      "id": "IN_RFB_1700_2017",
+      "nome": "Instrução Normativa RFB nº 1.700/2017",
+      "dispositivos": [
+        "arts. 26, 29, 30-D, 31, 33 a 38, 59, 214 a 225, 246, 247, 265 e 266"
+      ],
+      "arquivo_local": "backend/data/base_legal/normas_rfb/IN_RFB_1700_2017.txt",
+      "url_oficial": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/81268"
+    },
+    {
+      "id": "DECRETO_9580_2018",
+      "nome": "Decreto nº 9.580/2018",
+      "dispositivos": [
+        "arts. 257 e 587 a 601"
+      ],
+      "arquivo_local": "backend/data/base_legal/infralegais/DECRETO_9580_2018.txt",
+      "url_oficial": "https://www2.camara.leg.br/legin/fed/decret/2018/decreto-9580-22-novembro-2018-787360-norma-pe.html"
+    },
+    {
+      "id": "LC_224_2025",
+      "nome": "Lei Complementar nº 224/2025",
+      "dispositivos": [
+        "art. 4º, §2º, II, a, §4º, VII, §§5º, 8º e 9º",
+        "art. 14"
+      ],
+      "arquivo_local": null,
+      "biblioteca_local": "ESTUDOS LEIS/LEIS/04 - IRPJ CSLL - Presumido e Real/Lei Complementar 224-2025 - Benefícios fiscais e mudanças no lucro presumido.pdf",
+      "url_oficial": "https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-224-26-dezembro-2025-798608-norma-pl.html"
+    },
+    {
+      "id": "IN_RFB_2305_2025_2306_2026",
+      "nome": "IN RFB nº 2.305/2025, alterada pela IN RFB nº 2.306/2026",
+      "dispositivos": [
+        "art. 15, §§1º, 2º e 9º"
+      ],
+      "arquivo_local": null,
+      "referencia_local": "backend/data/auditoria_fiscal/V2/cnae_simples_completo.json",
+      "nota": "A redação integral dos atos não foi duplicada nesta base. O modificador conserva a referência já auditada localmente e exige nova conferência se a norma mudar."
+    }
+  ]
+}

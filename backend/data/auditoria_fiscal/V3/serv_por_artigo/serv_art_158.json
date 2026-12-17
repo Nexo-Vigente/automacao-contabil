@@ -1,0 +1,401 @@
+{
+  "schema": "serv_art_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "158",
+  "metadata": {
+    "tipo": "REGIME_CONDICIONAL",
+    "tema": "Reabilitação urbana de zonas históricas e áreas críticas",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "escopo_pre_auditado": "Arts. 158–163, operações elegíveis, comissão tripartite, projeto aprovado e regulamentação IBS/CBS.",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "metodo": "serv_art_v1 — regra legal, cadeia normativa, gates, operação real, mapa entra/duvida/excluido e tratamento no PDF",
+    "aviso": "Arquivo documental. Não consumido pelo motor; CNAE/NBS/cClassTrib são ponte de evidência e não concedem tratamento sem a operação e os requisitos legais."
+  },
+  "regra_tributaria": {
+    "tipo": "reducao_condicionada_a_projeto",
+    "tratamentos": [
+      {
+        "operacoes": "art. 162, I–V",
+        "reducao_percentual": 60,
+        "fator": 0.4,
+        "rotulo": "−60%"
+      },
+      {
+        "operacoes": "locação do art. 162, VI",
+        "reducao_percentual": 80,
+        "fator": 0.2,
+        "rotulo": "−80%"
+      }
+    ],
+    "gates_cumulativos": [
+      "Zona histórica ou área crítica delimitada por lei municipal ou distrital.",
+      "Projeto de desenvolvimento econômico e social apresentado à comissão tripartite.",
+      "Projeto aprovado segundo arts. 160–163 e regulamentação.",
+      "Operação estritamente contida no rol do art. 162.",
+      "Prazo legal cumprido quando aplicável.",
+      "Documento fiscal identifica o projeto conforme regulamentação."
+    ],
+    "observacao": "É benefício de operação dentro de projeto aprovado; CNAE de arquitetura, engenharia, construção ou locação não o concede."
+  },
+  "base_normativa": {
+    "principal": [
+      {
+        "ato": "LC 214/2025, compilada",
+        "dispositivo": "arts. 158–163",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm",
+        "arquivo_local": "backend/data/auditoria_fiscal/fontes_sessao_158_reabilitacao/LC_214_arts_158_a_163.txt",
+        "nota": "Reduções, finalidade, apresentação/aprovação, operações e regulamentação."
+      }
+    ],
+    "alteracoes": [
+      {
+        "ato": "LC 227/2026",
+        "dispositivo": "alterações da LC 214/2025",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
+        "arquivo_local": "backend/data/base_legal/federal/LC_227_2026.txt",
+        "nota": "Conferência da redação compilada vigente."
+      }
+    ],
+    "regulamentacao": [
+      {
+        "ato": "Decreto 12.955/2026",
+        "dispositivo": "arts. 234–237",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm",
+        "arquivo_local": "backend/data/auditoria_fiscal/fontes_sessao_158_reabilitacao/DECRETO_12955_arts_234_a_237.txt",
+        "nota": "Regulamentação da CBS, inclusive documento fiscal."
+      },
+      {
+        "ato": "Resolução CGIBS 6/2026",
+        "dispositivo": "arts. 234–237",
+        "url": "https://www.in.gov.br/en/web/dou/-/resolucao-cgibs-n-6-de-2026",
+        "arquivo_local": "backend/data/auditoria_fiscal/fontes_sessao_158_reabilitacao/CGIBS_Res6_arts_234_a_237.txt",
+        "nota": "Regulamentação do IBS."
+      }
+    ],
+    "codigos_evidencia": {
+      "cClassTrib": [
+        "200045",
+        "200026"
+      ],
+      "arquivo_local": "backend/data/auditoria_fiscal/fontes_sessao_158_reabilitacao/ANEXO_VIII_200045_200026.json",
+      "observacao": "Portas fiscais típicas; não substituem zona, projeto, aprovação, operação e prazo."
+    }
+  },
+  "mapa_operacional": {
+    "modelo": "gate_de_projeto_sem_mapa_cnae_automatico",
+    "status": "migrado_de_estudo_fechado_para_novo_schema",
+    "regra": "Não existe ENTRA automático por CNAE. A decisão nasce da zona, projeto aprovado, operação do art. 162 e prazo.",
+    "blocos": [
+      {
+        "id": "reabilitacao_ops_I_V_art158",
+        "tipo": "condicao_projeto",
+        "artigos": [
+          "158",
+          "159",
+          "160",
+          "161",
+          "162",
+          "163"
+        ],
+        "redutor": "reducao_60",
+        "fator": 0.4,
+        "rotulo": "−60%",
+        "o_que_e": "Operações art.162 I–V em projeto de reabilitação urbana aprovado / zona delimitada — −60% art.158 caput; cClassTrib 200045.",
+        "status_mapa": "fechado",
+        "cClassTrib": "200045",
+        "cClassTrib_nome": "200045 — Operações relacionadas a projetos de reabilitação urbana de zonas históricas e de áreas críticas de recuperação e reconversão urbanística",
+        "resumo": {
+          "entra": 0,
+          "duvida": 0,
+          "excluido": 0,
+          "operacoes_art162": 5
+        },
+        "entra": [],
+        "duvida": [],
+        "excluido": [],
+        "operacoes_art162": [
+          {
+            "inciso": "I",
+            "texto": "Elaboração de projetos arquitetônicos, urbanísticos, paisagísticos, ambientais, ecológicos, de engenharia, de infraestruturas e de mitigação de riscos + projetos executivos."
+          },
+          {
+            "inciso": "II",
+            "texto": "Execução por administração, gerenciamento, coordenação, empreitada ou subempreitada de construção civil (edificações, urbanização, infra e auxiliares típicos)."
+          },
+          {
+            "inciso": "III",
+            "texto": "Reparação, restauração, conservação e reforma de imóveis."
+          },
+          {
+            "inciso": "IV",
+            "texto": "Serviços técnicos (engenharia, topografia, mapeamentos, geologia, urbanismo, manutenção ambiental, limpeza, saneamento etc.) + projetos complementares elétricos/hidráulicos/incêndio/estruturais."
+          },
+          {
+            "inciso": "V",
+            "texto": "Primeira alienação dos imóveis nas zonas reabilitadas pelo proprietário até 5 anos do habite-se."
+          }
+        ],
+        "condicoes": [
+          {
+            "id": "zona",
+            "texto": "Zona histórica ou área crítica delimitada por lei municipal ou distrital (art.158)."
+          },
+          {
+            "id": "projeto",
+            "texto": "Projeto de desenvolvimento econômico/social apresentado à Comissão Tripartite (art.160) e aprovado conforme art.163."
+          },
+          {
+            "id": "operacao",
+            "texto": "Operação no rol taxativo art.162 I–V (não ampliar)."
+          },
+          {
+            "id": "prazo_servicos",
+            "texto": "Serviços I–IV: até o prazo de conclusão previsto no projeto aprovado (art.162 § único)."
+          },
+          {
+            "id": "df_e",
+            "texto": "Indicar no documento fiscal o projeto relacionado (CGIBS Res.6 art.236 §2)."
+          },
+          {
+            "id": "cClassTrib",
+            "texto": "Porta fiscal típica: 200045 (−60%). Confirmar operação efetiva — código sozinho não basta."
+          }
+        ],
+        "fronteiras": [
+          "Obra genérica fora de projeto/zona → sessão 252 (−50% / 200046), NÃO −60% 158",
+          "Arquiteto/engenheiro art.127 (−30% / 200052) ≠ automaticamente 158",
+          "Alienação fora da 1ª venda / prazo 5 anos habite-se → 252 ou sem redutor"
+        ],
+        "titulo_pdf": "Condições (−60% · reabilitação urbana · art.158 / 162 I–V)",
+        "exemplos_cliente": {
+          "uso": "PDF / orientação ao cliente — exemplos do dia a dia (linguagem simples). Ligam à lei, mas não ampliam nem restringem além do texto legal.",
+          "itens": [
+            {
+              "pode": true,
+              "titulo": "Obra/projeto dentro da zona histórica COM projeto aprovado",
+              "exemplo": "Prefeitura delimita o centro histórico. Existe projeto de reabilitação aprovado. Arquiteto/engenheiro/construtora faz projeto, reforma ou obra listada na lei → −60% (não o −50% genérico de construção).",
+              "base_legal": "arts.158–162 I–IV · −60%"
+            },
+            {
+              "pode": true,
+              "titulo": "Primeira venda do imóvel reabilitado (até 5 anos do habite-se)",
+              "exemplo": "Dono vende pela primeira vez o imóvel na zona, dentro de 5 anos do habite-se, no âmbito do projeto → −60%.",
+              "base_legal": "art.162 V · −60%"
+            },
+            {
+              "pode": true,
+              "titulo": "Aluguel do imóvel na zona reabilitada (até 5 anos do habite-se)",
+              "exemplo": "Depois do habite-se, alugar aquele imóvel na zona, no prazo de 5 anos → −80% (melhor que o −70% de locação comum).",
+              "base_legal": "art.162 VI · −80%"
+            },
+            {
+              "pode": false,
+              "titulo": "Mesma obra, mas FORA da zona / sem projeto",
+              "exemplo": "Construir ou reformar “qualquer lugar” da cidade, sem zona + projeto aprovado. Cai no regime normal de imóveis (−50% construção / −70% aluguel), não neste benefício.",
+              "base_legal": "sem gates → sessão 252"
+            },
+            {
+              "pode": false,
+              "titulo": "Só ser arquiteto ou engenheiro",
+              "exemplo": "Ter CREA/CAU ou CNAE de construção não abre o −60%/−80%. Precisa zona + projeto + operação do art.162.",
+              "base_legal": "≠ art.127 · ≠ CNAE sozinho"
+            },
+            {
+              "pode": false,
+              "titulo": "Corretor ganhando comissão do aluguel na zona",
+              "exemplo": "O −80% é da locação do imóvel (dono). Comissão do corretor continua sendo intermediação (−50% do 252), não este artigo.",
+              "base_legal": "art.162 VI ≠ corretagem"
+            },
+            {
+              "pode": false,
+              "titulo": "Atenção: hoje ainda é difícil “ligar no automático”",
+              "exemplo": "Além da zona e do projeto, a lei pede regulamentação (art.163). No estudo: simular só com projeto aprovado comprovado; senão não cravar o benefício.",
+              "base_legal": "art.163 · simulavel_hoje false"
+            }
+          ]
+        }
+      },
+      {
+        "id": "reabilitacao_locacao_art158",
+        "tipo": "condicao_projeto",
+        "artigos": [
+          "158",
+          "162",
+          "163"
+        ],
+        "redutor": "reducao_80",
+        "fator": 0.2,
+        "rotulo": "−80%",
+        "o_que_e": "Locação de imóveis nas zonas reabilitadas — art.162 VI; −80% art.158 § único; cClassTrib 200026. Prazo: 5 anos do habite-se.",
+        "status_mapa": "fechado",
+        "cClassTrib": "200026",
+        "cClassTrib_nome": "200026 — Locação de imóveis localizados nas zonas reabilitadas",
+        "resumo": {
+          "entra": 0,
+          "duvida": 0,
+          "excluido": 0,
+          "operacoes_art162": 1
+        },
+        "entra": [],
+        "duvida": [],
+        "excluido": [],
+        "operacoes_art162": [
+          {
+            "inciso": "VI",
+            "texto": "Locação dos imóveis localizados nas zonas reabilitadas, pelo prazo de 5 anos contado da data de expedição do habite-se."
+          }
+        ],
+        "condicoes": [
+          {
+            "id": "zona_projeto",
+            "texto": "Mesmos gates de zona + projeto aprovado (arts.158–163)."
+          },
+          {
+            "id": "operacao",
+            "texto": "Locação art.162 VI (não confundir com corretagem de aluguel)."
+          },
+          {
+            "id": "prazo",
+            "texto": "Prazo de 5 anos a partir do habite-se."
+          },
+          {
+            "id": "cClassTrib",
+            "texto": "Porta fiscal típica: 200026 (−80%). Locação genérica = 200027 (−70% sessão 252)."
+          }
+        ],
+        "fronteiras": [
+          "Locação fora da zona/projeto/prazo → 252 (−70% / 200027) ou hotelaria 277 se ≤90d residencial art.253",
+          "Corretagem de aluguel (6821-8/02) → 252 corretagem (−50%), não −80% 158"
+        ],
+        "titulo_pdf": "Condições (−80% · locação zona reabilitada · art.158 § / 162 VI)",
+        "exemplos_cliente": {
+          "uso": "PDF / orientação ao cliente — exemplos do dia a dia (linguagem simples). Ligam à lei, mas não ampliam nem restringem além do texto legal.",
+          "itens": [
+            {
+              "pode": true,
+              "titulo": "Obra/projeto dentro da zona histórica COM projeto aprovado",
+              "exemplo": "Prefeitura delimita o centro histórico. Existe projeto de reabilitação aprovado. Arquiteto/engenheiro/construtora faz projeto, reforma ou obra listada na lei → −60% (não o −50% genérico de construção).",
+              "base_legal": "arts.158–162 I–IV · −60%"
+            },
+            {
+              "pode": true,
+              "titulo": "Primeira venda do imóvel reabilitado (até 5 anos do habite-se)",
+              "exemplo": "Dono vende pela primeira vez o imóvel na zona, dentro de 5 anos do habite-se, no âmbito do projeto → −60%.",
+              "base_legal": "art.162 V · −60%"
+            },
+            {
+              "pode": true,
+              "titulo": "Aluguel do imóvel na zona reabilitada (até 5 anos do habite-se)",
+              "exemplo": "Depois do habite-se, alugar aquele imóvel na zona, no prazo de 5 anos → −80% (melhor que o −70% de locação comum).",
+              "base_legal": "art.162 VI · −80%"
+            },
+            {
+              "pode": false,
+              "titulo": "Mesma obra, mas FORA da zona / sem projeto",
+              "exemplo": "Construir ou reformar “qualquer lugar” da cidade, sem zona + projeto aprovado. Cai no regime normal de imóveis (−50% construção / −70% aluguel), não neste benefício.",
+              "base_legal": "sem gates → sessão 252"
+            },
+            {
+              "pode": false,
+              "titulo": "Só ser arquiteto ou engenheiro",
+              "exemplo": "Ter CREA/CAU ou CNAE de construção não abre o −60%/−80%. Precisa zona + projeto + operação do art.162.",
+              "base_legal": "≠ art.127 · ≠ CNAE sozinho"
+            },
+            {
+              "pode": false,
+              "titulo": "Corretor ganhando comissão do aluguel na zona",
+              "exemplo": "O −80% é da locação do imóvel (dono). Comissão do corretor continua sendo intermediação (−50% do 252), não este artigo.",
+              "base_legal": "art.162 VI ≠ corretagem"
+            },
+            {
+              "pode": false,
+              "titulo": "Atenção: hoje ainda é difícil “ligar no automático”",
+              "exemplo": "Além da zona e do projeto, a lei pede regulamentação (art.163). No estudo: simular só com projeto aprovado comprovado; senão não cravar o benefício.",
+              "base_legal": "art.163 · simulavel_hoje false"
+            }
+          ]
+        }
+      }
+    ],
+    "classificacoes": {
+      "entra": [],
+      "duvida": [],
+      "excluido": []
+    },
+    "totais": {
+      "mapa_tipo": "condicao_projeto",
+      "cnae": {
+        "entra": 0,
+        "duvida": 0,
+        "excluido": 0
+      },
+      "condicoes_gate": 4,
+      "operacoes_art162": 6,
+      "por_bloco": {
+        "reabilitacao_ops_I_V_art158": {
+          "entra": 0,
+          "duvida": 0,
+          "excluido": 0,
+          "operacoes": 5,
+          "redutor": "−60%"
+        },
+        "reabilitacao_locacao_art158": {
+          "entra": 0,
+          "duvida": 0,
+          "excluido": 0,
+          "operacoes": 1,
+          "redutor": "−80%"
+        }
+      }
+    }
+  },
+  "teses": {
+    "geral_artigo": "O benefício dos arts. 158–163 é territorial, documental e vinculado a projeto aprovado; não é um redutor geral para construção, arquitetura ou locação.",
+    "fronteira_252": "Sem os gates de reabilitação, avaliar o regime geral de imóveis do art. 252 e a redução do art. 261.",
+    "leitura_contador": "Exigir lei delimitadora, identificação do projeto, aprovação, vínculo da operação e prazo."
+  },
+  "pdf": {
+    "resumo_cliente": "Projetos aprovados de reabilitação urbana podem ter redução de 60%; locações elegíveis, 80%.",
+    "mostrar": [
+      "Zona delimitada",
+      "Projeto e aprovação",
+      "Operação do art. 162",
+      "Prazo",
+      "Código fiscal e documento"
+    ],
+    "alerta": "Sem prova cumulativa dos gates, não apresentar o benefício como confirmado."
+  },
+  "auditoria": {
+    "status": "auditado_com_duvidas_deliberadas",
+    "verificado_em": "2026-08-19",
+    "fontes_primarias": true,
+    "certeza": {
+      "texto_normativo": "conferido_em_fonte_oficial_compilada_e_base_local",
+      "mapa_operacional": "herdado_do_estudo_preexistente_quando_indicado; CNAE permanece proxy",
+      "aplicacao_empresa": "depende_de_documentos_e_operacao_real"
+    },
+    "limites": [
+      "Não há mapa CNAE positivo legal.",
+      "O mesmo CNAE pode realizar operação elegível e não elegível.",
+      "O benefício depende de atos municipais/distritais e da aprovação do projeto."
+    ],
+    "verificacoes_pendentes": [
+      "Conferir o projeto concreto e a lei local.",
+      "Revisar cClassTrib vigente na competência.",
+      "Validar produção de efeitos na competência analisada."
+    ]
+  },
+  "pendencias": [
+    {
+      "id": "validacao_operacao_concreta",
+      "status": "pendente_por_empresa",
+      "descricao": "Confirmar lei local, projeto aprovado, vínculo da operação, prazo e documento fiscal."
+    },
+    {
+      "id": "integracao_motor",
+      "status": "bloqueada",
+      "descricao": "Não plugar até aprovação expressa."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "233",
+  "metadata": {
+    "bloco_normativo": "servicos_financeiros",
+    "tema": "Regime específico de serviços financeiros",
+    "papel": "aliquota",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "aliquota_especifica",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Objeto: De 2027 a 2033, as alíquotas do IBS e da CBS incidentes sobre os serviços financeiros de que trata o art. 189 desta Lei Complementar serão fixadas de modo a manter a carga tributária incidente sobre as operações de crédito das instituições financeiras bancárias. Créditos: o artigo não expressa efeito autônomo sobre créditos. Produção de efeitos: De 2027 a 2033, as alíquotas do IBS e da CBS incidentes sobre os serviços financeiros de que trata o art. 189 desta Lei Complementar serão fixadas de modo a manter a carga tributária incidente sobre as operações de crédito das instituições financeiras bancárias. | De 2027 a 2033, a soma das alíquotas do IBS e da CBS incidentes sobre os serviços financeiros de que trata o art. 189 desta Lei Complementar, calculada nos termos do inciso II do § 1º do art. 10 da Emenda Constitucional nº 132, de 20 de dezembro de 2023, corresponderá:"
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "233",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 233.\nDe 2027 a 2033, as alíquotas do IBS e da CBS incidentes sobre os\nserviços financeiros de que trata o art. 189 desta Lei Complementar\nserão fixadas de modo a manter a carga tributária incidente sobre as\noperações de crédito das instituições financeiras bancárias.",
+      "Art. 233. De 2027 a 2033, a soma das\nalíquotas do IBS e da CBS\nincidentes sobre os serviços financeiros de que trata o art. 189\ndesta Lei Complementar, calculada nos termos do\ninciso II do § 1º do\nart. 10 da Emenda Constitucional nº 132, de 20 de dezembro de 2023,\ncorresponderá:\n(Redação dada pela Lei Complementar nº\n227, de 2026)\nI - em 2027 e 2028, a 10,85% (dez inteiros e oitenta e cinco\ncentésimos por cento);\n(Incluído pela Lei Complementar nº\n227, de 2026)\nII - em 2029, a 11,00% (onze por cento);\n(Incluído pela Lei Complementar nº\n227, de 2026)\nIII - em 2030, a 11,15% (onze inteiros e quinze centésimos por\ncento);\n(Incluído pela Lei Complementar nº\n227, de 2026)\nIV - em 2031, a 11,30% (onze inteiros e trinta centésimos por\ncento);\n(Incluído pela Lei Complementar nº\n227, de 2026)\nV - em 2032, a 11,50% (onze inteiros e cinquenta centésimos por\ncento); e\n(Incluído pela Lei Complementar nº\n227, de 2026)\nVI - em 2033, a 12,50% (doze inteiros e cinquenta centésimos por\ncento).\n(Incluído pela Lei Complementar nº\n227, de 2026)\n§ 1º O\ncálculo da alíquota de que trata o caput deste artigo será\nfeito de acordo com os seguintes critérios:\n(Revogado pela Lei Complementar nº 227, de 2026)\nI - será\ncalculada a proporção da base de cálculo da Contribuição para o\nPIS/Pasep e da Cofins das instituições financeiras bancárias que se\nrefere a:\na) tarifas e\ncomissões; e\nb) demais\nreceitas;\nII - serão\ncalculados os débitos da Contribuição para o PIS/Pasep e da Cofins das\ninstituições financeiras bancárias sobre as demais receitas a que se\nrefere a alínea b do inciso I deste parágrafo;\nIII - serão\ncalculados os valores do IPI, do Imposto sobre Serviços de Qualquer\nNatureza (ISS), do ICMS, da Contribuição para o PIS/Pasep e da Cofins\nincidentes sobre as aquisições pelas instituições financeiras bancárias\ne não recuperados como créditos, na proporção que as demais receitas a\nque se refere a alínea b do inciso I deste parágrafo\nrepresentam da base de cálculo total da Contribuição para o PIS/Pasep e\nda Cofins; e\nIV - deverá o\nmontante dos débitos do IBS e da CBS sobre a base de cálculo dos\nserviços financeiros de que tratam os incisos I a III do caput\ndo art. 182 desta Lei Complementar prestado pelas instituições\nfinanceiras bancárias, sem levar em consideração as operações com\ntítulos de dívida objeto de oferta pública excluídas da base de cálculo\nnos termos dos §§ 1º e 2º do art. 195 desta Lei Complementar, ser igual\nao somatório do montante dos débitos da Contribuição para o PIS/Pasep e\nda Cofins de que trata o inciso II e dos valores dos tributos não\nrecuperados como créditos de que trata o inciso III deste parágrafo.\n§ 1º  (Revogado).\n(Redação dada pela Lei Complementar nº\n227, de 2026)\n§ 2º O\ncálculo de que trata o § 1º deste artigo será feito com base em dados do\nperíodo de 1º de janeiro de 2022 a 31 de dezembro de 2023.\n(Revogado pela Lei Complementar nº 227, de 2026)\n§ 2º  (Revogado).\n(Redação dada pela Lei Complementar nº\n227, de 2026)\n§ 3º\nObservada, a cada ano, a proporção entre as alíquotas da CBS e do IBS\nnos termos do § 2º do art. 189 desta Lei Complementar, as alíquotas da\nCBS e do IBS serão fixadas de modo a que o débito conjunto dos dois\ntributos atenda ao disposto no inciso IV do § 1º deste artigo.\n§ 3º Observada, a cada ano, a proporção entre as alíquotas da CBS e\ndo IBS nos termos do § 2º do art. 189 desta Lei Complementar, as\nalíquotas da CBS e do IBS serão fixadas de modo que a soma das\nalíquotas corresponda ao percentual fixado nos incisos do caput\ndeste artigo.\n(Redação dada pela Lei Complementar nº\n227, de 2026)\n§ 4º A\nmetodologia de cálculo para a fixação das alíquotas de que trata o\ncaput deste artigo será aprovada por ato conjunto do Ministro\nde Estado da Fazenda e do Comitê Gestor do IBS, após consulta e\nhomologação pelo Tribunal de Contas da União em prazo não superior a 180\n(cento e oitenta) dias.\n(Revogado pela Lei Complementar nº 227, de 2026)\n§ 4º  (Revogado).\n(Redação dada pela Lei Complementar nº\n227, de 2026)\n§ 5º A União,\nos Estados, o Distrito Federal e os Municípios fornecerão ao Comitê\nGestor do IBS e ao Poder Executivo da União os subsídios necessários\npara o cálculo das alíquotas do IBS e da CBS, mediante o\ncompartilhamento de dados e informações.\n(Revogado pela Lei Complementar nº 227, de 2026)\n§ 5º  (Revogado).\n(Redação dada pela Lei Complementar nº\n227, de 2026)\n§ 6º As\nalíquotas da CBS e do IBS serão divulgadas:\nI - quanto ao\nIBS, pelos Estados, pelos Municípios e pelo Distrito Federal, de forma\ncompartilhada e integrada, por ato do Comitê Gestor do IBS; e\nII - quanto à\nCBS, por ato do chefe do Poder Executivo da União.\n§ 7º Para\nfins do disposto neste artigo, consideram-se instituições financeiras\nbancárias os bancos de qualquer espécie e as caixas econômicas.\n(Revogado pela Lei Complementar nº 227, de 2026)\n§ 7º (Revogado).\n(Redação dada pela Lei Complementar nº\n227, de 2026)\n§ 8º As\nalíquotas definidas de acordo com o procedimento estabelecido neste\nartigo, em relação ao disposto no inciso III do § 1º, serão\nfixadas levando em consideração a regra de transição estabelecida no\nTítulo VIII deste Livro, de modo que o respectivo impacto nas alíquotas\ndo IBS e da CBS seja introduzido proporcionalmente à redução e à\nsupressão dos tributos que serão extintos.\n(Revogado pela Lei Complementar nº 227, de 2026)\n§ 8º  (Revogado).\n(Redação dada pela Lei Complementar nº\n227, de 2026)\n§ 9º As alíquotas de que tratam os incisos do caput deste\nartigo incidirão sobre o valor dos serviços financeiros, excluídos:\n(Incluído pela Lei Complementar nº\n227, de 2026)\nI - o IBS e a CBS; e\n(Incluído pela Lei Complementar nº\n227, de 2026)\nII - o imposto a que se refere o\nart. 156, III, da Constituição\nFederal.\n(Incluído pela Lei Complementar nº\n227, de 2026)\n§ 10. No caso de serviços financeiros sobre os quais incida o\nimposto a que se refere o\nart. 156, III, da Constituição Federal, a\nsoma das alíquotas previstas nos incisos do caput deste\nartigo será reduzida:\n(Incluído pela Lei Complementar nº\n227, de 2026)\nI - em 2027 e 2028, em 2 p.p. (dois pontos percentuais);\n(Incluído pela Lei Complementar nº\n227, de 2026)\nII - em 2029, em 1,8 p.p. (um inteiro e oito décimos de ponto\npercentual);\n(Incluído pela Lei Complementar nº\n227, de 2026)\nIII - em 2030, em 1,6 p.p. (um inteiro e seis décimos de ponto\npercentual);\n(Incluído pela Lei Complementar nº\n227, de 2026)\nIV - em 2031 em 1,4 p.p. (um inteiro e quatro décimos de ponto\npercentual); e\n(Incluído pela Lei Complementar nº\n227, de 2026)\nV - em 2032, em 1,2 p.p. (um inteiro e dois décimos de ponto\npercentual).\n(Incluído pela Lei Complementar nº\n227, de 2026)\nCAPÍTULO III\nDOS PLANOS DE ASSISTÊNCIA À SAÚDE"
+    ],
+    "alerta_consolidacao": "O texto compilado contém marcador de revogação; confirmar a redação vigente e o período de produção de efeitos antes de qualquer uso.",
+    "correlacionada": [
+      "Remissão expressa ao art. 189; confirmar diploma e contexto na auditoria sistemática.",
+      "Remissão expressa ao art. 10; confirmar diploma e contexto na auditoria sistemática.",
+      "Remissão expressa ao art. 182; confirmar diploma e contexto na auditoria sistemática.",
+      "Remissão expressa ao art. 195; confirmar diploma e contexto na auditoria sistemática.",
+      "Remissão expressa ao art. 156; confirmar diploma e contexto na auditoria sistemática."
+    ],
+    "regulamentar": [
+      "(Redação dada pela Lei Complementar nº 227, de 2026) § 4º A metodologia de cálculo para a fixação das alíquotas de que trata o caput deste artigo será aprovada por ato conjunto do Ministro de Estado da Fazenda e do Comitê Gestor do IBS, após consulta e homologação pelo Tribunal de Contas da União em prazo não superior a 180 (cento e oitenta) dias.",
+      "(Redação dada pela Lei Complementar nº 227, de 2026) § 5º A União, os Estados, o Distrito Federal e os Municípios fornecerão ao Comitê Gestor do IBS e ao Poder Executivo da União os subsídios necessários para o cálculo das alíquotas do IBS e da CBS, mediante o compartilhamento de dados e informações.",
+      "I - quanto ao IBS, pelos Estados, pelos Municípios e pelo Distrito Federal, de forma compartilhada e integrada, por ato do Comitê Gestor do IBS; e II - quanto à CBS, por ato do chefe do Poder Executivo da União."
+    ]
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "De 2027 a 2033, as alíquotas do IBS e da CBS incidentes sobre os serviços financeiros de que trata o art. 189 desta Lei Complementar serão fixadas de modo a manter a carga tributária incidente sobre as operações de crédito das instituições financeiras bancárias."
+    ],
+    "duvida": [
+      "Confirmar na auditoria a aplicação do art. 233 à operação concreta e a documentação de seus requisitos.",
+      "Verificar conjuntamente as remissões expressas aos arts. 189, 10, 182, 195, 156."
+    ],
+    "excluido": [],
+    "gates": [
+      "(Redação dada pela Lei Complementar nº 227, de 2026) § 3º Observada, a cada ano, a proporção entre as alíquotas da CBS e do IBS nos termos do § 2º do art. 189 desta Lei Complementar, as alíquotas da CBS e do IBS serão fixadas de modo a que o débito conjunto dos dois tributos atenda ao disposto no inciso IV do § 1º deste artigo.",
+      "§ 3º Observada, a cada ano, a proporção entre as alíquotas da CBS e do IBS nos termos do § 2º do art. 189 desta Lei Complementar, as alíquotas da CBS e do IBS serão fixadas de modo que a soma das alíquotas corresponda ao percentual fixado nos incisos do caput deste artigo.",
+      "(Redação dada pela Lei Complementar nº 227, de 2026) § 8º As alíquotas definidas de acordo com o procedimento estabelecido neste artigo, em relação ao disposto no inciso III do § 1º, serão fixadas levando em consideração a regra de transição estabelecida no Título VIII deste Livro, de modo que o respectivo impacto nas alíquotas do IBS e da CBS seja introduzido proporcionalmente à redução e à supressão dos tributos…",
+      "No caso de serviços financeiros sobre os quais incida o imposto a que se refere o art. 156, III, da Constituição Federal, a soma das alíquotas previstas nos incisos do caput deste artigo será reduzida:"
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "De 2027 a 2033, as alíquotas do IBS e da CBS incidentes sobre os serviços financeiros de que trata o art. 189 desta Lei Complementar serão fixadas de modo a manter a carga tributária incidente sobre as operações de crédito das instituições financeiras bancárias.",
+    "explicacao_cliente": "O art. 233 de 2027 a 2033, as alíquotas do IBS e da CBS incidentes sobre os serviços financeiros de que trata o art. 189 desta Lei Complementar serão fixadas de modo a manter a carga tributária incidente sobre as operações de crédito das instituições financeiras bancárias. A aplicação depende da confirmação dos fatos, documentos e demais dispositivos expressamente relacionados.",
+    "documentos_para_confirmar": [
+      "Contrato, demonstrativo financeiro, identificação das partes, receitas, deduções e comprovantes de pagamento.",
+      "Competência e data da operação para validar o marco temporal expresso."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material por texto compilado"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada com alterações da LC 227/2026 — texto local e fontes oficiais registradas na base normativa."
+    ],
+    "decisoes": [
+      "A LC 227 fixou a soma transitória: 10,85% em 2027–2028; 11,00% em 2029; 11,15% em 2030; 11,30% em 2031; 11,50% em 2032; 12,50% em 2033.",
+      "Quando houver ISS, reduzir a soma em 2,0 p.p. (2027–2028), 1,8 (2029), 1,6 (2030), 1,4 (2031) e 1,2 (2032).",
+      "A base exclui IBS/CBS e ISS; parágrafos revogados não podem alimentar cálculo."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Selecionar competência e incidência de ISS antes de aplicar a tabela.",
+    "Não estender os percentuais a serviço fora do art. 189.",
+    "Manter fora do motor até autorização após consolidação da auditoria."
+  ]
+}

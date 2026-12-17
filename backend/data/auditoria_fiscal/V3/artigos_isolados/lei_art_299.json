@@ -1,0 +1,109 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "299",
+  "metadata": {
+    "bloco_normativo": "missoes_tratados",
+    "tema": "Tratados e missões diplomáticas",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "regulamentacao_tratados_ato_conjunto",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Determina ato conjunto Fazenda/CGIBS, ouvido o MRE, para regulamentar a aplicação de tratados e convenções ao IBS e à CBS."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "299",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 299. A\naplicação das normas referentes ao IBS e à CBS previstas em tratado ou\nconvenção internacional internalizado, inclusive os referentes a\norganismos internacionais dos quais o Brasil seja membro e respectivos\nfuncionários acreditados, e os vigentes na data de publicação desta Lei\nComplementar, será regulamentada por ato conjunto do Ministro de Estado\nda Fazenda e do Comitê Gestor do IBS, ouvido o Ministério das Relações\nExteriores.\nCAPÍTULO X\nDISPOSIÇÕES COMUNS AOS REGIMES ESPECÍFICOS"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra cumulativamente os requisitos materiais do art. 299."
+    ],
+    "duvida": [
+      "Operação sem prova documental suficiente, conflito entre regimes ou dependência de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo material ou que descumpra gate expresso do art. 299."
+    ],
+    "gates": [
+      "Identificar tratado ou convenção internalizado vigente.",
+      "Aplicar o ato conjunto competente, após manifestação institucional do MRE."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Determina ato conjunto Fazenda/CGIBS, ouvido o MRE, para regulamentar a aplicação de tratados e convenções ao IBS e à CBS.",
+    "explicacao_cliente": "Determina ato conjunto Fazenda/CGIBS, ouvido o MRE, para regulamentar a aplicação de tratados e convenções ao IBS e à CBS. A aplicação exige validar os requisitos e documentos do caso concreto.",
+    "documentos_para_confirmar": [],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e sanções"
+    ],
+    "decisoes": [
+      "Artigo de governança regulamentar; não concede benefício ou crédito por si só.",
+      "Tratados vigentes na publicação da LC 214 também estão abrangidos."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Localizar e validar o ato conjunto superveniente aplicável ao tratado específico.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Remete a ato conjunto a regulamentação do tratamento de IBS e CBS previsto em tratados e convenções internacionais.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "Identificar tratado ou convenção internalizado vigente.",
+      "Aplicar o ato conjunto competente, após manifestação institucional do MRE."
+    ],
+    "remissoes_expressas": [],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

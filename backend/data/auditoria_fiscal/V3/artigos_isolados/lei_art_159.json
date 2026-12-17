@@ -1,0 +1,92 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "159",
+  "metadata": {
+    "bloco_normativo": "reabilitacao_urbana",
+    "tema": "Reabilitação urbana",
+    "papel": "complementar_gate",
+    "camada": "beneficio_setorial",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "finalidade_do_regime",
+    "reducao_percentual": null,
+    "fator": null,
+    "objeto": "Objetivos públicos que caracterizam a reabilitação urbana beneficiável.",
+    "efeito_credito": "nao_aplicavel_diretamente",
+    "producao_efeitos": "A partir de 1º de janeiro de 2026, conforme art. 544, VI.",
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Artigo finalístico: não concede redução isoladamente; define os objetivos públicos que o projeto beneficiado deve perseguir."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "159",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 159.\nA reabilitação urbana de zonas históricas e de áreas críticas de\nrecuperação e reconversão urbanística dos Municípios tem por objetivo a\npreservação patrimonial, a qualificação de espaços públicos, a\nrecuperação de áreas habitacionais, a restauração de imóveis e melhorias\nna infraestrutura urbana e de mobilidade.\nParágrafo\núnico. Na utilização dos recursos do fundo de que trata o\nart. 159-A da\nConstituição Federal, os Estados e o Distrito Federal considerarão\nos objetivos de que trata o caput deste artigo em relação\nàs suas zonas históricas e áreas críticas de recuperação e reconversão\nurbanística, inclusive por meio de estímulo à instalação de empresas no\nlocal e ao desenvolvimento da atividade econômica."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Projeto voltado à preservação patrimonial, qualificação pública, recuperação habitacional, restauração ou melhoria de infraestrutura e mobilidade."
+    ],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "Demonstrar aderência do projeto a uma ou mais finalidades legais."
+    ],
+    "estado": "auditado_com_gate_de_finalidade"
+  },
+  "pdf": {
+    "resumo_curto": "Define as finalidades urbanísticas e sociais que justificam os projetos beneficiados.",
+    "explicacao_cliente": "O projeto precisa demonstrar finalidade de preservação, qualificação urbana, recuperação habitacional, restauração ou melhoria de infraestrutura e mobilidade.",
+    "documentos_para_confirmar": [
+      "Projeto de desenvolvimento econômico e social",
+      "Memorial que demonstre aderência às finalidades legais"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada, art. 159",
+      "LC 227/2026, conferência das alterações"
+    ],
+    "decisoes": [
+      "Artigo complementar, sem percentual ou fator autônomo",
+      "Finalidade integra o conjunto probatório dos arts. 158 a 163",
+      "Sem regra especial de crédito"
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar no projeto concreto a aderência às finalidades legais.",
+    "Integração ao motor bloqueada até autorização expressa."
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "216",
+  "metadata": {
+    "bloco_normativo": "servicos_financeiros",
+    "tema": "Regime específico de serviços financeiros",
+    "papel": "definicao",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "definicao_legal",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Nos demais arranjos não cobertos pelo art. 215, o destinatário do serviço é o tomador. A regra depende de classificar previamente se o serviço está ou não no art. 215."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "216",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 216.\nO destinatário do serviço será considerado como o tomador dos\nserviços no caso dos arranjos de pagamento que não estejam previstos no\nart. 215 desta Lei Complementar."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      "Remissão expressa ao art. 215; confirmar diploma e contexto na auditoria sistemática."
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "O destinatário do serviço será considerado como o tomador dos serviços no caso dos arranjos de pagamento que não estejam previstos no art. 215 desta Lei Complementar."
+    ],
+    "duvida": [
+      "Identificar destinatário e excluir art. 215."
+    ],
+    "excluido": [],
+    "gates": [
+      "Identificar destinatário e excluir art. 215."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Nos demais arranjos não cobertos pelo art. 215, o destinatário do serviço é o tomador.",
+    "explicacao_cliente": "Art. 216: Nos demais arranjos não cobertos pelo art. 215, o destinatário do serviço é o tomador. A regra depende de classificar previamente se o serviço está ou não no art. 215. A aplicação depende da confirmação dos documentos e gates indicados.",
+    "documentos_para_confirmar": [
+      "Identificar destinatário e excluir art. 215."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada localmente, confrontada com alterações da LC 227/2026.",
+      "Fontes oficiais do Planalto em base_normativa, consultadas em 2026-08-19."
+    ],
+    "decisoes": [
+      "Nos demais arranjos não cobertos pelo art. 215, o destinatário do serviço é o tomador.",
+      "A regra depende de classificar previamente se o serviço está ou não no art. 215."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Identificar destinatário e excluir art. 215.",
+    "Manter fora do motor até revisão humana e autorização expressa."
+  ]
+}

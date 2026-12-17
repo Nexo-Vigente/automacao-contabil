@@ -1,0 +1,123 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "305",
+  "metadata": {
+    "bloco_normativo": "comuns_regimes_especificos",
+    "tema": "Regras comuns dos regimes específicos",
+    "papel": "regra_geral",
+    "camada": "geral_operacional",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "obrigacoes_acessorias_uniformes",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Determina obrigações acessórias nacionais uniformes para regimes específicos, com conteúdo, agregação, caráter declaratório e possível dispensa de documento fiscal definidos em regulamento."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "305",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 305.\nAs obrigações acessórias a serem cumpridas pelas pessoas jurídicas\nsujeitas a regimes específicos serão uniformes em todo o território\nnacional e poderão ser distintas daquelas aplicáveis à operacionalização\ndo IBS e da CBS sobre operações, previstas nas normas gerais de\nincidência de que trata o Capítulo III do Título I deste Livro,\ninclusive em relação à sua periodicidade, e serão fixadas pelo\nregulamento.\n§ 1º As\nobrigações acessórias de que trata o caput deverão conter\nas informações necessárias para apuração da base de cálculo,\ncreditamento e distribuição do produto da arrecadação do IBS, além das\ndemais informações exigidas em cada regime específico.\n§ 2º Os dados\na serem informados nas obrigações acessórias de que trata o caput\npoderão ser agregados por município, nos termos do regulamento.\n§ 3º As\ninformações prestadas pelo sujeito passivo nos termos deste artigo\npossuem caráter declaratório, constituindo confissão do valor devido de\nIBS e de CBS consignados na obrigação acessória.\n§ 4º O\nregulamento preverá hipóteses em que o cumprimento da obrigação\nacessória de que trata este artigo dispensará a emissão do documento\nfiscal eletrônico de que trata o art. 60 desta Lei Complementar."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "60",
+        "origem": "remissao_expressa_no_texto"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra cumulativamente os requisitos materiais do art. 305."
+    ],
+    "duvida": [
+      "Operação sem prova documental suficiente, conflito entre regimes ou dependência de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo material ou que descumpra gate expresso do art. 305."
+    ],
+    "gates": [
+      "Aplicar leiaute e periodicidade fixados em regulamento.",
+      "Conter dados de base, crédito, distribuição da arrecadação e informações próprias do regime.",
+      "Tratar valores declarados como confissão de dívida.",
+      "Dispensar documento fiscal eletrônico somente nas hipóteses expressamente regulamentadas."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Determina obrigações acessórias nacionais uniformes para regimes específicos, com conteúdo, agregação, caráter declaratório e possível dispensa de documento fiscal definidos em regulamento.",
+    "explicacao_cliente": "Determina obrigações acessórias nacionais uniformes para regimes específicos, com conteúdo, agregação, caráter declaratório e possível dispensa de documento fiscal definidos em regulamento. A aplicação exige validar os requisitos e documentos do caso concreto.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e memória de cálculo da operação"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e sanções"
+    ],
+    "decisoes": [
+      "Uniformidade nacional não significa identidade com as obrigações das regras gerais.",
+      "Agregação municipal é faculdade condicionada ao regulamento."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Acompanhar regulamento de leiaute, periodicidade, agregação municipal e dispensa documental.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Determina uniformidade nacional e regulamentação própria das obrigações acessórias dos regimes específicos.",
+    "papel_no_bloco": "cumpre o papel regra_geral no bloco comuns_regimes_especificos",
+    "condicoes_e_gates": [
+      "Aplicar leiaute e periodicidade fixados em regulamento.",
+      "Conter dados de base, crédito, distribuição da arrecadação e informações próprias do regime.",
+      "Tratar valores declarados como confissão de dívida.",
+      "Dispensar documento fiscal eletrônico somente nas hipóteses expressamente regulamentadas."
+    ],
+    "remissoes_expressas": [
+      "60"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

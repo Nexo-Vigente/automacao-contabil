@@ -1,0 +1,102 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "171",
+  "metadata": {
+    "bloco_normativo": "creditos_presumidos",
+    "tema": "Não contribuintes e créditos presumidos",
+    "papel": "ancora",
+    "camada": "credito_presumido",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "credito_presumido",
+    "reducao_percentual": null,
+    "fator": null,
+    "objeto": "Aquisição para revenda de bem móvel usado de pessoa física não contribuinte ou MEI.",
+    "efeito_credito": "credito_calculado_e_apropriado_nas_condicoes_do_artigo",
+    "producao_efeitos": "A partir de 1º de janeiro de 2027, conforme art. 544, III, na redação da LC 227/2026.",
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Crédito presumido na aquisição para revenda de bem móvel usado de PF não contribuinte ou MEI. O percentual acompanha alíquotas aplicáveis e o momento legal; não é taxa fixa.",
+    "percentuais": "variaveis conforme aliquotas de IBS/CBS, localizacao e marcos temporais do § 1º"
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "171",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 171.\nO contribuinte de IBS e de CBS sujeito ao regime regular poderá\napropriar créditos presumidos dos referidos tributos relativos às\naquisições, para revenda, de bem móvel usado de pessoa física que não\nseja contribuinte dos referidos tributos ou que seja inscrita como MEI.\nProdução\nde efeitos\n§ 1º Os\ncréditos presumidos de que trata o caput deste artigo\nserão calculados mediante aplicação dos seguintes percentuais sobre o\nvalor da aquisição registrado em documento admitido pela administração\ntributária na forma do regulamento:\nI - para o\ncrédito presumido de IBS, o percentual equivalente à soma das alíquotas\nde IBS aplicáveis às operações com bem móvel de que trata o caput\ndeste artigo, fixadas pelo Município e pelo Estado onde estiver\nlocalizado o estabelecimento em que tiver sido efetuada a aquisição\nvigentes:\na) na data da\nrevenda, para aquisições realizadas até 31 de dezembro de 2032;\nb) na data da\naquisição, para aquisições realizadas a partir de 1º de janeiro de 2033;\nII - para o\ncrédito presumido de CBS, a alíquota da CBS aplicável às operações com o\nbem móvel de que trata o caput deste artigo, fixada pela\nUnião e vigente:\na) na data da\nrevenda, para aquisições realizadas até 31 de dezembro de 2026;\nb) na data da\naquisição, para aquisições realizadas a partir de 1º de janeiro de 2027.\n§ 2º Os\ncréditos presumidos de que trata o caput deste artigo\nsomente poderão ser utilizados para deduzir, respectivamente, o IBS e a\nCBS devidos pelo contribuinte, por ocasião da revenda do bem usado sobre\no qual tenham sido calculados os respectivos créditos.\n§ 3º O\nregulamento disporá sobre a forma de apropriação dos créditos presumidos\nna hipótese de não ser possível a vinculação desses créditos com o bem\nusado revendido.\n§ 4º Para\nfins do disposto neste artigo, considera-se bem móvel usado aquele que\ntenha sido objeto de fornecimento para consumo final de pessoa física e\ntenha voltado à comercialização.\nTÍTULO V\nDOS REGIMES ESPECÍFICOS DO IBS E DA CBS\nCAPÍTULO I\nDOS COMBUSTÍVEIS\nSeção I\nDisposições Gerais"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Bem móvel usado adquirido para revenda de pessoa física não contribuinte ou MEI."
+    ],
+    "duvida": [
+      "Os percentuais correspondem às alíquotas aplicáveis e variam conforme local e momento legal; não registrar percentual fixo."
+    ],
+    "excluido": [
+      "Bem novo, aquisição sem finalidade de revenda ou fornecedor fora das categorias previstas."
+    ],
+    "gates": [
+      "Confirmar condição de bem móvel usado, finalidade de revenda e condição do fornecedor.",
+      "Registrar a aquisição em documento admitido e aplicar as alíquotas e momentos definidos nos parágrafos."
+    ],
+    "estado": "auditado_com_aliquotas_variaveis_e_vinculo"
+  },
+  "pdf": {
+    "resumo_curto": "Autoriza crédito presumido na compra para revenda de bem móvel usado de pessoa física ou MEI.",
+    "explicacao_cliente": "O crédito só nasce para bem usado comprado para revenda e é utilizado na revenda do próprio bem, com regras temporais diferentes para IBS e CBS.",
+    "documentos_para_confirmar": [
+      "Documento admitido da aquisição",
+      "Prova de que o bem voltou à comercialização após consumo final de pessoa física",
+      "Prova da condição do fornecedor",
+      "Documento e data da revenda",
+      "Alíquotas vigentes no local e momento aplicáveis"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada, art. 171",
+      "LC 227/2026, conferência das alterações"
+    ],
+    "decisoes": [
+      "IBS usa alíquotas estadual e municipal do estabelecimento: na revenda para aquisições até 2032; na aquisição a partir de 2033",
+      "CBS usa alíquota vigente: na revenda para aquisições até 2026; na aquisição a partir de 2027",
+      "Crédito somente é utilizado por ocasião da revenda do bem vinculado",
+      "Regulamento disciplina impossibilidade de vinculação individual"
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Validar documento admitido e regra regulamentar de vinculação.",
+    "Integração ao motor bloqueada até autorização expressa."
+  ]
+}

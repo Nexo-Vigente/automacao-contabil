@@ -1,0 +1,91 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "198",
+  "metadata": {
+    "bloco_normativo": "servicos_financeiros",
+    "tema": "Regime específico de serviços financeiros",
+    "papel": "direito_credito",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "direito_credito",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Crédito sobre tarifas e comissões das operações dos incisos I a V do art. 182, pelo valor de IBS/CBS pago pelo fornecedor. Entidade do regime específico também pode apropriar apenas se a despesa correspondente não tiver sido deduzida da base; dupla vantagem fica vedada."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "198",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 198.\nOs contribuintes no regime regular que não estejam sujeitos ao\nregime específico desta Seção poderão apropriar créditos do IBS e da CBS,\ncom base nos valores pagos pelo fornecedor, sobre as tarifas e comissões\nrelativas às operações de que tratam os incisos I a V do caput\ndo art. 182 desta Lei Complementar.\nParágrafo\núnico. Aplica-se também o disposto no caput deste artigo\nàs aquisições realizadas pelas entidades sujeitas ao regime específico\ndesta Seção, desde que a respectiva despesa não seja deduzida da base de\ncálculo."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      "Remissão expressa ao art. 182; confirmar diploma e contexto na auditoria sistemática."
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Os contribuintes no regime regular que não estejam sujeitos ao regime específico desta Seção poderão apropriar créditos do IBS e da CBS, com base nos valores pagos pelo fornecedor, sobre as tarifas e comissões relativas às operações de que tratam os incisos I a V do caput do art. 182 desta Lei…"
+    ],
+    "duvida": [
+      "Comprovar tributo pago e impedir dedução/crédito simultâneos."
+    ],
+    "excluido": [],
+    "gates": [
+      "Comprovar tributo pago e impedir dedução/crédito simultâneos."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Crédito sobre tarifas e comissões das operações dos incisos I a V do art. 182, pelo valor de IBS/CBS pago pelo fornecedor.",
+    "explicacao_cliente": "Art. 198: Crédito sobre tarifas e comissões das operações dos incisos I a V do art. 182, pelo valor de IBS/CBS pago pelo fornecedor. Entidade do regime específico também pode apropriar apenas se a despesa correspondente não tiver sido deduzida da base; dupla vantagem fica vedada. A aplicação depende da confirmação dos documentos e gates indicados.",
+    "documentos_para_confirmar": [
+      "Comprovar tributo pago e impedir dedução/crédito simultâneos."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada localmente, confrontada com alterações da LC 227/2026.",
+      "Fontes oficiais do Planalto em base_normativa, consultadas em 2026-08-19."
+    ],
+    "decisoes": [
+      "Crédito sobre tarifas e comissões das operações dos incisos I a V do art. 182, pelo valor de IBS/CBS pago pelo fornecedor.",
+      "Entidade do regime específico também pode apropriar apenas se a despesa correspondente não tiver sido deduzida da base; dupla vantagem fica vedada."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Comprovar tributo pago e impedir dedução/crédito simultâneos.",
+    "Manter fora do motor até revisão humana e autorização expressa."
+  ]
+}

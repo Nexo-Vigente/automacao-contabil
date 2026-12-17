@@ -1,0 +1,121 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "296",
+  "metadata": {
+    "bloco_normativo": "saf",
+    "tema": "Sociedades anônimas do futebol",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "exportacao_direitos_desportivos",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Qualifica como exportação a cessão de direitos desportivos de atleta a residente no exterior para atividade predominantemente no exterior."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "296",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 296. A\ncessão de direitos desportivos de atletas a residente ou domiciliado no\nexterior para a realização de atividades desportivas predominantemente\nno exterior será considerada exportação para fins da imunidade do IBS e\nda CBS, excluindo-se os percentuais de que tratam os incisos II e III do\n§ 4º do art. 293 desta Lei Complementar da alíquota aplicável para\ncálculo do pagamento unificado de que trata o referido artigo.\nCAPÍTULO IX\nDAS MISSÕES DIPLOMÁTICAS, REPARTIÇÕES CONSULARES E OPERAÇÕES ALCANÇADAS\nPOR TRATADO INTERNACIONAL"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "293",
+        "origem": "remissao_expressa_no_texto"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra cumulativamente os requisitos materiais do art. 296."
+    ],
+    "duvida": [
+      "Operação sem prova documental suficiente, conflito entre regimes ou dependência de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo material ou que descumpra gate expresso do art. 296."
+    ],
+    "gates": [
+      "Adquirente deve ser residente ou domiciliado no exterior.",
+      "A atividade desportiva do atleta deve ocorrer predominantemente no exterior.",
+      "Excluir os percentuais de CBS e IBS do art. 293 § 4º do cálculo do pagamento unificado."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Qualifica como exportação a cessão de direitos desportivos de atleta a residente no exterior para atividade predominantemente no exterior.",
+    "explicacao_cliente": "Qualifica como exportação a cessão de direitos desportivos de atleta a residente no exterior para atividade predominantemente no exterior. A aplicação exige validar os requisitos e documentos do caso concreto.",
+    "documentos_para_confirmar": [
+      "Ato societário e memória do regime específico da SAF"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e sanções"
+    ],
+    "decisoes": [
+      "A imunidade depende cumulativamente do adquirente exterior e da predominância da atividade no exterior.",
+      "O artigo não elimina os demais componentes federais do TEF."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Manter prova do domicílio do adquirente e da realização predominante das atividades no exterior.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Trata como exportação a cessão de direitos desportivos para atividade predominantemente no exterior e ajusta o TEF.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "Adquirente deve ser residente ou domiciliado no exterior.",
+      "A atividade desportiva do atleta deve ocorrer predominantemente no exterior.",
+      "Excluir os percentuais de CBS e IBS do art. 293 § 4º do cálculo do pagamento unificado."
+    ],
+    "remissoes_expressas": [
+      "293"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

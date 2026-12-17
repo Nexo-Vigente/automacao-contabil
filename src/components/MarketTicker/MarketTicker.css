@@ -1,0 +1,99 @@
+.market-ticker {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+  min-width: 0;
+  height: 24px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font: 600 var(--fs-xs)/1 var(--font-mono);
+  letter-spacing: 0.02em;
+}
+
+.market-ticker__viewport {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent);
+}
+
+.market-ticker__track {
+  display: flex;
+  width: max-content;
+  animation: market-ticker-move 110s linear infinite;
+}
+
+.market-ticker__quote {
+  padding: 0 24px;
+  border-right: 1px solid var(--border-subtle);
+  white-space: nowrap;
+  color: var(--text-secondary);
+}
+
+.market-ticker__quote em {
+  font-style: normal;
+  color: var(--text-primary);
+}
+
+.market-ticker__up {
+  color: var(--success);
+}
+
+.market-ticker__down {
+  color: var(--error);
+}
+
+.bcb-source-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.market-ticker > .bcb-source-mark {
+  align-self: stretch;
+  padding: 0 var(--strip-pad-x);
+  border-left: 1px solid var(--border);
+  color: var(--text-tertiary);
+}
+
+.bcb-source-mark svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.5;
+}
+
+.bcb-source-mark b {
+  color: inherit;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.bcb-source-mark--compacto {
+  color: var(--accent-text);
+  font-size: var(--fs-2xs);
+}
+
+@keyframes market-ticker-move {
+  to { transform: translateX(-33.333%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .market-ticker__track { animation: none; }
+}
+
+@media (max-width: 640px) {
+  .market-ticker > .bcb-source-mark span { display: none; }
+  .market-ticker > .bcb-source-mark { padding: 0 var(--strip-gap); }
+}
+
+@media print {
+  .market-ticker { display: none; }
+}

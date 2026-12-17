@@ -1,0 +1,91 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "191",
+  "metadata": {
+    "bloco_normativo": "servicos_financeiros",
+    "tema": "Regime específico de serviços financeiros",
+    "papel": "obrigacao_acessoria",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "obrigacao_acessoria",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Obrigação acessória aplicável às entidades que realizam operações financeiras do Capítulo; conteúdo e formato dependem de regulamento. O artigo não cria alíquota, base ou crédito autônomo."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "191",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 191.\nAs entidades que realizam as operações com serviços financeiros de\nque trata este Capítulo devem prestar, a título de obrigação acessória,\nna forma do regulamento, informações sobre as operações realizadas, sem\nprejuízo de um conjunto mínimo de informações previsto nesta Lei\nComplementar.\nSeção III\nDas Operações de Crédito, de Câmbio, com Títulos e Valores Mobiliários,\nde Securitização e de Faturização"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": [
+      "As entidades que realizam as operações com serviços financeiros de que trata este Capítulo devem prestar, a título de obrigação acessória, na forma do regulamento, informações sobre as operações realizadas, sem prejuízo de um conjunto mínimo de informações previsto nesta Lei Complementar."
+    ]
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "As entidades que realizam as operações com serviços financeiros de que trata este Capítulo devem prestar, a título de obrigação acessória, na forma do regulamento, informações sobre as operações realizadas, sem prejuízo de um conjunto mínimo de informações previsto nesta Lei Complementar."
+    ],
+    "duvida": [
+      "Publicação/identificação do regulamento e do conjunto mínimo operacional exigido."
+    ],
+    "excluido": [],
+    "gates": [
+      "Publicação/identificação do regulamento e do conjunto mínimo operacional exigido."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Obrigação acessória aplicável às entidades que realizam operações financeiras do Capítulo; conteúdo e formato dependem de regulamento.",
+    "explicacao_cliente": "Art. 191: Obrigação acessória aplicável às entidades que realizam operações financeiras do Capítulo; conteúdo e formato dependem de regulamento. O artigo não cria alíquota, base ou crédito autônomo. A aplicação depende da confirmação dos documentos e gates indicados.",
+    "documentos_para_confirmar": [
+      "Publicação/identificação do regulamento e do conjunto mínimo operacional exigido."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada localmente, confrontada com alterações da LC 227/2026.",
+      "Fontes oficiais do Planalto em base_normativa, consultadas em 2026-08-19."
+    ],
+    "decisoes": [
+      "Obrigação acessória aplicável às entidades que realizam operações financeiras do Capítulo; conteúdo e formato dependem de regulamento.",
+      "O artigo não cria alíquota, base ou crédito autônomo."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Publicação/identificação do regulamento e do conjunto mínimo operacional exigido.",
+    "Manter fora do motor até revisão humana e autorização expressa."
+  ]
+}

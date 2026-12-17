@@ -1,0 +1,287 @@
+{
+  "schema": "lucro_presumido_regras_empresa_v1",
+  "versao": "1.1.0",
+  "regras": [
+    {
+      "id": "elegibilidade_limite_receita",
+      "tipo": "elegibilidade",
+      "descricao": "Pode optar a pessoa jurídica cuja receita total do ano anterior seja igual ou inferior a R$ 78 milhões, ou R$ 6,5 milhões multiplicados pelos meses de atividade quando o período anterior tiver menos de 12 meses.",
+      "parametros_centavos": {
+        "limite_anual": 7800000000,
+        "limite_por_mes_atividade": 650000000
+      },
+      "dados_necessarios": [
+        "receita_total_ano_anterior",
+        "meses_atividade_ano_anterior"
+      ],
+      "fundamentos": [
+        {
+          "fonte": "LEI_9718_1998",
+          "dispositivo": "art. 13"
+        },
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "art. 214, caput"
+        }
+      ],
+      "condicoes": [
+        "A receita total do ano-calendário anterior deve ser igual ou inferior a R$ 78.000.000,00.",
+        "Se o ano anterior teve menos de 12 meses de atividade, o limite é R$ 6.500.000,00 multiplicado pelo número de meses de atividade.",
+        "Para medir o limite, a receita do ano anterior segue caixa ou competência conforme o critério adotado pela própria pessoa jurídica naquele ano, quando já tributada pelo Lucro Presumido."
+      ],
+      "documentos_ou_dados_para_confirmacao": [
+        "receita total do ano anterior",
+        "número de meses de atividade no ano anterior",
+        "critério de reconhecimento adotado no ano anterior"
+      ],
+      "decisao_automatica": false
+    },
+    {
+      "id": "elegibilidade_impedimentos_lucro_real",
+      "tipo": "elegibilidade",
+      "descricao": "A opção é bloqueada nas hipóteses legais de obrigatoriedade do Lucro Real.",
+      "impedimentos": [
+        "receita total acima do limite legal",
+        "instituição financeira ou entidade equiparada enumerada",
+        "lucros, rendimentos ou ganhos de capital do exterior, ressalvada a exportação direta admitida pela norma",
+        "benefício fiscal de isenção ou redução do IRPJ",
+        "pagamento mensal pelo regime de estimativa no ano",
+        "factoring",
+        "securitização de créditos",
+        "compra de direitos creditórios nas hipóteses alcançadas pela norma"
+      ],
+      "dados_necessarios": [
+        "regime",
+        "tipo_entidade",
+        "atividade_operacional",
+        "receitas_exterior",
+        "beneficios_irpj",
+        "forma_apuracao_ano"
+      ],
+      "fundamentos": [
+        {
+          "fonte": "LEI_9718_1998",
+          "dispositivo": "art. 14"
+        },
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "art. 59, caput e §§1º-4º"
+        }
+      ],
+      "condicoes": [
+        "Não pode optar quem excedeu o limite legal de receita total.",
+        "Não pode optar instituição financeira ou entidade equiparada enumerada na lei.",
+        "Não pode optar quem auferiu lucros, rendimentos ou ganhos de capital do exterior, ressalvada a exportação direta admitida pela norma.",
+        "Não pode optar quem usufrui benefício fiscal de isenção ou redução do IRPJ.",
+        "Não pode optar quem efetuou pagamento mensal pelo regime de estimativa no ano.",
+        "Não pode optar quem explora factoring, securitização de créditos ou compra de direitos creditórios nas hipóteses alcançadas pela norma."
+      ],
+      "documentos_ou_dados_para_confirmacao": [
+        "receita total do ano anterior",
+        "tipo de entidade e atividade regulada",
+        "receitas do exterior",
+        "benefícios fiscais de IRPJ",
+        "forma de apuração adotada no ano",
+        "atividades de factoring, securitização ou compra de direitos creditórios"
+      ],
+      "decisao_automatica": false
+    },
+    {
+      "id": "opcao_anual_definitiva",
+      "tipo": "opcao_regime",
+      "descricao": "A opção alcança todo o ano-calendário e é manifestada com o pagamento da primeira ou única quota do primeiro período aplicável.",
+      "dados_necessarios": [
+        "ano_calendario",
+        "primeiro_periodo_atividade",
+        "pagamento_opcao"
+      ],
+      "fundamentos": [
+        {
+          "fonte": "LEI_9430_1996",
+          "dispositivo": "art. 26"
+        },
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "art. 214, §§1º-6º"
+        }
+      ],
+      "condicoes": [
+        "A opção vale para todo o ano-calendário.",
+        "A opção é manifestada pelo pagamento da primeira ou única quota do IRPJ correspondente ao primeiro período de apuração do ano.",
+        "Se a atividade começar a partir do segundo trimestre, a opção é manifestada pelo pagamento da primeira ou única quota do período de início da atividade."
+      ],
+      "documentos_ou_dados_para_confirmacao": [
+        "primeiro período de apuração aplicável",
+        "pagamento que manifestou a opção",
+        "data de início da atividade quando ocorrida durante o ano"
+      ],
+      "decisao_automatica": false
+    },
+    {
+      "id": "irpj_servicos_gerais_ate_120_mil",
+      "tipo": "condicao_percentual_irpj",
+      "descricao": "Prestadora exclusivamente de determinados serviços gerais pode usar presunção de IRPJ de 16% enquanto a receita bruta anual não ultrapassar R$ 120 mil.",
+      "tributo": "IRPJ",
+      "presuncao_substituta_bp": 1600,
+      "limite_receita_anual_centavos": 12000000,
+      "exige_exclusividade": true,
+      "categorias_admitidas": [
+        "intermediacao_negocios",
+        "administracao_locacao_cessao",
+        "construcao_administracao_mao_obra_parcial",
+        "factoring",
+        "coleta_transporte_residuos",
+        "outros_servicos"
+      ],
+      "categorias_excluidas_expressamente": [
+        "hospitalar_diagnostico_terapia",
+        "transporte_carga",
+        "transporte_passageiros_outros",
+        "profissao_legalmente_regulamentada"
+      ],
+      "efeito_excesso": "recalcular retroativamente os trimestres anteriores do ano e recolher a diferença no prazo legal",
+      "observacao": "Factoring consta da enumeração da presunção, mas o gate de elegibilidade impede a opção pelo Lucro Presumido.",
+      "dados_necessarios": [
+        "receita_bruta_acumulada_ano",
+        "exclusividade_atividade",
+        "categoria_receita"
+      ],
+      "fundamentos": [
+        {
+          "fonte": "LEI_9250_1995",
+          "dispositivo": "art. 40 e parágrafo único"
+        },
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "arts. 33, §§7º-10, e 215, §§10-13"
+        }
+      ],
+      "condicoes": [
+        "A pessoa jurídica deve ser exclusivamente prestadora dos serviços previstos nas alíneas b, c, d, f, g ou j do inciso IV do § 1º do art. 33 da IN RFB nº 1.700/2017.",
+        "A receita bruta anual deve permanecer em até R$ 120.000,00.",
+        "A hipótese não alcança serviços hospitalares, transporte nem serviços de profissões legalmente regulamentadas.",
+        "A redução é somente da presunção do IRPJ, de 32% para 16%; a presunção da CSLL permanece em 32%.",
+        "Se a receita acumulada exceder R$ 120.000,00, a diferença do IRPJ postergado deve ser recalculada para os trimestres anteriores e paga em quota única até o último dia útil do mês seguinte ao trimestre do excesso; dentro desse prazo, sem acréscimos."
+      ],
+      "documentos_ou_dados_para_confirmacao": [
+        "exclusividade na prestação das categorias legalmente admitidas",
+        "receita bruta acumulada no ano",
+        "natureza de cada atividade e receita",
+        "controle do trimestre em que eventual excesso ocorreu"
+      ],
+      "decisao_automatica": false
+    },
+    {
+      "id": "atividade_mista_segregacao",
+      "tipo": "segregacao_receita",
+      "descricao": "Atividades diversificadas exigem o percentual correspondente a cada parcela de receita.",
+      "resultado_exigido": "uma classificação por parcela de receita, sem percentual global da empresa",
+      "dados_necessarios": [
+        "itens_receita",
+        "atividade_de_cada_item",
+        "valor_de_cada_item"
+      ],
+      "fundamentos": [
+        {
+          "fonte": "LEI_9249_1995",
+          "dispositivo": "art. 15, §2º"
+        },
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "arts. 38 e 215, §2º"
+        }
+      ],
+      "condicoes": [
+        "Cada parcela de receita de atividade diversificada deve receber o percentual correspondente à própria atividade.",
+        "Não se pode aplicar um único percentual global à empresa quando houver receitas de naturezas diferentes."
+      ],
+      "documentos_ou_dados_para_confirmacao": [
+        "receitas separadas por atividade",
+        "valor de cada parcela",
+        "natureza efetiva de cada operação"
+      ],
+      "decisao_automatica": false
+    },
+    {
+      "id": "criterio_caixa_ou_competencia",
+      "tipo": "reconhecimento_receita",
+      "descricao": "O Lucro Presumido pode ser determinado por competência ou caixa, com adoção coerente para IRPJ e CSLL e controles documentais próprios.",
+      "dados_necessarios": [
+        "criterio_adotado",
+        "documentos_faturados",
+        "recebimentos_quando_caixa"
+      ],
+      "fundamentos": [
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "arts. 215, §9º, e 223-224"
+        }
+      ],
+      "condicoes": [
+        "Lucro presumido e resultado presumido devem seguir o mesmo regime: caixa ou competência.",
+        "No regime de caixa com livro Caixa, cada recebimento deve ser vinculado individualmente à nota fiscal correspondente.",
+        "Com escrituração contábil, os recebimentos devem ser controlados em conta específica com indicação da nota fiscal.",
+        "Adiantamentos são reconhecidos quando ocorrer primeiro o faturamento, a entrega do bem ou direito ou a conclusão do serviço.",
+        "A CSLL somente pode usar caixa quando o IRPJ também usar caixa."
+      ],
+      "documentos_ou_dados_para_confirmacao": [
+        "critério adotado",
+        "livro Caixa ou escrituração contábil",
+        "vínculo entre recebimentos e notas fiscais",
+        "adiantamentos recebidos"
+      ],
+      "decisao_automatica": false
+    },
+    {
+      "id": "omissao_receita_percentual_mais_elevado",
+      "tipo": "regra_fiscal_especifica",
+      "descricao": "Somente na omissão de receita de empresa com atividades diversificadas, quando não for possível identificar a atividade, aplica-se o maior percentual.",
+      "aplica_a_nota_comum_sem_evidencia": false,
+      "dados_necessarios": [
+        "caracterizacao_omissao",
+        "impossibilidade_identificar_atividade"
+      ],
+      "fundamentos": [
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "art. 247, §§1º-3º"
+        }
+      ],
+      "condicoes": [
+        "O maior percentual somente se aplica quando houver omissão de receita em empresa com atividades diversificadas e não for possível identificar a atividade correspondente.",
+        "Esta regra não autoriza usar o maior percentual como resposta automática para uma nota comum ou receita regular com dados incompletos."
+      ],
+      "documentos_ou_dados_para_confirmacao": [
+        "caracterização formal da omissão de receita",
+        "impossibilidade de identificar a atividade da receita omitida"
+      ],
+      "decisao_automatica": false
+    },
+    {
+      "id": "casos_especiais_scp_rural",
+      "tipo": "casos_especiais",
+      "descricao": "SCP e pessoa jurídica rural podem possuir tratamento próprio sem alterar as categorias gerais de presunção.",
+      "condicoes": [
+        "A sociedade em conta de participação exerce a opção separadamente do sócio ostensivo e recolhe em DARF próprio em nome do sócio ostensivo.",
+        "A pessoa jurídica rural somente pode optar se não utilizar incentivo incompatível e deve observar eventual saldo de depreciação acelerada incentivada."
+      ],
+      "dados_necessarios": [
+        "tipo_entidade",
+        "incentivos_rurais",
+        "historico_depreciacao_incentivada"
+      ],
+      "fundamentos": [
+        {
+          "fonte": "IN_RFB_1700_2017",
+          "dispositivo": "arts. 246 e 265-266"
+        }
+      ],
+      "documentos_ou_dados_para_confirmacao": [
+        "existência de SCP e identificação do sócio ostensivo",
+        "incentivos rurais utilizados",
+        "saldo de depreciação acelerada incentivada"
+      ],
+      "decisao_automatica": false
+    }
+  ]
+}

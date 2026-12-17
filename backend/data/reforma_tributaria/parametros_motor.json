@@ -1,0 +1,66 @@
+{
+  "tema": "parametros_motor_simulacao",
+  "nome": "Parâmetros do motor de simulação da Reforma (Simples: normal × híbrido)",
+  "atualizado_em": "2026-11-25",
+  "fonte": "LC 214/2025 (art. 41, 47, 347), LC 123/2006 Anexos I–V (vigência 01/01/2018 · faixa 1), estimativas oficiais",
+  "aviso": "aliquota_referencia é ESTIMATIVA (não fixada pelo Senado): CBS 11,3% = cálculo do TCU para 2027 (Acórdão 2933/2026; LC 214 art. 349 §§ 1º-2º e art. 353), resolução do Senado pendente; 2028-2033 projetados com 11,3% (Senado fixa ano a ano). IBS 18,7% = premissa do CGIBS (Res. CGIBS 14/2026, Anexo, Quadro 2), antes 17,7% SERT; art. 475 § 11 não reduz automaticamente. reparticao_das / reparticao_tributos = LC 123 faixa 1 (representativa; An. III/IV mudam um pouco nas faixas 2–5). Validado 2026-07-29 vs texto Planalto. Anexo IV PIS/COFINS corrigido para 3,83/17,67 (antes 3,76/17,74).",
+
+  "aliquota_referencia": {
+    "cbs": 11.30,
+    "ibs": 18.70,
+    "total": 30.00,
+    "status": "cbs_tcu_2027_pendente_senado_ibs_estimativa_cgibs",
+    "fonte_cbs": "TCU Acórdão 2933/2026",
+    "fonte_ibs": "Resolução CGIBS 14/2026 (DOU 31/07/2026), Anexo, Quadro 2: 17,70% × (27,91 ÷ 26,50) = 18,7% — premissa metodológica, não alíquota fixada"
+  },
+
+  "insumos_creditaveis_default": {
+    "_doc": "Premissa do escritório (% das compras que geram crédito IBS/CBS). Não vem de NF-e de entrada. NÃO altera a decisão híbrido×normal (só o R$ da coluna absorve).",
+    "comercio_geral": 55,
+    "industria": 45,
+    "restaurante_bar": 15,
+    "hotelaria": 15,
+    "servico_geral": 10,
+    "profissao_art127": 10,
+    "educacao_art129": 10,
+    "saude_art130": 15,
+    "alimentos_art135": 40,
+    "transporte_coletivo_urbano_art157": 5,
+    "generico": 20
+  },
+
+  "credito_compras_estimativa": {
+    "versao": "2026.08-v1",
+    "peso_fornecedor_incerto_provavel": 0.5,
+    "_doc": "Cenarios sem dupla contagem: conservador usa apenas LP/LR confirmados; provavel soma 50% das compras com regime incerto; potencial soma 100% dos incertos. Simples/MEI ficam fora ate existir valor fiscal ou regra especifica mensuravel."
+  },
+
+  "cronograma": {
+    "2026": { "fase": "teste", "simples_pode_optar_efeito": false, "cbs_fator": 0, "cbs_pp_ajuste": 0, "ibs_fator": 0, "pis_cofins_extinto": false, "obs": "Simples 100% fora do IBS/CBS em 2026" },
+    "2027": { "fase": "CBS plena", "simples_pode_optar_efeito": true, "cbs_fator": 1, "cbs_pp_ajuste": -0.1, "ibs_aliquota_absoluta": 0.10, "ibs_fator": 0.0053475935828877, "pis_cofins_extinto": true, "obs": "LC 214 art. 347: CBS = referência − 0,1 p.p. (11,30→11,20); IBS de teste = 0,10% (0,05% estadual + 0,05% municipal)" },
+    "2028": { "fase": "CBS plena", "simples_pode_optar_efeito": true, "cbs_fator": 1, "cbs_pp_ajuste": -0.1, "ibs_aliquota_absoluta": 0.10, "ibs_fator": 0.0053475935828877, "pis_cofins_extinto": true, "obs": "LC 214 art. 347: CBS = referência − 0,1 p.p. até 31/12/2028; IBS = 0,10%" },
+    "2029": { "fase": "IBS 10%", "simples_pode_optar_efeito": true, "cbs_fator": 1, "cbs_pp_ajuste": 0, "ibs_fator": 0.10, "pis_cofins_extinto": true, "obs": "ICMS/ISS reduzem 10%" },
+    "2030": { "fase": "IBS 20%", "simples_pode_optar_efeito": true, "cbs_fator": 1, "cbs_pp_ajuste": 0, "ibs_fator": 0.20, "pis_cofins_extinto": true, "obs": "ICMS/ISS 80%" },
+    "2031": { "fase": "IBS 30%", "simples_pode_optar_efeito": true, "cbs_fator": 1, "cbs_pp_ajuste": 0, "ibs_fator": 0.30, "pis_cofins_extinto": true, "obs": "ICMS/ISS 70%" },
+    "2032": { "fase": "IBS 40%", "simples_pode_optar_efeito": true, "cbs_fator": 1, "cbs_pp_ajuste": 0, "ibs_fator": 0.40, "pis_cofins_extinto": true, "obs": "ICMS/ISS 60%" },
+    "2033": { "fase": "pleno", "simples_pode_optar_efeito": true, "cbs_fator": 1, "cbs_pp_ajuste": 0, "ibs_fator": 1.00, "pis_cofins_extinto": true, "obs": "Regime pleno: só CBS+IBS+IS" }
+  },
+
+  "reparticao_das": {
+    "_doc": "% do DAS por tributo (LC 123/2006, Anexos, faixa 1 representativa). pis_cofins+icms+iss = parcela 'consumo' substituída por IBS/CBS. fica = IRPJ+CSLL+CPP (permanece no Simples).",
+    "I":   { "nome": "Comércio",              "pis_cofins": 15.50, "icms": 34.00, "iss": 0.00,  "ipi": 0.00, "fica": 50.50, "consumo": 49.50 },
+    "II":  { "nome": "Indústria",             "pis_cofins": 14.00, "icms": 32.00, "iss": 0.00,  "ipi": 7.50, "fica": 46.50, "consumo": 46.00 },
+    "III": { "nome": "Serviços (Anexo III)",  "pis_cofins": 15.60, "icms": 0.00,  "iss": 33.50, "ipi": 0.00, "fica": 50.90, "consumo": 49.10 },
+    "IV":  { "nome": "Serviços (Anexo IV)",   "pis_cofins": 21.50, "icms": 0.00,  "iss": 44.50, "ipi": 0.00, "fica": 34.00, "consumo": 66.00 },
+    "V":   { "nome": "Serviços (Anexo V)",    "pis_cofins": 17.15, "icms": 0.00,  "iss": 14.00, "ipi": 0.00, "fica": 68.85, "consumo": 31.15 }
+  },
+
+  "reparticao_tributos": {
+    "_doc": "% do DAS por tributo individual (LC 123/2006, repartição). Soma 100 e é consistente com reparticao_das (COFINS+PIS=pis_cofins; IRPJ+CSLL+CPP=fica). Estimativa representativa (varia pouco por faixa).",
+    "I":   { "irpj": 5.50, "csll": 3.50, "cpp": 41.50, "cofins": 12.74, "pis": 2.76, "icms": 34.00, "iss": 0.00,  "ipi": 0.00 },
+    "II":  { "irpj": 5.50, "csll": 3.50, "cpp": 37.50, "cofins": 11.51, "pis": 2.49, "icms": 32.00, "iss": 0.00,  "ipi": 7.50 },
+    "III": { "irpj": 4.00, "csll": 3.50, "cpp": 43.40, "cofins": 12.82, "pis": 2.78, "icms": 0.00,  "iss": 33.50, "ipi": 0.00 },
+    "IV":  { "irpj": 18.80, "csll": 15.20, "cpp": 0.00, "cofins": 17.67, "pis": 3.83, "icms": 0.00,  "iss": 44.50, "ipi": 0.00 },
+    "V":   { "irpj": 25.00, "csll": 15.00, "cpp": 28.85, "cofins": 14.10, "pis": 3.05, "icms": 0.00,  "iss": 14.00, "ipi": 0.00 }
+  }
+}

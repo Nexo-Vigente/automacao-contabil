@@ -1,0 +1,141 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "443",
+  "metadata": {
+    "bloco_normativo": "zona_franca_manaus",
+    "tema": "Zona Franca de Manaus",
+    "papel": "ancora",
+    "camada": "territorial",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "suspensao_importacao_zfm",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Suspende IBS/CBS na importação por indústria incentivada para uso na ZFM; converte em isenção no consumo/incorporação produtiva ou após depreciação integral/48 meses no imobilizado."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "443",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 443.\nFica suspensa a incidência do IBS e da CBS na importação de bem\nmaterial realizada por indústria incentivada para utilização na Zona\nFranca de Manaus.\n§ 1º Não se\naplica a suspensão de que trata o caput às importações de:\nI - bens não\ncontemplados pelo regime favorecido da Zona Franca de Manaus previstos\nno art. 441 desta Lei Complementar; e\nII - bens de\nuso e consumo pessoal de que trata o art. 57 desta Lei Complementar,\nsalvo se demonstrado que são necessários ao desenvolvimento da atividade\ndo contribuinte vinculada ao projeto técnico-econômico aprovado.\n§ 2º A\nsuspensão de que trata o caput converte-se em isenção:\nI - quando os\nbens importados forem consumidos ou incorporados em processo produtivo\ndo importador na Zona Franca de Manaus;\nII - após a\ndepreciação integral do bem ou a permanência por 48 (quarenta e oito)\nmeses no ativo imobilizado do estabelecimento adquirente, o que ocorrer\nprimeiro.\n§ 3º Caso os\nbens importados com a suspensão de que trata o caput sejam\nremetidos para fora da Zona Franca de Manaus antes da conversão em\nisenção de que trata o § 2º deste artigo, o importador deverá recolher\nos tributos suspensos com os acréscimos legais cabíveis, na forma dos §\n2º do art. 29 desta Lei Complementar, permitida a apropriação e a\nutilização de créditos na forma dos arts. 47 a 56 desta Lei Complementar\nem relação aos valores efetivamente pagos, exceto em relação aos\nacréscimos legais."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "artigo": "441",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "57",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "29",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "47",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra os requisitos materiais, territoriais e documentais do art. 443."
+    ],
+    "duvida": [
+      "Operação sem prova territorial/documental suficiente ou dependente de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo ou que descumpra gate expresso do art. 443."
+    ],
+    "gates": [
+      "Exigir indústria incentivada, projeto aprovado e uso na ZFM; excluir bens dos arts. 441 e 57 sem necessidade produtiva demonstrada."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Suspende IBS/CBS na importação por indústria incentivada para uso na ZFM; converte em isenção no consumo/incorporação produtiva ou após depreciação integral/48 meses no imobilizado.",
+    "explicacao_cliente": "Suspende IBS/CBS na importação por indústria incentivada para uso na ZFM; converte em isenção no consumo/incorporação produtiva ou após depreciação integral/48 meses no imobilizado. A aplicação exige confirmar operação, território, habilitação e documentos.",
+    "documentos_para_confirmar": [
+      "Declaração de importação",
+      "Habilitação e projeto",
+      "Prova do uso ou permanência"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e recaptura"
+    ],
+    "decisoes": [
+      "Suspende IBS/CBS na importação por indústria incentivada para uso na ZFM; converte em isenção no consumo/incorporação produtiva ou após depreciação integral/48 meses no imobilizado.",
+      "Exigir indústria incentivada, projeto aprovado e uso na ZFM; excluir bens dos arts. 441 e 57 sem necessidade produtiva demonstrada.",
+      "Saída antes da conversão recaptura tributos e acréscimos; crédito só sobre tributo pago.",
+      "CNAE, NCM, descrição ou localização isolada não substituem enquadramento material e documental."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar documentação, habilitação, território e atos regulamentares no caso concreto.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Suspende IBS/CBS na importação por indústria incentivada para uso na ZFM; converte em isenção no consumo/incorporação produtiva ou após depreciação integral/48 meses no imobilizado.",
+    "papel_no_bloco": "regra territorial específica",
+    "condicoes_e_gates": [
+      "Exigir indústria incentivada, projeto aprovado e uso na ZFM; excluir bens dos arts. 441 e 57 sem necessidade produtiva demonstrada."
+    ],
+    "remissoes_expressas": [
+      "441",
+      "57",
+      "29 §2º",
+      "47–56"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": true,
+      "trechos": [
+        "Saída antes da conversão recaptura tributos e acréscimos; crédito só sobre tributo pago."
+      ],
+      "nota": "Saída antes da conversão recaptura tributos e acréscimos; crédito só sobre tributo pago."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Validar a data operacional no bloco de vigência da norma."
+    }
+  }
+}

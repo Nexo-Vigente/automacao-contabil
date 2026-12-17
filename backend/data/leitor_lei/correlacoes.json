@@ -1,0 +1,133 @@
+{
+  "schema": "leitor_correlacoes_v1",
+  "atualizado_em": "2026-08-18",
+  "artigos": [
+    {
+      "lei": "lc-214-2025",
+      "artigo": "9",
+      "recorte": "IV",
+      "titulo": "Imunidade de livros, jornais, periódicos e papel destinado à impressão",
+      "alerta": "O art. 9º, IV, não traz lista fechada de NCM. A classificação fiscal é evidência; a natureza do produto e, para o papel, sua destinação e comprovação confirmam o tratamento.",
+      "vinculos": [
+        {
+          "tipo": "fundamenta",
+          "rotulo_tipo": "Fundamenta",
+          "norma": "Constituição Federal",
+          "dispositivo": "art. 150, VI, d",
+          "resumo": "Origem constitucional da imunidade de livros, jornais, periódicos e do papel destinado à sua impressão.",
+          "texto_relacionado": [
+            { "marcador": "Art. 150, VI, d", "texto": "Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios instituir impostos sobre livros, jornais, periódicos e o papel destinado a sua impressão." }
+          ],
+          "ligacao": "É o fundamento superior reproduzido para IBS e CBS pelo art. 9º, IV, da LC 214/2025.",
+          "fontes": [
+            {
+              "rotulo": "Texto constitucional — Planalto",
+              "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art150vid"
+            }
+          ]
+        },
+        {
+          "tipo": "define",
+          "rotulo_tipo": "Define",
+          "norma": "Lei nº 10.753/2003 — Política Nacional do Livro",
+          "dispositivo": "art. 2º e parágrafo único",
+          "resumo": "Define livro e relaciona equiparados, entre eles fascículos, materiais avulsos relacionados, álbuns para colorir, atlas, mapas e livros em suportes previstos na lei.",
+          "texto_relacionado": [
+            { "marcador": "Art. 2º", "texto": "Considera-se livro, para efeitos desta Lei, a publicação de textos escritos em fichas ou folhas, não periódica, grampeada, colada ou costurada, em volume cartonado, encadernado ou em brochura, em capas avulsas, em qualquer formato e acabamento." },
+            { "marcador": "Parágrafo único, IV", "texto": "São equiparados a livro os álbuns para colorir, pintar, recortar ou armar." },
+            { "marcador": "Parágrafo único, V", "texto": "São equiparados a livro os atlas geográficos, históricos, anatômicos, mapas e cartogramas." }
+          ],
+          "ligacao": "Esse bloco ajuda a decidir quais produtos vendidos sob NCM amplo possuem natureza jurídica de livro.",
+          "fontes": [
+            {
+              "rotulo": "Lei nº 10.753/2003 — Planalto",
+              "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.753compilada.htm"
+            }
+          ]
+        },
+        {
+          "tipo": "interpreta",
+          "rotulo_tipo": "Interpreta",
+          "norma": "STF — RE 221.239/SP",
+          "dispositivo": "2ª Turma, julgamento de 25/05/2004",
+          "resumo": "Reconhece a imunidade para álbuns de figurinhas e respectivos cromos; a comercialização das figurinhas separadamente, inclusive em envelopes lacrados, não afasta por si só a proteção.",
+          "texto_relacionado": [
+            { "marcador": "Tese aplicada", "texto": "A imunidade de livros, jornais, periódicos e do papel destinado à impressão admite álbum de figurinhas; a venda separada das figurinhas em envelopes não descaracteriza a proteção." }
+          ],
+          "ligacao": "Interpreta o alcance material da mesma imunidade que o art. 9º, IV, aplica ao IBS e à CBS.",
+          "fontes": [
+            {
+              "rotulo": "Notícia institucional do julgamento — STF",
+              "url": "https://noticias.stf.jus.br/postsnoticias/2a-turma-mantem-imunidade-tributaria-para-album-de-figurinhas/"
+            },
+            {
+              "rotulo": "Síntese e atos de dispensa — PGFN",
+              "url": "https://www.gov.br/pgfn/pt-br/cidadania-tributaria/por-assunto/limitacoes-ao-poder-de-tributar-1/imunidade-livros-jornais-e-similares"
+            }
+          ]
+        },
+        {
+          "tipo": "interpreta",
+          "rotulo_tipo": "Interpreta",
+          "norma": "STF — Súmula Vinculante 57 e Tema 593",
+          "dispositivo": "RE 330.817/RJ",
+          "resumo": "Estende a imunidade ao livro eletrônico e aos suportes exclusivamente utilizados para fixá-lo, como e-readers, ainda que tenham funcionalidades acessórias.",
+          "texto_relacionado": [
+            { "marcador": "Súmula Vinculante 57", "texto": "A imunidade tributária constante do art. 150, VI, d, da Constituição aplica-se à importação e comercialização, no mercado interno, do livro eletrônico e dos suportes exclusivamente utilizados para fixá-los, como leitores de livros eletrônicos, ainda que possuam funcionalidades acessórias." }
+          ],
+          "ligacao": "Mostra que o conceito protegido não fica limitado ao livro impresso ou a um único suporte físico.",
+          "fontes": [
+            {
+              "rotulo": "Súmula Vinculante 57 — STF",
+              "url": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=5966"
+            },
+            {
+              "rotulo": "Tema 593 — STF",
+              "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=593"
+            }
+          ]
+        },
+        {
+          "tipo": "exige_comprovacao",
+          "rotulo_tipo": "Exige comprovação",
+          "norma": "Lei nº 11.945/2009",
+          "dispositivo": "arts. 1º e 2º",
+          "resumo": "Institui o registro especial e os controles de destinação do papel imune, inclusive responsabilidade pelo desvio de finalidade.",
+          "texto_relacionado": [
+            { "marcador": "Art. 1º, I", "texto": "Deve manter Registro Especial a pessoa jurídica que exercer as atividades de comercialização e importação de papel destinado à impressão de livros, jornais e periódicos." },
+            { "marcador": "Art. 1º, § 1º", "texto": "A comercialização do papel a detentores do Registro Especial faz prova da regularidade da sua destinação, sem prejuízo da responsabilidade por eventual desvio da finalidade constitucional." },
+            { "marcador": "Art. 2º, IV", "texto": "O Registro Especial poderá ser cancelado pela não comprovação da correta destinação do papel." }
+          ],
+          "ligacao": "É a continuidade operacional da expressão “papel destinado a sua impressão” presente no art. 9º, IV.",
+          "fontes": [
+            {
+              "rotulo": "Lei nº 11.945/2009 — Planalto",
+              "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l11945.htm"
+            }
+          ]
+        },
+        {
+          "tipo": "regulamenta",
+          "rotulo_tipo": "Regulamenta",
+          "norma": "Instrução Normativa RFB nº 2.217/2024",
+          "dispositivo": "REGPI",
+          "resumo": "Regulamenta o Registro Especial de Controle de Papel Imune para fabricantes, usuários, importadores, distribuidores, gráficas, convertedores e depósitos alcançados.",
+          "texto_relacionado": [
+            { "marcador": "Regra operacional", "texto": "O estabelecimento que importa, adquire, utiliza ou comercializa papel imune deve possuir inscrição no Registro Especial de Controle de Papel Imune, conforme a atividade exercida." }
+          ],
+          "ligacao": "Regulamenta a comprovação e o controle fiscal exigidos quando a imunidade do art. 9º, IV, depender da destinação do papel.",
+          "fontes": [
+            {
+              "rotulo": "Orientações atuais do REGPI — Receita Federal",
+              "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/regimes-e-controles-especiais/registro-especial-para-papel-imune"
+            },
+            {
+              "rotulo": "Publicação da IN RFB nº 2.217/2024 — DOU",
+              "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=06/09/2024&jornal=515&pagina=54"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

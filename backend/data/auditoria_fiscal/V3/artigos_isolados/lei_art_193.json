@@ -1,0 +1,95 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "193",
+  "metadata": {
+    "bloco_normativo": "servicos_financeiros",
+    "tema": "Regime específico de serviços financeiros",
+    "papel": "base_calculo",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "base_calculo",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Securitização e factoring dos incisos IV e V do art. 182: base é o desconto na liquidação antecipada, líquido das deduções expressas. Perdas excedentes podem ser carregadas a períodos seguintes; FIDC só entra quando cumprir o § 5º e não for entidade de investimento. Cotistas do fundo abrangido pelo § 5º não sofrem incidência por este artigo."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "193",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 193.\nFica sujeito à incidência do IBS e da CBS pela alíquota prevista\nnesta Seção as operações de securitização e de faturização (factoring)\nde que tratam os incisos IV e V do caput do art. 182.\n§ 1º A base\nde cálculo do IBS e da CBS corresponderá ao desconto aplicado na\nliquidação antecipada, com a dedução de:\nI - despesas\nfinanceiras com a captação de recursos;\nII - despesas\nda securitização, consistindo na emissão, distribuição, custódia,\nescrituração, registro, preparação e formalização de documentos,\nadministração do patrimônio separado e atuação de agentes fiduciários,\nde cobrança e de classificação de risco, desde que esses serviços não\ntenham sido prestados por empregados ou administradores da empresa.\n§ 2º Poderão\nser deduzidas da base de cálculo referida no § 1º as perdas incorridas\nno recebimento de créditos e as perdas na cessão destes créditos e na\nconcessão de descontos, desde que sejam realizados a valor de mercado.\n§ 3º As\nperdas referidas no § 2º que não puderem ser integralmente deduzidas da\nbase de cálculo de um determinado período de apuração, por excederem os\nvalores tributáveis em tal período, poderão ser deduzidas nos períodos\nsubsequentes.\n§ 4º O\nConselho Monetário Nacional e o Banco Central do Brasil, observadas as\nrespectivas competências, regulamentarão as regras de enquadramento e\ndesenquadramento dos requisitos previstos neste artigo.\n§ 5o\nAplica-se o disposto neste artigo ao Fundo de Investimento em Direitos\nCreditórios (FIDC) que liquide antecipadamente recebíveis comerciais por\nmeio de desconto de duplicatas, notas promissórias, cheques e outros\ntítulos mercantis, conforme definidos em regulamentação a ser expedida\npelo Conselho Monetário Nacional, caso não seja classificado como\nentidade de investimento, de acordo com o disposto no\nart. 23 da Lei\nnº 14.754, de 12 de dezembro de 2023, e em sua regulamentação.\n§ 6o\nNão ficam sujeitos à incidência do IBS e da CBS os cotistas dos fundos a\nque se refere o § 5º deste artigo."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      "Remissão expressa ao art. 182; confirmar diploma e contexto na auditoria sistemática.",
+      "Remissão expressa ao art. 23; confirmar diploma e contexto na auditoria sistemática."
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Fica sujeito à incidência do IBS e da CBS pela alíquota prevista nesta Seção as operações de securitização e de faturização (factoring) de que tratam os incisos IV e V do caput do art. 182."
+    ],
+    "duvida": [
+      "Regulamentação CMN/Bacen e prova de que eventual FIDC não é entidade de investimento."
+    ],
+    "excluido": [
+      "§ 6o Não ficam sujeitos à incidência do IBS e da CBS os cotistas dos fundos a que se refere o § 5º deste artigo."
+    ],
+    "gates": [
+      "Regulamentação CMN/Bacen e prova de que eventual FIDC não é entidade de investimento."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Securitização e factoring dos incisos IV e V do art. 182: base é o desconto na liquidação antecipada, líquido das deduções expressas.",
+    "explicacao_cliente": "Art. 193: Securitização e factoring dos incisos IV e V do art. 182: base é o desconto na liquidação antecipada, líquido das deduções expressas. Perdas excedentes podem ser carregadas a períodos seguintes; FIDC só entra quando cumprir o § 5º e não for entidade de investimento. A aplicação depende da confirmação dos documentos e gates indicados.",
+    "documentos_para_confirmar": [
+      "Regulamentação CMN/Bacen e prova de que eventual FIDC não é entidade de investimento."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada localmente, confrontada com alterações da LC 227/2026.",
+      "Fontes oficiais do Planalto em base_normativa, consultadas em 2026-08-19."
+    ],
+    "decisoes": [
+      "Securitização e factoring dos incisos IV e V do art. 182: base é o desconto na liquidação antecipada, líquido das deduções expressas.",
+      "Perdas excedentes podem ser carregadas a períodos seguintes; FIDC só entra quando cumprir o § 5º e não for entidade de investimento.",
+      "Cotistas do fundo abrangido pelo § 5º não sofrem incidência por este artigo."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Regulamentação CMN/Bacen e prova de que eventual FIDC não é entidade de investimento.",
+    "Manter fora do motor até revisão humana e autorização expressa."
+  ]
+}

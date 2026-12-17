@@ -1,0 +1,41 @@
+{
+  "_doc": "Taxonomia: prefixo do `regra_tributaria.tipo` → camada da ordem_avaliacao do catálogo operacional. É DADO, não código: tipo novo entra aqui, nunca num `if`. Tipo sem prefixo mapeado quebra o carregamento de propósito — é a trava que faz o motor sobreviver até 2033.",
+  "_ordem_vem_de": "backend/data/auditoria_fiscal/V3/operacoes_mercantis/catalogo_operacional.json → ordem_avaliacao",
+  "artigo_7a": {
+    "_doc": "Ordem global dos institutos na mesma operação. Entre reduções não cumulativas, menor fator significa maior redução. LC 214/2025, art. 7º-A, incluído pela LC 227/2026.",
+    "ordem_efeitos": [
+      "aliquota_zero",
+      "suspensao_convertida_aliquota_zero",
+      "isencao",
+      "diferimento",
+      "reducao"
+    ],
+    "regra_multiplas_reducoes": "maior_reducao_sem_cumulacao"
+  },
+  "por_prefixo": [
+    { "prefixo": "regime_especifico_", "camada": "regime_especifico_da_operacao" },
+    { "prefixo": "equiparacao_regime_", "camada": "regime_especifico_da_operacao" },
+
+    { "prefixo": "aliquota_zero", "camada": "imunidade_ou_aliquota_zero" },
+    { "prefixo": "grupo_aliquota_zero", "camada": "imunidade_ou_aliquota_zero" },
+    { "prefixo": "isencao", "camada": "imunidade_ou_aliquota_zero" },
+    { "prefixo": "imunidade", "camada": "imunidade_ou_aliquota_zero" },
+
+    { "prefixo": "reducao", "camada": "reducao_por_item_servico_ou_destinatario" },
+    { "prefixo": "grupo_reducao", "camada": "reducao_por_item_servico_ou_destinatario" },
+
+    { "prefixo": "credito_presumido", "camada": "credito_presumido_por_aquisicao" },
+
+    { "prefixo": "regime_geral_", "camada": "regra_geral_residual" },
+    { "prefixo": "regra_geral_", "camada": "regra_geral_residual" }
+  ],
+  "meta_sem_tratamento": {
+    "_doc": "Tipos que NÃO são tratamento tributário — governança do catálogo ou regra de leitura. Nunca viram candidato. Identificados por `fator: null` + tipo nesta lista.",
+    "tipos": [
+      "revisao_de_anexo",
+      "regra_geral_regimes_diferenciados",
+      "grupo_reducao_aliquota",
+      "grupo_aliquota_zero"
+    ]
+  }
+}

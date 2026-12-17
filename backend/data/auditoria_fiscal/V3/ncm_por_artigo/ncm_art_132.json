@@ -1,0 +1,502 @@
+{
+  "schema": "ncm_art_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "132",
+  "tipo": "LISTA",
+  "status": "pronto_para_auditoria_humana",
+  "plugado_no_motor": false,
+  "gerado_em": "2026-08-12",
+  "gerado_como": "gerar-ncm-art-por-artigo.js — LC_214 + helpers reforma-gerar-ncm-redutor-v2 + universo Siscomex + cruzamento ncm_redutor_v2 — SEM OpenAI",
+  "fonte_decisoes": "decisoes_estudo_enquadramento.md § 0-NCM-ART",
+  "ideia": {
+    "o_que": "Dispositivos de acessibilidade — Anexo V (redução de 60%)",
+    "porque_arquivo_separado": "Um JSON por artigo de produto para auditar e, depois, plugar sem misturar com atividade/CNAE.",
+    "camada": "PRODUTO (NCM) — CNAE não concede o redutor.",
+    "nao_confundir": [
+      "131 médico",
+      "145 zero XIII"
+    ]
+  },
+  "lei": {
+    "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+    "caput": "Art. 132 — redução de 60% sobre dispositivos de acessibilidade do Anexo V (NCM/SH).",
+    "paragrafos": [
+      {
+        "id": "§1º",
+        "texto": "Somente dispositivos do Anexo V que atendam norma do órgão competente."
+      }
+    ],
+    "artigos_relacionados": [
+      {
+        "artigo": "145",
+        "papel": "Zero Anexo XIII (+ V se comprador público/CEBAS)."
+      },
+      {
+        "artigo": "131",
+        "papel": "Médicos = outro artigo."
+      }
+    ]
+  },
+  "regra_operacional": {
+    "entra": "NCM Anexo V + requisito órgão → 0,4.",
+    "duvida": "Requisito órgão não comprovado → dúvida.",
+    "excluido": "Dispositivo médico 131; fora dos anexos.",
+    "prioridade": "Zero 145 vence 132 quando condição 145 provada."
+  },
+  "anexos": [
+    {
+      "anexo": "V",
+      "titulo": "Acessibilidade −60% (Anexo V)",
+      "artigo_caput": "132",
+      "redutor": "reducao_60",
+      "fator": 0.4,
+      "itens": [
+        {
+          "item": 1,
+          "descricao": "ACESSÓRIOS E ADAPTAÇÕES ESPECIAIS PARA SEREM INSTALADOS EM VEÍCULOS AUTOMOTORES PERTENCENTES OU QUE FOREM DESTINADOS A PESSOAS COM DEFICIÊNCIA FÍSICA 1.1 Comando de embreagem manual, suas partes e …",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "132",
+          "condicao": "Requisitos do órgão competente (art.132 §1º).",
+          "ncm_sh_lei": [
+            "84253110",
+            "84289090",
+            "87082999",
+            "87089910"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "84253110",
+            "84289090",
+            "87082999",
+            "87089910"
+          ],
+          "totais": {
+            "prefixos_lei": 4,
+            "ncms_8dig": 4,
+            "no_redutor_v2": 4
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "84253110",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "84289090",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "87082999",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "87089910",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "84253110",
+              "descricao": "Com capacidade inferior ou igual a 100 t"
+            },
+            {
+              "ncm": "84289090",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "87082999",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "87089910",
+              "descricao": "Dispositivos para comando de acelerador, freio (travão), embreagem, direção ou caixa de marchas mesmo os de adaptação dos preexistentes, do tipo utilizado por pessoas incapacitadas"
+            }
+          ]
+        },
+        {
+          "item": 2,
+          "descricao": "PRODUTOS DESTINADOS A USO DE PESSOA COM DEFICIÊNCIA VISUAL 2.1 Bengala inteiriça, dobrável ou telescópica, com ponteira de náilon 6602.00.00 2.2 Relógio em braille, com sintetizador de voz e mostra…",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "132",
+          "condicao": "Requisitos do órgão competente (art.132 §1º).",
+          "ncm_sh_lei": [
+            "66020000",
+            "84433222",
+            "84701000",
+            "84702900",
+            "84716090",
+            "84718000",
+            "84729099",
+            "85437099",
+            "90172000",
+            "90251990",
+            "91021110",
+            "91021190",
+            "91029100"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "66020000",
+            "84433222",
+            "84701000",
+            "84702900",
+            "84716090",
+            "84718000",
+            "84729099",
+            "85437099",
+            "90172000",
+            "90251990",
+            "91021110",
+            "91021190",
+            "91029100"
+          ],
+          "totais": {
+            "prefixos_lei": 13,
+            "ncms_8dig": 13,
+            "no_redutor_v2": 13
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "66020000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "84433222",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "84701000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "84702900",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "84716090",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "84718000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "84729099",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "85437099",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "90172000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "90251990",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "91021110",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "91021190",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "91029100",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "66020000",
+              "descricao": "Bengalas, bengalas-assentos, chicotes, pingalins e artigos semelhantes."
+            },
+            {
+              "ncm": "84433222",
+              "descricao": "De caracteres Braille"
+            },
+            {
+              "ncm": "84701000",
+              "descricao": "- Calculadoras eletrônicas capazes de funcionar sem fonte externa de energia elétrica e máquinas de bolso com função de cálculo incorporada que permitam gravar, reproduzir e visualizar informações"
+            },
+            {
+              "ncm": "84702900",
+              "descricao": "-- Outras"
+            },
+            {
+              "ncm": "84716090",
+              "descricao": "Outras"
+            },
+            {
+              "ncm": "84718000",
+              "descricao": "- Outras unidades de máquinas automáticas para processamento de dados"
+            },
+            {
+              "ncm": "84729099",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "85437099",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 3,
+          "descricao": "PRODUTOS DESTINADOS AO USO DE PESSOAS COM DEFICIÊNCIA AUDITIVA 3.1 Aparelho telefônico com teclado alfanumérico e visor luminoso, com ou sem impressora embutida, que permite converter sinais transm…",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "132",
+          "condicao": "Requisitos do órgão competente (art.132 §1º).",
+          "ncm_sh_lei": [
+            "84716053",
+            "85171",
+            "91031000",
+            "91051100"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "84716053",
+            "85171100",
+            "85171300",
+            "85171410",
+            "85171431",
+            "85171432",
+            "85171439",
+            "85171441",
+            "85171449",
+            "85171490",
+            "85171830",
+            "85171890",
+            "91031000",
+            "91051100"
+          ],
+          "totais": {
+            "prefixos_lei": 4,
+            "ncms_8dig": 14,
+            "no_redutor_v2": 4
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "85171",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "84716053",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "91031000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "91051100",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "84716053",
+              "descricao": "Indicadores ou apontadores (<i>mouse</i> e <i>track-ball</i>, por exemplo)"
+            },
+            {
+              "ncm": "85171100",
+              "descricao": "-- Aparelhos telefônicos por fio com unidade auscultador-microfone sem fio"
+            },
+            {
+              "ncm": "85171300",
+              "descricao": "-- Telefones inteligentes (<i>smartphones</i>)"
+            },
+            {
+              "ncm": "85171410",
+              "descricao": "De radiotelefonia, analógicos"
+            },
+            {
+              "ncm": "85171431",
+              "descricao": "Portáteis"
+            },
+            {
+              "ncm": "85171432",
+              "descricao": "Fixos, sem fonte própria de energia"
+            },
+            {
+              "ncm": "85171439",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "85171441",
+              "descricao": "Digitais, operando em banda C, Ku, L ou S"
+            }
+          ]
+        }
+      ],
+      "totais": {
+        "itens_lei": 3,
+        "ncms_8dig_unicos": 31,
+        "prefixos_redutor_v2": 21
+      }
+    }
+  ],
+  "totais_artigo": {
+    "prefixos_no_redutor_v2_tag": 28,
+    "ncms_8dig_unicos": 31,
+    "anexos": [
+      {
+        "anexo": "V",
+        "itens": 3,
+        "ncms": 31
+      }
+    ]
+  },
+  "metadata": {
+    "tipo": "PRODUTO_NCM_LISTA_LEGAL",
+    "tema": "Dispositivos de acessibilidade — Anexo V (redução de 60%)",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "ultima_auditoria": "2026-08-19",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "origem_migracao": "Envelope auditável aplicado sobre extração determinística preexistente; itens e cruzamentos preservados."
+  },
+  "regra_tributaria": {
+    "tipo": "reducao",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "objeto": "Dispositivos de acessibilidade — Anexo V (redução de 60%)",
+    "condicoes": [
+      {
+        "anexo": "V",
+        "artigo_efeito": "132",
+        "condicao": "Requisitos do órgão competente (art.132 §1º)."
+      }
+    ],
+    "regra_operacional": {
+      "entra": "NCM Anexo V + requisito órgão → 0,4.",
+      "duvida": "Requisito órgão não comprovado → dúvida.",
+      "excluido": "Dispositivo médico 131; fora dos anexos.",
+      "prioridade": "Zero 145 vence 132 quando condição 145 provada."
+    }
+  },
+  "base_normativa": {
+    "principal": {
+      "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+      "caput": "Art. 132 — redução de 60% sobre dispositivos de acessibilidade do Anexo V (NCM/SH).",
+      "paragrafos": [
+        {
+          "id": "§1º",
+          "texto": "Somente dispositivos do Anexo V que atendam norma do órgão competente."
+        }
+      ],
+      "artigos_relacionados": [
+        {
+          "artigo": "145",
+          "papel": "Zero Anexo XIII (+ V se comprador público/CEBAS)."
+        },
+        {
+          "artigo": "131",
+          "papel": "Médicos = outro artigo."
+        }
+      ]
+    },
+    "fontes_oficiais": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    ],
+    "data_consulta": "2026-08-19",
+    "correlacionada": [
+      {
+        "artigo": "145",
+        "papel": "Zero Anexo XIII (+ V se comprador público/CEBAS)."
+      },
+      {
+        "artigo": "131",
+        "papel": "Médicos = outro artigo."
+      }
+    ],
+    "anexos": [
+      "V"
+    ]
+  },
+  "pdf": {
+    "resumo_cliente": "Dispositivos de acessibilidade — Anexo V (−60%); XIII zero = art.145",
+    "mostrar": [
+      "artigo e percentual",
+      "produto/NCM e descrição",
+      "anexo legal",
+      "condições e documentos de confirmação"
+    ],
+    "alerta": "NCM é evidência do produto; descrição, destinação, regularização e demais gates legais devem ser confirmados."
+  },
+  "auditoria": {
+    "status": "extracao_deterministica_preservada_aguarda_auditoria_humana",
+    "data_consulta_fontes": "2026-08-19",
+    "fontes_oficiais": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    ],
+    "limites": [
+      "Expansão de prefixo para NCM de 8 dígitos deve ser amostrada.",
+      "A presença do NCM não substitui gates de destinação, registro ou adquirente."
+    ]
+  },
+  "pendencias": [
+    {
+      "id": "legado_1",
+      "status": "pendente",
+      "descricao": "Validar amostra de itens × TXT do anexo."
+    },
+    {
+      "id": "legado_2",
+      "status": "pendente",
+      "descricao": "Ainda NÃO plugado no motor / catálogo / PDF."
+    }
+  ]
+}

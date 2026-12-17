@@ -1,0 +1,82 @@
+/* Badge consumo + ambiente no header — tokens DESIGN §3 */
+
+.serpro-consumo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  line-height: 1;
+  background: var(--bg-well);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  padding: 5px 11px;
+  white-space: nowrap;
+}
+
+.serpro-consumo-badge--ativo {
+  background: var(--info-soft);
+  color: var(--info);
+  border-color: var(--info-border);
+}
+
+.serpro-consumo-badge__amb {
+  display: inline-flex;
+  align-items: center;
+  border-radius: var(--radius-sm, 4px);
+  padding: 1px 6px;
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.serpro-consumo-badge__amb--simulado {
+  color: var(--warning);
+  background: var(--warning-soft);
+  border: 1px solid var(--warning-border);
+}
+
+.serpro-consumo-badge__amb--testes {
+  color: var(--info);
+  background: var(--info-soft);
+  border: 1px solid var(--info-border);
+}
+
+.serpro-consumo-badge__amb--producao {
+  color: var(--success);
+  background: var(--success-soft);
+  border: 1px solid var(--success-border);
+}
+
+.serpro-consumo-badge__amb--off {
+  color: var(--text-secondary);
+  background: var(--bg-well);
+  border: 1px solid var(--border);
+}
+
+.serpro-consumo-badge--off {
+  color: var(--text-secondary);
+}
+
+.serpro-consumo-badge__hint {
+  font-weight: 500;
+  opacity: 0.75;
+  font-size: var(--fs-xs, 11px);
+}
+
+.serpro-consumo-badge__sep {
+  opacity: 0.4;
+  font-weight: 400;
+}
+
+.serpro-consumo-badge__valor {
+  white-space: nowrap;
+}
+
+.serpro-consumo-badge__desde {
+  opacity: 0.55;
+  font-weight: 400;
+}

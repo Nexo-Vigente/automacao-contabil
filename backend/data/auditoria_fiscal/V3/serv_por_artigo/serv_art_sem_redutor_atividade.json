@@ -1,0 +1,62 @@
+{
+  "schema": "serv_art_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "sem_redutor_atividade",
+  "escopo_operacional": {
+    "familias": ["mercadoria", "servico", "misto"]
+  },
+  "metadata": {"tipo":"RESIDUAL_OPERACIONAL","tema":"Atividade sem redução ou regime específico identificado","status_auditoria":"auditado_com_duvidas_deliberadas","escopo_auditado":"Regra geral da LC 214/2025 compilada, caráter subsidiário do residual e prevalência dos tratamentos específicos comprovados em qualquer camada.","escopo_pendente":"Completude global do inventário permanece gate obrigatório; ausência de enquadramento no catálogo nunca prova, sozinha, inexistência de benefício.","plugado_no_motor":false,"gerado_em":"2026-08-19","fonte_decisoes":"decisoes_estudo_enquadramento.md § 0-SERV-ART"},
+  "regra_tributaria": {
+    "tipo": "regime_geral_sem_redutor_de_atividade",
+    "rotulo": "alíquota-padrão na camada atividade",
+    "fator": 1,
+    "reducao_percentual": 0,
+    "base_calculo": "Base geral da operação, observadas as regras próprias aplicáveis.",
+    "regra": "Somente usar como último fallback, depois de varrer e documentar os tratamentos específicos aplicáveis à operação. Ausência de benefício mapeado não autoriza inventar redução nem concluir que benefício legítimo inexiste.",
+    "nota_critica": "Fator 1 na camada atividade não impede nem reduz a prioridade de tratamento comprovado por produto/NCM, serviço/NBS, natureza da operação, destino, adquirente, localização ou outra condição legal. A parcela comprovadamente beneficiada deve ser segregada e tratada pela regra própria."
+  },
+  "base_normativa": {
+    "principal": [
+      {"norma":"LC 214/2025 compilada","artigo":"14","funcao":"estrutura das alíquotas de referência e aplicação na ausência de alíquota própria do ente","fonte":"backend/data/base_legal/federal/LC_214_2025.txt"},
+      {"norma":"LC 214/2025 compilada","artigo":"16","funcao":"mesma alíquota para as operações em geral, ressalvadas as hipóteses previstas na própria LC; reduções e regimes próprios prevalecem quando aplicáveis","fonte":"backend/data/base_legal/federal/LC_214_2025.txt"},
+      {"norma":"LC 214/2025 compilada","artigo":"18","funcao":"alíquotas de referência fixadas por resolução do Senado Federal nos períodos definidos pela LC","fonte":"backend/data/base_legal/federal/LC_214_2025.txt"},
+      {"norma":"LC 214/2025 compilada","artigo":"41","funcao":"regime regular abrange as regras gerais e também os regimes diferenciados e específicos, sem criar redutor setorial residual","fonte":"backend/data/base_legal/federal/LC_214_2025.txt"}
+    ],
+    "correlacionada": [],
+    "anexos": [],
+    "codigos_expressos_na_lei": []
+  },
+  "blocos_operacionais": {
+    "comercio_geral": {"descricao":"Comércio sem regime específico de atividade.","fator":1,"gates":["nenhum tratamento específico confirmado","verificar NCM/item antes do desfecho","não herdar benefício do produto para toda a atividade"]},
+    "industria_geral": {"descricao":"Fabricação sem regime específico de atividade.","fator":1,"gates":["nenhum tratamento específico confirmado","verificar produto, destino e localização","separar fabricação de manutenção/serviço"]},
+    "servico_geral": {"descricao":"Serviço fora dos róis e regimes tipificados.","fator":1,"gates":["nenhum tratamento específico confirmado","verificar NBS/operação","não inferir redução por semelhança com profissão ou setor beneficiado"]}
+  },
+  "mapa_operacional": {
+    "regra": "Residual por exclusão auditada, não lista positiva de todos os CNAEs brasileiros.",
+    "metodo": "Executar os mapas específicos; verificar overlays de NCM/NBS, operação e gates transversais; segregar as parcelas com tratamento comprovado; só então concluir fator 1 para a parcela residual da atividade.",
+    "entra": [
+      {"cnae":"4711301","forma":"4711-3/01","nome_completo":"Hipermercados","bloco":"comercio_geral","certeza":"ancora_exemplo","porque":"Sem redutor genérico de varejo; produtos podem ter tratamento próprio por NCM."},
+      {"cnae":"4712100","forma":"4712-1/00","nome_completo":"Minimercados, mercearias e armazéns","bloco":"comercio_geral","certeza":"ancora_exemplo","porque":"Atividade geral em fator 1; segregar produtos beneficiados."},
+      {"cnae":"2511000","forma":"2511-0/00","nome_completo":"Fabricação de estruturas metálicas","bloco":"industria_geral","certeza":"ancora_exemplo","porque":"Não há redutor setorial genérico para fabricação; verificar item/destino."},
+      {"cnae":"6201501","forma":"6201-5/01","nome_completo":"Desenvolvimento de programas de computador sob encomenda","bloco":"servico_geral","certeza":"ancora_exemplo","porque":"Serviço comum fora dos róis específicos, salvo prova de outra operação."},
+      {"cnae":"4520001","forma":"4520-0/01","nome_completo":"Manutenção e reparação mecânica de veículos","bloco":"servico_geral","certeza":"ancora_exemplo","porque":"Serviço de manutenção não recebe redutor genérico de comércio ou indústria."}
+    ],
+    "duvida": [],
+    "excluido": [
+      {"sessao":"127","porque":"Profissões intelectuais tipificadas podem ter redução de 30%."},
+      {"sessao":"129","porque":"Educação do Anexo II pode ter redução de 60%."},
+      {"sessao":"130","porque":"Saúde do Anexo III pode ter redução de 60%."},
+      {"sessao":"157","porque":"Transporte público coletivo rodoviário/metroviário qualificado pode ser isento."},
+      {"sessao":"252","porque":"Bens imóveis possuem regime próprio."},
+      {"sessao":"273","porque":"Bares e restaurantes possuem regime próprio."},
+      {"sessao":"277","porque":"Hotelaria e parques possuem regime próprio."},
+      {"sessao":"284","porque":"Transportes qualificados possuem tratamentos próprios."},
+      {"sessao":"288","porque":"Agências de turismo possuem regime próprio."},
+      {"sessao":"produto_ncm","porque":"Produtos podem ter zero ou redução em camada item."}
+    ]
+  },
+  "teses": {"status":"auditadas_com_duvidas_deliberadas","geral_artigo":"A LC 214 não concede redução genérica a comércio, indústria ou serviço comum. Se a parcela da operação não satisfaz tratamento específico após varredura documentada, aplica-se fator 1 na camada atividade; enquadramentos comprovados por NCM, NBS, operação ou condição transversal prevalecem sobre o residual.","resumo_didatico":"Não achou artigo que reduza aquela parcela da operação? Não inventa benefício: fica na alíquota-padrão. Mas ainda é obrigatório olhar produto, serviço, destino e outras condições, e segregar o que tiver tratamento próprio.","preferencia_pdf":["tesev2","porque"]},
+  "pdf": {"leitura_normativa":{"regra_geral":"Apresentar 'sem redutor de atividade identificado', nunca 'sem qualquer benefício'.","separacoes_obrigatorias":["atividade x produto","atividade x serviço específico","regime geral x regime específico","parcela geral x parcela beneficiada"]},"alertas":["Residual não é artigo-benefício.","Inventário incompleto não pode virar certeza.","NCM/NBS e condições transversais continuam sendo verificados."],"exemplos_cliente":[{"titulo":"Mercado","resultado":"Atividade em fator 1; cesta básica segregada por item","base":"camadas atividade e produto"},{"titulo":"Indústria metálica","resultado":"Atividade em fator 1, salvo produto/destino específico","base":"regra residual"},{"titulo":"Software sob encomenda","resultado":"Alíquota-padrão se nenhum regime específico fechar","base":"regra residual"}]},
+  "auditoria": {"status":"auditado_com_duvidas_deliberadas","data_consulta_fontes":"2026-08-19","fontes_oficiais_online":["https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm"],"certeza":{"ausencia_redutor_generico":"100_estrutura_legal","prevalencia_tratamento_especifico":"100_estrutura_legal","ancoras_cnae":"exemplos_nao_exaustivos","completude_inventario":"duvida_deliberada_gate_global"},"limites":["Não lista todo o universo CNAE.","Só é seguro após varredura de tratamentos específicos.","Fator 1 de atividade não substitui classificação por item/operação.","O residual alcança apenas a parcela sem tratamento específico comprovado e não pode bloquear benefício legítimo."],"conteudo_anterior_preservado":{"schema":"serv_art","versao":"0.1.0-stub","status":"pendente_refazer","plugado_no_motor":false}},
+  "pendencias": [{"id":"completude_inventario","status":"duvida_deliberada_gate_global","descricao":"Confirmar que todos os tratamentos específicos relevantes foram executados antes do residual; se surgir prova de benefício, aplicar a regra própria sem bloqueio pelo fallback."},{"id":"integracao_motor","status":"pendente_tecnica","descricao":"Não compilar nem plugar antes de auditoria final e aprovação."}]
+}

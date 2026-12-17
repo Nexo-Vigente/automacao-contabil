@@ -1,0 +1,115 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "251",
+  "metadata": {
+    "bloco_normativo": "imoveis",
+    "tema": "Operações com bens imóveis",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "gate_contribuinte_regime_imobiliario",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Regra auditada contra a redação compilada da LC 214/2025, com alterações da LC 227/2026. Aplicação depende dos gates documentais e regulamentares expressos."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "251",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 251.\nAs operações com bens imóveis realizadas por contribuintes que\napurarem o IBS e a CBS no regime regular ficam sujeitas ao regime\nespecífico previsto neste Capítulo.\n§ 1º As\npessoas físicas que realizarem operações com bens imóveis serão\nconsideradas contribuintes do regime regular do IBS e da CBS e sujeitas\nao regime de que trata este Capítulo, nos casos de:\nI - locação,\ncessão onerosa e arrendamento de bem imóvel, desde que, no\nano-calendário anterior:\na) a receita\ntotal com essas operações exceda R$ 240.000 (duzentos e quarenta mil\nreais); e\nb) tenham por\nobjeto mais de 3 (três) bens imóveis distintos;\nII -\nalienação ou cessão de direitos de bem imóvel, desde que tenham por\nobjeto mais de 3 (três) imóveis distintos no ano-calendário anterior;\nIII -\nalienação ou cessão de direitos, no ano-calendário anterior, de mais de\n1 (um) bem imóvel construído pelo próprio alienante nos 5 (cinco) anos\nanteriores à data da alienação.\n§ 2º Também\nserá considerada contribuinte do regime regular do IBS e da CBS no\npróprio ano calendário, a pessoa física de que trata o caput\ndo § 1º deste artigo, em relação às seguintes operações:\nI - a\nalienação ou cessão de direitos de imóveis que exceda os limites\nprevisto nos incisos II e III do § 1º deste artigo; e\nII - a\nlocação, cessão onerosa ou arrendamento de bem imóvel em valor que\nexceda em 20% (vinte por cento) o limite previsto na alínea a do\ninciso I do § 1º deste artigo.\n§ 3º Para\nfins do disposto no inciso II do § 1º deste artigo os imóveis relativos\nàs operações devem estar no patrimônio do contribuinte há menos de 5\n(cinco) anos contados da data de sua aquisição.\n§ 4º No caso\nde bem imóvel recebido por meação, doação ou herança, o prazo de que\ntrata o § 3º deste artigo será contado desde a aquisição pelo cônjuge\nmeeiro,\nde\ncujus\nou\npelo doador.\n§ 5º O valor\nprevisto na alínea a do inciso I do § 1º será atualizado mensalmente a\npartir da data de publicação desta Lei Complementar pelo IPCA ou por\noutro índice que vier a substituí-lo.\n§ 6º O\nregulamento definirá o que são bens imóveis distintos, para fins no\ndisposto nos incisos I e II do § 1º do caput.\n§ 7º\nAplica-se, no que couber, as disposições do Título I deste Livro quanto\nàs demais regras não previstas neste Capítulo."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "Pessoa jurídica ou outro contribuinte que apure IBS/CBS no regime regular: operações imobiliárias ficam no regime específico.",
+      "Pessoa física em locação/cessão/arrendamento: no ano anterior, receita total superior a R$ 240.000,00 (atualizada mensalmente pelo IPCA) e mais de 3 imóveis distintos.",
+      "Pessoa física em alienação/cessão: mais de 3 imóveis distintos no ano anterior, mantidos no patrimônio por menos de 5 anos; em meação, doação ou herança conta-se a aquisição do transmitente.",
+      "Pessoa física em imóvel por ela construído: mais de 1 alienação/cessão no ano anterior de imóvel construído nos 5 anos anteriores.",
+      "No próprio ano: excesso dos limites de alienação ou receita de locação superior em 20% ao limite legal."
+    ],
+    "estado": "auditado_com_duvidas_deliberadas"
+  },
+  "pdf": {
+    "resumo_curto": "Define quando operações imobiliárias entram no regime específico e quando pessoa física se torna contribuinte regular.",
+    "explicacao_cliente": "Define quando operações imobiliárias entram no regime específico e quando pessoa física se torna contribuinte regular. A aplicação depende da leitura conjunta das condições e remissões expressas, com validação do contador responsável.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e memória de cálculo da operação",
+      "Contrato, matrícula e histórico de aquisição do imóvel"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "Texto compilado local preservado integralmente",
+      "Resumo, gates e remissões derivados do próprio artigo",
+      "LC 214/2025 compilada com alterações da LC 227/2026",
+      "Fontes oficiais do Planalto registradas na base normativa"
+    ],
+    "decisoes": [
+      "O art. 251 define sujeição passiva; não concede redução de alíquota.",
+      "Os testes de quantidade, receita, prazo patrimonial e construção própria são cumulativos conforme a hipótese, nunca inferidos por CNAE.",
+      "A definição de imóveis distintos depende de regulamento e deve permanecer gate documental."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Regulamento sobre bens imóveis distintos.",
+    "Atualização mensal do limite de R$ 240.000,00 pelo IPCA.",
+    "Integração ao motor bloqueada até deliberação."
+  ],
+  "leitura_operacional": {
+    "objeto": "Define quando operações imobiliárias entram no regime específico e quando pessoa física se torna contribuinte regular.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "Pessoa jurídica ou outro contribuinte que apure IBS/CBS no regime regular: operações imobiliárias ficam no regime específico.",
+      "Pessoa física em locação/cessão/arrendamento: no ano anterior, receita total superior a R$ 240.000,00 (atualizada mensalmente pelo IPCA) e mais de 3 imóveis distintos.",
+      "Pessoa física em alienação/cessão: mais de 3 imóveis distintos no ano anterior, mantidos no patrimônio por menos de 5 anos; em meação, doação ou herança conta-se a aquisição do transmitente.",
+      "Pessoa física em imóvel por ela construído: mais de 1 alienação/cessão no ano anterior de imóvel construído nos 5 anos anteriores.",
+      "No próprio ano: excesso dos limites de alienação ou receita de locação superior em 20% ao limite legal."
+    ],
+    "remissoes_expressas": [],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

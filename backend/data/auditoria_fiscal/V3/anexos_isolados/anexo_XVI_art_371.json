@@ -1,0 +1,99 @@
+{
+  "schema": "reforma_anexo_isolado_v1",
+  "versao": "1.0.0",
+  "anexo": "XVI",
+  "artigo": "371",
+  "metadata": {
+    "diploma": "Lei Complementar 214/2025 compilada com alterações da LC 227/2026",
+    "status_auditoria": "auditado",
+    "auditado_em": "2026-08-19",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "tratamento": {
+    "tipo": "limite_transitorio",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS"
+    ]
+  },
+  "objeto": "Limite inferior da alíquota própria do IBS",
+  "gates": [
+    "Aplicar o percentual do ano à alíquota de referência da respectiva esfera federativa, nos termos do art. 371, § 1º.",
+    "Se a alíquota fixada pelo ente for inferior ao resultado, prevalece o limite inferior calculado, conforme art. 371, § 2º.",
+    "Não tratar o percentual do Anexo XVI como alíquota nominal do IBS: ele é uma proporção aplicada sobre a alíquota de referência."
+  ],
+  "parametros_especificos": {
+    "periodo": {
+      "inicio": 2029,
+      "fim": 2077
+    },
+    "formula": "limite_inferior = percentual_do_ano × aliquota_de_referencia_da_esfera_federativa",
+    "limites_anuais_percentuais": {
+      "2029": 81,
+      "2030": 81,
+      "2031": 81,
+      "2032": 81,
+      "2033": 90.5,
+      "2034": 88.6,
+      "2035": 86.7,
+      "2036": 84.8,
+      "2037": 82.9,
+      "2038": 81,
+      "2039": 79.1,
+      "2040": 77.2,
+      "2041": 75.3,
+      "2042": 73.4,
+      "2043": 71.5,
+      "2044": 69.6,
+      "2045": 67.7,
+      "2046": 65.8,
+      "2047": 63.9,
+      "2048": 62,
+      "2049": 60.1,
+      "2050": 58.2,
+      "2051": 56.3,
+      "2052": 54.4,
+      "2053": 52.5,
+      "2054": 50.6,
+      "2055": 48.7,
+      "2056": 46.8,
+      "2057": 44.9,
+      "2058": 43,
+      "2059": 41.1,
+      "2060": 39.2,
+      "2061": 37.3,
+      "2062": 35.4,
+      "2063": 33.5,
+      "2064": 31.6,
+      "2065": 29.7,
+      "2066": 27.8,
+      "2067": 25.9,
+      "2068": 24,
+      "2069": 22.1,
+      "2070": 20.2,
+      "2071": 18.3,
+      "2072": 16.4,
+      "2073": 14.5,
+      "2074": 12.6,
+      "2075": 10.7,
+      "2076": 8.8,
+      "2077": 6.9
+    }
+  },
+  "codigos_expressos": {
+    "ncm_referencias_expressas": [],
+    "nbs_referencias_expressas": [],
+    "capitulos_ncm_expressos": []
+  },
+  "linhas_com_referencias": [],
+  "linhas_com_excecoes_ou_ressalvas": [],
+  "fonte": {
+    "local": "data/base_legal/federal/LC_214_2025.txt",
+    "oficial_lc214": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+    "oficial_lc227": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
+    "sha256_trecho": "513f9e6ddf5a1b9d5ba800e0edacc3026db1904334c502a3d3087957029f0376"
+  },
+  "alerta": "Referências são literais e não foram expandidas para códigos-filhos; exige auditoria humana do anexo e da operação."
+}

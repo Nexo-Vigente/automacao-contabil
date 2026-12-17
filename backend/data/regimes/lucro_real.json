@@ -1,0 +1,221 @@
+{
+  "regime": "LUCRO_REAL",
+  "nome": "Lucro Real",
+  "atualizado_em": "2026-02-11",
+  "descricao": "Regime que calcula IRPJ e CSLL sobre o lucro contábil real da empresa",
+  "limite_faturamento_anual": "Sem limite (obrigatório acima de R$ 78 milhões/ano ou atividades específicas)",
+  "limite_empregados": "Sem limite",
+  "tributacao": "IRPJ 15% + 10% adicional sobre lucro real | CSLL 9% sobre lucro real | PIS 1,65% e COFINS 7,6% (regime não-cumulativo)",
+  "quando_se_aplica": "Obrigatório para empresas com faturamento acima de R$ 78 milhões/ano, bancos, factorings, cooperativas de crédito, ou opcional para qualquer empresa",
+  "obrigacoes": [
+    {
+      "codigo": "DCTFWEB",
+      "nome": "DCTFWeb (Declaração de Débitos e Créditos Tributários Federais)",
+      "periodicidade": "mensal",
+      "prazo": "até o último dia útil do mês seguinte ao período de apuração (mudança desde 02/2025)",
+      "sistema": "DCTFWeb (Receita Federal - e-CAC) integrado com eSocial/EFD-Reinf/MIT",
+      "documento_arrecadacao": "DARF",
+      "quando_se_aplica": "sempre (confissão de débitos federais: IRPJ, CSLL, PIS, COFINS, IPI, INSS, IRRF, etc.)",
+      "fonte": "IN RFB nº 2.237/2024 e alterações pela IN RFB nº 2.248/2025",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/DCTFWeb"
+    },
+    {
+      "codigo": "IRPJ_CSLL_APURACAO",
+      "nome": "IRPJ e CSLL (apuração trimestral ou anual com estimativas mensais)",
+      "periodicidade": "mensal/trimestral/anual",
+      "prazo": "estimativas mensais: até o último dia útil do mês seguinte; apuração trimestral: até o último dia útil do mês seguinte ao trimestre; apuração anual (balanço de suspensão/redução): mensal",
+      "sistema": "Apuração contábil + DARF + DCTFWeb (confissão) + ECF (anual) + LALUR/LACS",
+      "documento_arrecadacao": "DARF (código 2089 IRPJ, código 2372 CSLL)",
+      "quando_se_aplica": "sempre (opção entre apuração trimestral ou anual com estimativas mensais; lucro real é baseado no lucro líquido contábil ajustado)",
+      "fonte": "Lei nº 9.430/1996 | RIR/1999 (Decreto 9.580/2018) | IN RFB nº 1.700/2017 | Lei nº 9.249/1995",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l9430.htm"
+    },
+    {
+      "codigo": "PIS_COFINS_NAO_CUMULATIVO",
+      "nome": "PIS e COFINS (regime não-cumulativo)",
+      "periodicidade": "mensal",
+      "prazo": "até o último dia útil do mês seguinte (apuração) e 25º dia do mês seguinte (pagamento - se não útil, prorroga)",
+      "sistema": "Apuração contábil + DARF + DCTFWeb + EFD-Contribuições",
+      "documento_arrecadacao": "DARF (código 8109 PIS, código 2172 COFINS)",
+      "quando_se_aplica": "sempre (alíquotas: PIS 1,65% e COFINS 7,6% sobre faturamento mensal com direito a créditos - regime não-cumulativo)",
+      "fonte": "Leis nº 10.637/2002 e 10.833/2003 | IN RFB nº 1.911/2019",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm"
+    },
+    {
+      "codigo": "EFD_REINF",
+      "nome": "EFD-Reinf (Escrituração Fiscal Digital de Retenções e Outras Informações Fiscais)",
+      "periodicidade": "mensal",
+      "prazo": "até dia 15 do mês seguinte ao período de apuração (prorroga se não for dia útil)",
+      "sistema": "SPED (Programa EFD-Reinf / Ambiente Nacional - Gov.br)",
+      "documento_arrecadacao": "DARF (quando houver retenções de IRRF, INSS, PIS/COFINS/CSLL)",
+      "quando_se_aplica": "sempre (retenções na fonte, serviços tomados/prestados, receitas de espetáculos, CPRB)",
+      "fonte": "IN RFB nº 2.043/2021 e alterações (IN 2.163/2023, IN 2.181/2024) | Substitui a DIRF desde 2025",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/sped-sistema-publico-de-escrituracao-digital/escrituracao-fiscal-digital-da-retencao-de-tributos-efd-reinf"
+    },
+    {
+      "codigo": "ESOCIAL",
+      "nome": "eSocial (Sistema de Escrituração Digital das Obrigações Fiscais, Previdenciárias e Trabalhistas)",
+      "periodicidade": "por evento/mensal",
+      "prazo": "eventos não periódicos: conforme prazo específico; eventos periódicos (folha): até dia 15 do mês seguinte (fechamento S-1299)",
+      "sistema": "eSocial (Portal Gov.br)",
+      "documento_arrecadacao": "DAE/DARF (INSS, FGTS, contribuições e retenções)",
+      "quando_se_aplica": "sempre (folha de pagamento, eventos trabalhistas, contribuições previdenciárias)",
+      "fonte": "Decreto nº 8.373/2014 | MOS (Manual de Orientação do eSocial) S-1.3 consolidado até IN 2.181/2024",
+      "fonte_url": "https://www.gov.br/esocial/pt-br"
+    },
+    {
+      "codigo": "EFD_CONTRIBUICOES",
+      "nome": "EFD-Contribuições (Escrituração Fiscal Digital do PIS/PASEP, COFINS e Contribuição Previdenciária sobre Receita)",
+      "periodicidade": "mensal",
+      "prazo": "até o 10º dia útil do 2º mês subsequente ao período de apuração (até 23h59min59s)",
+      "sistema": "SPED (PGE - Programa Gerador de Escrituração) / Ambiente Nacional SPED",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "sempre (escrituração obrigatória de PIS/COFINS não-cumulativo e CPRB, se aplicável)",
+      "fonte": "IN RFB nº 1.252/2012 e alterações | IN RFB nº 2.121/2022",
+      "fonte_url": "http://sped.rfb.gov.br/pasta/show/1645"
+    },
+    {
+      "codigo": "ECF",
+      "nome": "ECF (Escrituração Contábil Fiscal)",
+      "periodicidade": "anual",
+      "prazo": "até o último dia útil de julho do ano seguinte ao ano-calendário (exercício 2025: até 31/07/2026)",
+      "sistema": "ECF (Portal Gov.br / e-CAC)",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "sempre (declaração anual que substitui DIPJ - contém LALUR, LACS, demonstrações contábeis e informações fiscais)",
+      "fonte": "IN RFB nº 2.004/2021 e alterações | IN RFB nº 1.422/2013 (instituição)",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/ecf"
+    },
+    {
+      "codigo": "LALUR_LACS",
+      "nome": "LALUR (Livro de Apuração do Lucro Real) e LACS (Livro de Apuração da CSLL)",
+      "periodicidade": "mensal/trimestral/anual",
+      "prazo": "escrituração conforme periodicidade de apuração; entrega anual integrada na ECF até último dia útil de julho do ano seguinte",
+      "sistema": "ECF (LALUR e LACS digitais integrados)",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "sempre (controle dos ajustes fiscais ao lucro líquido contábil para apuração do IRPJ e CSLL)",
+      "fonte": "Decreto-Lei nº 1.598/1977 | Lei nº 8.981/1995 | IN RFB nº 1.700/2017 | ECF",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/ecf"
+    },
+    {
+      "codigo": "ECD",
+      "nome": "ECD (Escrituração Contábil Digital)",
+      "periodicidade": "anual",
+      "prazo": "até o último dia útil de junho do ano seguinte ao ano-calendário (exercício 2025: até 30/06/2026)",
+      "sistema": "SPED (PVA ECD) / Ambiente Nacional SPED",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "sempre (obrigação legal para empresas do Lucro Real - escrituração contábil completa: Livro Diário, Razão, Balancetes, Balanço)",
+      "fonte": "IN RFB nº 2.003/2021 e alterações | Decreto nº 6.022/2007",
+      "fonte_url": "http://sped.rfb.gov.br/pasta/show/1644"
+    },
+    {
+      "codigo": "EFD_ICMS_IPI",
+      "nome": "EFD ICMS/IPI (SPED Fiscal - Escrituração Fiscal Digital)",
+      "periodicidade": "mensal",
+      "prazo": "conforme calendário da SEFAZ do estado (geralmente até dia 20 ou 25 do mês seguinte)",
+      "sistema": "SPED Fiscal / PVA EFD ICMS/IPI (versão 4.0.0 vigente desde 01/01/2024) / SEFAZ estadual",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "se contribuinte do ICMS e/ou IPI obrigado à escrituração fiscal digital",
+      "fonte": "Decreto nº 6.022/2007 | Ajuste SINIEF nº 02/2009 | SEFAZ estaduais | Portal SPED",
+      "fonte_url": "http://sped.rfb.gov.br/pasta/show/1644"
+    },
+    {
+      "codigo": "GIA_ESTADUAL",
+      "nome": "GIA (Guia de Informação e Apuração do ICMS) ou declaração estadual equivalente",
+      "periodicidade": "mensal",
+      "prazo": "conforme SEFAZ do estado (geralmente até dia 20 do mês seguinte) - alguns estados dispensam quem entrega EFD",
+      "sistema": "Sistema estadual (portal da SEFAZ)",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "se contribuinte do ICMS obrigado pela legislação estadual (varia por UF - alguns estados dispensam quem entrega EFD ICMS/IPI)",
+      "fonte": "SEFAZ estaduais (obrigatoriedade e prazo variam por UF)",
+      "fonte_url": "https://www.confaz.fazenda.gov.br/"
+    },
+    {
+      "codigo": "NF_E_NFC_E",
+      "nome": "NF-e (Nota Fiscal Eletrônica) / NFC-e (Nota Fiscal do Consumidor Eletrônica)",
+      "periodicidade": "por operação",
+      "prazo": "emissão obrigatória a cada operação de venda/circulação de mercadorias",
+      "sistema": "Sistema da SEFAZ estadual (emissor próprio ou autorizado)",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "comércio e indústria: NF-e para operações com contribuintes; NFC-e para consumidor final",
+      "fonte": "Ajuste SINIEF nº 07/2005 e alterações | SEFAZ estaduais | Nota Técnica NF-e/NFC-e",
+      "fonte_url": "https://www.nfe.fazenda.gov.br/"
+    },
+    {
+      "codigo": "NFS_E_MUNICIPAL",
+      "nome": "NFS-e (Nota Fiscal de Serviços Eletrônica) / declarações municipais (DES, DME)",
+      "periodicidade": "por operação/mensal",
+      "prazo": "emissão a cada prestação de serviço; declarações mensais conforme município",
+      "sistema": "Sistema da prefeitura municipal (portal único ou próprio)",
+      "documento_arrecadacao": "guia ISS municipal (quando devido)",
+      "quando_se_aplica": "prestadores de serviços sujeitos ao ISS (obrigatoriedade e forma variam por município)",
+      "fonte": "Lei Complementar nº 116/2003 | Legislação municipal específica",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm"
+    },
+    {
+      "codigo": "DEMONSTRACOES_CONTABEIS",
+      "nome": "Demonstrações Contábeis Obrigatórias (Balanço Patrimonial, DRE, DLPA, DMPL, DFC, DVA)",
+      "periodicidade": "anual",
+      "prazo": "elaboração até 4 meses após o encerramento do exercício (30/04); publicação se S.A. aberta ou sociedade de grande porte",
+      "sistema": "Elaboração contábil + ECD (entrega digital) + publicação em jornal oficial (se S.A. ou grande porte)",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "sempre (obrigação legal - Lei das S.A. e Código Civil); publicação obrigatória para S.A. e grandes empresas",
+      "fonte": "Lei nº 6.404/1976 (Lei das S.A.) | Lei nº 11.638/2007 | Lei nº 10.406/2002 (Código Civil)",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm"
+    },
+    {
+      "codigo": "DIRBI",
+      "nome": "DIRBI (Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária)",
+      "periodicidade": "mensal",
+      "prazo": "conforme calendário da Receita Federal (geralmente até dia 20 do mês seguinte)",
+      "sistema": "Receita Federal (e-CAC / Sistema DIRBI)",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "se usufrui de benefícios fiscais federais (ex.: isenções, reduções, créditos presumidos, PADIS, RECAP, etc.)",
+      "fonte": "IN RFB nº 2.198/2024 | Agenda Tributária da Receita Federal",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/dirbi"
+    },
+    {
+      "codigo": "PERDCOMP_WEB",
+      "nome": "PER/DCOMP Web (Pedido de Restituição, Ressarcimento ou Reembolso e Declaração de Compensação)",
+      "periodicidade": "eventual",
+      "prazo": "a qualquer momento quando houver crédito a compensar ou restituir (respeitar prazos decadenciais - 5 anos)",
+      "sistema": "Receita Federal (e-CAC / PER/DCOMP Web)",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "se houver tributos pagos indevidamente ou a maior, ou créditos a compensar com débitos próprios",
+      "fonte": "IN RFB nº 2.055/2021 e alterações | IN RFB nº 1.717/2017",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/pagamentos-e-parcelamentos/perdcomp"
+    },
+    {
+      "codigo": "RAIS_ESOCIAL",
+      "nome": "RAIS (Relação Anual de Informações Sociais) via eSocial",
+      "periodicidade": "anual",
+      "prazo": "até 31/03 do ano seguinte (exercício 2025: até 31/03/2026) ou automaticamente via eSocial",
+      "sistema": "eSocial (transmissão automática) ou Portal Gov.br RAIS",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "sempre (empregadores com vínculo empregatício em 31/12 do ano-base)",
+      "fonte": "Portaria MTE nº 671/2021 | Ministério do Trabalho e Emprego",
+      "fonte_url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/rais"
+    },
+    {
+      "codigo": "DIRF_SUBSTITUIDA",
+      "nome": "DIRF (Declaração do Imposto sobre a Renda Retido na Fonte) - EXTINTA desde 2025",
+      "periodicidade": "anual (extinta)",
+      "prazo": "não aplicável - substituída pela EFD-Reinf desde ano-calendário 2024 (declaração 2025)",
+      "sistema": "EFD-Reinf (eventos mensais) + eSocial",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "não aplicável - informações prestadas mensalmente via EFD-Reinf (série R-4000) e eSocial",
+      "fonte": "IN RFB nº 2.163/2023 e alterações | A DIRF foi extinta e substituída pela EFD-Reinf",
+      "fonte_url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/sped-sistema-publico-de-escrituracao-digital/escrituracao-fiscal-digital-da-retencao-de-tributos-efd-reinf"
+    },
+    {
+      "codigo": "LIVROS_ESCRITURACAO_COMPLETA",
+      "nome": "Escrituração contábil e fiscal completa (Livro Diário, Razão, Balancetes mensais, Balanço, DRE, LALUR, LACS, etc.)",
+      "periodicidade": "contínua",
+      "prazo": "escrituração mensal obrigatória; guarda mínima de 5 anos (fiscal) e 10 anos (trabalhista)",
+      "sistema": "Livros digitais (ECD + ECF + SPED) / Sistemas contábeis integrados",
+      "documento_arrecadacao": null,
+      "quando_se_aplica": "sempre (obrigação legal - escrituração contábil completa obrigatória para Lucro Real)",
+      "fonte": "Lei nº 10.406/2002 (Código Civil) | Lei nº 6.404/1976 (Lei das S.A.) | RIR/1999 | CTN",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+    }
+  ]
+}

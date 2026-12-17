@@ -1,0 +1,165 @@
+{
+  "tema": "Incidência da CBS nas operações",
+  "resumo": "Define quando a CBS incide sobre operações com bens e serviços e o que não altera a incidência. Abrange vendas, trocas, aluguéis, licenças, leasing, empréstimos onerosos e serviços, inclusive fora da rotina do negócio.",
+  "pontos": [
+    {
+      "marcador": "Caput",
+      "texto": "A CBS (Contribuição Social sobre Bens e Serviços) incide (cobra tributo) sobre operações onerosas (negócios com pagamento) com bens (mercadorias, ativos) ou com serviços (atividades prestadas)."
+    },
+    {
+      "marcador": "§ 1º",
+      "texto": "Operações não onerosas (sem pagamento) com bens ou serviços só pagam CBS quando este Regulamento listar de forma expressa (citar claramente a hipótese)."
+    },
+    {
+      "marcador": "§ 2º",
+      "texto": "Considera operação onerosa (negócio com pagamento) qualquer fornecimento (entrega de bem ou serviço) com contraprestação (pagamento em dinheiro, bem, serviço ou vantagem)."
+    },
+    {
+      "marcador": "§ 2º, I",
+      "texto": "Enquadra compra e venda (venda comum), troca ou permuta (troca de bens ou serviços), dação em pagamento (entrega de bem para quitar dívida) e outras formas de alienação (transferir propriedade)."
+    },
+    {
+      "marcador": "§ 2º, II",
+      "texto": "Enquadra locação (aluguel de bem)."
+    },
+    {
+      "marcador": "§ 2º, III",
+      "texto": "Enquadra licenciamento (autorizar uso de direito), concessão (dar direito de uso ou exploração) e cessão (transferir um direito)."
+    },
+    {
+      "marcador": "§ 2º, IV",
+      "texto": "Enquadra mútuo oneroso (empréstimo de dinheiro ou bem fungível com juros ou encargos)."
+    },
+    {
+      "marcador": "§ 2º, V",
+      "texto": "Enquadra doação com contraprestação (doação que gera benefício ao doador)."
+    },
+    {
+      "marcador": "§ 2º, VI",
+      "texto": "Enquadra instituição onerosa de direitos reais (criar direito real, como usufruto ou servidão, mediante pagamento)."
+    },
+    {
+      "marcador": "§ 2º, VII",
+      "texto": "Enquadra arrendamento (cessão de uso mediante pagamento), inclusive arrendamento mercantil (leasing)."
+    },
+    {
+      "marcador": "§ 2º, VIII",
+      "texto": "Enquadra prestação de serviços (executar atividade mediante remuneração)."
+    },
+    {
+      "marcador": "§ 3º",
+      "texto": "São irrelevantes (não mudam a incidência) estes fatores para caracterizar a operação."
+    },
+    {
+      "marcador": "§ 3º, I",
+      "texto": "O título jurídico (motivo legal da posse, como propriedade, comodato ou depósito) pelo qual o bem está com o fornecedor (quem entrega o bem ou serviço)."
+    },
+    {
+      "marcador": "§ 3º, II",
+      "texto": "A espécie, tipo ou forma jurídica (rótulo do contrato), a validade jurídica (se o ato é válido) e os efeitos dos atos ou negócios jurídicos (consequências legais)."
+    },
+    {
+      "marcador": "§ 3º, III",
+      "texto": "A obtenção de lucro (resultado positivo) com a operação."
+    },
+    {
+      "marcador": "§ 3º, IV",
+      "texto": "O cumprimento de exigências legais, regulamentares ou administrativas (obrigações impostas por lei, norma ou órgão público)."
+    },
+    {
+      "marcador": "§ 4º",
+      "texto": "A CBS incide sobre qualquer operação com bem ou serviço feita pelo contribuinte (quem deve recolher a CBS), inclusive com ativo não circulante (imobilizado, investimentos, intangíveis de longo prazo) ou em atividade econômica não habitual (fora da rotina do negócio)."
+    },
+    {
+      "marcador": "§ 5º",
+      "texto": "Na troca ou permuta (troca de bens ou serviços), cada fornecimento é uma operação distinta para a CBS, salvo o que diz o art. 360, § 3º, I (regra específica sobre permuta)."
+    },
+    {
+      "marcador": "§ 6º",
+      "texto": "Pessoa física contribuinte (PF que se enquadra como contribuinte da CBS) que compra ou fornece bens e serviços fora da sua atividade econômica aplica as mesmas regras dos não contribuintes (quem está sujeito ao tratamento de não contribuinte neste tributo)."
+    }
+  ],
+  "naPratica": "Tribute a CBS sempre que houver fornecimento com pagamento, independentemente do nome do contrato, da validade do papel, do lucro ou de exigências regulatórias. Venda, aluguel, licença, leasing, empréstimo com juros e serviços entram. Venda de imobilizado e operações fora da rotina também entram. Permuta gera duas incidências. PF contribuinte, ao operar fora da atividade, segue as regras de não contribuinte.",
+  "exemplo": "Padaria Doce Pão Ltda. vende um forno do imobilizado por R$ 20.000: é operação onerosa com bem; emite a nota e apura a CBS conforme as regras gerais. Na mesma semana, permuta 500 cestas (R$ 3.000) por serviços de manutenção com a Oficina Mecânica Rápida (R$ 3.000): são duas operações distintas; cada parte emite seu documento e apura sua própria CBS. A padaria aluga um freezer ocioso por R$ 800 no mês para a Lanchonete da Praça: locação também sofre CBS. Mesmo sem lucro no mês, as operações acima permanecem tributadas.",
+  "palavras": [
+    {
+      "termo": "operação onerosa",
+      "definicao": "negócio com pagamento em dinheiro, bem, serviço ou vantagem"
+    },
+    {
+      "termo": "operação não onerosa",
+      "definicao": "negócio sem pagamento ou vantagem de volta"
+    },
+    {
+      "termo": "contraprestação",
+      "definicao": "o que se paga ou dá em troca do bem ou serviço"
+    },
+    {
+      "termo": "fornecimento",
+      "definicao": "entrega de um bem ou a realização de um serviço"
+    },
+    {
+      "termo": "dação em pagamento",
+      "definicao": "entrega de um bem para quitar uma dívida"
+    },
+    {
+      "termo": "alienação",
+      "definicao": "transferência da propriedade de um bem"
+    },
+    {
+      "termo": "licenciamento",
+      "definicao": "autorização para usar um direito mediante condições"
+    },
+    {
+      "termo": "cessão",
+      "definicao": "transferência de um direito a outra pessoa"
+    },
+    {
+      "termo": "mútuo oneroso",
+      "definicao": "empréstimo de dinheiro ou bem fungível com juros ou encargos"
+    },
+    {
+      "termo": "direitos reais",
+      "definicao": "direitos sobre coisas, como usufruto e servidão"
+    },
+    {
+      "termo": "arrendamento mercantil",
+      "definicao": "leasing; uso de bem com opção ou não de compra"
+    },
+    {
+      "termo": "ativo não circulante",
+      "definicao": "bens e direitos de longo prazo, como imobilizado e intangíveis"
+    },
+    {
+      "termo": "atividade econômica não habitual",
+      "definicao": "operação fora da rotina normal do negócio"
+    },
+    {
+      "termo": "título jurídico",
+      "definicao": "motivo legal da posse ou direito sobre o bem"
+    },
+    {
+      "termo": "permuta",
+      "definicao": "troca de bens ou serviços, sem dinheiro"
+    }
+  ],
+  "referencias": [
+    {
+      "norma": "Art. 4º da LC 214/2025",
+      "explicacao": "Base legal da incidência da CBS; o Decreto regulamenta este dispositivo."
+    },
+    {
+      "norma": "Art. 360, § 3º, I do Decreto 12.955/2026",
+      "explicacao": "Traz exceção específica ao tratamento de permuta mencionado no § 5º."
+    }
+  ],
+  "artigo": "4",
+  "rotulo": "Art. 4º",
+  "gerado": {
+    "em": "2026-08-13T20:28:05.951Z",
+    "modelo": "gpt-5",
+    "versao": 1,
+    "tokensEntrada": 1163,
+    "tokensSaida": 6024
+  }
+}

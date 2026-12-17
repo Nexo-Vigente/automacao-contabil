@@ -1,0 +1,918 @@
+/* Simples Nacional — modo Hub (embedded). Padroniza com documentacao-sistema/DESIGN.md / tokens globais. */
+
+.fis-page.sn-page--hub {
+  max-width: none;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.sn-page--hub {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  max-width: none;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.sn-hub-layout {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.sn-page--hub .ctr-work--hub {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  border: none;
+  background: transparent;
+  overflow: hidden;
+}
+
+/* Bolinhas na linha da empresa (hub camada ①) */
+.eh-emp__bolinhas .sn-hub-statusbar__timeline,
+.eh-emp__bolinhas .lp-hub-statusbar__timeline {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 3px;
+  max-width: 100%;
+  padding-bottom: 0;
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.eh-emp__bolinhas .sn-hub-statusbar__dot,
+.eh-emp__bolinhas .lp-hub-statusbar__dot {
+  width: 10px;
+  height: 10px;
+}
+
+/* Toolbar de competência — topo do conteúdo (abaixo das 3 camadas) */
+.sn-hub-toolbar,
+.lp-hub-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--strip-gap-row) var(--strip-gap);
+  row-gap: var(--strip-gap-row);
+  padding: var(--strip-pad);
+  margin-bottom: 0;
+  border-bottom: var(--strip-border);
+  flex-shrink: 0;
+}
+
+.sn-hub-toolbar__trailing {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Cabeçalho fixo legado — não usado no hub 3 camadas */
+.sn-hub-head,
+.lp-hub-head {
+  display: none;
+}
+
+/* Uma linha: bolinhas+meses · status · ano/mês/ações */
+.sn-hub-statusbar {
+  display: flex;
+  align-items: center;
+  gap: var(--strip-gap-row) var(--strip-gap);
+  flex-wrap: wrap;
+  padding-bottom: 5px;
+  margin-bottom: 0;
+  border-bottom: var(--strip-border);
+}
+
+
+.sn-hub-statusbar__timeline {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 4px;
+  flex-shrink: 0;
+  overflow-x: auto;
+  max-width: min(100%, 420px);
+  padding-bottom: 1px;
+}
+
+.sn-hub-statusbar__col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-width: 20px;
+  flex-shrink: 0;
+}
+
+.sn-hub-statusbar__col--click {
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+  appearance: none;
+}
+
+.sn-hub-statusbar__col--click:hover .sn-hub-statusbar__dot {
+  transform: scale(1.15);
+}
+
+.sn-hub-statusbar__col--click:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+.sn-hub-statusbar__col--ref {
+  position: relative;
+}
+
+.sn-hub-statusbar__col--ref::before {
+  content: '';
+  position: absolute;
+  top: -3px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% + 4px);
+  height: calc(100% + 6px);
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  pointer-events: none;
+}
+
+.sn-hub-statusbar__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.sn-hub-statusbar__mes {
+  font-size: var(--fs-micro);
+  font-weight: 600;
+  color: var(--text-secondary);
+  line-height: 1;
+  position: relative;
+  z-index: 1;
+  letter-spacing: -0.02em;
+}
+
+.sn-hub-statusbar__col--ref .sn-hub-statusbar__mes {
+  color: var(--accent-text);
+  font-weight: 800;
+}
+
+.sn-hub-statusbar__msg {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.sn-hub-statusbar__msg--ok { color: var(--success); }
+.sn-hub-statusbar__msg--parcial { color: var(--warning); }
+.sn-hub-statusbar__msg--pendente { color: var(--warning); }
+
+.sn-hub-statusbar__link {
+  font: inherit;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--accent-text);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.sn-hub-statusbar__link:hover {
+  color: var(--accent);
+}
+
+.sn-hub-statusbar__ano {
+  margin-left: 0;
+  flex-shrink: 0;
+  padding-bottom: 0;
+}
+
+.sn-hub-statusbar__trailing {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.sn-hub-statusbar__mes {
+  flex-shrink: 0;
+}
+
+.sn-hub-statusbar__mes select,
+.sn-hub-statusbar__ano select,
+.sn-hub-statusbar .ui-input {
+  font: inherit;
+  font-size: var(--fs-sm);
+  padding: 2px 5px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text-primary);
+}
+
+.sn-hub-statusbar__mes select:focus,
+.sn-hub-statusbar__ano select:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.sn-hub-statusbar__aud-slot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.sn-hub-statusbar__aud-slot .sn-hub-aud-actions,
+.sn-hub-aud-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+}
+
+.sn-hub-statusbar__aud-slot .fis-btn--sm,
+.sn-hub-aud-actions .fis-btn--sm {
+  padding: 5px 12px;
+  font-size: var(--fs-xs);
+}
+
+.sn-hub-head .sn-tabs {
+  margin: 0;
+  padding: 5px 0 5px;
+  border-bottom: none;
+}
+
+/* Conteúdo rolável — declarar, auditoria, DAS… */
+.sn-hub-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 12px 14px 16px;
+}
+
+/* legado standalone hub — removido da UI embedded (toolbar antiga sem hub-module-head) */
+.sn-page--hub .sn-hub-toolbar:not(.hub-module-head),
+.sn-page--hub .sn-hub-timeline {
+  display: none;
+}
+
+/* Sub-abas PGDAS — alinhadas às eh-tab (só fora do hub-head) */
+.sn-page--hub .sn-hub-body .sn-tabs,
+.sn-page--hub .ctr-work:not(.ctr-work--hub) .sn-tabs {
+  gap: var(--strip-gap-row) var(--strip-gap);
+  margin-bottom: 6px;
+  border-bottom: var(--strip-border);
+  padding-bottom: 4px;
+  flex-wrap: wrap;
+}
+
+.sn-page--hub .sn-hub-head .sn-tabs {
+  gap: var(--strip-gap-row) var(--strip-gap);
+  flex-wrap: wrap;
+}
+
+.sn-page--hub .sn-tab {
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  padding: 3px 7px;
+  border-radius: var(--radius-sm);
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: color 0.15s, background 0.15s;
+}
+
+.sn-page--hub .sn-tab:hover {
+  color: var(--text-primary);
+}
+
+.sn-page--hub .sn-tab--ativo {
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-bottom: none;
+  box-shadow: none;
+}
+
+/* Item aberto na cápsula, igual à Contabilidade (`.ctb-seg button.on`). */
+.eh-subtabs .sn-tabs--seg .sn-tab,
+.sn-page--hub .sn-tabs--seg .sn-tab {
+  font-size: var(--fs-strip);
+  font-weight: 500;
+  padding: var(--ctrl-pad);
+  min-height: var(--ctrl-h);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--text-secondary);
+}
+
+.eh-subtabs .sn-tabs--seg .sn-tab--ativo,
+.sn-page--hub .sn-tabs--seg .sn-tab--ativo {
+  color: var(--accent-text);
+  background: var(--accent-soft);
+  font-weight: 500;
+}
+
+/* Botões fiscais → tokens globais no Hub */
+.sn-page--hub .fis-btn:not(.fis-btn--ghost):not(.pla-icon-btn) {
+  font: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  padding: 4px 10px;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  transition: background 0.15s;
+}
+
+.sn-page--hub .fis-btn:not(.fis-btn--ghost):not(.pla-icon-btn):hover:not(:disabled) {
+  background: var(--btn-primary-hover-bg);
+}
+
+.sn-page--hub .fis-btn--ghost {
+  font: inherit;
+  font-size: var(--fs-sm);
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-secondary);
+  transition: background 0.15s, color 0.15s;
+}
+
+.sn-page--hub .fis-btn--ghost:hover:not(:disabled) {
+  background: var(--bg-card-hover);
+  color: var(--text-primary);
+}
+
+.sn-page--hub .fis-btn--sm {
+  padding: 3px 7px;
+  font-size: var(--fs-xs);
+}
+
+/* Cards e painéis — bordas por token */
+.sn-page--hub .fis-card,
+.sn-page--hub .sn-panel {
+  border-color: var(--border);
+  background: var(--bg-card);
+}
+
+.sn-page--hub .sn-panel__title,
+.sn-page--hub .fis-sectiontitle {
+  color: var(--accent-text);
+}
+
+.sn-page--hub .fis-subtitle,
+.sn-page--hub .fis-empty {
+  color: var(--text-secondary);
+}
+
+/* Alertas */
+.sn-page--hub .ctr-alerta {
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+}
+
+.sn-page--hub .ctr-alerta--ok {
+  border-color: var(--success-border);
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+/* Receitas anteriores à opção */
+.sn-receitas-opcao__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.sn-receitas-opcao__salvo {
+  color: var(--success);
+}
+
+.sn-receitas-opcao__table-wrap {
+  overflow-x: auto;
+  margin: 12px 0 16px;
+}
+
+.sn-receitas-opcao__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-md);
+}
+
+.sn-receitas-opcao__table th,
+.sn-receitas-opcao__table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.sn-receitas-opcao__table th {
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: var(--fs-sm);
+}
+
+.sn-receitas-opcao__table tfoot td {
+  border-top: 2px solid var(--border);
+}
+
+.sn-receitas-opcao__sug {
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.sn-receitas-opcao__acoes {
+  margin-top: 8px;
+}
+
+/* Folha / Pró-labore (cadastro contínuo do Fator R) */
+.sn-folha-hist__toolbar.sn-view-toolbar {
+  margin-bottom: 12px;
+}
+
+.sn-folha-hist__row--pend td {
+  background: var(--warning-soft, transparent);
+}
+
+.sn-folha-hist__status {
+  white-space: nowrap;
+}
+
+.sn-folha-hist__tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  font-size: var(--fs-xs, 11px);
+  color: var(--text-secondary);
+}
+
+.sn-folha-hist__tag--ok {
+  border-color: var(--success-border);
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.sn-folha-hist__acao {
+  width: 1%;
+  white-space: nowrap;
+  text-align: right;
+}
+
+/* Largura fixa: o estado de envio não pode mudar o tamanho do botão. */
+.sn-folha-hist__salvar.fis-btn {
+  min-width: 76px;
+  justify-content: center;
+}
+
+.sn-folha-hist__tag--pend {
+  border-color: var(--warning-border, var(--border));
+  background: var(--warning-soft, transparent);
+  color: var(--warning, var(--text-primary));
+}
+
+.sn-regime-apuracao__aviso {
+  margin-bottom: 12px;
+}
+
+.sn-regime-apuracao__toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.sn-regime-apuracao__label {
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+}
+
+.sn-regime-apuracao__select {
+  min-width: 120px;
+}
+
+.sn-regime-apuracao__resultado {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sn-regime-apuracao__badge {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px 20px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-elevated, var(--bg-secondary));
+  max-width: 280px;
+}
+
+.sn-regime-apuracao__badge[data-regime='CAIXA'] {
+  border-color: var(--warning-border, #e6c200);
+  background: var(--warning-soft, rgba(230, 194, 0, 0.08));
+}
+
+.sn-regime-apuracao__badge-label {
+  font-size: var(--fs-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+}
+
+.sn-regime-apuracao__badge-valor {
+  font-size: var(--fs-2xl);
+}
+
+.sn-regime-apuracao__meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px 24px;
+  margin: 0;
+}
+
+.sn-regime-apuracao__meta dt {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  margin-bottom: 2px;
+}
+
+.sn-regime-apuracao__meta dd {
+  margin: 0;
+  font-weight: 500;
+}
+
+.sn-regime-apuracao__acoes {
+  margin-top: 8px;
+}
+
+.sn-regime-apuracao__historico {
+  margin-top: 24px;
+}
+
+.sn-regime-apuracao__hist-title {
+  font-size: var(--fs-lg);
+  margin-bottom: 8px;
+}
+
+.sn-regime-apuracao__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-md);
+}
+
+.sn-regime-apuracao__table th,
+.sn-regime-apuracao__table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
+.sn-regime-apuracao__table th {
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.sn-defis__aviso {
+  margin-bottom: 12px;
+}
+
+.sn-defis__toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.sn-defis__label {
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+}
+
+.sn-defis__select {
+  min-width: 120px;
+}
+
+.sn-defis__section-title {
+  font-size: var(--fs-lg);
+  margin: 16px 0 8px;
+}
+
+.sn-defis__meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px 24px;
+  margin: 0 0 12px;
+}
+
+.sn-defis__meta dt {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  margin-bottom: 2px;
+}
+
+.sn-defis__meta dd {
+  margin: 0;
+  font-weight: 500;
+}
+
+.sn-defis__acoes {
+  margin-top: 4px;
+}
+
+.sn-defis__table-wrap {
+  overflow-x: auto;
+}
+
+.sn-defis__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-md);
+}
+
+.sn-defis__table th,
+.sn-defis__table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
+.sn-defis__table th {
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.sn-defis__tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.sn-defis__tab {
+  padding: 8px 16px;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  font-size: var(--fs-md);
+}
+
+.sn-defis__tab--active {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+  font-weight: 600;
+}
+
+.sn-defis__preparar {
+  margin-top: 8px;
+}
+
+.sn-defis__hints {
+  margin: 12px 0;
+  padding-left: 1.2rem;
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+}
+
+.sn-defis__secao {
+  margin: 20px 0;
+}
+
+.sn-defis__campos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px 16px;
+  margin-top: 12px;
+}
+
+.sn-defis__campo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: var(--fs-md);
+}
+
+.sn-defis__campo--check {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.sn-defis__input-sm {
+  max-width: 140px;
+}
+
+.sn-defis__acoes-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
+.sn-defis__acoes-celula {
+  white-space: nowrap;
+}
+
+.sn-defis__btn-sm {
+  padding: 4px 10px;
+  font-size: var(--fs-sm);
+}
+
+.sn-defis__resultado {
+  margin: 12px 0;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--success-soft, rgba(34, 197, 94, 0.08));
+  border: 1px solid var(--success-border, rgba(34, 197, 94, 0.3));
+}
+
+.sn-defis__form {
+  margin-top: 8px;
+}
+
+.sn-defis__subtitulo {
+  margin: 0;
+  font-size: var(--fs-md);
+  font-weight: 600;
+}
+
+.sn-defis__hint {
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.sn-defis__lista-editor {
+  margin-top: 12px;
+}
+
+.sn-defis__lista-editor-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--card-head-gap);
+  margin-bottom: 8px;
+}
+
+.sn-defis__details {
+  margin: 16px 0;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.sn-defis__details summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+}
+
+.sn-defis__campo--pendente > span {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+.sn-defis__input--pendente {
+  border-color: #ef4444 !important;
+  box-shadow: 0 0 0 1px rgba(239, 68, 68, 0.4);
+}
+
+.sn-defis__legenda-pendente {
+  margin: 0 0 12px;
+  font-size: var(--fs-md);
+  color: #ef4444;
+}
+
+.sn-defis__secao--pendente .fis-sectiontitle {
+  color: #ef4444;
+}
+
+.sn-defis__nota-socios {
+  margin: 0 0 10px;
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+}
+
+.sn-ecac-moeda {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+}
+
+.sn-ecac-moeda--compact {
+  min-width: 130px;
+}
+
+.sn-ecac-moeda__prefix {
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: var(--accent, #eab308);
+  flex-shrink: 0;
+}
+
+.sn-ecac-input--moeda {
+  width: 100%;
+  min-width: 0;
+}
+
+.sn-defis__row--warn td {
+  background: var(--warning-soft, rgba(234, 179, 8, 0.08));
+}
+
+.sn-defis__hints--warn {
+  color: var(--warning, #ca8a04);
+}
+
+.sn-page--hub .ctr-alerta--late,
+.sn-page--hub .ctr-alerta--warn-soft {
+  border-color: var(--warning-border);
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+/* Folha Fator R — 12 meses em grade compacta (6 em cima / 6 embaixo) */
+.sn-folha-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  margin: 12px 0 8px;
+}
+
+.sn-folha-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 4px 0;
+  min-width: 0;
+}
+
+.sn-folha-field__mes {
+  font-weight: 600;
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+}
+
+.sn-folha-field .sn-ecac-moeda {
+  width: 100%;
+}
+
+.sn-folha-field .sn-ecac-input--moeda {
+  width: 100%;
+  min-width: 0;
+}
+
+.sn-folha-total {
+  margin: 0 0 12px;
+  text-align: right;
+}
+
+@media (max-width: 1100px) {
+  .sn-folha-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .sn-folha-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

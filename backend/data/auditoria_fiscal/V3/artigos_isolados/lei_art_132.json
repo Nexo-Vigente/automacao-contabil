@@ -1,0 +1,79 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "132",
+  "metadata": {
+    "bloco_normativo": "regimes_diferenciados",
+    "tema": "Dispositivos de acessibilidade — redução de 60%",
+    "papel": "ancora",
+    "camada": "beneficio_setorial",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "reducao",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "objeto": "Fornecimento dos dispositivos de acessibilidade para pessoas com deficiência relacionados no Anexo V.",
+    "efeito_credito": "O art. 132 não estabelece vedação, estorno ou crédito presumido próprio; aplica-se a disciplina geral de créditos, sujeita à operação concreta.",
+    "producao_efeitos": "Segue o cronograma geral da LC 214/2025; confirmar a competência analisada.",
+    "anexos": [
+      "V"
+    ],
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Exige enquadramento no Anexo V e atendimento à norma do órgão público competente. A alíquota zero do art. 145, quando comprovada, prevalece sobre a redução."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "132",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 132.\nFicam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da\nCBS incidentes sobre o fornecimento dos dispositivos de acessibilidade\npróprios para pessoas com deficiência relacionados no Anexo V desta Lei\nComplementar, com a especificação das respectivas classificações da NCM/SH.\n§ 1º A\nredução de alíquotas prevista no caput deste artigo\nsomente se aplica aos dispositivos de acessibilidade listados no\nAnexo V\ndesta Lei Complementar que atendam aos requisitos previstos em norma do\nórgão público competente.\n§ 2º Sem\nprejuízo da avaliação quinquenal de que trata o Capítulo I do Título III\ndo Livro III desta Lei Complementar, o Ministro de Estado da Fazenda e o\nComitê Gestor do IBS, ouvido o órgão público competente, revisarão, a\ncada 120 (cento e vinte) dias, por meio de ato conjunto, a lista de que\ntrata o Anexo V desta Lei Complementar, tão somente para inclusão de\ndispositivos de acessibilidade inexistentes na data de publicação da\nrevisão anterior que atendam às mesmas finalidades daqueles já\nconstantes do referido anexo.\nSeção VI\nDos Medicamentos"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [{"artigo":"126","papel":"regras gerais"},{"artigo":"128","papel":"âncora da redução de 60%"},{"artigo":"145","papel":"zero prioritário sob requisitos próprios"}],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": ["Referências literais no catálogo anexos_isolados/anexo_V_art_132.json"],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Dispositivo de acessibilidade classificado no Anexo V que atenda à norma do órgão público competente."],
+    "duvida": ["Norma competente ou conformidade técnica não identificada.", "Código residual ou descrição comercial ambígua."],
+    "excluido": ["Produto fora do Anexo V.", "Item sem conformidade comprovada.", "Hipótese do art. 145 segue a regra prioritária de zero, sem cumulação."],
+    "gates": ["Confirmar NCM/SH literal no Anexo V.", "Confirmar finalidade de acessibilidade e norma competente.", "Testar primeiro o art. 145.", "Só incorporar revisão de 120 dias formalizada em ato conjunto válido."],
+    "estado": "documentado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Reduz em 60% IBS e CBS de dispositivos de acessibilidade do Anexo V que cumpram a norma competente.",
+    "explicacao_cliente": "O fornecimento pode usar 40% da alíquota-padrão quando o dispositivo estiver no Anexo V e cumprir a norma técnica aplicável. CNAE ou nome comercial, isoladamente, não comprovam o benefício.",
+    "documentos_para_confirmar": ["NF-e e descrição técnica", "NCM/SH", "prova de conformidade à norma competente", "adquirente para teste do art. 145"],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material documental"],
+    "evidencias": ["LC 214/2025 compilada, art. 132 e Anexo V", "alterações da LC 227/2026 conferidas no compilado"],
+    "decisoes": ["fator 0,4 condicionado", "zero do art. 145 prioritário", "sem inferência por CNAE"],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Identificar a norma do órgão competente aplicável a cada produto.",
+    "Confirmar atos conjuntos posteriores que tenham alterado o Anexo V.",
+    "Validar créditos e competência antes de plugar."
+  ]
+}

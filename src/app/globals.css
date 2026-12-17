@@ -1,0 +1,1444 @@
+@import '../styles/privacidade-dados.css';
+
+/* Identidade visual oficial.
+   Área de trabalho branca com verde; a navegação global usa
+   verde profundo. Camadas: primitivas → semânticas → componentes. */
+:root {
+  /* ==== TIPOGRAFIA GLOBAL DA PLATAFORMA — ajuste 1 lugar → tudo responde (ver DESIGN.md §0.1) ==== */
+  --app-font-family: 'Poppins', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --app-font-size: 1.1; /* multiplicador GLOBAL. 1 = 100% */
+  /* Escala compacta (padrão do Configuração). Componentes usam ESTES tokens — nunca px de fonte solto. */
+  --fs-micro: calc(7px  * var(--app-font-size));  /* dots, bolinhas de mês */
+  --fs-2xs:   calc(8px  * var(--app-font-size));  /* labels/badges minúsculos */
+  --fs-xs:    calc(9px  * var(--app-font-size));  /* sub-abas, títulos de seção, hints */
+  --fs-sm:    calc(10px * var(--app-font-size));  /* botões, inputs, tabs, texto base compacto */
+  --fs-md:    calc(11px * var(--app-font-size));  /* títulos de card, valores */
+  --fs-lg:    calc(13px * var(--app-font-size));  /* títulos maiores */
+  --fs-xl:    calc(16px * var(--app-font-size));  /* headings de página */
+  --fs-2xl:   calc(20px * var(--app-font-size));  /* títulos de seção grandes */
+  --fs-3xl:   calc(24px * var(--app-font-size));  /* título principal da página */
+
+  /* Escala de LEITURA — texto corrido longo (Leitor de Lei). A régua compacta acima é
+     de operação (tabela, chip, form); ler lei por 20 minutos pede corpo maior. Segue o
+     MESMO multiplicador global, então continua tudo na mesma proporção. */
+  --fs-read-xs: calc(11px * var(--app-font-size));  /* rótulo de bloco, nota do Planalto */
+  --fs-read-sm: calc(13px * var(--app-font-size));  /* apoio, marcador de inciso */
+  --fs-read:    calc(15px * var(--app-font-size));  /* corpo do texto lido */
+  --fs-read-lg: calc(17px * var(--app-font-size));  /* caput / destaque */
+  --fs-read-xl: calc(23px * var(--app-font-size));  /* título do artigo */
+  --read-line: 1.75;          /* entrelinha de leitura */
+  --read-medida: 74ch;        /* medida máxima da linha (legibilidade) */
+  --read-serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif;
+
+  /* ---- Primitivas: Navy (superfícies — tom azul, nada de cinza) ---- */
+  --navy-950: #070C16;  /* poços / inputs afundados */
+  --navy-900: #0B1220;  /* FUNDO ÚNICO: app, sidebar e cards */
+  --navy-850: #0E1729;  /* elevação sutil (hover, dropdown, nested) */
+  --navy-800: #122039;  /* elevação maior (azul) */
+  --navy-600: #2A3441;  /* borda sólida (legado) */
+
+  /* ---- Primitivas: Gold (marca — dourado muted, ≠ âmbar) ---- */
+  --gold-300: #E8C874;
+  --gold-400: #D4B25F;
+  --gold-500: #BFA14A;  /* oficial */
+  --gold-600: #A8893B;
+
+  /* ---- Primitivas: Status (uma tonalidade-base cada — sem roxo/rosa) ---- */
+  --green-500: #22C55E;
+  --amber-500: #F59E0B;
+  --red-500: #EF4444;
+  --sky-500: #38BDF8;
+  --teal-500: #2DD4BF;
+  --slate-500: #64748B;
+
+  /* ---- Semânticos: Fundos (TODOS no mesmo navy — separação só pela borda) ---- */
+  --bg-app: var(--navy-900);
+  --bg-surface: var(--navy-900);   /* sidebar/barras = mesmo navy do app */
+  --bg-card: var(--navy-900);      /* cards = mesmo navy, definidos só pela borda */
+  --bg-elevated: var(--navy-850);  /* use só quando a borda não basta: modal, dropdown, nested */
+  --bg-card-hover: var(--navy-850);
+  --bg-well: var(--navy-950);      /* inputs afundados */
+
+  /* ---- Semânticos: Bordas (translúcidas = assinatura premium; fazem TODO o trabalho) ---- */
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border: rgba(255, 255, 255, 0.12);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --border-solid: var(--navy-600);
+
+  /* ---- Semânticos: Texto ---- */
+  --text-primary: #E5E7EB;
+  --text-secondary: #9CA3AF;
+  --text-tertiary: #64748B;
+  --text-on-gold: #1A1206;
+  --text-on-accent: #1A1206;   /* texto sobre botão/fundo accent — par garantido */
+
+  /* ---- Semânticos: Superfícies funcionais (inputs, painéis inset) ---- */
+  --bg-inset: var(--bg-well);  /* alias — SOMENTE inputs/textarea */
+
+  /* ---- Semânticos: Botão primário (contraste garantido nos 3 temas) ---- */
+  --btn-primary-bg: var(--accent);
+  --btn-primary-text: var(--text-on-accent);
+  --btn-primary-hover-bg: var(--accent-hover);
+
+  /* ---- Semânticos: Marca / accent ---- */
+  --accent: var(--gold-500);
+  --accent-hover: var(--gold-400);
+  --accent-text: var(--gold-300);
+  --accent-soft: rgba(191, 161, 74, 0.14);
+  --accent-border: rgba(191, 161, 74, 0.32);
+
+  /* ---- Seleção em navegação — contrato único (Sidebar, leitores, Consultor) ----
+     Trocar estes tokens altera todos os itens ativos da plataforma. */
+  --nav-active-rail-width: 2px;
+  --nav-active-rail-color: var(--accent);
+  --nav-active-bg: var(--accent-soft);
+  --nav-active-color: var(--text-primary);
+  --nav-active-radius: 0px;
+  --nav-hover-bg: var(--bg-card-hover);
+  --nav-focus-color: var(--accent-border);
+
+  /* ---- Semânticos: Status (cor + tint + borda) ---- */
+  --success: var(--green-500);
+  --success-soft: rgba(34, 197, 94, 0.15);
+  --success-border: rgba(34, 197, 94, 0.30);
+  --warning: var(--amber-500);
+  --warning-soft: rgba(245, 158, 11, 0.15);
+  --warning-border: rgba(245, 158, 11, 0.30);
+  --error: var(--red-500);
+  --error-soft: rgba(239, 68, 68, 0.15);
+  --error-border: rgba(239, 68, 68, 0.30);
+  --info: var(--sky-500);
+  --info-soft: rgba(56, 189, 248, 0.12);
+  --info-border: rgba(56, 189, 248, 0.28);
+
+  /* ---- Semânticos: Regime tributário (sem roxo/rosa) ---- */
+  --regime-sn: var(--green-500);   /* Simples Nacional */
+  --regime-mei: var(--sky-500);    /* MEI */
+  --regime-lp: var(--teal-500);    /* Lucro Presumido (era roxo) */
+  --regime-lr: var(--gold-400);    /* Lucro Real (era rosa) */
+  --regime-outros: var(--slate-500);
+
+  /* ---- Raio & elevação ---- */
+  --radius-sm: 6px;
+  --radius: 8px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.25);
+
+  /* ==== RÉGUA GLOBAL DE ESPAÇAMENTO ====
+     Casca, faixas, cards e páginas novas consomem somente esta escala.
+     Ajustar um degrau aqui mantém a plataforma inteira proporcional. */
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* ==== RITMO DE FAIXA (header / sub-header) — DESIGN §0.5 ====
+     UMA régua para toda faixa horizontal da plataforma. Componente NUNCA
+     escreve padding/gap/altura de faixa em px — usa estes tokens.
+     Referência aprovada: SIEG (fontes → sub-modo → pedido → corpo). */
+  --strip-pad-y: var(--space-1);
+  --strip-pad-x: 10px;
+  --strip-pad: var(--strip-pad-y) var(--strip-pad-x);
+  --strip-min-h: 34px;                 /* faixa de 1 linha de chips */
+  --strip-gap: var(--space-1);          /* entre chips/controles da faixa */
+  --strip-gap-row: var(--space-1);      /* entre linhas de faixa multi-linha */
+  --strip-border: 1px solid var(--border-subtle);
+  --strip-sep-h: 14px;                 /* altura do separador entre grupos */
+
+  /* Fundo por profundidade — só isto distingue um nível do outro */
+  /* FUNDO DAS FAIXAS — um token por nível, todos transparentes.
+     Decisão de produto: as quatro faixas do hub (empresa · módulos ·
+     sub-abas · sub-header da view) têm o MESMO desenho, e quem separa é o
+     filete de ponta a ponta, não cor de fundo. Faixa com cor própria fazia
+     cada nível parecer um bloco diferente — no tema Claro o Faturamento
+     puxava um cinza que destoava do resto.
+     Cada token é um botão isolado: trocar UM muda só aquele nível, na
+     plataforma inteira. `--strip-bg-subabas` pode ser
+     ligado depois para um destaque sutil (cinza no Claro, azul no Premium). */
+  --strip-bg-empresa: transparent;        /* ① empresa · CNPJ · bolinhas */
+  --strip-bg-modulos: transparent;        /* ② Configuração … Contabilidade */
+  --strip-bg-subabas: transparent;        /* ③ sub-abas do módulo  ← o botão */
+  --strip-bg-view: transparent;           /* ④ sub-header da view */
+
+  /* Nomes antigos mantidos como apelido: o CSS espalhado continua válido. */
+  --strip-bg-fontes: var(--strip-bg-subabas);
+  --strip-bg-nav: var(--strip-bg-view);
+  --strip-bg-pedido: var(--strip-bg-view);
+
+  /* Corpo abaixo das faixas */
+  --body-pad: var(--space-3);
+  --body-gap: var(--space-3);
+
+  /* Header de CARD/painel (dentro do corpo) — régua própria, uniforme entre si.
+     Não confundir com faixa de módulo: card respira mais que faixa. */
+  --card-head-pad: var(--space-2) 10px;
+  --card-head-gap: var(--space-2);
+  --card-head-border: 1px solid var(--border-subtle);
+  --card-pad: var(--space-3);
+
+  /* Papéis tipográficos da faixa (sempre via --fs-*) */
+  --fs-strip: var(--fs-sm);            /* chip, botão, aba */
+  --fs-strip-label: var(--fs-xs);      /* rótulo de seção, hint, apoio */
+  --ls-label: 0.04em;                  /* letter-spacing de rótulo uppercase */
+
+  /* Controles DENTRO da faixa (chip, input, select, botão) — todos na mesma
+     altura, senão a linha fica serrilhada mesmo com o padding certo. */
+  --ctrl-h: 22px;
+  --ctrl-pad: 3px 8px;
+  --chip-pad: var(--ctrl-pad);
+  --chip-radius: var(--radius-pill);
+
+  /* ==== CASCA DE IDE — régua da moldura da plataforma ====
+     A sidebar de ícones deixa de existir: a navegação global sobe para a
+     MENUBAR, e a coluna lateral passa a ser só a carteira de empresas
+     (explorer). Estes tokens são a geometria dessa moldura — trocar aqui
+     move a plataforma inteira, nenhum componente escreve px de casca.
+
+     A menubar é uma faixa como qualquer outra (§0.5): mesma altura, mesmo
+     padding, mesmo controle. É o que faz o topo parecer irmão das faixas
+     ①②③④ em vez de um header à parte. */
+  --ide-menubar-h: var(--strip-min-h);   /* barra de menus global (topo) */
+  --ide-statusbar-h: 24px;               /* rodapé de estado do sistema */
+  --ide-explorer-w: 212px;               /* coluna da carteira de empresas */
+  --ide-aside-w: 250px;                  /* painel do mês (layout C) */
+  --ide-tab-h: 30px;                     /* aba de módulo aberto */
+  --ide-menu-pop-w: 186px;               /* largura mín. do menu suspenso */
+  --shell-nav-w: 248px;                   /* cabe o nome da plataforma, junto do logo */
+  --shell-nav-collapsed-w: 58px;          /* navegação global recolhida */
+  --shell-page-pad: var(--space-4);        /* páginas fora de hubs */
+  --shell-panel-gap: var(--space-3);       /* cards e blocos do dashboard */
+
+  /* Navegação global — tokens por tema (light/dark/custom).
+     Default = claro (sidebar branca). Escuro e Personalizado sobrescrevem. */
+  --shell-nav-bg: #FFFFFF;
+  --shell-nav-text: #4B5563;
+  --shell-nav-muted: #64748B;
+  --shell-nav-strong: #0F172A;
+  --shell-nav-hover-bg: rgba(11, 90, 80, 0.06);
+  --shell-nav-active-bg: rgba(11, 90, 80, 0.10);
+  --shell-nav-active-border: rgba(11, 90, 80, 0.20);
+  --shell-nav-divider: rgba(17, 24, 39, 0.10);
+  --shell-nav-active-rail: #0B5A50;
+  --shell-nav-sub-text: #4B5563;
+  --shell-nav-sub-hover-bg: rgba(15, 23, 42, 0.05);
+  --shell-nav-sub-active-bg: #E2F3EC;
+  --shell-nav-sub-active-text: #0B5A50;
+  --shell-nav-input-bg: #EEF0F3;
+  --shell-nav-input-border: rgba(17, 24, 39, 0.12);
+  --shell-nav-input-text: #0F172A;
+  --shell-nav-input-placeholder: #64748B;
+  --shell-nav-toggle-bg: #FFFFFF;
+  --shell-nav-toggle-border: rgba(17, 24, 39, 0.16);
+  --shell-nav-toggle-text: #0F172A;
+  --shell-nav-avatar-bg: #0B5A50;
+  --shell-nav-avatar-text: #FFFFFF;
+  --shell-nav-logo-blend: normal;
+
+  /* Marca do escritório (tema custom) — JS/cache preenche.
+     Defaults neutros (não usar a paleta navy/ouro antiga: isso fazia o Personalizado
+     parecer a marca antiga por um frame até a API do tenant chegar). */
+  --marca-primaria: #0F172A;
+  --marca-barra: #64748B;
+  --marca-accent: #64748B;
+  --marca-texto: #0F172A;
+  --marca-on-accent: #FFFFFF;
+
+  /* Marca do tema claro — dashboard e componentes novos usam
+     estes tokens, nunca uma segunda paleta local. */
+  --brand-green: #0B5A50;
+  --brand-green-hover: #084A42;
+  --brand-green-strong: #164E4A;
+  --brand-green-soft: #E2F3EC;
+  --brand-green-text: #166456;
+  --brand-orange: #D97745;
+  --brand-orange-soft: #F7E9E1;
+  --brand-orange-text: #A44727;
+  --brand-on-strong: #FFFFFF;
+
+  /* Mono só para IDENTIFICADOR e NÚMERO — código da empresa, CNPJ, valor,
+     hora, contador. Nunca em texto corrido: é o que dá leitura de sistema
+     (coluna alinhada, dígito de largura fixa) sem sair da fonte da marca. */
+  --font-mono: 'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace;
+
+  /* ---- Scrollbar padrão (só a barra — trilho invisível; muda com o tema) ---- */
+  --scroll-size: 2px;
+  --scroll-track: transparent;
+  --scroll-thumb: rgba(191, 161, 74, 0.42);
+  --scroll-thumb-hover: var(--accent);
+
+  /* ---- Alias legados (compatibilidade — não remover) ---- */
+  --bg-main: var(--navy-900);
+  --bg-sidebar: var(--navy-900);
+  --navy-700: var(--navy-850);
+  --navy-650: var(--navy-850);
+  --purple-500: var(--teal-500);
+  --pink-500: var(--gold-400);
+}
+
+/* ===================================================================
+   TEMAS — light (Claro) | dark (Escuro) | custom (Personalizado).
+   Trocados via <html data-theme="...">. Camada semântica + shell-nav.
+   Status (verde/âmbar/vermelho) e regimes seguem coloridos em todos.
+   :root acima = fallback navy legado; o produto sempre seta data-theme.
+   =================================================================== */
+
+/* ===== ESCURO — preto e branco (monocromático) ===== */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-app: #000000;
+  --bg-surface: #050505;
+  --bg-card: #000000;
+  --bg-card-hover: #161616;
+  --bg-elevated: #161616;
+  --bg-well: #0A0A0A;
+  --bg-main: #000000;
+  --bg-sidebar: #050505;
+
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border: rgba(255, 255, 255, 0.16);
+  --border-strong: rgba(255, 255, 255, 0.26);
+  --border-solid: #2A2A2A;
+
+  --text-primary: #FFFFFF;
+  --text-secondary: #A3A3A3;
+  --text-tertiary: #6B6B6B;
+  --text-on-gold: #000000;
+  --text-on-accent: #000000;
+
+  --bg-inset: var(--bg-well);
+  --btn-primary-bg: var(--accent);
+  --btn-primary-text: var(--text-on-accent);
+  --btn-primary-hover-bg: var(--accent-hover);
+
+  --accent: #FFFFFF;
+  --accent-hover: #D4D4D4;
+  --accent-text: #FFFFFF;
+  --accent-soft: rgba(255, 255, 255, 0.10);
+  --accent-border: rgba(255, 255, 255, 0.30);
+
+  --nav-active-rail-color: var(--accent);
+  --nav-active-bg: var(--accent-soft);
+  --nav-active-color: var(--text-primary);
+  --nav-hover-bg: var(--bg-card-hover);
+  --nav-focus-color: var(--accent-border);
+
+  --success-soft: rgba(34, 197, 94, 0.16);
+  --warning-soft: rgba(245, 158, 11, 0.16);
+  --error-soft: rgba(239, 68, 68, 0.16);
+  --info-soft: rgba(56, 189, 248, 0.14);
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.6);
+
+  --scroll-thumb: rgba(255, 255, 255, 0.26);
+  --scroll-thumb-hover: rgba(255, 255, 255, 0.55);
+
+  --shell-nav-bg: #050505;
+  --shell-nav-text: #A3A3A3;
+  --shell-nav-muted: #6B6B6B;
+  --shell-nav-strong: #FFFFFF;
+  --shell-nav-hover-bg: rgba(255, 255, 255, 0.08);
+  --shell-nav-active-bg: rgba(255, 255, 255, 0.12);
+  --shell-nav-active-border: rgba(255, 255, 255, 0.20);
+  --shell-nav-divider: rgba(255, 255, 255, 0.10);
+  --shell-nav-active-rail: #FFFFFF;
+  --shell-nav-sub-text: #A3A3A3;
+  --shell-nav-sub-hover-bg: rgba(255, 255, 255, 0.08);
+  --shell-nav-sub-active-bg: rgba(255, 255, 255, 0.14);
+  --shell-nav-sub-active-text: #FFFFFF;
+  --shell-nav-input-bg: #0A0A0A;
+  --shell-nav-input-border: rgba(255, 255, 255, 0.18);
+  --shell-nav-input-text: #FFFFFF;
+  --shell-nav-input-placeholder: #6B6B6B;
+  --shell-nav-toggle-bg: #050505;
+  --shell-nav-toggle-border: rgba(255, 255, 255, 0.22);
+  --shell-nav-toggle-text: #FFFFFF;
+  --shell-nav-avatar-bg: #FFFFFF;
+  --shell-nav-avatar-text: #000000;
+  --shell-nav-logo-blend: normal;
+
+  /* No escuro deixa de ser teal fixo e segue o accent (branco) */
+  --brand-green: var(--accent);
+  --brand-green-hover: var(--accent-hover);
+  --brand-green-strong: var(--accent-text);
+  --brand-green-soft: var(--accent-soft);
+  --brand-green-text: var(--accent-text);
+  --brand-on-strong: var(--text-on-accent);
+  --brand-orange-soft: var(--warning-soft);
+}
+
+/* ===== CLARO — branco + verde + sidebar branca ===== */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg-app: #F4F5F7;
+  --bg-surface: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #F3F4F6;
+  --bg-elevated: #FFFFFF;
+  --bg-well: #EEF0F3;
+  --bg-main: #F4F5F7;
+  --bg-sidebar: #FFFFFF;
+
+  --border-subtle: rgba(17, 24, 39, 0.07);
+  --border: rgba(17, 24, 39, 0.12);
+  --border-strong: rgba(17, 24, 39, 0.20);
+  --border-solid: #E5E7EB;
+
+  --text-primary: #0F172A;
+  --text-secondary: #4B5563;
+  --text-tertiary: #64748B;
+  --text-on-gold: #FFFFFF;
+  --text-on-accent: #FFFFFF;
+
+  --bg-inset: var(--bg-well);
+  --btn-primary-bg: var(--accent);
+  --btn-primary-text: var(--text-on-accent);
+  --btn-primary-hover-bg: var(--accent-hover);
+
+  --accent: var(--brand-green);
+  --accent-hover: var(--brand-green-hover);
+  --accent-text: var(--brand-green);
+  --accent-soft: rgba(11, 90, 80, 0.08);
+  --accent-border: rgba(11, 90, 80, 0.24);
+
+  --nav-active-rail-color: var(--accent);
+  --nav-active-bg: var(--accent-soft);
+  --nav-active-color: var(--text-primary);
+  --nav-hover-bg: var(--bg-card-hover);
+  --nav-focus-color: var(--accent-border);
+
+  --success: #15803D;  --success-soft: rgba(22, 163, 74, 0.12);  --success-border: rgba(22, 163, 74, 0.28);
+  --warning: #B45309;  --warning-soft: rgba(217, 119, 6, 0.12);  --warning-border: rgba(217, 119, 6, 0.28);
+  --error:   #B91C1C;  --error-soft:   rgba(220, 38, 38, 0.10);  --error-border:   rgba(220, 38, 38, 0.26);
+  --info:    #0369A1;  --info-soft:    rgba(2, 132, 199, 0.10);  --info-border:    rgba(2, 132, 199, 0.26);
+
+  --regime-sn:  #15803D;
+  --regime-mei: #0369A1;
+  --regime-lp:  #0F766E;
+  --regime-lr:  #A8893B;
+  --regime-outros: #475569;
+
+  --shadow-card: 0 1px 3px rgba(17, 24, 39, 0.08);
+
+  --scroll-thumb: rgba(17, 24, 39, 0.28);
+  --scroll-thumb-hover: var(--accent);
+
+  --shell-nav-bg: #FFFFFF;
+  --shell-nav-text: #4B5563;
+  --shell-nav-muted: #64748B;
+  --shell-nav-strong: #0F172A;
+  --shell-nav-hover-bg: rgba(11, 90, 80, 0.06);
+  --shell-nav-active-bg: rgba(11, 90, 80, 0.10);
+  --shell-nav-active-border: rgba(11, 90, 80, 0.20);
+  --shell-nav-divider: rgba(17, 24, 39, 0.10);
+  --shell-nav-active-rail: #0B5A50;
+  --shell-nav-sub-text: #4B5563;
+  --shell-nav-sub-hover-bg: rgba(15, 23, 42, 0.05);
+  --shell-nav-sub-active-bg: #E2F3EC;
+  --shell-nav-sub-active-text: #0B5A50;
+  --shell-nav-input-bg: #EEF0F3;
+  --shell-nav-input-border: rgba(17, 24, 39, 0.12);
+  --shell-nav-input-text: #0F172A;
+  --shell-nav-input-placeholder: #64748B;
+  --shell-nav-toggle-bg: #FFFFFF;
+  --shell-nav-toggle-border: rgba(17, 24, 39, 0.16);
+  --shell-nav-toggle-text: #0F172A;
+  --shell-nav-avatar-bg: #0B5A50;
+  --shell-nav-avatar-text: #FFFFFF;
+  --shell-nav-logo-blend: normal;
+}
+
+/* ===== PERSONALIZADO — casca clara + cores/logo do escritório =====
+   Acento principal = cor PRIMÁRIA da Config (não o accent cinza fraco).
+   Fallbacks neutros — não usar a paleta navy/ouro antiga. */
+:root[data-theme="custom"] {
+  color-scheme: light;
+  --bg-app: #F7F5F0;
+  --bg-surface: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #F3F0E8;
+  --bg-elevated: #FFFFFF;
+  --bg-well: #EEE9DF;
+  --bg-main: #F7F5F0;
+  --bg-sidebar: #FFFFFF;
+
+  --border-subtle: rgba(15, 23, 42, 0.07);
+  --border: rgba(15, 23, 42, 0.12);
+  --border-strong: rgba(15, 23, 42, 0.20);
+  --border-solid: #E5E0D4;
+
+  /* --marca-texto: JS garante tinta legível se a primária for clara. */
+  --text-primary: var(--marca-texto, #0F172A);
+  --text-secondary: #5A6478;
+  --text-tertiary: #7A8499;
+  --text-on-gold: var(--marca-on-accent, #FFFFFF);
+  --text-on-accent: var(--marca-on-accent, #FFFFFF);
+
+  --bg-inset: var(--bg-well);
+  --btn-primary-bg: var(--accent);
+  --btn-primary-text: var(--text-on-accent);
+  --btn-primary-hover-bg: var(--accent-hover);
+
+  /* Primária da Config manda no acento (trilhos, botões, KPIs). */
+  --accent: var(--marca-primaria, #0F172A);
+  --accent-hover: color-mix(in srgb, var(--marca-primaria, #0F172A) 82%, #000);
+  --accent-text: var(--marca-texto, #0F172A);
+  --accent-soft: color-mix(in srgb, var(--marca-primaria, #0F172A) 12%, transparent);
+  --accent-border: color-mix(in srgb, var(--marca-primaria, #0F172A) 28%, transparent);
+
+  --nav-active-rail-color: var(--accent);
+  --nav-active-bg: var(--accent-soft);
+  --nav-active-color: var(--text-primary);
+  --nav-hover-bg: var(--bg-card-hover);
+  --nav-focus-color: var(--accent-border);
+
+  --success: #15803D;  --success-soft: rgba(22, 163, 74, 0.12);  --success-border: rgba(22, 163, 74, 0.28);
+  --warning: #B45309;  --warning-soft: rgba(217, 119, 6, 0.12);  --warning-border: rgba(217, 119, 6, 0.28);
+  --error:   #B91C1C;  --error-soft:   rgba(220, 38, 38, 0.10);  --error-border:   rgba(220, 38, 38, 0.26);
+  --info:    #0369A1;  --info-soft:    rgba(2, 132, 199, 0.10);  --info-border:    rgba(2, 132, 199, 0.26);
+
+  --regime-sn:  #15803D;
+  --regime-mei: #0369A1;
+  --regime-lp:  #0F766E;
+  --regime-lr:  #A8893B;
+  --regime-outros: #475569;
+
+  --shadow-card: 0 1px 3px rgba(21, 34, 63, 0.10);
+
+  --scroll-thumb: color-mix(in srgb, var(--marca-primaria, #0F172A) 35%, transparent);
+  --scroll-thumb-hover: var(--accent);
+
+  --shell-nav-bg: #FFFFFF;
+  --shell-nav-text: #5A6478;
+  --shell-nav-muted: #7A8499;
+  --shell-nav-strong: var(--marca-texto, #0F172A);
+  --shell-nav-hover-bg: color-mix(in srgb, var(--marca-primaria, #0F172A) 8%, transparent);
+  --shell-nav-active-bg: color-mix(in srgb, var(--marca-primaria, #0F172A) 12%, transparent);
+  --shell-nav-active-border: color-mix(in srgb, var(--marca-primaria, #0F172A) 24%, transparent);
+  --shell-nav-divider: rgba(15, 23, 42, 0.10);
+  --shell-nav-active-rail: var(--marca-primaria, #0F172A);
+  --shell-nav-sub-text: #5A6478;
+  --shell-nav-sub-hover-bg: color-mix(in srgb, var(--marca-primaria, #0F172A) 8%, transparent);
+  --shell-nav-sub-active-bg: color-mix(in srgb, var(--marca-primaria, #0F172A) 14%, transparent);
+  --shell-nav-sub-active-text: var(--marca-texto, #0F172A);
+  --shell-nav-input-bg: #EEE9DF;
+  --shell-nav-input-border: rgba(15, 23, 42, 0.12);
+  --shell-nav-input-text: var(--marca-texto, #0F172A);
+  --shell-nav-input-placeholder: #7A8499;
+  --shell-nav-toggle-bg: #FFFFFF;
+  --shell-nav-toggle-border: rgba(15, 23, 42, 0.16);
+  --shell-nav-toggle-text: var(--marca-texto, #0F172A);
+  --shell-nav-avatar-bg: var(--marca-primaria, #0F172A);
+  --shell-nav-avatar-text: var(--marca-on-accent, #FFFFFF);
+  --shell-nav-logo-blend: normal;
+
+  /* KPIs/títulos: primária da Config (não o verde fixo) */
+  --brand-green: var(--marca-primaria, #0F172A);
+  --brand-green-hover: color-mix(in srgb, var(--marca-primaria, #0F172A) 82%, #000);
+  --brand-green-strong: var(--marca-primaria, #0F172A);
+  --brand-green-soft: color-mix(in srgb, var(--marca-primaria, #0F172A) 12%, transparent);
+  --brand-green-text: var(--marca-texto, #0F172A);
+  --brand-on-strong: var(--marca-on-accent, #FFFFFF);
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--app-font-family);
+  background: var(--bg-main);
+  color: var(--text-primary);
+  height: 100vh;
+  height: 100dvh; /* iOS Safari: altura dinâmica — a barra do navegador não corta o fim das telas */
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--bg-app);
+}
+
+.market-ticker {
+  grid-column: 1 / -1;
+  grid-row: 1;
+}
+
+.app-sidebar-wrap {
+  grid-column: 1;
+  grid-row: 2;
+  min-width: 0;
+  width: auto;
+  flex-basis: auto;
+}
+
+@media (max-width: 760px) {
+  .app-shell { grid-template-columns: minmax(0, 1fr); }
+  .app-sidebar-wrap,
+  .app-workspace { grid-column: 1; grid-row: 2; }
+}
+
+.app-workspace {
+  display: flex;
+  grid-column: 2;
+  grid-row: 2;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* § CÓDIGO MORTO — o <hr> saiu do layout.js: a menubar fecha com --strip-border.
+   Mantido para consulta; sai quando os 3 layouts forem validados.
+
+[[ Linha separadora ]]
+.app-separator {
+  height: 1px;
+  background: var(--bg-card);
+  border: none;
+  margin: 0;
+  flex-shrink: 0;
+}
+*/
+
+/* Layout: sidebar + conteúdo */
+.app-body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Sidebar fora do ClientLayout — navegação virou menubar.
+   Mantido para consulta; sai quando os 3 layouts forem validados.
+
+[[ Sidebar — wrap: sidebar + botão ao lado sobre a borda ]]
+.app-sidebar-wrap {
+  position: relative;
+  flex-shrink: 0;
+  overflow: visible; [[ Permite que o botão apareça fora ]]
+  display: flex;
+  flex-direction: column;
+}
+
+.app-sidebar {
+  width: 240px;
+  min-width: 64px;
+  background: var(--bg-sidebar);
+  padding: 16px 0;
+  transition: width 0.2s ease;
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+}
+
+.app-sidebar--collapsed {
+  width: 64px;
+}
+*/
+
+/* ===================================================================
+   Scrollbar padrão — SEMPRE .ui-scroll-y / .ui-scroll-x em áreas roláveis.
+   Trilho transparente (só a barra). Cores via --scroll-* (mudam com o tema).
+   Chromium/Edge: NÃO usar scrollbar-width aqui — `thin` vira ~10px cinza
+   e anula ::-webkit-scrollbar. Firefox recebe thin só via @supports.
+   =================================================================== */
+.ui-scroll-y::-webkit-scrollbar {
+  width: var(--scroll-size);
+}
+
+.ui-scroll-y::-webkit-scrollbar-track {
+  background: var(--scroll-track);
+}
+
+.ui-scroll-y::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border-radius: var(--radius-pill);
+}
+
+.ui-scroll-y::-webkit-scrollbar-thumb:hover {
+  background: var(--scroll-thumb-hover);
+}
+
+.ui-scroll-x::-webkit-scrollbar {
+  height: var(--scroll-size);
+}
+
+.ui-scroll-x::-webkit-scrollbar-track {
+  background: var(--scroll-track);
+}
+
+.ui-scroll-x::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border-radius: var(--radius-pill);
+}
+
+.ui-scroll-x::-webkit-scrollbar-thumb:hover {
+  background: var(--scroll-thumb-hover);
+}
+
+.ui-scroll-y::-webkit-scrollbar-corner,
+.ui-scroll-x::-webkit-scrollbar-corner {
+  background: var(--scroll-track);
+}
+
+@supports (-moz-appearance: none) {
+  .ui-scroll-y,
+  .ui-scroll-x {
+    scrollbar-width: thin;
+    scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+  }
+}
+
+/* ===================================================================
+   Componentes funcionais — contraste garantido nos 3 temas.
+   SEMPRE usar estes pares; nunca inventar cor de botão/input local.
+   =================================================================== */
+.ui-input {
+  width: 100%;
+  box-sizing: border-box;
+  font: inherit;
+  font-size: var(--fs-sm);
+  color: var(--text-primary);
+  background: var(--bg-card);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-sm);
+  padding: 5px 8px;
+}
+
+.ui-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.ui-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  background: var(--bg-card);
+}
+
+.ui-btn-primary {
+  font: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  padding: 4px 10px;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  transition: background 0.15s;
+}
+
+.ui-btn-primary:hover:not(:disabled) {
+  background: var(--btn-primary-hover-bg);
+}
+
+.ui-btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ui-btn-ghost {
+  font: inherit;
+  font-size: var(--fs-sm);
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  background: transparent;
+  color: var(--text-secondary);
+  transition: background 0.15s, color 0.15s;
+}
+
+.ui-btn-ghost:hover:not(:disabled) {
+  background: var(--bg-card-hover);
+  color: var(--text-primary);
+}
+
+/* ── FAIXA PADRÃO (header / sub-header de módulo) — DESIGN §0.5 ──
+   Faixas empilhadas, gap ZERO, uma por nível de decisão. O que separa um
+   nível do outro é o FUNDO + a border-bottom — nunca margin nem espaço.
+   Esquerda escolhe · direita executa ou sai.
+
+     .ui-strip              faixa base (fontes / o que eu abro)
+     .ui-strip--nav         sub-modo (recorte)
+     .ui-strip--pedido      parâmetros do pedido
+     .ui-strip__row         uma linha de controles dentro da faixa
+     .ui-strip__spacer      empurra o que vem depois para a direita
+     .ui-strip__sep         separador entre grupos da mesma linha
+     .ui-body               corpo abaixo das faixas
+     .ui-section-label      rótulo de seção no corpo (EMPRESAS DO LOTE) */
+.ui-strip {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--strip-gap-row);
+  min-height: var(--strip-min-h);
+  padding: var(--strip-pad);
+  border-bottom: var(--strip-border);
+  background: var(--strip-bg-fontes);
+  flex-shrink: 0;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+}
+
+.ui-strip--nav {
+  background: var(--strip-bg-nav);
+}
+
+.ui-strip--pedido {
+  background: var(--strip-bg-pedido);
+}
+
+.ui-strip__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--strip-gap);
+  min-width: 0;
+}
+
+.ui-strip__spacer {
+  flex: 1;
+  min-width: 8px;
+}
+
+.ui-strip__sep {
+  width: 1px;
+  height: var(--strip-sep-h);
+  background: var(--border-subtle);
+  flex-shrink: 0;
+  margin: 0 2px;
+}
+
+.ui-body {
+  flex: 1;
+  min-height: 0;
+  padding: var(--body-pad);
+  box-sizing: border-box;
+}
+
+.ui-section-label {
+  font-size: var(--fs-strip-label);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--ls-label);
+  color: var(--text-tertiary);
+}
+
+/* Todo controle dentro de uma faixa nasce na mesma altura e no mesmo corpo
+   de letra — é o que faz a linha ficar reta. Vale para os espelhos de faixa
+   (.eh-l3-strip, .fatsieg-chrome, .hub-module-head) além de .ui-strip. */
+.ui-strip .ui-input,
+.ui-strip input,
+.ui-strip select,
+.eh-l3-strip .ui-input,
+.eh-l3-strip input,
+.eh-l3-strip select,
+.fatsieg-chrome .ui-input,
+.fatsieg-chrome input,
+.fatsieg-chrome select,
+.hub-module-head .ui-input,
+.hub-module-head input,
+.hub-module-head select,
+.eh-chip-btn {
+  min-height: var(--ctrl-h);
+  font-size: var(--fs-strip);
+  line-height: 1.3;
+  box-sizing: border-box;
+}
+
+/* Alias legados — mesma régua da faixa (não usar em código novo) */
+.ui-mod-header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--strip-gap-row);
+  min-height: var(--strip-min-h);
+  padding: var(--strip-pad);
+  border-bottom: var(--strip-border);
+  background: var(--strip-bg-fontes);
+  flex-shrink: 0;
+}
+
+.ui-mod-subheader {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--strip-gap);
+  min-height: var(--strip-min-h);
+  padding: var(--strip-pad);
+  border-bottom: var(--strip-border);
+  background: var(--strip-bg-nav);
+  flex-shrink: 0;
+}
+
+.ui-mod-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  background: var(--bg-well, var(--bg-card));
+  color: var(--text-primary);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.ui-mod-badge--label {
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: var(--fs-2xs, var(--fs-xs));
+  font-weight: 700;
+  color: var(--text-tertiary);
+  background: var(--bg-well, var(--bg-card));
+  border-color: var(--border-subtle, var(--border));
+}
+
+.ui-mod-badge--soft {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+.ui-mod-badge--ok {
+  background: var(--success-soft);
+  border-color: var(--success-border);
+  color: var(--success);
+}
+
+.ui-mod-badge--warn {
+  background: var(--warning-soft);
+  border-color: var(--warning-border);
+  color: var(--warning);
+}
+
+.ui-panel-inset {
+  background: transparent;
+  border-left: 1px solid var(--border-subtle);
+}
+
+/* § CÓDIGO MORTO — scrollbar e link da sidebar.
+   Mantido para consulta; sai quando os 3 layouts forem validados.
+
+[[ Scrollbar customizado para sidebar ]]
+.app-sidebar::-webkit-scrollbar {
+  width: var(--scroll-size);
+}
+
+.app-sidebar::-webkit-scrollbar-track {
+  background: var(--scroll-track);
+}
+
+.app-sidebar::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border-radius: var(--radius-pill);
+}
+
+.app-sidebar::-webkit-scrollbar-thumb:hover {
+  background: var(--scroll-thumb-hover);
+}
+
+.app-sidebar__link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 20px;
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: var(--fs-lg);
+  border-left: var(--nav-active-rail-width) solid transparent;
+  border-radius: var(--nav-active-radius);
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.app-sidebar__link:hover {
+  background: var(--nav-hover-bg);
+  color: var(--text-primary);
+}
+
+.app-sidebar__link--active,
+.app-sidebar__link--active:hover {
+  border-left-color: var(--nav-active-rail-color);
+  border-radius: var(--nav-active-radius);
+  background: var(--nav-active-bg);
+  color: var(--nav-active-color);
+}
+*/
+
+/* Área principal */
+.app-main {
+  flex: 1;
+  min-width: 0; /* permite encolher quando sidebar expandida */
+  padding: var(--shell-page-pad);
+  padding-bottom: calc(var(--shell-page-pad) + env(safe-area-inset-bottom, 0px));
+  background: var(--bg-main);
+  overflow-y: auto;
+  overflow-x: hidden;
+  min-height: 0;
+}
+
+/* Mobile: respeito à barra do iOS/Android (safe area) */
+@media (max-width: 768px) {
+  .app-main {
+    padding: 12px 12px calc(20px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* Scrollbar customizado para área principal (sem scrollbar-width no Chromium) */
+.app-main::-webkit-scrollbar {
+  width: var(--scroll-size);
+}
+@supports (-moz-appearance: none) {
+  .app-main {
+    scrollbar-width: thin;
+    scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+  }
+}
+
+.app-main::-webkit-scrollbar-track {
+  background: var(--scroll-track);
+}
+
+.app-main::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border-radius: var(--radius-pill);
+}
+
+.app-main::-webkit-scrollbar-thumb:hover {
+  background: var(--scroll-thumb-hover);
+}
+
+/* Loading centralizado — Empresa Hub + módulos embedded (DESIGN.md §8) */
+.ui-loading-centro {
+  flex: 1;
+  width: 100%;
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-main);
+  border: 1px dashed var(--border-solid);
+  border-radius: var(--radius-md, 10px);
+}
+
+.ui-loading-centro--compact {
+  min-height: 120px;
+  flex: 0 1 auto;
+  border: none;
+  background: transparent;
+}
+
+.ui-loading-centro__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.ui-loading-centro__spinner {
+  width: 32px;
+  height: 32px;
+  border: 2px solid var(--border-solid);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: ui-spin 0.75s linear infinite;
+}
+
+@keyframes ui-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ui-loading-centro__text {
+  margin: 0;
+  font-size: var(--fs-md);
+  color: var(--text-secondary);
+}
+
+/* ===================================================================
+   📱 MOBILE — shell responsivo (breakpoint padrão: 640px · DESIGN.md §Mobile)
+   Sidebar → drawer off-canvas · conteúdo 100% · zero overflow horizontal.
+   Regra: nada sobrepõe, nada rola na horizontal.
+   =================================================================== */
+
+/* § CÓDIGO MORTO — drawer mobile da sidebar.
+   Mantido para consulta; sai quando os 3 layouts forem validados.
+
+[[ backdrop do drawer — só existe no mobile (escondido por padrão) ]]
+.app-sidebar__backdrop { display: none; }
+*/
+
+@keyframes ui-fade-in { from { opacity: 0; } to { opacity: 1; } }
+
+@media (max-width: 640px) {
+  /* iOS Safari: o padrão "shell fixo (body overflow:hidden) + scroll interno
+     (.app-main overflow:auto)" TRAVA o toque no iPhone. No mobile trocamos pro
+     scroll NATIVO da janela: o documento inteiro rola (sempre funciona no iOS). */
+  html {
+    overflow-x: hidden;
+  }
+  body {
+    height: auto;
+    min-height: 100dvh;
+    overflow: visible;
+    max-width: 100%;
+  }
+  .app-shell,
+  .app-workspace {
+    min-height: 100dvh;
+    overflow: visible;
+  }
+  .app-shell {
+    display: block;
+  }
+  .app-body {
+    display: block;
+    width: 100%;
+    overflow: visible;
+    min-height: 0;
+  }
+
+/* § CÓDIGO MORTO — drawer off-canvas mobile.
+   Mantido para consulta; sai quando os 3 layouts forem validados.
+
+  [[ wrap sai do fluxo → o conteúdo ocupa 100% da largura ]]
+  .app-sidebar-wrap {
+    width: 0;
+    flex-basis: 0;
+  }
+
+  [[ sidebar = drawer off-canvas, FECHADA por padrão ]]
+  .app-sidebar,
+  .app-sidebar--collapsed {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: min(84vw, 300px);
+    z-index: 320;
+    transform: translateX(-100%);
+    transition: transform 0.25s ease;
+    box-shadow: 2px 0 24px rgba(0, 0, 0, 0.5);
+    padding-top: calc(16px + env(safe-area-inset-top, 0px));
+  }
+
+  [[ aberta (expanded = sem --collapsed) → desliza pra dentro, com labels ]]
+  .app-sidebar:not(.app-sidebar--collapsed) {
+    transform: translateX(0);
+  }
+
+  [[ backdrop escuro atrás do drawer aberto ]]
+  .app-sidebar__backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 310;
+    animation: ui-fade-in 0.2s ease;
+  }
+
+  [[ toggle vira hambúrguer fixo no topo esquerdo
+     (`.app-sidebar-wrap` prefixo = especificidade > regra base do Sidebar.css) ]]
+  .app-sidebar-wrap .app-sidebar__toggle {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    right: auto;
+    z-index: 330;
+  }
+*/
+
+  /* conteúdo ocupa 100% e FLUI (a janela rola, não um container interno) */
+  .app-main {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 10px max(10px, env(safe-area-inset-right, 0px))
+      calc(18px + env(safe-area-inset-bottom, 0px))
+      max(10px, env(safe-area-inset-left, 0px));
+    overflow: visible;
+    min-height: 0;
+  }
+
+  /* Qualquer rota herda um viewport utilizável: filhos e campos podem encolher
+     sem empurrar o documento para fora da tela. Tabelas continuam com scroll
+     próprio logo abaixo. */
+  .app-main > *,
+  .app-main input,
+  .app-main select,
+  .app-main textarea {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* header acompanha o topo ao rolar (não some) */
+  .app-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--bg-main);
+  }
+
+  /* mídia nunca estoura a largura da tela */
+  .app-main img,
+  .app-main video,
+  .app-main canvas {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* tabela larga rola dentro de si (não corta nem empurra a tela) */
+  .app-main table {
+    display: block;
+    width: 100%;
+    min-width: 0 !important;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   PADRÃO DOCUMENTO — header fixo + folha (referência: Reforma Tributária)
+   ═══════════════════════════════════════════════════════════════════════
+   Toda tela que apresenta um DOCUMENTO (relatório contábil, faturamento,
+   comunicado…) usa este esqueleto. O que faz o padrão funcionar:
+
+   1. O scroll é do COMPONENTE (.doc-scroll), nunca da página — é isso que
+      mantém o header parado de verdade, sem depender de sticky da página.
+   2. A régua do header (border-bottom) atravessa de ponta a ponta, largura
+      total do painel. Não é borda de caixa: é um hr.
+   3. Todo controle da faixa nasce na MESMA altura (--doc-ctrl-h). É daí que
+      vem a proporção certa — nada de botão maior que o outro.
+   4. Só cor de token da plataforma. Nenhum cinza solto, nenhum px mágico.
+
+   Anatomia:  .doc-wrap > .doc-sticky (header) + .doc-scroll > .doc-folha
+   ═══════════════════════════════════════════════════════════════════════ */
+
+:root {
+  --doc-ctrl-h: 30px;          /* altura única de todo controle da faixa */
+  --doc-pad-x: 16px;           /* respiro lateral do header e do corpo */
+  --doc-sticky-pad-y: 8px;
+}
+
+.doc-wrap {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  max-height: 100%;
+  padding: 0;
+  color: var(--text-primary);
+  background: var(--bg-card);
+}
+
+.doc-wrap--embedded {
+  flex: 1;
+  min-height: 0;
+}
+
+/* Header: parado no topo, régua de ponta a ponta. */
+.doc-sticky {
+  flex: 0 0 auto;
+  position: sticky;
+  top: 0;
+  z-index: 6;
+  background: var(--bg-card);
+  padding: var(--doc-sticky-pad-y) var(--doc-pad-x);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+/* Corpo: quem rola. */
+.doc-scroll {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 14px var(--doc-pad-x) 28px;
+  display: flex;
+  flex-direction: column;
+}
+
+.doc-scroll > .ui-loading-centro {
+  flex: 1;
+  min-height: 0;
+  border: none;
+  background: transparent;
+}
+
+/* Uma linha só: rótulo | controles | ações à direita. */
+.doc-toolbar {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: var(--strip-gap-row) var(--strip-gap);
+  margin: 0;
+  min-height: var(--strip-min-h);
+  overflow-x: auto;
+  /* CAMADA ④ — sub-header da view. Mesma régua da `.ui-strip`:
+     padding, altura, filete e fundo pelo token do nível. Sem isto a faixa
+     "flutua" solta dentro do corpo e cada módulo lê num ritmo diferente. */
+  padding: var(--strip-pad);
+  border-bottom: var(--strip-border);
+  background: var(--strip-bg-view);
+  flex-shrink: 0;
+  width: 100%;
+  box-sizing: border-box;
+  scrollbar-width: none;
+}
+
+.doc-toolbar::-webkit-scrollbar { display: none; }
+
+.doc-toolbar__lab {
+  color: var(--text-tertiary);
+  flex: 0 0 auto;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+}
+
+.doc-toolbar__acoes {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+  margin-left: auto;
+  padding-left: 8px;
+}
+
+/* Segmentado (pílula com opções) — o "Análise | Comunicado" da Reforma. */
+.doc-seg {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-pill);
+  flex: 0 0 auto;
+}
+
+.doc-seg button {
+  display: inline-flex;
+  align-items: center;
+  font: inherit;
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  padding: var(--ctrl-pad);
+  border: none;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.15s, background 0.15s;
+}
+
+.doc-seg button:hover:not(:disabled) { color: var(--text-primary); }
+.doc-seg button.on {
+  color: var(--accent-text);
+  background: var(--accent-soft);
+}
+.doc-seg button:disabled { opacity: 0.55; cursor: not-allowed; }
+
+/* Botão da faixa — mesma altura de todo o resto. */
+.doc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font: inherit;
+  font-size: var(--fs-sm);
+  padding: 4px 12px;
+  min-height: var(--doc-ctrl-h);
+  white-space: nowrap;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: color 0.15s, background 0.15s, border-color 0.15s;
+}
+.doc-btn:hover:not(:disabled) {
+  color: var(--text-primary);
+  border-color: var(--accent-border);
+}
+.doc-btn--primary {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font-weight: 600;
+}
+.doc-btn:disabled { opacity: 0.55; cursor: not-allowed; }
+
+/* Select da faixa — idem, mesma altura dos botões. */
+.doc-select {
+  font: inherit;
+  font-size: var(--fs-sm);
+  min-height: var(--doc-ctrl-h);
+  padding: 3px 10px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  cursor: pointer;
+}
+.doc-select:focus {
+  outline: none;
+  border-color: var(--accent-border);
+}
+
+.doc-sep {
+  width: 1px;
+  height: var(--strip-sep-h);
+  background: var(--border-subtle);
+  flex-shrink: 0;
+  margin: 0 2px;
+}
+
+/* A folha: documento branco centralizado, flutuando sobre o fundo da plataforma.
+   O max-width é o mesmo da Reforma (A4 210mm + folga): é ele que faz a rolagem
+   por baixo do header ler como natural, em vez de parecer que a folha vaza. */
+.doc-folha {
+  flex: 0 0 auto;
+  width: 100%;
+  max-width: 230mm;
+  margin: 0 auto;
+  background: #fff;
+  color: #1f2430;
+  border-radius: 8px;
+  box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.12);
+}
+
+/* Todos os documentos seguem a mesma largura centralizada da Reforma.
+   Tabelas largas se compactam dentro da folha; não alargam o palco. */
+.doc-folha--larga {
+  max-width: 230mm;
+}

@@ -1,0 +1,603 @@
+{
+  "schema": "serv_art_v1",
+  "versao": "1.0.0-base-normativa",
+  "artigo": "273",
+  "escopo_operacional": {
+    "familias": ["mercadoria", "misto"]
+  },
+  "metadata": {
+    "tipo": "REGIME_CNAE",
+    "tema": "Fornecimento de alimentação por bares e restaurantes e operações regulamentares correlatas",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "escopo_auditado": "Base normativa, exclusões NBS/CNAE, correspondência CONCLA dos estabelecimentos do art. 396, mapa operacional e teses.",
+    "plugado_no_motor": false,
+    "ultima_reauditoria": "2026-08-19",
+    "gerado_em": "2026-08-12",
+    "fonte_decisoes": "decisoes_estudo_enquadramento.md § 0-SERV-ART-STATUS / § 0-SERV-ART"
+  },
+  "regra_tributaria": {
+    "tipo": "regime_especifico_fornecimento_alimentacao",
+    "rotulo": "−40%",
+    "fator": 0.6,
+    "reducao_percentual": 40,
+    "objeto": "Fornecimento de alimentação e de bebidas não alcoólicas preparadas e manipuladas no próprio local, nas hipóteses legal e regulamentarmente previstas.",
+    "base_calculo": "Valor da operação de fornecimento de alimentação e das bebidas não alcoólicas sujeitas ao regime específico.",
+    "exclusoes_base_calculo": [
+      {
+        "tipo": "gorjeta",
+        "regra": "Excluída quando integralmente repassada ao empregado, ressalvada retenção legal, e limitada a 15% do valor total do fornecimento de alimentação e bebidas."
+      },
+      {
+        "tipo": "plataforma_digital",
+        "regra": "Excluídos os valores não repassados ao bar ou restaurante pelo serviço de entrega e intermediação de pedidos por plataforma digital."
+      }
+    ],
+    "credito_adquirente": {
+      "permitido": false,
+      "regra": "Vedada a apropriação de créditos de IBS e CBS pelos adquirentes das operações sujeitas ao regime específico."
+    },
+    "segregacao_documento_fiscal": {
+      "obrigatoria": true,
+      "regra": "Segregar valores sujeitos ao regime específico daqueles sujeitos ao regime geral.",
+      "consequencia_sem_segregacao": "O valor total da operação fica sujeito ao regime geral do IBS e da CBS."
+    }
+  },
+  "base_normativa": {
+    "principal": [
+      {
+        "norma": "LC 214/2025",
+        "artigo": "273",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+        "funcao": "define as operações sujeitas e as exclusões do regime específico",
+        "regras": [
+          "Fornecimento de alimentação por bares e restaurantes, inclusive lanchonetes, sujeito ao regime específico.",
+          "Inclui bebidas não alcoólicas preparadas no estabelecimento.",
+          "Exclui alimentação para pessoa jurídica sob contrato nas NBS 1.0301.31.00, 1.0301.32.00 e 1.0301.39.00 ou por empresa CNAE 5620-1/01.",
+          "Exclui alimentos e bebidas não alcoólicas adquiridos de terceiros e não submetidos a preparo no estabelecimento.",
+          "Exclui bebidas alcoólicas, ainda que preparadas no estabelecimento."
+        ]
+      },
+      {
+        "norma": "LC 214/2025",
+        "artigo": "274",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+        "funcao": "define a base de cálculo e suas exclusões",
+        "regras": [
+          "Base igual ao valor da operação abrangida.",
+          "Exclusão da gorjeta nas condições legais e até o limite de 15%.",
+          "Exclusão dos valores de entrega e intermediação por plataforma digital não repassados ao estabelecimento."
+        ]
+      },
+      {
+        "norma": "LC 214/2025",
+        "artigo": "275",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+        "funcao": "reduz em 40% as alíquotas do IBS e da CBS",
+        "fator": 0.6
+      },
+      {
+        "norma": "LC 214/2025",
+        "artigo": "276",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+        "funcao": "veda créditos de IBS e CBS ao adquirente"
+      }
+    ],
+    "correlacionada": [
+      {
+        "norma": "Resolução CGIBS nº 6/2026",
+        "tributo": "IBS",
+        "fonte": "backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_6_2026.txt",
+        "dispositivos": [
+          {
+            "artigo": "396",
+            "correlacao_lc": "art. 273",
+            "funcao": "detalha operações e estabelecimentos abrangidos",
+            "operacao": "Alimentação e bebidas não alcoólicas preparadas e manipuladas no próprio local do estabelecimento.",
+            "estabelecimentos_expressos": [
+              "bares e restaurantes, inclusive lanchonetes",
+              "pastelarias",
+              "padarias",
+              "casas de chá",
+              "casas de sucos",
+              "casas de doces e salgados",
+              "cafeterias",
+              "sorveterias",
+              "estabelecimentos similares aos anteriores"
+            ],
+            "exclusao_paragrafo_unico": "Bebidas não alcoólicas industrializadas, ainda que preparadas ou manipuladas em conjunto com outras dentro do estabelecimento."
+          },
+          {
+            "artigo": "397",
+            "correlacao_lc": "art. 273, § 2º",
+            "funcao": "repete e detalha as exclusões",
+            "detalhe": "O contrato de fornecimento para pessoa jurídica pode ser ainda que não formalizado."
+          },
+          {
+            "artigo": "398",
+            "funcao": "exige segregação no documento fiscal",
+            "consequencia": "Sem segregação, o valor total da operação fica sujeito ao regime geral do IBS."
+          },
+          {
+            "artigo": "399",
+            "correlacao_lc": "art. 274",
+            "funcao": "detalha base de cálculo, exclusões, segregação e cálculo proporcional"
+          },
+          {
+            "artigo": "400",
+            "correlacao_lc": "art. 275",
+            "funcao": "reduz em 40% a alíquota do IBS",
+            "fator": 0.6
+          },
+          {
+            "artigo": "401",
+            "correlacao_lc": "art. 276",
+            "funcao": "veda crédito de IBS ao adquirente"
+          }
+        ]
+      },
+      {
+        "norma": "Decreto nº 12.955/2026",
+        "tributo": "CBS",
+        "fonte": "backend/data/base_legal/infralegais/DECRETO_12955_2026.txt",
+        "dispositivos": [
+          {
+            "artigo": "396",
+            "correlacao_lc": "art. 273",
+            "funcao": "detalha operações e estabelecimentos abrangidos; mesmo rol operacional do IBS"
+          },
+          {
+            "artigo": "397",
+            "correlacao_lc": "art. 273, § 2º",
+            "funcao": "repete e detalha as exclusões"
+          },
+          {
+            "artigo": "398",
+            "funcao": "exige segregação no documento fiscal; sem segregação, regime geral da CBS"
+          },
+          {
+            "artigo": "399",
+            "correlacao_lc": "art. 274",
+            "funcao": "detalha base de cálculo, exclusões, segregação e cálculo proporcional"
+          },
+          {
+            "artigo": "400",
+            "correlacao_lc": "art. 275",
+            "funcao": "reduz em 40% a alíquota da CBS",
+            "fator": 0.6
+          },
+          {
+            "artigo": "401",
+            "correlacao_lc": "art. 276",
+            "funcao": "veda crédito de CBS ao adquirente"
+          }
+        ]
+      }
+    ],
+    "anexos": [],
+    "codigos_expressos_na_lei": [
+      {
+        "tipo": "NBS",
+        "codigo": "1.0301.31.00",
+        "certeza": "100_lei",
+        "papel": "excluido_do_regime_273",
+        "base_legal": "art.273 §2º I — fornecimento de alimentação para PJ sob contrato classificada nestas posições NBS"
+      },
+      {
+        "tipo": "NBS",
+        "codigo": "1.0301.32.00",
+        "certeza": "100_lei",
+        "papel": "excluido_do_regime_273",
+        "base_legal": "art.273 §2º I — fornecimento de alimentação para PJ sob contrato classificada nestas posições NBS"
+      },
+      {
+        "tipo": "NBS",
+        "codigo": "1.0301.39.00",
+        "certeza": "100_lei",
+        "papel": "excluido_do_regime_273",
+        "base_legal": "art.273 §2º I — fornecimento de alimentação para PJ sob contrato classificada nestas posições NBS"
+      },
+      {
+        "tipo": "CNAE",
+        "cnae": "5620101",
+        "cnae_fmt": "5620-1/01",
+        "codigo": "5620-1/01",
+        "certeza": "100_lei",
+        "papel": "excluido_regime",
+        "base_legal": "art.273 §2º I — alimentação p/ PJ sob contrato OU empresa classificada neste CNAE"
+      }
+    ],
+    "ponte_exclusoes_nbs": [
+      {
+        "nbs": "1.0301.31.00",
+        "descricao_nbs": "Fornecimento de alimentação para eventos",
+        "papel": "excluido_do_regime_273",
+        "item_lc116": "17.11",
+        "descricao_item_lc116": "Organização de festas e recepções; bufê",
+        "cnaes": [
+          {
+            "cnae": "5620102",
+            "forma": "5620-1/02",
+            "descricao": "SERVIÇOS DE ALIMENTAÇÃO PARA EVENTOS E RECEPÇÕES - BUFÊ"
+          }
+        ],
+        "fontes": [
+          "backend/data/reforma_tributaria/nbs_x_codigo_servico.json",
+          "backend/data/auditoria_fiscal/V3/cnae_x_codigo_servico_v2.json"
+        ],
+        "certeza": "ponte_documental"
+      },
+      {
+        "nbs": "1.0301.32.00",
+        "descricao_nbs": "Fornecimento de alimentação para operadores de transportes (comissaria ou catering)",
+        "papel": "excluido_do_regime_273_por_operacao",
+        "item_lc116": null,
+        "cnaes": [],
+        "fonte_descricao": "NBS 2.0 — Portaria Conjunta RFB/SCS nº 1.429/2018",
+        "certeza": "100_nbs_sem_ponte_cnae",
+        "regra": "Excluir quando a operação, nota ou contrato identificar esta NBS; não presumir CNAE por família."
+      },
+      {
+        "nbs": "1.0301.39.00",
+        "descricao_nbs": "Fornecimento de alimentação, incluindo refeições, sob contrato não classificado em subposições anteriores",
+        "papel": "excluido_do_regime_273_por_operacao",
+        "item_lc116": "17.11",
+        "descricao_item_lc116": "Organização de festas e recepções; bufê",
+        "cnaes": [
+          {
+            "cnae": "5620102",
+            "forma": "5620-1/02",
+            "descricao": "SERVIÇOS DE ALIMENTAÇÃO PARA EVENTOS E RECEPÇÕES - BUFÊ"
+          }
+        ],
+        "fontes": [
+          "backend/data/reforma_tributaria/nbs_x_codigo_servico.json",
+          "backend/data/auditoria_fiscal/V3/cnae_x_codigo_servico_v2.json"
+        ],
+        "certeza": "ponte_documental_com_regra_operacional",
+        "regra": "A exclusão alcança a operação sob contrato identificada pela NBS, mesmo quando o CNAE não for 5620-1/02."
+      }
+    ]
+  },
+  "mapa_operacional": {
+    "modelo": "classificacao_cnae_por_tipo_de_estabelecimento_e_operacao",
+    "status": "auditado_com_duvidas_deliberadas",
+    "classificacoes": {
+      "entra": [
+        {
+          "cnae": "5611201",
+          "forma": "5611-2/01",
+          "nome_completo": "5611-2/01 — RESTAURANTES E SIMILARES",
+          "concla": "RESTAURANTES E SIMILARES",
+          "vira_flag": false,
+          "porque": "ENTRA (nossa posição) — regime específico arts.273–276 (−40%). Tese completa.\n\nLeis: LC 214/2025 art.273 caput («fornecimento de alimentação por bares e restaurantes, inclusive lanchonetes»); §1º (bebidas não alcoólicas preparadas no estabelecimento); art.275 (−40%); art.276 (crédito vedado ao adquirente); arts.274 (base / gorjeta / plataforma). Regulamento IBS (Res. CGIBS 6/2026) art.396 I — bares e restaurantes, inclusive lanchonetes.\n\n1) CNAE próprio limpo: 5611-2/01 — RESTAURANTES E SIMILARES. CONCLA nomeia restaurante — bate com o caput do art.273.\n\n2) O regime é da OPERAÇÃO (alimentação / bebida não alcoólica preparada no local), não do CNAE sozinho. §2º II (revenda sem preparo) e §2º III (álcool) ficam fora mesmo com este CNAE — segregação no documento fiscal.\n\n3) Não é redutor de NCM de produto; não somar com −60% de anexo de mercadoria na mesma operação de refeição.\n\nRecomendação: candidata a −40% quando a NFC-e/NF-e for fornecimento de alimentação (e bebida não alcoólica preparada) pelo restaurante. Contador confere preparo no local e exclusões do §2º.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −40% do regime arts.273–276. O contador (cliente), com a operação efetiva (fornecimento de alimentação e/ou bebida não alcoólica preparada no estabelecimento), o documento fiscal (segregação art.398 Regulamento / art.274 LC 214) e as exclusões do art.273 §2º (contrato PJ / NBS 1.0301.31–39 / CNAE 5620-1/01; revenda sem preparo; bebidas alcoólicas), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "lei_inciso_regulamento": "I — bares e restaurantes, inclusive lanchonetes",
+          "operacao": "fornecimento de alimentação / bebida não alcoólica preparada no estabelecimento",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 5611-2/01 — Restaurantes e Similares pode entrar no redutor de −40% de alimentação por bares, restaurantes e lanchonetes (arts. 273–276).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nRegime específico: fornecimento de alimentação (e bebidas não alcoólicas preparadas no estabelecimento).\nOperação: fornecimento de alimentação / bebida não alcoólica preparada no estabelecimento.\nÂncora regulamento: I — bares e restaurantes, inclusive lanchonetes.\n\nO QUE NÃO É\nNão confundir com mercearia/atacado de alimentos sem o regime de bares/restaurantes.\n\nCONTADOR CONFIRMA\n1) A operação é fornecimento de alimentação no estabelecimento (bar/restaurante/lanchonete)?\n2) Não é alimentação para PJ sob contrato fora do regime (art. 273 §2º)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "5611203",
+          "forma": "5611-2/03",
+          "nome_completo": "5611-2/03 — LANCHONETES, CASAS DE CHÁ, DE SUCOS E SIMILARES",
+          "concla": "LANCHONETES, CASAS DE CHÁ, DE SUCOS E SIMILARES",
+          "vira_flag": false,
+          "porque": "ENTRA (nossa posição) — regime específico arts.273–276 (−40%). Tese completa.\n\nLeis: LC 214/2025 art.273 caput («inclusive lanchonetes»); §1º; arts.274–276. Regulamento art.396 I (lanchonetes), IV (casas de chá), V (casas de sucos), VII (cafeterias), IX (similares) — o CONCLA 5611-2/03 agrupa lanchonete / chá / sucos / similares num único código.\n\n1) CNAE próprio do regime: nomeia lanchonetes (texto da lei) e casas de chá/sucos (Regulamento).\n\n2) Operação: só alimentação e bebida NÃO alcoólica PREPARADA no local. Revenda de produto industrializado de terceiro sem preparo = §2º II (fora).\n\nRecomendação: simular −40% quando a operação for fornecimento com preparo no estabelecimento sob este CNAE.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −40% do regime arts.273–276. O contador (cliente), com a operação efetiva (fornecimento de alimentação e/ou bebida não alcoólica preparada no estabelecimento), o documento fiscal (segregação art.398 Regulamento / art.274 LC 214) e as exclusões do art.273 §2º (contrato PJ / NBS 1.0301.31–39 / CNAE 5620-1/01; revenda sem preparo; bebidas alcoólicas), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "lei_inciso_regulamento": "I, IV, V, VII, IX (lanchonete / chá / sucos / cafeteria / similares)",
+          "operacao": "fornecimento de alimentação / bebida não alcoólica preparada no estabelecimento",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 5611-2/03 — Lanchonetes, Casas de Chá, de Sucos e Similares pode entrar no redutor de −40% de alimentação por bares, restaurantes e lanchonetes (arts. 273–276).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nRegime específico: fornecimento de alimentação (e bebidas não alcoólicas preparadas no estabelecimento).\nOperação: fornecimento de alimentação / bebida não alcoólica preparada no estabelecimento.\nÂncora regulamento: I, IV, V, VII, IX (lanchonete / chá / sucos / cafeteria / similares).\n\nO QUE NÃO É\nNão confundir com mercearia/atacado de alimentos sem o regime de bares/restaurantes.\n\nCONTADOR CONFIRMA\n1) A operação é fornecimento de alimentação no estabelecimento (bar/restaurante/lanchonete)?\n2) Não é alimentação para PJ sob contrato fora do regime (art. 273 §2º)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "5611204",
+          "forma": "5611-2/04",
+          "nome_completo": "5611-2/04 — BARES E OUTROS ESTABELECIMENTOS ESPECIALIZADOS EM SERVIR BEBIDAS, SEM ENTRETENIMENTO",
+          "concla": "BARES E OUTROS ESTABELECIMENTOS ESPECIALIZADOS EM SERVIR BEBIDAS, SEM ENTRETENIMENTO",
+          "vira_flag": false,
+          "porque": "ENTRA (nossa posição) — regime específico arts.273–276 (−40%). Tese completa.\n\nLeis: LC 214/2025 art.273 («bares e restaurantes»); §1º (bebida não alcoólica preparada); §2º III (bebidas alcoólicas FORA, ainda que preparadas); arts.274–276. Regulamento art.396 I.\n\n1) CNAE próprio: 5611-2/04 — BARES … SEM ENTRETENIMENTO. CONCLA = bar — bate com o caput.\n\n2) Atenção crítica §2º III: álcool NÃO entra no −40%, mesmo preparado no bar. O que entra: alimentação e bebidas NÃO alcoólicas preparadas no local. Segregar no documento fiscal.\n\nRecomendação: simular −40% só na fatia de alimentação / não alcoólica preparada; álcool e revenda sem preparo = regime geral.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −40% do regime arts.273–276. O contador (cliente), com a operação efetiva (fornecimento de alimentação e/ou bebida não alcoólica preparada no estabelecimento), o documento fiscal (segregação art.398 Regulamento / art.274 LC 214) e as exclusões do art.273 §2º (contrato PJ / NBS 1.0301.31–39 / CNAE 5620-1/01; revenda sem preparo; bebidas alcoólicas), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "lei_inciso_regulamento": "I — bares",
+          "flag_texto_contador": "Álcool (§2º III) e revenda sem preparo (§2º II) fora do −40% — segregação obrigatória no DF.",
+          "operacao": "alimentação + bebida não alcoólica preparada (álcool fora)",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 5611-2/04 — Bares e Outros Estabelecimentos Especializados em Servir Bebidas, Sem Entretenimento pode entrar no redutor de −40% de alimentação por bares, restaurantes e lanchonetes (arts. 273–276).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nRegime específico: fornecimento de alimentação (e bebidas não alcoólicas preparadas no estabelecimento).\nOperação: alimentação + bebida não alcoólica preparada (álcool fora).\nÂncora regulamento: I — bares.\n\nO QUE NÃO É\nNão confundir com mercearia/atacado de alimentos sem o regime de bares/restaurantes.\n\nCONTADOR CONFIRMA\n1) A operação é fornecimento de alimentação no estabelecimento (bar/restaurante/lanchonete)?\n2) Não é alimentação para PJ sob contrato fora do regime (art. 273 §2º)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "5611205",
+          "forma": "5611-2/05",
+          "nome_completo": "5611-2/05 — BARES E OUTROS ESTABELECIMENTOS ESPECIALIZADOS EM SERVIR BEBIDAS, COM ENTRETENIMENTO",
+          "concla": "BARES E OUTROS ESTABELECIMENTOS ESPECIALIZADOS EM SERVIR BEBIDAS, COM ENTRETENIMENTO",
+          "vira_flag": false,
+          "porque": "ENTRA (nossa posição) — regime específico arts.273–276 (−40%) para a fatia alimentação/bebida não alcoólica preparada. Tese completa.\n\nLeis: LC 214/2025 art.273 (bares); §1º; §2º II–III; arts.274–276. Regulamento art.396 I.\n\n1) CNAE próprio de bar (com entretenimento). O entretenimento NÃO é o objeto do regime 273 — o regime cobre fornecimento de alimentação/bebida não alcoólica preparada.\n\n2) Segregar: (a) alimentação / não alcoólica preparada → candidato −40%; (b) álcool → fora (§2º III); (c) ingresso/entretenimento/cover → fora do arts.273–276 (outro enquadramento).\n\nRecomendação: simular −40% só na operação de alimentação/bebida não alcoólica preparada. Não estender o redutor ao entretenimento.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −40% do regime arts.273–276. O contador (cliente), com a operação efetiva (fornecimento de alimentação e/ou bebida não alcoólica preparada no estabelecimento), o documento fiscal (segregação art.398 Regulamento / art.274 LC 214) e as exclusões do art.273 §2º (contrato PJ / NBS 1.0301.31–39 / CNAE 5620-1/01; revenda sem preparo; bebidas alcoólicas), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "lei_inciso_regulamento": "I — bares",
+          "flag_texto_contador": "Entretenimento/cover e álcool fora do −40%. Só alimentação + não alcoólica preparada.",
+          "operacao": "alimentação + bebida não alcoólica preparada (entretenimento e álcool fora)",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 5611-2/05 — Bares e Outros Estabelecimentos Especializados em Servir Bebidas, Com Entretenimento pode entrar no redutor de −40% de alimentação por bares, restaurantes e lanchonetes (arts. 273–276).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE ENTRA\nRegime específico: fornecimento de alimentação (e bebidas não alcoólicas preparadas no estabelecimento).\nOperação: alimentação + bebida não alcoólica preparada (entretenimento e álcool fora).\nÂncora regulamento: I — bares.\n\nO QUE NÃO É\nNão confundir com mercearia/atacado de alimentos sem o regime de bares/restaurantes.\n\nCONTADOR CONFIRMA\n1) A operação é fornecimento de alimentação no estabelecimento (bar/restaurante/lanchonete)?\n2) Não é alimentação para PJ sob contrato fora do regime (art. 273 §2º)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        }
+      ],
+      "duvida": [
+        {
+          "cnae": "5612100",
+          "forma": "5612-1/00",
+          "nome_completo": "5612-1/00 — SERVIÇOS AMBULANTES DE ALIMENTAÇÃO",
+          "concla": "SERVIÇOS AMBULANTES DE ALIMENTAÇÃO",
+          "vira_flag": true,
+          "porque": "DÚVIDA + flag — regime arts.273–276 (−40%). Tese completa (nossa posição).\n\nLeis: LC 214/2025 art.273 caput tipifica «bares e restaurantes, inclusive lanchonetes». Regulamento art.396 exige preparo «no próprio local do estabelecimento» por bares/restaurantes/lanchonetes/pastelarias/padarias/…/similares.\n\n1) CONCLA 5612-1/00 — SERVIÇOS AMBULANTES DE ALIMENTAÇÃO: comida de rua / unidade móvel — não nomeia bar, restaurante nem lanchonete fixa.\n\n2) Ponte larga: há preparo de alimentação no «local» do equipamento, e o Regulamento fala em «estabelecimentos similares» (IX) — mas a lei não cita ambulante. Cravar entra = ampliar o caput sem CNAE próprio limpo de bar/restaurante.\n\n3) Por que NÃO excluído seco: a operação pode ser fornecimento de alimentação preparada; revisor — «na dúvida, suba para CNAE em dúvida».\n\nRecomendação: simular com e sem −40%; contador confirma se o fato gerador é o regime 273 ou operação fora. Flag no PDF.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −40% do regime arts.273–276. O contador (cliente), com a operação efetiva (fornecimento de alimentação e/ou bebida não alcoólica preparada no estabelecimento), o documento fiscal (segregação art.398 Regulamento / art.274 LC 214) e as exclusões do art.273 §2º (contrato PJ / NBS 1.0301.31–39 / CNAE 5620-1/01; revenda sem preparo; bebidas alcoólicas), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "flag_texto_contador": "Ambulante 5612: simular COM e SEM −40%. Lei tipifica bar/restaurante/lanchonete; ambulante não é CNAE limpo do caput.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 5612-1/00 — Serviços Ambulantes de Alimentação pode ser alimentação por bares, restaurantes e lanchonetes (arts. 273–276) — mas a prova não fecha. DÚVIDA (−40% COM e SEM).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE É DÚVIDA\nO CNAE aparece no mapa, porém a operação efetiva (NBS/item/contrato) precisa fechar o enquadramento.\nSimular COM e SEM o redutor até o contador confirmar.\n\nO QUE NÃO É\nNão confundir com mercearia/atacado de alimentos sem o regime de bares/restaurantes.\n\nCONTADOR CONFIRMA\n1) A operação é fornecimento de alimentação no estabelecimento (bar/restaurante/lanchonete)?\n2) Não é alimentação para PJ sob contrato fora do regime (art. 273 §2º)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "5620103",
+          "forma": "5620-1/03",
+          "nome_completo": "5620-1/03 — CANTINAS - SERVIÇOS DE ALIMENTAÇÃO PRIVATIVOS",
+          "concla": "CANTINAS - SERVIÇOS DE ALIMENTAÇÃO PRIVATIVOS",
+          "vira_flag": true,
+          "porque": "DÚVIDA + flag — regime arts.273–276 (−40%). Tese completa (nossa posição).\n\nLeis: LC 214/2025 art.273 (bares/restaurantes/lanchonetes); §2º I exclui alimentação para PJ sob contrato (NBS 1.0301.31/32/39 ou empresa CNAE 5620-1/01). Regulamento art.396 lista estabelecimentos abertos ao público típicos — não tipifica «cantina privativa».\n\n1) CONCLA 5620-1/03 — CANTINAS - SERVIÇOS DE ALIMENTAÇÃO PRIVATIVOS: alimentação em ambiente fechado/privativo (empresa, clube, escola) — não é bar/restaurante aberto.\n\n2) Ponte: pode parecer «similar» (Regulamento IX) OU aproximar-se do espírito do §2º I (alimentação sob contrato / privativa). Sem limpeza: não cravar entra nem excluir seco.\n\n3) Voto revisor: na dúvida → CNAE em dúvida + flag.\n\nRecomendação: simular com e sem −40%; se for contrato com PJ / NBS 1.0301.3x, caminho §2º I (fora). Contador lê o fato.\n\n———\nTom da análise: somos consultores/auditores contratados para analisar empresa por empresa. Esta tese defende nossa posição técnica — não impõe o −40% do regime arts.273–276. O contador (cliente), com a operação efetiva (fornecimento de alimentação e/ou bebida não alcoólica preparada no estabelecimento), o documento fiscal (segregação art.398 Regulamento / art.274 LC 214) e as exclusões do art.273 §2º (contrato PJ / NBS 1.0301.31–39 / CNAE 5620-1/01; revenda sem preparo; bebidas alcoólicas), decide se aplica. Se discordar do mapa, pedimos simular com e sem redutor; o mapa permanece como referência auditável.",
+          "flag_texto_contador": "Cantina privativa: dúvida. Se contrato PJ / NBS 1.0301.3x → fora (§2º I). Senão, simular com e sem −40%.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 5620-1/03 — Cantinas - Serviços de Alimentação Privativos pode ser alimentação por bares, restaurantes e lanchonetes (arts. 273–276) — mas a prova não fecha. DÚVIDA (−40% COM e SEM).\n\nCadeia: o CNAE entra neste artigo pelo mapa de estudo; confirme NBS/item na nota.\n\nPOR QUE É DÚVIDA\nO CNAE aparece no mapa, porém a operação efetiva (NBS/item/contrato) precisa fechar o enquadramento.\nSimular COM e SEM o redutor até o contador confirmar.\n\nO QUE NÃO É\nNão confundir com mercearia/atacado de alimentos sem o regime de bares/restaurantes.\n\nCONTADOR CONFIRMA\n1) A operação é fornecimento de alimentação no estabelecimento (bar/restaurante/lanchonete)?\n2) Não é alimentação para PJ sob contrato fora do regime (art. 273 §2º)?\n\n———\nIsto é posição técnica para simulação — não concede o redutor sozinho. O contador confirma a operação efetiva na nota/contrato.\n"
+        },
+        {
+          "cnae": "4721101",
+          "forma": "4721-1/01",
+          "nome_completo": "4721-1/01 — PADARIA E CONFEITARIA COM PREDOMINÂNCIA DE PRODUÇÃO PRÓPRIA",
+          "concla": "PADARIA E CONFEITARIA COM PREDOMINÂNCIA DE PRODUÇÃO PRÓPRIA",
+          "vira_flag": true,
+          "ancora_regulamento": "art. 396, III — padarias",
+          "flag_texto_contador": "4721-1/01: simular COM e SEM −40%. Confirmar preparo/manipulação no próprio local, operação abrangida e segregação fiscal.",
+          "porque": "DÚVIDA + flag (nossa posição) — arts. 273 a 276 da LC 214/2025 e art. 396 do regulamento.\n\nCNAE 4721-1/01 — PADARIA E CONFEITARIA COM PREDOMINÂNCIA DE PRODUÇÃO PRÓPRIA.\n\nCorrespondência normativa: art. 396, III — padarias.\n\nPor que não entra automaticamente: o CNAE combina produção e venda; o regime alcança apenas o fornecimento de alimentação e bebida não alcoólica preparado/manipulado no próprio local, não toda fabricação ou venda..\n\nRecomendação: simular com e sem a redução de 40%. O contador confirma a receita efetiva de fornecimento abrangido e sua separação das demais vendas, aplica as exclusões do art. 273, § 2º, e exige segregação no documento fiscal. CNAE sozinho não concede o regime.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 4721-1/01 — PADARIA E CONFEITARIA COM PREDOMINÂNCIA DE PRODUÇÃO PRÓPRIA pode corresponder a estabelecimento ou operação do art. 396, mas a prova não fecha pelo CNAE. DÚVIDA (−40% COM e SEM).\n\nPOR QUE É DÚVIDA\no CNAE combina produção e venda; o regime alcança apenas o fornecimento de alimentação e bebida não alcoólica preparado/manipulado no próprio local, não toda fabricação ou venda.\n\nCONTADOR CONFIRMA\na receita efetiva de fornecimento abrangido e sua separação das demais vendas.\nTambém confirma preparo/manipulação no próprio local, exclusões do art. 273, § 2º, e segregação fiscal.\n\nIsto é posição técnica para simulação — não concede o redutor sozinho."
+        },
+        {
+          "cnae": "4721102",
+          "forma": "4721-1/02",
+          "nome_completo": "4721-1/02 — PADARIA E CONFEITARIA COM PREDOMINÂNCIA DE REVENDA",
+          "concla": "PADARIA E CONFEITARIA COM PREDOMINÂNCIA DE REVENDA",
+          "vira_flag": true,
+          "ancora_regulamento": "art. 396, III — padarias",
+          "flag_texto_contador": "4721-1/02: simular COM e SEM −40%. Confirmar preparo/manipulação no próprio local, operação abrangida e segregação fiscal.",
+          "porque": "DÚVIDA + flag (nossa posição) — arts. 273 a 276 da LC 214/2025 e art. 396 do regulamento.\n\nCNAE 4721-1/02 — PADARIA E CONFEITARIA COM PREDOMINÂNCIA DE REVENDA.\n\nCorrespondência normativa: art. 396, III — padarias.\n\nPor que não entra automaticamente: a predominância de revenda cria risco direto de produtos de terceiros sem preparo, excluídos pelo art. 273, § 2º, II..\n\nRecomendação: simular com e sem a redução de 40%. O contador confirma quais itens foram efetivamente preparados/manipulados no local e quais são mera revenda, aplica as exclusões do art. 273, § 2º, e exige segregação no documento fiscal. CNAE sozinho não concede o regime.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 4721-1/02 — PADARIA E CONFEITARIA COM PREDOMINÂNCIA DE REVENDA pode corresponder a estabelecimento ou operação do art. 396, mas a prova não fecha pelo CNAE. DÚVIDA (−40% COM e SEM).\n\nPOR QUE É DÚVIDA\na predominância de revenda cria risco direto de produtos de terceiros sem preparo, excluídos pelo art. 273, § 2º, II.\n\nCONTADOR CONFIRMA\nquais itens foram efetivamente preparados/manipulados no local e quais são mera revenda.\nTambém confirma preparo/manipulação no próprio local, exclusões do art. 273, § 2º, e segregação fiscal.\n\nIsto é posição técnica para simulação — não concede o redutor sozinho."
+        },
+        {
+          "cnae": "1053800",
+          "forma": "1053-8/00",
+          "nome_completo": "1053-8/00 — FABRICAÇÃO DE SORVETES E OUTROS GELADOS COMESTÍVEIS",
+          "concla": "FABRICAÇÃO DE SORVETES E OUTROS GELADOS COMESTÍVEIS",
+          "vira_flag": true,
+          "ancora_regulamento": "art. 396, VIII — sorveterias",
+          "flag_texto_contador": "1053-8/00: simular COM e SEM −40%. Confirmar preparo/manipulação no próprio local, operação abrangida e segregação fiscal.",
+          "porque": "DÚVIDA + flag (nossa posição) — arts. 273 a 276 da LC 214/2025 e art. 396 do regulamento.\n\nCNAE 1053-8/00 — FABRICAÇÃO DE SORVETES E OUTROS GELADOS COMESTÍVEIS.\n\nCorrespondência normativa: art. 396, VIII — sorveterias.\n\nPor que não entra automaticamente: o CNAE descreve fabricação industrial, não necessariamente uma sorveteria fornecendo para consumo como estabelecimento do art. 396..\n\nRecomendação: simular com e sem a redução de 40%. O contador confirma se há operação própria de sorveteria abrangida, distinta da fabricação e comercialização industrial, aplica as exclusões do art. 273, § 2º, e exige segregação no documento fiscal. CNAE sozinho não concede o regime.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 1053-8/00 — FABRICAÇÃO DE SORVETES E OUTROS GELADOS COMESTÍVEIS pode corresponder a estabelecimento ou operação do art. 396, mas a prova não fecha pelo CNAE. DÚVIDA (−40% COM e SEM).\n\nPOR QUE É DÚVIDA\no CNAE descreve fabricação industrial, não necessariamente uma sorveteria fornecendo para consumo como estabelecimento do art. 396.\n\nCONTADOR CONFIRMA\nse há operação própria de sorveteria abrangida, distinta da fabricação e comercialização industrial.\nTambém confirma preparo/manipulação no próprio local, exclusões do art. 273, § 2º, e segregação fiscal.\n\nIsto é posição técnica para simulação — não concede o redutor sozinho."
+        },
+        {
+          "cnae": "1091102",
+          "forma": "1091-1/02",
+          "nome_completo": "1091-1/02 — FABRICAÇÃO DE PRODUTOS DE PADARIA E CONFEITARIA COM PREDOMINÂNCIA DE PRODUÇÃO PRÓPRIA",
+          "concla": "FABRICAÇÃO DE PRODUTOS DE PADARIA E CONFEITARIA COM PREDOMINÂNCIA DE PRODUÇÃO PRÓPRIA",
+          "vira_flag": true,
+          "ancora_regulamento": "art. 396, III — padarias",
+          "flag_texto_contador": "1091-1/02: simular COM e SEM −40%. Confirmar preparo/manipulação no próprio local, operação abrangida e segregação fiscal.",
+          "porque": "DÚVIDA + flag (nossa posição) — arts. 273 a 276 da LC 214/2025 e art. 396 do regulamento.\n\nCNAE 1091-1/02 — FABRICAÇÃO DE PRODUTOS DE PADARIA E CONFEITARIA COM PREDOMINÂNCIA DE PRODUÇÃO PRÓPRIA.\n\nCorrespondência normativa: art. 396, III — padarias.\n\nPor que não entra automaticamente: o CNAE descreve fabricação; isso não prova, sozinho, fornecimento de alimentação pelo estabelecimento nas condições do regime..\n\nRecomendação: simular com e sem a redução de 40%. O contador confirma se a receita decorre do fornecimento abrangido no local e não apenas da fabricação/venda de produtos, aplica as exclusões do art. 273, § 2º, e exige segregação no documento fiscal. CNAE sozinho não concede o regime.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 1091-1/02 — FABRICAÇÃO DE PRODUTOS DE PADARIA E CONFEITARIA COM PREDOMINÂNCIA DE PRODUÇÃO PRÓPRIA pode corresponder a estabelecimento ou operação do art. 396, mas a prova não fecha pelo CNAE. DÚVIDA (−40% COM e SEM).\n\nPOR QUE É DÚVIDA\no CNAE descreve fabricação; isso não prova, sozinho, fornecimento de alimentação pelo estabelecimento nas condições do regime.\n\nCONTADOR CONFIRMA\nse a receita decorre do fornecimento abrangido no local e não apenas da fabricação/venda de produtos.\nTambém confirma preparo/manipulação no próprio local, exclusões do art. 273, § 2º, e segregação fiscal.\n\nIsto é posição técnica para simulação — não concede o redutor sozinho."
+        },
+        {
+          "cnae": "5620104",
+          "forma": "5620-1/04",
+          "nome_completo": "5620-1/04 — FORNECIMENTO DE ALIMENTOS PREPARADOS PREPONDERANTEMENTE PARA CONSUMO DOMICILIAR",
+          "concla": "FORNECIMENTO DE ALIMENTOS PREPARADOS PREPONDERANTEMENTE PARA CONSUMO DOMICILIAR",
+          "vira_flag": true,
+          "ancora_regulamento": "art. 396, IX — estabelecimentos similares, em possível leitura operacional",
+          "flag_texto_contador": "5620-1/04: simular COM e SEM −40%. Confirmar preparo/manipulação no próprio local, operação abrangida e segregação fiscal.",
+          "porque": "DÚVIDA + flag (nossa posição) — arts. 273 a 276 da LC 214/2025 e art. 396 do regulamento.\n\nCNAE 5620-1/04 — FORNECIMENTO DE ALIMENTOS PREPARADOS PREPONDERANTEMENTE PARA CONSUMO DOMICILIAR.\n\nCorrespondência normativa: art. 396, IX — estabelecimentos similares, em possível leitura operacional.\n\nPor que não entra automaticamente: a alimentação pode ser preparada no estabelecimento, mas o CNAE é voltado ao consumo domiciliar e não nomeia os estabelecimentos dos incisos I a VIII..\n\nRecomendação: simular com e sem a redução de 40%. O contador confirma se o preparo ocorre no próprio estabelecimento e se a operação pode ser sustentada como similar, sem contrato/NBS excluídos, aplica as exclusões do art. 273, § 2º, e exige segregação no documento fiscal. CNAE sozinho não concede o regime.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 5620-1/04 — FORNECIMENTO DE ALIMENTOS PREPARADOS PREPONDERANTEMENTE PARA CONSUMO DOMICILIAR pode corresponder a estabelecimento ou operação do art. 396, mas a prova não fecha pelo CNAE. DÚVIDA (−40% COM e SEM).\n\nPOR QUE É DÚVIDA\na alimentação pode ser preparada no estabelecimento, mas o CNAE é voltado ao consumo domiciliar e não nomeia os estabelecimentos dos incisos I a VIII.\n\nCONTADOR CONFIRMA\nse o preparo ocorre no próprio estabelecimento e se a operação pode ser sustentada como similar, sem contrato/NBS excluídos.\nTambém confirma preparo/manipulação no próprio local, exclusões do art. 273, § 2º, e segregação fiscal.\n\nIsto é posição técnica para simulação — não concede o redutor sozinho."
+        }
+      ],
+      "excluido": [
+        {
+          "cnae": "5620101",
+          "forma": "5620-1/01",
+          "nome_completo": "5620-1/01 — FORNECIMENTO DE ALIMENTOS PREPARADOS PREPONDERANTEMENTE PARA EMPRESAS",
+          "concla": "FORNECIMENTO DE ALIMENTOS PREPARADOS PREPONDERANTEMENTE PARA EMPRESAS",
+          "origem": "citacao_direta_lei",
+          "certeza": "100_lei",
+          "vira_flag": false,
+          "fundamentos": [
+            "LC 214/2025 art. 273, § 2º, I cita diretamente o CNAE 5620-1/01.",
+            "Resolução CGIBS nº 6/2026 e Decreto nº 12.955/2026, art. 397, I."
+          ],
+          "porque": "EXCLUÍDO do regime do art. 273. CNAE 5620-1/01 — FORNECIMENTO DE ALIMENTOS PREPARADOS PREPONDERANTEMENTE PARA EMPRESAS.\n\nFundamento: LC 214/2025 art. 273, § 2º, I cita diretamente o CNAE 5620-1/01.; Resolução CGIBS nº 6/2026 e Decreto nº 12.955/2026, art. 397, I..\n\nNão aplicar o fator 0,6 a esta classificação no mapa do art. 273. A exclusão também deve ser verificada pela operação, NBS e contrato.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 5620-1/01 — FORNECIMENTO DE ALIMENTOS PREPARADOS PREPONDERANTEMENTE PARA EMPRESAS fica FORA do regime específico de bares e restaurantes do art. 273.\n\nPOR QUE É EXCLUÍDO\nLC 214/2025 art. 273, § 2º, I cita diretamente o CNAE 5620-1/01.\nResolução CGIBS nº 6/2026 e Decreto nº 12.955/2026, art. 397, I.\n\nTRATAMENTO\nNão aplicar a redução de 40% do art. 273. Confirmar operação, NBS e contrato no documento fiscal."
+        },
+        {
+          "cnae": "5620102",
+          "forma": "5620-1/02",
+          "nome_completo": "5620-1/02 — SERVIÇOS DE ALIMENTAÇÃO PARA EVENTOS E RECEPÇÕES - BUFÊ",
+          "concla": "SERVIÇOS DE ALIMENTAÇÃO PARA EVENTOS E RECEPÇÕES - BUFÊ",
+          "origem": "ponte_nbs_codigo_servico_cnae",
+          "certeza": "ponte_documental",
+          "vira_flag": false,
+          "fundamentos": [
+            "LC 214/2025 art. 273, § 2º, I exclui as NBS de alimentação sob contrato.",
+            "NBS 1.0301.31.00 e 1.0301.39.00 → item LC 116 17.11 → CNAE 5620-1/02."
+          ],
+          "nbs": [
+            "1.0301.31.00",
+            "1.0301.39.00"
+          ],
+          "item_lc116": "17.11",
+          "porque": "EXCLUÍDO do regime do art. 273. CNAE 5620-1/02 — SERVIÇOS DE ALIMENTAÇÃO PARA EVENTOS E RECEPÇÕES - BUFÊ.\n\nFundamento: LC 214/2025 art. 273, § 2º, I exclui as NBS de alimentação sob contrato.; NBS 1.0301.31.00 e 1.0301.39.00 → item LC 116 17.11 → CNAE 5620-1/02..\n\nNão aplicar o fator 0,6 a esta classificação no mapa do art. 273. A exclusão também deve ser verificada pela operação, NBS e contrato.",
+          "tesev2": "O QUE ESTAMOS DIZENDO\nO CNAE 5620-1/02 — SERVIÇOS DE ALIMENTAÇÃO PARA EVENTOS E RECEPÇÕES - BUFÊ fica FORA do regime específico de bares e restaurantes do art. 273.\n\nPOR QUE É EXCLUÍDO\nLC 214/2025 art. 273, § 2º, I exclui as NBS de alimentação sob contrato.\nNBS 1.0301.31.00 e 1.0301.39.00 → item LC 116 17.11 → CNAE 5620-1/02.\n\nTRATAMENTO\nNão aplicar a redução de 40% do art. 273. Confirmar operação, NBS e contrato no documento fiscal."
+        }
+      ]
+    },
+    "exclusoes_por_operacao_sem_cnae_automatico": [
+      {
+        "nbs": "1.0301.32.00",
+        "descricao": "Fornecimento de alimentação para operadores de transportes (comissaria ou catering)",
+        "regra": "Excluir pela operação/NBS; não presumir CNAE por pertencer à mesma família."
+      },
+      {
+        "nbs": "1.0301.39.00",
+        "descricao": "Fornecimento de alimentação, incluindo refeições, sob contrato não classificado em subposições anteriores",
+        "regra": "Excluir a operação sob contrato ainda que o CNAE não seja 5620-1/02."
+      }
+    ],
+    "regra": "CNAE propõe; a operação confirma. Entram diretamente os CNAEs cuja CONCLA corresponde aos estabelecimentos nomeados. Fronteiras ficam em dúvida com flag. Exclusões legais e por ponte vencem o mapa positivo."
+  },
+  "teses": {
+    "status": "auditadas",
+    "geral_artigo": {
+      "titulo": "Tese do art. 273 — bares, restaurantes e estabelecimentos correlatos",
+      "texto_pdf": "A redução de 40% alcança somente a parcela da receita relativa ao fornecimento de alimentação e bebidas não alcoólicas preparadas ou manipuladas no próprio local por estabelecimentos abrangidos. CNAE identifica candidatura, mas a operação, as exclusões legais e a segregação fiscal confirmam a aplicação. Bebidas alcoólicas, produtos de terceiros sem preparo, bebidas não alcoólicas industrializadas e alimentação sob contrato nas hipóteses excluídas não recebem o fator 0,6."
+    },
+    "armazenamento": "Tese individual em cada item de mapa_operacional.classificacoes, nos campos tesev2 e porque.",
+    "preferencia_pdf": [
+      "tesev2",
+      "porque"
+    ],
+    "nota_correcao_catalogo": "As teses v2 antigas dos CNAEs excluídos 5620-1/01 e 5620-1/02 não foram copiadas porque contradiziam o status; foram substituídas por teses coerentes com a lei e a ponte auditada."
+  },
+  "pdf": {
+    "leitura_normativa": {
+      "o_que_entra_em_tese": "Alimentação e bebidas não alcoólicas não industrializadas, preparadas e manipuladas no próprio local pelos estabelecimentos expressamente relacionados ou similares.",
+      "o_que_nao_entra": [
+        "alimentação para pessoa jurídica sob contrato nas hipóteses do art. 273, § 2º, I",
+        "produtos de terceiros sem preparo no estabelecimento",
+        "bebidas alcoólicas",
+        "bebidas não alcoólicas industrializadas"
+      ],
+      "alerta": "A operação deve ser segregada no documento fiscal; sem segregação, aplica-se o regime geral."
+    },
+    "exemplos_cliente": {
+      "uso": "PDF / orientação ao cliente — exemplos didáticos alinhados à lei (não ampliam nem restringem além do texto legal).",
+      "itens": [
+        {
+          "pode": true,
+          "titulo": "Prato do cardápio / refeição preparada no local",
+          "exemplo": "Restaurante (CNAE 5611-2/01) serve almoço feito na cozinha do estabelecimento.",
+          "base_legal": "art.273 caput"
+        },
+        {
+          "pode": true,
+          "titulo": "Suco ou vitamina preparados no balcão",
+          "exemplo": "Lanchonete prepara suco no estabelecimento (bebida não alcoólica) — §1º.",
+          "base_legal": "art.273 §1º"
+        },
+        {
+          "pode": false,
+          "titulo": "Refrigerante de latinha só revendido",
+          "exemplo": "Bar compra latinha no atacado e revende sem preparo — §2º II.",
+          "base_legal": "art.273 §2º II"
+        },
+        {
+          "pode": false,
+          "titulo": "Cerveja, vinho ou drink",
+          "exemplo": "Mesmo drink preparado no balcão — bebida alcoólica fora do regime (§2º III). Segregar no DF.",
+          "base_legal": "art.273 §2º III"
+        },
+        {
+          "pode": false,
+          "titulo": "Marmita/catering para empresa sob contrato",
+          "exemplo": "Fornecimento para PJ sob contrato (NBS 1.0301.31/32/39) ou CNAE 5620-1/01 — essa operação não usa −40%.",
+          "base_legal": "art.273 §2º I"
+        }
+      ]
+    }
+  },
+  "auditoria": {
+    "status": "auditado_com_duvidas_deliberadas",
+    "certeza": {
+      "texto_normativo": "100_lei_regulamento",
+      "classificacao_cnae": "auditada_com_duvidas_sinalizadas"
+    },
+    "limites": [
+      "A LC cita positivamente tipos de estabelecimento, mas não fornece CNAE positivo.",
+      "O regulamento amplia o detalhamento por tipos de estabelecimento e similares, sem apresentar CNAEs.",
+      "Os únicos códigos expressos são três NBS e o CNAE 5620-1/01, todos em hipótese de exclusão."
+    ],
+    "decisao_exclusoes_nbs": {
+      "status": "auditada",
+      "regra": "5620-1/01 excluído por lei; 5620-1/02 excluído pela ponte das NBS 1.0301.31.00 e 1.0301.39.00 ao item 17.11; NBS 1.0301.32.00 excluída por operação, sem CNAE presumido.",
+      "cnaes_excluidos": [
+        "5620101",
+        "5620102"
+      ],
+      "nbs_sem_cnae_automatico": [
+        "1.0301.32.00"
+      ]
+    },
+    "conteudo_anterior_preservado": {
+      "certeza": {
+        "nivel": "100_so_exclusoes_nomeadas",
+        "aviso": "PARCIAL / NÃO FECHADO o que ENTRA no regime. Caput tipifica operação («bares e restaurantes, inclusive lanchonetes») sem lista positiva de CNAE/NBS. Precisa interpretação externa + voto revisor antes de mapa entra."
+      },
+      "ideia": {
+        "o_que": "Regime específico bares/restaurantes/lanchonetes (−40% art.275).",
+        "regra_certeza": "Só dicas_lei_100 = códigos que a LC cita (aqui: exclusões §2º I). Sem mapa «pode».",
+        "camada": "REGIME (operação), não anexo NBS de lista positiva."
+      },
+      "regra_operacional": {
+        "certeza_100": "Códigos em dicas_lei_100 — papel EXCLUÍDO do regime.",
+        "entra": "NÃO inventar. Sem mapa até interpretação + voto revisor.",
+        "prioridade": "Exclusão §2º I (NBS/CNAE nomeados) vence qualquer futura tipificação."
+      },
+      "totais_artigo": {
+        "dicas_lei_100": 4,
+        "nbs_lei": 3,
+        "cnae_lei": 1,
+        "entra_estudo": 0,
+        "duvida_estudo": 0,
+        "excluido_estudo": 0
+      },
+      "pendencias_revisao": [
+        "PARCIAL: só exclusões 100%. Caput sem lista positiva CNAE/NBS.",
+        "Definir caminho de interpretação externa para o que ENTRA (não inventar).",
+        "Não plugado."
+      ]
+    },
+    "totais_mapa_operacional": {
+      "entra": 4,
+      "duvida": 7,
+      "excluido": 2
+    },
+    "cobertura_estabelecimentos_art396": {
+      "I": [
+        "5611201",
+        "5611203",
+        "5611204",
+        "5611205"
+      ],
+      "II": [
+        "5611203"
+      ],
+      "III": [
+        "4721101",
+        "4721102",
+        "1091102"
+      ],
+      "IV": [
+        "5611203"
+      ],
+      "V": [
+        "5611203"
+      ],
+      "VI": [
+        "5611203"
+      ],
+      "VII": [
+        "5611203"
+      ],
+      "VIII": [
+        "5611203",
+        "1053800"
+      ],
+      "IX": [
+        "5612100",
+        "5620104"
+      ],
+      "nota": "Um CNAE pode cobrir mais de um tipo regulamentar. CNAEs fora do núcleo 5611 permanecem em dúvida por misturarem fabricação, revenda, consumo domiciliar ou estabelecimento similar."
+    }
+  },
+  "pendencias": [
+    {
+      "id": "integracao_motor",
+      "status": "pendente_tecnica",
+      "descricao": "Ainda não plugado; o catálogo v2 continua sendo consumido pelo motor e pelo PDF."
+    }
+  ]
+}

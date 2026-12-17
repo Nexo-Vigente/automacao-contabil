@@ -1,0 +1,133 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "293",
+  "metadata": {
+    "bloco_normativo": "saf",
+    "tema": "Sociedades anônimas do futebol",
+    "papel": "complementar_gate",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "tef_apuracao_caixa_pagamento_unificado",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Institui o TEF mensal pelo regime de caixa, define tributos, receitas, alíquotas vigentes, créditos restritos e repartição dos tributos federais."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "293",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 293. A\nSAF fica sujeita ao Regime de Tributação Específica do Futebol - TEF\ninstituído neste Capítulo.\n§ 1º O TEF\nconsiste no recolhimento mensal dos seguintes impostos e contribuições,\na serem apurados seguindo o regime de caixa:\nI - Imposto\nsobre a Renda das Pessoas Jurídicas - IRPJ;\nII -\nContribuição Social sobre o Lucro Líquido - CSLL;\nIII -\ncontribuições previstas nos incisos I,\nII e\nIII do caput e no\n§\n6º do art. 22 da Lei nº 8.212, de 24 de julho de 1991;\nIV - CBS; e\nV -\nIBS.\n§ 2º O\nrecolhimento na forma deste Capítulo não exclui a incidência dos demais\ntributos federais, estaduais, distritais ou municipais, devidos na\nqualidade de contribuinte ou responsável, em relação aos quais será\nobservada a legislação aplicável às demais pessoas jurídicas.\n§ 3º A base\nde cálculo do pagamento mensal e unificado dos tributos referidos no §\n1º deste artigo será a totalidade das receitas recebidas no mês,\ninclusive aquelas referentes a:\nI - prêmios e\nprogramas de sócio-torcedor;\nII - cessão\ndos direitos desportivos dos atletas;\nIII - cessão\nde direitos de imagem; e\nIV -\ntransferência do atleta para outra entidade desportiva ou seu retorno à\natividade em outra entidade desportiva.\n§ 4º O valor\ndo pagamento mensal e unificado dos tributos referidos no § 1º deste\nartigo será calculado mediante aplicação das alíquotas de:\nI - 4%\n(quatro por cento) para os tributos federais unificados de que tratam os\nincisos I a III do § 1º deste artigo;\nII - 1,5% (um\ninteiro e cinco décimos por cento) para a CBS; e\nII - 1% (um por cento) para a CBS; e\n(Redação dada pela Lei Complementar nº\n227, de 2026)\nIII - 3%\n(três por cento) para o IBS, sendo:\nIII - 1% (um por cento) para o IBS, sendo:\n(Redação dada pela Lei Complementar nº\n227, de 2026)\na) metade\ndesse percentual correspondente à alíquota estadual; e\nb) metade\ndesse percentual correspondente à alíquota municipal.\n§ 5º A SAF\nsomente poderá apropriar e utilizar créditos do IBS e da CBS em relação\nàs operações em que seja adquirente de direitos desportivos de atletas,\npela mesma alíquota devida sobre essas operações, observado, no que\ncouber, o disposto nos arts. 47 a 56 desta Lei Complementar.\n§ 6º Fica\nvedada a apropriação de créditos do IBS e da CBS para os adquirentes de\nbens e serviços da SAF, com exceção da aquisição de direitos desportivos\nde atletas, pela mesma alíquota devida sobre essas operações, observado,\nno que couber, o disposto nos arts. 47 a 56 desta Lei Complementar.\n§ 7º Para\nfins de repartição de receita tributária, o valor recolhido na forma do\npagamento mensal unificado de que trata o § 4º deste artigo será\napropriado aos tributos abaixo especificados, mediante aplicação dos\nseguintes percentuais sobre o valor recolhido:\nI - 43,5%\n(quarenta e três inteiros e cinco décimos por cento) ao IRPJ;\nII - 18,6%\n(dezoito inteiros e seis décimos por cento) à CSLL; e\nIII - 37,9%\n(trinta e sete inteiros e nove décimos por cento) às contribuições\nprevistas nos incisos I,\nII e\nIII do caput e no\n§ 6º do art. 22\nda Lei nº 8.212, de 24 de julho de 1991, distribuídos conforme\ndisciplinado por ato do Ministro de Estado da Fazenda.\n§ 8º Ato\nconjunto da RFB e do Comitê Gestor do IBS regulamentará a forma de\nrecolhimento do IBS e da CBS devidos na forma deste Capítulo.\n§ 9º (VETADO).\n(Incluído pela Lei Complementar nº\n227, de 2026)\n§ 10. (VETADO).\n(Incluído pela Lei Complementar nº\n227, de 2026)"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "22",
+        "origem": "remissao_expressa_no_texto"
+      },
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "47 a 56",
+        "origem": "remissao_expressa_no_texto"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra cumulativamente os requisitos materiais do art. 293."
+    ],
+    "duvida": [
+      "Operação sem prova documental suficiente, conflito entre regimes ou dependência de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo material ou que descumpra gate expresso do art. 293."
+    ],
+    "gates": [
+      "Apurar mensalmente pelo regime de caixa a totalidade das receitas recebidas, inclusive as quatro receitas exemplificadas no § 3º.",
+      "Usar a redação vigente dada pela LC 227/2026: CBS de 1% e IBS de 1%, além de 4% para os tributos federais dos incisos I a III.",
+      "Crédito da SAF e do adquirente somente para direitos desportivos de atletas, pela alíquota devida e sob os arts. 47 a 56.",
+      "Não tratar o pagamento unificado como exclusão dos demais tributos devidos como contribuinte ou responsável."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Institui o TEF mensal pelo regime de caixa, define tributos, receitas, alíquotas vigentes, créditos restritos e repartição dos tributos federais.",
+    "explicacao_cliente": "Institui o TEF mensal pelo regime de caixa, define tributos, receitas, alíquotas vigentes, créditos restritos e repartição dos tributos federais. A aplicação exige validar os requisitos e documentos do caso concreto.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e memória de cálculo da operação",
+      "Ato societário e memória do regime específico da SAF"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e sanções"
+    ],
+    "decisoes": [
+      "As alíquotas anteriores de CBS 1,5% e IBS 3% aparecem no histórico compilado, mas foram substituídas pela LC 227/2026; o arquivo registra como vigente 1% para cada tributo.",
+      "Vedação de crédito é expressa para adquirentes de bens e serviços da SAF, salvo direitos desportivos de atletas.",
+      "A forma de recolhimento depende de ato conjunto RFB/CGIBS."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar a vigência e o ato conjunto RFB/CGIBS aplicável à forma de recolhimento.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Institui o Regime de Tributação Específica do Futebol e define tributos e apuração.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "Apurar mensalmente pelo regime de caixa a totalidade das receitas recebidas, inclusive as quatro receitas exemplificadas no § 3º.",
+      "Usar a redação vigente dada pela LC 227/2026: CBS de 1% e IBS de 1%, além de 4% para os tributos federais dos incisos I a III.",
+      "Crédito da SAF e do adquirente somente para direitos desportivos de atletas, pela alíquota devida e sob os arts. 47 a 56.",
+      "Não tratar o pagamento unificado como exclusão dos demais tributos devidos como contribuinte ou responsável."
+    ],
+    "remissoes_expressas": [
+      "22",
+      "47 a 56"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": true,
+      "trechos": [
+        "Art. 293. A\nSAF fica sujeita ao Regime de Tributação Específica do Futebol - TEF\ninstituído neste Capítulo.\n§ 1º O TEF\nconsiste no recolhimento mensal dos seguintes impostos e contribuições,\na serem apurados seguindo o regime de caixa:\nI - Imposto\nsobre a Renda das Pessoas Jurídicas - IRPJ;\nII -\nContribuição Social sobre o Lucro Líquido - CSLL;\nIII -\ncontribuições previstas nos incisos I,\nII e\nIII do caput e no\n§\n6º do art. 22 da Lei nº 8.212, de 24 de julho de 1991;\nIV - CBS; e\nV -\nIBS.\n§ 2º O\nrecolhimento na forma deste Capítulo não exclui a incidência dos demais\ntributos federais, estaduais, distritais ou municipais, devidos na\nqualidade de contribuinte ou responsável, em relação aos quais será\nobservada a legislação aplicável às demais pessoas jurídicas.\n§ 3º A base\nde cálculo do pagamento mensal e unificado dos tributos referidos no §\n1º deste artigo será a totalidade das receitas recebidas no mês,\ninclusive aquelas referentes a:\nI - prêmios e\nprogramas de sócio-torcedor;\nII - cessão\ndos direitos desportivos dos atletas;\nIII - cessão\nde direitos de imagem; e\nIV -\ntransferência do atleta para outra entidade desportiva ou seu retorno à\natividade em outra entidade desportiva.\n§ 4º O valor\ndo pagamento mensal e unificado dos tributos referidos no § 1º deste\nartigo será calculado mediante aplicação das alíquotas de:\nI - 4%\n(quatro por cento) para os tributos federais unificados de que tratam os\nincisos I a III do § 1º deste artigo;\nII - 1,5% (um\ninteiro e cinco décimos por cento) para a CBS; e\nII - 1% (um por cento) para a CBS; e\n(Redação dada pela Lei Complementar nº\n227, de 2026)\nIII - 3%\n(três por cento) para o IBS, sendo:\nIII - 1% (um por cento) para o IBS, sendo:\n(Redação dada pela Lei Complementar nº\n227, de 2026)\na) metade\ndesse percentual correspondente à alíquota estadual; e\nb) metade\ndesse percentual correspondente à alíquota municipal.\n§ 5º A SAF\nsomente poderá apropriar e utilizar créditos do IBS e da CBS em relação\nàs operações em que seja adquirente de direitos desportivos de atletas,\npela mesma alíquota devida sobre essas operações, observado, no que\ncouber, o disposto nos arts. 47 a 56 desta Lei Complementar.\n§ 6º Fica\nvedada a apropriação de créditos do IBS e da CBS para os adquirentes de\nbens e serviços da SAF, com exceção da aquisição de direitos desportivos\nde atletas, pela mesma alíquota devida sobre essas operações, observado,\nno que couber, o disposto nos arts. 47 a 56 desta Lei Complementar.\n§ 7º Para\nfins de repartição de receita tributária, o valor recolhido na forma do\npagamento mensal unificado de que trata o § 4º deste artigo será\napropriado aos tributos abaixo especificados, mediante aplicação dos\nseguintes percentuais sobre o valor recolhido:\nI - 43,5%\n(quarenta e três inteiros e cinco décimos por cento) ao IRPJ;\nII - 18,6%\n(dezoito inteiros e seis décimos por cento) à CSLL; e\nIII - 37,9%\n(trinta e sete inteiros e nove décimos por cento) às contribuições\nprevistas nos incisos I,\nII e\nIII do caput e no\n§ 6º do art. 22\nda Lei nº 8.212, de 24 de julho de 1991, distribuídos conforme\ndisciplinado por ato do Ministro de Estado da Fazenda.\n§ 8º Ato\nconjunto da RFB e do Comitê Gestor do IBS regulamentará a forma de\nrecolhimento do IBS e da CBS devidos na forma deste Capítulo.\n§ 9º (VETADO).\n(Incluído pela Lei Complementar nº\n227, de 2026)\n§ 10. (VETADO).\n(Incluído pela Lei Complementar nº\n227, de 2026)"
+      ],
+      "nota": "Institui o TEF mensal pelo regime de caixa, define tributos, receitas, alíquotas vigentes, créditos restritos e repartição dos tributos federais."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

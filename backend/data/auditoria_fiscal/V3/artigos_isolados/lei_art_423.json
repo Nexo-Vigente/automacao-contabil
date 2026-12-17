@@ -1,0 +1,96 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "423",
+  "metadata": {
+    "bloco_normativo": "imposto_seletivo",
+    "tema": "Imposto Seletivo — exceções relevantes",
+    "papel": "complementar_gate",
+    "camada": "imposto_seletivo",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19", "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "aliquota_zero_is",
+    "reducao_percentual": 100,
+    "fator": 0,
+    "tributos": [
+      "IS"
+    ],
+    "observacao": "Alíquota zero de IS para gás natural destinado ao uso descrito no caput, condicionada a declaração regulamentar; desvio de destinação gera recolhimento com multa e juros."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "423",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 423.\nCaso o gás natural seja destinado à utilização como insumo em\nprocesso industrial e como combustível para fins de transporte, a\nalíquota estabelecida na forma do § 2º do art. 422 desta Lei\nComplementar deverá ser fixada em zero.\n§ 1º Para\nfins de aplicação do disposto no caput, o adquirente ou o\nimportador deverá, na forma do regulamento, declarar que o gás natural\nserá destinado à utilização como insumo em processo industrial.\n§ 2º Na\nhipótese de ser dado ao gás natural adquirido ou importado com redução\nde alíquota destino diverso daquele previsto no caput, o\nadquirente ou o importador deverá recolher o Imposto Seletivo calculado\ncom a aplicação da alíquota estabelecida na forma do § 2º do art. 422\ndesta Lei Complementar, acrescida de multa e juros de mora nos termos do\n§ 2º do art. 29 desta Lei Complementar, na condição de:\nI -\nresponsável, para o adquirente; ou\nII -\ncontribuinte, para o importador.\nCAPÍTULO V\nDA SUJEIÇÃO PASSIVA"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "artigo": "422",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "29",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Gás natural adquirido ou importado com a destinação material descrita no caput e declaração na forma regulamentar."],
+    "duvida": ["A forma, conteúdo e prova da declaração dependem de regulamento; a conjunção do caput deve ser preservada literalmente até orientação oficial para cenários mistos."],
+    "excluido": ["Gás natural com destino diverso do declarado ou sem cumprimento do gate regulamentar."],
+    "gates": [
+      {
+        "id": "gate_textual_1",
+        "texto": "§ 2º Na hipótese de ser dado ao gás natural adquirido ou importado com redução de alíquota destino diverso daquele previsto no caput, o adquirente ou o importador deverá recolher o Imposto Seletivo calculado com a aplicação da alíquota estabelecida na forma do § 2º do art. 422 desta Lei Complementar, acrescida de multa e juros de mora nos termos do § 2º do art. 29 desta Lei Complementar, na condição de: I - responsável, para o adquirente; ou II - contribuinte, para o importador.",
+        "origem": "extraido_literalmente_sem_interpretacao",
+        "status": "confirmado"
+      }
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Zera o IS do gás natural com a destinação legal declarada; o desvio exige imposto, multa e juros.",
+    "explicacao_cliente": "A alíquota zero depende da destinação real e da declaração regulamentar. Se o gás receber destino diferente, o adquirente responde ou o importador recolhe o IS, acrescido de multa e juros.",
+    "documentos_para_confirmar": ["Documento fiscal ou declaração de importação", "Declaração regulamentar de destinação", "Contratos e controles de consumo industrial e de transporte", "Rastreabilidade do destino efetivo"],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material artigo a artigo"],
+    "evidencias": [
+      {
+        "tipo": "texto_legal_local_versionado",
+        "artigo": "423",
+        "total_ocorrencias": 1
+      }
+    ],
+    "decisoes": ["Aplicar alíquota zero somente ao IS.", "Não inferir destinação por CNAE ou cadastro do adquirente.", "Preservar como gate a redação conjuntiva do caput e a declaração regulamentar.", "Registrar a consequência expressa do desvio de destinação."],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Validar o regulamento da declaração e o tratamento oficial de destinações mistas.",
+    "Manter desligado do motor até teste e deliberação."
+  ],
+  "leitura_operacional": {"objeto":"Alíquota zero de IS para gás natural com destinação qualificada.","papel_no_bloco":"benefício condicionado com estorno por desvio","condicoes_e_gates":["Destinação descrita no caput.","Declaração na forma do regulamento.","Rastreabilidade do destino efetivo."],"remissoes_expressas":["422","29"],"efeito_sobre_creditos":{"expresso":false,"nota":"Não disciplina créditos; o desvio gera recolhimento do IS com multa e juros."},"producao_de_efeitos":{"expressa":false,"nota":"Confirmar cronograma do IS e regulamentação da declaração antes da automação."}}
+}

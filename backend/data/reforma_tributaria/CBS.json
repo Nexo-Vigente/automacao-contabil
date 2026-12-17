@@ -1,0 +1,140 @@
+{
+  "tema": "CBS",
+  "nome": "Contribuição sobre Bens e Serviços (CBS)",
+  "atualizado_em": "2026-02-11",
+  "o_que_e": "Contribuição federal sobre o consumo que substitui o PIS, a COFINS e parte do IPI. Integra o IVA dual da reforma tributária com não-cumulatividade plena.",
+  "competencia": "União (Receita Federal do Brasil)",
+  "substitui": [
+    {
+      "tributo": "PIS",
+      "nome_completo": "Programa de Integração Social",
+      "fase_extincao": "Gradual até 2027"
+    },
+    {
+      "tributo": "COFINS",
+      "nome_completo": "Contribuição para Financiamento da Seguridade Social",
+      "fase_extincao": "Gradual até 2027"
+    },
+    {
+      "tributo": "IPI (parte)",
+      "nome_completo": "Imposto sobre Produtos Industrializados (quando aplicável)",
+      "fase_extincao": "Gradual conforme cronograma"
+    }
+  ],
+  "aliquotas_transicao": [
+    {
+      "ano": "2026",
+      "aliquota": "0,9%",
+      "tipo": "Teste/período educativo",
+      "observacao": "Alíquota reduzida; destaque obrigatório em documentos fiscais; apuração meramente informativa; sem recolhimento efetivo; período educativo (Ato Conjunto RFB/CGIBS nº 1/2025)"
+    },
+    {
+      "ano": "2027",
+      "aliquota": "Conforme LC 214/2025 e regulamentação",
+      "tipo": "Entrada em vigor",
+      "observacao": "CBS entra em vigor substituindo PIS/COFINS; aumento gradual das alíquotas; início do recolhimento efetivo"
+    },
+    {
+      "ano": "2028-2033",
+      "aliquota": "Progressiva até alíquota de referência",
+      "tipo": "Transição",
+      "observacao": "Alíquota aumenta gradualmente; extinção completa de PIS/COFINS até 2033"
+    }
+  ],
+  "aliquota_referencia_estimada": {
+    "valor": "CBS 2027: 11,3% (TCU, Acórdão 2933/2026 — resolução do Senado pendente); IBS 18,7% (premissa CGIBS, Res. CGIBS 14/2026)",
+    "observacao": "Teto de 26,5% (LC 214 art. 475 § 11) é gatilho de PLP, não redução automática. Estimativa do governo para alíquota padrão final do IVA dual; pode variar conforme aprovação legislativa e carga tributária"
+  },
+  "datas_chave": [
+    {
+      "data": "01/01/2026",
+      "evento": "Vigência do destaque obrigatório de CBS (e IBS) nos documentos fiscais eletrônicos",
+      "detalhes": "NF-e, NFC-e, CT-e, CT-e OS, NFS-e, NFCom, NF3e, BP-e e outros"
+    },
+    {
+      "data": "22/12/2025",
+      "evento": "Publicação do Ato Conjunto RFB/CGIBS nº 1/2025",
+      "detalhes": "Define obrigações acessórias e período educativo em 2026"
+    },
+    {
+      "data": "2026 (ano completo)",
+      "evento": "Período de adaptação e testes",
+      "detalhes": "Sem aplicação de penalidades até 4º mês após publicação dos regulamentos completos; apuração informativa"
+    },
+    {
+      "data": "Julho/2026",
+      "evento": "Obrigatoriedade de CNPJ para pessoas físicas contribuintes",
+      "detalhes": "Pessoas físicas sujeitas a CBS/IBS deverão se inscrever no CNPJ para facilitar apuração"
+    },
+    {
+      "data": "2027",
+      "evento": "Entrada em vigor da CBS",
+      "detalhes": "CBS passa a substituir PIS/COFINS com recolhimento efetivo; coexistência durante transição"
+    }
+  ],
+  "obrigacoes_praticas_2026": [
+    {
+      "obrigacao": "Destaque de CBS em documentos fiscais eletrônicos",
+      "detalhes": "Emitir NF-e, NFC-e, CT-e, NFS-e e demais documentos com campo específico de CBS destacado",
+      "prazo": "Desde 01/01/2026",
+      "penalidade": "Período educativo em 2026 - sem penalidades até 4º mês após publicação dos regulamentos"
+    },
+    {
+      "obrigacao": "Ajuste de sistemas (ERP)",
+      "detalhes": "Atualizar sistemas de gestão para incluir campos de CBS nos documentos fiscais eletrônicos",
+      "prazo": "Imediato (desde 01/01/2026)",
+      "penalidade": "Impedimento técnico de emissão de documentos fiscais caso não adaptado"
+    },
+    {
+      "obrigacao": "Apuração assistida",
+      "detalhes": "Fisco consolida débitos/créditos de CBS a partir dos documentos eletrônicos; contribuinte pode contestar no prazo",
+      "prazo": "Implementação gradual conforme Art. 46 da LC 214/2025",
+      "penalidade": "Apuração do fisco presume-se correta se não houver manifestação no prazo"
+    },
+    {
+      "obrigacao": "Inscrição CNPJ (pessoas físicas)",
+      "detalhes": "Pessoas físicas sujeitas a CBS deverão obter CNPJ sem se tornar pessoa jurídica",
+      "prazo": "A partir de julho/2026",
+      "penalidade": "Conforme regulamentação da Receita Federal"
+    }
+  ],
+  "regimes_especiais": [
+    {
+      "regime": "Simples Nacional",
+      "situacao": "Terá regras específicas na reforma; análise de 'realidade econômica' e 'grupo econômico' para agregação de receitas",
+      "detalhes": "LC 214/2025 prevê ajustes; aguardar regulamentação específica do Comitê Gestor e RFB"
+    },
+    {
+      "regime": "Setores com alíquotas diferenciadas",
+      "situacao": "Setores específicos podem ter redução de CBS (ex: saúde, educação, transporte público)",
+      "detalhes": "Conforme LC 214/2025 e regulamentação posterior"
+    },
+    {
+      "regime": "Zona Franca de Manaus",
+      "situacao": "Regras especiais de transição e manutenção de benefícios",
+      "detalhes": "Livro II da LC 214/2025"
+    }
+  ],
+  "apuracao_assistida": {
+    "o_que_e": "Sistema em que o fisco consolida automaticamente débitos e créditos de CBS a partir dos documentos fiscais eletrônicos e envia proposta de apuração ao contribuinte",
+    "base_legal": "Art. 46 da LC 214/2025",
+    "prazo_manifestacao": "Contribuinte tem prazo para contestar a apuração do fisco",
+    "consequencia": "Sem manifestação no prazo, a apuração do fisco presume-se correta e gera crédito tributário automático"
+  },
+  "fonte": "EC 132/2023 | LC 214/2025 | Ato Conjunto RFB/CGIBS nº 1/2025 | Receita Federal",
+  "fonte_url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-consumo",
+  "links_oficiais": [
+    {
+      "titulo": "LC 214/2025 - Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp214.htm"
+    },
+    {
+      "titulo": "Orientações CBS 2026 - Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-consumo/orientacoes-2026"
+    },
+    {
+      "titulo": "Ato Conjunto RFB/CGIBS - Notícia oficial",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/dezembro/receita-federal-e-comite-gestor-do-ibs-definem-regras-relativas-a-obrigacoes-acessorias-da-reforma-tributaria-para-inicio-de-2026"
+    }
+  ]
+}

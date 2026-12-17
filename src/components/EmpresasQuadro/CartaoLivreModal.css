@@ -1,0 +1,287 @@
+/* Cartão livre — janela flutuante (arrastar + redimensionar) */
+
+.clm-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9990;
+  background: rgba(0, 0, 0, 0.45);
+  animation: clm-fade 0.15s ease-out;
+}
+
+@keyframes clm-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.clm-modal {
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  border: 1px solid var(--border-solid);
+  background: var(--bg-card);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  animation: clm-pop 0.16s ease-out;
+  /* referência para .clm-resize */
+  isolation: isolate;
+}
+
+.clm-modal--dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+
+.clm-modal--resizing {
+  user-select: none;
+}
+
+@keyframes clm-pop {
+  from { transform: scale(0.97); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.clm-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+  cursor: grab;
+  touch-action: none;
+}
+
+.clm-header:active {
+  cursor: grabbing;
+}
+
+.clm-titulo-text {
+  flex: 1;
+  min-width: 0;
+  padding: 4px 6px;
+  font-size: var(--fs-md);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  border-radius: 6px;
+  user-select: none;
+}
+
+.clm-titulo-text:hover {
+  background: var(--bg-surface);
+}
+
+.clm-titulo-input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: var(--fs-md);
+  font-weight: 700;
+  line-height: 1.3;
+  padding: 4px 6px;
+  border-radius: 6px;
+  cursor: text;
+}
+
+.clm-titulo-input:focus {
+  outline: none;
+  background: var(--bg-surface);
+}
+
+.clm-modal--flutuante {
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55), 0 0 0 1px var(--border-solid);
+}
+
+.clm-header__acoes {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.clm-btn-icon {
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+.clm-btn-icon:hover {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+}
+
+.clm-btn-icon.clm-fechar {
+  font-size: var(--fs-2xl);
+  line-height: 1;
+}
+
+.clm-body {
+  flex: 1;
+  min-height: 0;
+  padding: 10px 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow: hidden;
+}
+
+.clm-secao {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-height: 0;
+}
+
+.clm-secao--etiquetas {
+  flex-shrink: 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.clm-secao--etiquetas .ecd-etiquetas-picker__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 6px;
+}
+
+.clm-secao--nota {
+  flex: 1.2;
+  min-height: 80px;
+}
+
+.clm-secao--comentarios {
+  flex: 1;
+  min-height: 100px;
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 10px;
+}
+
+.clm-secao__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--card-head-gap);
+  flex-shrink: 0;
+}
+
+.clm-secao__titulo {
+  margin: 0;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.clm-salvo {
+  font-size: var(--fs-xs);
+  color: var(--accent-text, var(--accent));
+  font-weight: 600;
+}
+
+.clm-nota {
+  flex: 1;
+  min-height: 72px;
+  width: 100%;
+  resize: none;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-solid);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+  font-family: inherit;
+}
+
+.clm-nota:focus {
+  outline: none;
+  border-color: var(--accent-border, var(--accent));
+}
+
+/* Alça de redimensionar — canto inferior direito */
+.clm-resize {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 18px;
+  height: 18px;
+  cursor: nwse-resize;
+  touch-action: none;
+  z-index: 2;
+}
+
+.clm-resize::before {
+  content: '';
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  width: 10px;
+  height: 10px;
+  border-right: 2px solid var(--text-secondary);
+  border-bottom: 2px solid var(--text-secondary);
+  opacity: 0.55;
+  border-radius: 0 0 2px 0;
+}
+
+.clm-resize:hover::before {
+  opacity: 0.9;
+  border-color: var(--accent);
+}
+
+.clm-secao--comentarios .empresa-card-detail__comentarios {
+  padding: 0;
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.clm-secao--comentarios .empresa-card-detail__comentarios-titulo {
+  font-size: var(--fs-xs);
+  margin-bottom: 6px;
+}
+
+.clm-secao--comentarios .empresa-card-detail__comentarios-input {
+  min-height: 36px;
+  font-size: var(--fs-sm);
+}
+
+.clm-secao--comentarios .empresa-card-detail__comentarios-lista {
+  flex: 1;
+  min-height: 0;
+  max-height: none;
+}
+
+.empresa-card-detail__comentarios--compact .empresa-card-detail__comentario-avatar {
+  width: 20px;
+  height: 20px;
+  font-size: var(--fs-2xs);
+}
+
+.empresa-card-detail__comentarios--compact .empresa-card-detail__comentario-author {
+  font-size: var(--fs-xs);
+}
+
+.empresa-card-detail__comentarios--compact .empresa-card-detail__comentario-data {
+  font-size: var(--fs-sm);
+}
+
+.empresa-card-detail__comentarios--compact .empresa-card-detail__comentario-conteudo {
+  font-size: var(--fs-sm);
+}

@@ -1,0 +1,97 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "197",
+  "metadata": {
+    "bloco_normativo": "servicos_financeiros",
+    "tema": "Regime específico de serviços financeiros",
+    "papel": "vedacao_credito",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "vedacao_credito",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Adotada a redação vigente da LC 227/2026: vedação dos créditos dos arts. 194 a 196 abrange cooperados do art. 271 e operações/títulos referenciados em moeda estrangeira. A vedação cambial deve ser lida junto com o art. 198; não aplicar a redação original isoladamente."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "197",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 197.\nNão poderão apropriar créditos na forma prevista nos arts. 194 a 196\nos associados tomadores de operações de crédito com sociedades\ncooperativas que fornecerem serviços financeiros e exercerem a opção de\nque trata o art. 271 desta Lei Complementar.",
+      "Art. 197. Não poderão apropriar créditos na\nforma prevista nos arts. 194\na 196 desta Lei Complementar:\n(Redação dada pela Lei Complementar nº\n227, de 2026)\nI - os associados tomadores de operações de crédito com sociedades\ncooperativas que fornecerem serviços financeiros e exercerem a opção\nde que trata o art. 271 desta Lei Complementar; e\n(Incluído pela Lei Complementar nº\n227, de 2026)\nII - os tomadores de operações de crédito referenciadas em moeda\nestrangeira e os emissores de títulos de dívida referenciados em\nmoeda estrangeira, observado o disposto no art. 198 desta Lei\nComplementar.\n(Incluído pela Lei Complementar nº\n227, de 2026)"
+    ],
+    "alerta_consolidacao": "Redação vigente consolidada auditada em 2026-08-19; preservar histórico, mas aplicar as alterações expressas da LC 227/2026.",
+    "correlacionada": [
+      "Remissão expressa ao art. 194 a 196; confirmar diploma e contexto na auditoria sistemática.",
+      "Remissão expressa ao art. 271; confirmar diploma e contexto na auditoria sistemática.",
+      "Remissão expressa ao art. 198; confirmar diploma e contexto na auditoria sistemática."
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Não poderão apropriar créditos na forma prevista nos arts. 194 a 196 os associados tomadores de operações de crédito com sociedades cooperativas que fornecerem serviços financeiros e exercerem a opção de que trata o art. 271 desta Lei Complementar."
+    ],
+    "duvida": [
+      "Classificar opção do art. 271 e indexação cambial."
+    ],
+    "excluido": [
+      "Não poderão apropriar créditos na forma prevista nos arts. 194 a 196 os associados tomadores de operações de crédito com sociedades cooperativas que fornecerem serviços financeiros e exercerem a opção de que trata o art. 271 desta Lei Complementar.",
+      "Não poderão apropriar créditos na forma prevista nos arts. 194 a 196 desta Lei Complementar:"
+    ],
+    "gates": [
+      "Classificar opção do art. 271 e indexação cambial."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Adotada a redação vigente da LC 227/2026: vedação dos créditos dos arts. 194 a 196 abrange cooperados do art. 271 e operações/títulos referenciados em moeda estrangeira.",
+    "explicacao_cliente": "Art. 197: Adotada a redação vigente da LC 227/2026: vedação dos créditos dos arts. 194 a 196 abrange cooperados do art. 271 e operações/títulos referenciados em moeda estrangeira. A vedação cambial deve ser lida junto com o art. 198; não aplicar a redação original isoladamente. A aplicação depende da confirmação dos documentos e gates indicados.",
+    "documentos_para_confirmar": [
+      "Classificar opção do art. 271 e indexação cambial."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada localmente, confrontada com alterações da LC 227/2026.",
+      "Fontes oficiais do Planalto em base_normativa, consultadas em 2026-08-19."
+    ],
+    "decisoes": [
+      "Adotada a redação vigente da LC 227/2026: vedação dos créditos dos arts. 194 a 196 abrange cooperados do art. 271 e operações/títulos referenciados em moeda estrangeira.",
+      "A vedação cambial deve ser lida junto com o art. 198; não aplicar a redação original isoladamente."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Classificar opção do art. 271 e indexação cambial.",
+    "Manter fora do motor até revisão humana e autorização expressa."
+  ]
+}

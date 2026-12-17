@@ -1,0 +1,117 @@
+{
+  "schema": "serv_art_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "253",
+  "metadata": {
+    "tipo": "SERVICO_ISOLADO_LEI",
+    "tema": "Locação residencial curta equiparada à hotelaria",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "fonte_metodo": "LC 214/2025 compilada local + fontes oficiais registradas; sem inferência CNAE",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "equiparacao_regime_hotelaria",
+    "rotulo": "redução de 40%",
+    "reducao_percentual": 40,
+    "fator": 0.6,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "condicoes": [
+      "Imóvel residencial.",
+      "Locação, cessão onerosa ou arrendamento por até 90 dias ininterruptos.",
+      "Contribuinte sujeito ao regime regular, inclusive pessoa física nos gates específicos do art. 251.",
+      "Operação computada nos limites do art. 251."
+    ],
+    "excecoes": [
+      "Período superior a 90 dias ininterruptos.",
+      "Pessoa que não seja contribuinte sujeito ao regime regular nas hipóteses legais."
+    ],
+    "regra_operacional": "Operação e requisitos legais prevalecem. CNAE, NBS e cClassTrib são evidências e nunca concedem o tratamento automaticamente."
+  },
+  "base_normativa": {
+    "principal": [
+      {
+        "norma": "LC 214/2025, compilada com alterações posteriores",
+        "artigo": "253",
+        "texto": "Art. 253.\nA locação, cessão onerosa ou arrendamento de bem imóvel residencial\npor contribuinte sujeito ao regime regular do IBS e da CBS, com período\nnão superior a 90 (noventa) dias ininterruptos, serão tributados de\nacordo com as mesmas regras aplicáveis aos serviços de hotelaria,\nprevistas na Seção II do Capítulo VII do Título V deste Livro.\n§ 1º Para fins do caput deste artigo consideram-se\ncontribuintes sujeitos ao regime regular do IBS e da CBS as pessoas\nfísicas que atendam ao disposto no inciso I do § 1º e no inciso II\ndo § 2º, ambos do art. 251 desta Lei Complementar.\n(Incluído pela Lei Complementar nº\n227, de 2026)\n§ 2º As operações de que trata este artigo deverão ser incluídas nos\nlimites de que tratam o inciso I do § 1º e o inciso II do § 2º,\nambos do art. 251 desta Lei Complementar.\n(Incluído pela Lei Complementar nº\n227, de 2026)\nSeção II\nDo Momento da Ocorrência do Fato Gerador",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+        "fontes_oficiais": [
+          "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+        ]
+      }
+    ],
+    "correlacionada": [
+      {
+        "norma": "LC 214/2025",
+        "artigo": "251",
+        "funcao": "remissão expressa ou bloco necessário ao tratamento"
+      },
+      {
+        "norma": "LC 214/2025",
+        "artigo": "277 a 283",
+        "funcao": "remissão expressa ou bloco necessário ao tratamento"
+      }
+    ],
+    "anexos": []
+  },
+  "mapa_operacional": {
+    "modelo": "lei_operacao_primeiro",
+    "entra": [
+      "Operação que satisfaça cumulativamente os gates do art. 253."
+    ],
+    "duvida": [
+      "Descrição fiscal genérica, classificação incompleta, ausência de prova do destinatário/prestador ou conflito entre regimes."
+    ],
+    "excluido": [
+      "Período superior a 90 dias ininterruptos.",
+      "Pessoa que não seja contribuinte sujeito ao regime regular nas hipóteses legais."
+    ],
+    "gates": [
+      "Imóvel residencial.",
+      "Locação, cessão onerosa ou arrendamento por até 90 dias ininterruptos.",
+      "Contribuinte sujeito ao regime regular, inclusive pessoa física nos gates específicos do art. 251.",
+      "Operação computada nos limites do art. 251."
+    ],
+    "prioridade": "Operação e lei prevalecem; NBS é prova de escopo; CNAE não foi inferido.",
+    "estado": "auditado_com_duvidas_deliberadas"
+  },
+  "codigos_expressos": {
+    "nbs": [],
+    "cnae": []
+  },
+  "pdf": {
+    "resumo_curto": "Locação residencial curta equiparada à hotelaria",
+    "explicacao_cliente": "O art. 253 trata de locação residencial curta equiparada à hotelaria. O enquadramento depende dos requisitos legais e da documentação da operação.",
+    "documentos_para_confirmar": [
+      "Nota fiscal e descrição do serviço.",
+      "Contrato e identificação de prestador e adquirente.",
+      "Prova do gate setorial aplicável."
+    ],
+    "disclaimer": "Material tecnológico e informativo; a aplicação deve ser validada pelo contador responsável com base na operação e na legislação vigente."
+  },
+  "teses": [],
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "backend/data/base_legal/federal/LC_214_2025.txt",
+      "LC 214/2025 compilada com alterações da LC 227/2026",
+      "Fontes oficiais do Planalto registradas na base normativa"
+    ],
+    "decisoes": [
+      "A operação é tributada pelas mesmas regras da hotelaria; por consequência normativa, usa a redução de 40% do art. 281 (fator 0,60), não a redução imobiliária de 70% do art. 261.",
+      "O limite de 90 dias e a natureza residencial devem ser provados pelo contrato e período efetivo."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Regulamentação e prova operacional da continuidade dos períodos de ocupação.",
+    "Não plugar no motor até deliberação de revisor."
+  ]
+}

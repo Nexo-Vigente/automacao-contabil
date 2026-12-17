@@ -1,0 +1,81 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "158",
+  "metadata": {
+    "bloco_normativo": "reabilitacao_urbana",
+    "tema": "Reabilitação urbana",
+    "papel": "ancora",
+    "camada": "beneficio_setorial",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "reducao_multipla",
+    "reducao_percentual": [
+      60,
+      80
+    ],
+    "fator": [
+      0.4,
+      0.2
+    ],
+    "objeto": "Operações relacionadas a projetos aprovados de reabilitação urbana em áreas legalmente delimitadas.",
+    "efeito_credito": "regra_geral_a_confirmar",
+    "producao_efeitos": "A partir de 1º de janeiro de 2026, conforme art. 544, VI.",
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "O art. 158 fixa redução de 60% para as operações elegíveis dos arts. 160 a 163 e de 80% exclusivamente para a locação do art. 162, VI. O benefício não nasce de CNAE ou NBS."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "158",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 158.\nObservado o disposto neste Capítulo, ficam reduzidas em 60%\n(sessenta por cento) as alíquotas do IBS e da CBS sobre operações\nrelacionadas a projetos de reabilitação urbana de zonas históricas e de\náreas críticas de recuperação e reconversão urbanística dos Municípios\nou do Distrito Federal, a serem delimitadas por lei municipal ou\ndistrital.\nParágrafo\núnico. Na hipótese de locação de imóveis prevista no inciso VI do\ncaput do art. 162 desta Lei Complementar, a redução de\nalíquotas de que trata o caput deste artigo será de 80%\n(oitenta por cento)."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Operação do art. 162 vinculada a projeto aprovado em zona delimitada por lei municipal ou distrital."],
+    "duvida": [],
+    "excluido": [],
+    "gates": ["Confirmar delimitação por lei local e aprovação conforme arts. 160 a 163.", "Aplicar redução de 80% somente à locação do art. 162, VI; demais operações usam 60%."],
+    "estado": "auditado_com_gate_de_projeto"
+  },
+  "pdf": {
+    "resumo_curto": "Reduz em 60% operações elegíveis de reabilitação urbana e em 80% a locação abrangida pelo art. 162, VI.",
+    "explicacao_cliente": "O redutor depende de área delimitada, projeto aprovado e operação expressamente prevista; atividade econômica isolada não confirma o benefício.",
+    "documentos_para_confirmar": ["Lei municipal ou distrital que delimita a área", "Projeto apresentado e aprovação competente", "Documento fiscal vinculado ao projeto", "Habite-se e prazo, quando aplicável"],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex"],
+    "evidencias": ["LC 214/2025 compilada, arts. 158 a 163", "LC 227/2026, conferência das alterações"],
+    "decisoes": ["60% para operações elegíveis em geral; 80% somente para a locação do art. 162, VI", "Sem enquadramento automático por CNAE/NBS", "Créditos seguem as regras gerais; o artigo não cria vedação especial"],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar a lei local, a aprovação do projeto, o vínculo da operação e a produção de efeitos na competência.",
+    "Integração ao motor bloqueada até autorização expressa."
+  ]
+}

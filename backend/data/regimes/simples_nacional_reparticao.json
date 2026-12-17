@@ -1,0 +1,286 @@
+{
+  "fonte": "LC 123/2006, Anexos I–V, redação da LC 155/2016; repartição PIS/Cofins aplicável ao PA 2026",
+  "fonte_url": "https://www2.camara.leg.br/legin/fed/leicom/2016/leicomplementar-155-27-outubro-2016-783850-normaatualizada-pl.html",
+  "anexos": {
+    "I": [
+      {
+        "faixa": 1,
+        "irpj": 5.5,
+        "csll": 3.5,
+        "cofins": 12.74,
+        "pis": 2.76,
+        "cpp": 41.5,
+        "icms": 34.0
+      },
+      {
+        "faixa": 2,
+        "irpj": 5.5,
+        "csll": 3.5,
+        "cofins": 12.74,
+        "pis": 2.76,
+        "cpp": 41.5,
+        "icms": 34.0
+      },
+      {
+        "faixa": 3,
+        "irpj": 5.5,
+        "csll": 3.5,
+        "cofins": 12.74,
+        "pis": 2.76,
+        "cpp": 42.0,
+        "icms": 33.5
+      },
+      {
+        "faixa": 4,
+        "irpj": 5.5,
+        "csll": 3.5,
+        "cofins": 12.74,
+        "pis": 2.76,
+        "cpp": 42.0,
+        "icms": 33.5
+      },
+      {
+        "faixa": 5,
+        "irpj": 5.5,
+        "csll": 3.5,
+        "cofins": 12.74,
+        "pis": 2.76,
+        "cpp": 42.0,
+        "icms": 33.5
+      },
+      {
+        "faixa": 6,
+        "irpj": 13.5,
+        "csll": 10.0,
+        "cofins": 28.27,
+        "pis": 6.13,
+        "cpp": 42.1,
+        "icms": 0
+      }
+    ],
+    "II": [
+      {
+        "faixa": 1,
+        "irpj": 5.5,
+        "csll": 3.5,
+        "cofins": 11.51,
+        "pis": 2.49,
+        "cpp": 37.5,
+        "ipi": 7.5,
+        "icms": 32.0
+      },
+      {
+        "faixa": 2,
+        "irpj": 5.5,
+        "csll": 3.5,
+        "cofins": 11.51,
+        "pis": 2.49,
+        "cpp": 37.5,
+        "ipi": 7.5,
+        "icms": 32.0
+      },
+      {
+        "faixa": 3,
+        "irpj": 5.5,
+        "csll": 3.5,
+        "cofins": 11.51,
+        "pis": 2.49,
+        "cpp": 37.5,
+        "ipi": 7.5,
+        "icms": 32.0
+      },
+      {
+        "faixa": 4,
+        "irpj": 5.5,
+        "csll": 3.5,
+        "cofins": 11.51,
+        "pis": 2.49,
+        "cpp": 37.5,
+        "ipi": 7.5,
+        "icms": 32.0
+      },
+      {
+        "faixa": 5,
+        "irpj": 5.5,
+        "csll": 3.5,
+        "cofins": 11.51,
+        "pis": 2.49,
+        "cpp": 37.5,
+        "ipi": 7.5,
+        "icms": 32.0
+      },
+      {
+        "faixa": 6,
+        "irpj": 8.5,
+        "csll": 7.5,
+        "cofins": 20.96,
+        "pis": 4.54,
+        "cpp": 23.5,
+        "ipi": 35.0,
+        "icms": 0
+      }
+    ],
+    "III": [
+      {
+        "faixa": 1,
+        "irpj": 4.0,
+        "csll": 3.5,
+        "cofins": 12.82,
+        "pis": 2.78,
+        "cpp": 43.4,
+        "iss": 33.5
+      },
+      {
+        "faixa": 2,
+        "irpj": 4.0,
+        "csll": 3.5,
+        "cofins": 14.05,
+        "pis": 3.05,
+        "cpp": 43.4,
+        "iss": 32.0
+      },
+      {
+        "faixa": 3,
+        "irpj": 4.0,
+        "csll": 3.5,
+        "cofins": 13.64,
+        "pis": 2.96,
+        "cpp": 43.4,
+        "iss": 32.5
+      },
+      {
+        "faixa": 4,
+        "irpj": 4.0,
+        "csll": 3.5,
+        "cofins": 13.64,
+        "pis": 2.96,
+        "cpp": 43.4,
+        "iss": 32.5
+      },
+      {
+        "faixa": 5,
+        "irpj": 4.0,
+        "csll": 3.5,
+        "cofins": 12.82,
+        "pis": 2.78,
+        "cpp": 43.4,
+        "iss": 33.5
+      },
+      {
+        "faixa": 6,
+        "irpj": 35.0,
+        "csll": 15.0,
+        "cofins": 16.03,
+        "pis": 3.47,
+        "cpp": 30.5,
+        "iss": 0
+      }
+    ],
+    "IV": [
+      {
+        "faixa": 1,
+        "irpj": 18.8,
+        "csll": 15.2,
+        "cofins": 17.67,
+        "pis": 3.83,
+        "iss": 44.5
+      },
+      {
+        "faixa": 2,
+        "irpj": 19.8,
+        "csll": 15.2,
+        "cofins": 20.55,
+        "pis": 4.45,
+        "iss": 40.0
+      },
+      {
+        "faixa": 3,
+        "irpj": 20.8,
+        "csll": 15.2,
+        "cofins": 19.73,
+        "pis": 4.27,
+        "iss": 40.0
+      },
+      {
+        "faixa": 4,
+        "irpj": 17.8,
+        "csll": 19.2,
+        "cofins": 18.9,
+        "pis": 4.1,
+        "iss": 40.0
+      },
+      {
+        "faixa": 5,
+        "irpj": 18.8,
+        "csll": 19.2,
+        "cofins": 18.08,
+        "pis": 3.92,
+        "iss": 40.0
+      },
+      {
+        "faixa": 6,
+        "irpj": 53.5,
+        "csll": 21.5,
+        "cofins": 20.55,
+        "pis": 4.45,
+        "iss": 0
+      }
+    ],
+    "V": [
+      {
+        "faixa": 1,
+        "irpj": 25.0,
+        "csll": 15.0,
+        "cofins": 14.1,
+        "pis": 3.05,
+        "cpp": 28.85,
+        "iss": 14.0
+      },
+      {
+        "faixa": 2,
+        "irpj": 23.0,
+        "csll": 15.0,
+        "cofins": 14.1,
+        "pis": 3.05,
+        "cpp": 27.85,
+        "iss": 17.0
+      },
+      {
+        "faixa": 3,
+        "irpj": 24.0,
+        "csll": 15.0,
+        "cofins": 14.92,
+        "pis": 3.23,
+        "cpp": 23.85,
+        "iss": 19.0
+      },
+      {
+        "faixa": 4,
+        "irpj": 21.0,
+        "csll": 15.0,
+        "cofins": 15.74,
+        "pis": 3.41,
+        "cpp": 23.85,
+        "iss": 21.0
+      },
+      {
+        "faixa": 5,
+        "irpj": 23.0,
+        "csll": 12.5,
+        "cofins": 14.1,
+        "pis": 3.05,
+        "cpp": 23.85,
+        "iss": 23.5
+      },
+      {
+        "faixa": 6,
+        "irpj": 35.0,
+        "csll": 15.5,
+        "cofins": 16.44,
+        "pis": 3.56,
+        "cpp": 29.5,
+        "iss": 0
+      }
+    ]
+  }
+}

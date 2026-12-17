@@ -1,0 +1,1698 @@
+{
+  "schema": "ncm_art_v1",
+  "versao": "1.0.0-pre-auditoria",
+  "artigo": "135",
+  "tipo": "LISTA",
+  "status": "pronto_para_auditoria_humana",
+  "plugado_no_motor": false,
+  "gerado_em": "2026-08-12",
+  "gerado_como": "gerar-ncm-art-por-artigo.js — LC_214 + helpers reforma-gerar-ncm-redutor-v2 + universo Siscomex + cruzamento ncm_redutor_v2 — SEM OpenAI",
+  "fonte_decisoes": "decisoes_estudo_enquadramento.md § 0-NCM-ART",
+  "ideia": {
+    "o_que": "Alimentos consumo humano — Anexo VII (NÃO Anexo VI)",
+    "porque_arquivo_separado": "Um JSON por artigo de produto para auditar e, depois, plugar sem misturar com atividade/CNAE.",
+    "camada": "PRODUTO (NCM) — CNAE não concede o redutor.",
+    "nao_confundir": [
+      "Anexo VI → 133",
+      "125/148 zero",
+      "Cortes Homarus/1209"
+    ]
+  },
+  "lei": {
+    "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+    "caput": "Art. 135 — redução de 60% sobre alimentos destinados ao consumo humano do Anexo VII (NCM/SH).",
+    "paragrafos": [],
+    "artigos_relacionados": [
+      {
+        "artigo": "125",
+        "papel": "Zero I vence 135."
+      },
+      {
+        "artigo": "148",
+        "papel": "Zero XV vence 135."
+      },
+      {
+        "artigo": "133",
+        "papel": "Anexo VI = 133 §1º, não 135."
+      }
+    ]
+  },
+  "regra_operacional": {
+    "entra": "NCM no lookup VII com −60% claro → fator 0,4.",
+    "duvida": "Semeadura / residual / tipificação estreita → dúvida + flag.",
+    "excluido": "Homarus; posição 1209; fora do VII; NCM com zero 125/148.",
+    "prioridade": "Zero 125/148 vence; VI não entra aqui."
+  },
+  "anexos": [
+    {
+      "anexo": "VII",
+      "titulo": "Alimentos −60% (Anexo VII)",
+      "artigo_caput": "135",
+      "redutor": "reducao_60",
+      "fator": 0.4,
+      "itens": [
+        {
+          "item": 1,
+          "descricao": "Crustáceos (exceto lagostas e lagostim) e moluscos dos seguintes códigos e subposições : a) 0306.1 e 0306.3, exceto os produtos da subposição 0306.11 e dos códigos 0306.15.00, 0306.31.00, 0306.34.0…",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "135",
+          "condicao": "NCM no Anexo VII. Homarus/1209 excluídos mesmo se lookup listar; semeadura vs consumo humano → dúvida. Anexo VI ≠ este artigo (vai 133 §1º).",
+          "ncm_sh_lei": [
+            "03061",
+            "03063",
+            "03073100",
+            "03073200",
+            "03074200",
+            "030743",
+            "03075100",
+            "03075200",
+            "03079100",
+            "03079200"
+          ],
+          "ncm_excluidos_lei": [
+            "03061500",
+            "03063100",
+            "03063400",
+            "03063910",
+            "030611"
+          ],
+          "ncm_universo_expandidos": [
+            "03061200",
+            "03061400",
+            "03061610",
+            "03061690",
+            "03061710",
+            "03061790",
+            "03061910",
+            "03061990",
+            "03063200",
+            "03063300",
+            "03063500",
+            "03063600",
+            "03063990",
+            "03073100",
+            "03073200",
+            "03074200",
+            "03074310",
+            "03074320",
+            "03075100",
+            "03075200",
+            "03079100",
+            "03079200"
+          ],
+          "totais": {
+            "prefixos_lei": 10,
+            "ncms_8dig": 22,
+            "no_redutor_v2": 15
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "03061",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "03063",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "03073100",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "03073200",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "03074200",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "03075100",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "03075200",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "03079100",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "03079200",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "030743",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "03061500",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "03063100",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "03063400",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "03063910",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "030611",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "03061200",
+              "descricao": "-- Lavagantes (<i>Homarus</i> spp.)"
+            },
+            {
+              "ncm": "03061400",
+              "descricao": "-- Caranguejos"
+            },
+            {
+              "ncm": "03061610",
+              "descricao": "Inteiros"
+            },
+            {
+              "ncm": "03061690",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "03061710",
+              "descricao": "Inteiros"
+            },
+            {
+              "ncm": "03061790",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "03061910",
+              "descricao": "Krill (<i>Euphausia superba</i>)"
+            },
+            {
+              "ncm": "03061990",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 2,
+          "descricao": "Leite fermentado, bebidas e compostos lácteos, em conformidade com os requisitos da legislação específica, classificados nos códigos 0403.20.00, 0403.90.00 e 2202.99.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "135",
+          "condicao": "NCM no Anexo VII. Homarus/1209 excluídos mesmo se lookup listar; semeadura vs consumo humano → dúvida. Anexo VI ≠ este artigo (vai 133 §1º).",
+          "ncm_sh_lei": [
+            "04032000",
+            "04039000",
+            "22029900"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "04032000",
+            "04039000",
+            "22029900"
+          ],
+          "totais": {
+            "prefixos_lei": 3,
+            "ncms_8dig": 3,
+            "no_redutor_v2": 3
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "22029900",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "04032000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "04039000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "04032000",
+              "descricao": "- Iogurte"
+            },
+            {
+              "ncm": "04039000",
+              "descricao": "- Outros"
+            },
+            {
+              "ncm": "22029900",
+              "descricao": "-- Outras"
+            }
+          ]
+        },
+        {
+          "item": 3,
+          "descricao": "Mel natural do código 0409.00.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "135",
+          "condicao": "NCM no Anexo VII. Homarus/1209 excluídos mesmo se lookup listar; semeadura vs consumo humano → dúvida. Anexo VI ≠ este artigo (vai 133 §1º).",
+          "ncm_sh_lei": [
+            "04090000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "04090000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "04090000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "04090000",
+              "descricao": "Mel natural."
+            }
+          ]
+        },
+        {
+          "item": 4,
+          "descricao": "Farinha das posições 1101.00, 11.02, 11.05, 11.06 e 12.08 ; ressalvados os produtos relacionados no Anexo I",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "135",
+          "condicao": "NCM no Anexo VII. Homarus/1209 excluídos mesmo se lookup listar; semeadura vs consumo humano → dúvida. Anexo VI ≠ este artigo (vai 133 §1º).",
+          "ncm_sh_lei": [
+            "110100",
+            "1102",
+            "1105",
+            "1106",
+            "1208"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "11010010",
+            "11010020",
+            "11022000",
+            "11029000",
+            "11051000",
+            "11052000",
+            "11061000",
+            "11062000",
+            "11063000",
+            "12081000",
+            "12089000"
+          ],
+          "totais": {
+            "prefixos_lei": 5,
+            "ncms_8dig": 11,
+            "no_redutor_v2": 5
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "1102",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "1105",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "1106",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "1208",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "110100",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "11010010",
+              "descricao": "De trigo"
+            },
+            {
+              "ncm": "11010020",
+              "descricao": "De mistura de trigo com centeio (<i>méteil</i>)"
+            },
+            {
+              "ncm": "11022000",
+              "descricao": "- Farinha de milho"
+            },
+            {
+              "ncm": "11029000",
+              "descricao": "- Outras"
+            },
+            {
+              "ncm": "11051000",
+              "descricao": "- Farinha, sêmola e pó"
+            },
+            {
+              "ncm": "11052000",
+              "descricao": "- Flocos, grânulos e <i>pellets</i>"
+            },
+            {
+              "ncm": "11061000",
+              "descricao": "- Dos legumes de vagem, secos, da posição 07.13"
+            },
+            {
+              "ncm": "11062000",
+              "descricao": "- De sagu ou das raízes ou tubérculos, da posição 07.14"
+            }
+          ]
+        },
+        {
+          "item": 5,
+          "descricao": "Grumos e sêmolas de cereais dos códigos 1103.11.00 e 1103.19.00 ; ressalvados os produtos relacionados no Anexo I",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "135",
+          "condicao": "NCM no Anexo VII. Homarus/1209 excluídos mesmo se lookup listar; semeadura vs consumo humano → dúvida. Anexo VI ≠ este artigo (vai 133 §1º).",
+          "ncm_sh_lei": [
+            "11031100",
+            "11031900"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "11031100",
+            "11031900"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "11031100",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "11031900",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "11031100",
+              "descricao": "-- De trigo"
+            },
+            {
+              "ncm": "11031900",
+              "descricao": "-- De outros cereais"
+            }
+          ]
+        },
+        {
+          "item": 6,
+          "descricao": "Grãos de cereais das subposições 1104.1 e 1104.2 ; ressalvados os produtos relacionados no Anexo I",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "135",
+          "condicao": "NCM no Anexo VII. Homarus/1209 excluídos mesmo se lookup listar; semeadura vs consumo humano → dúvida. Anexo VI ≠ este artigo (vai 133 §1º).",
+          "ncm_sh_lei": [
+            "11041",
+            "11042"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "11041200",
+            "11041900",
+            "11042200",
+            "11042300",
+            "11042900"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 5,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "11041",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "11042",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "11041200",
+              "descricao": "-- De aveia"
+            },
+            {
+              "ncm": "11041900",
+              "descricao": "-- De outros cereais"
+            },
+            {
+              "ncm": "11042200",
+              "descricao": "-- De aveia"
+            },
+            {
+              "ncm": "11042300",
+              "descricao": "-- De milho"
+            },
+            {
+              "ncm": "11042900",
+              "descricao": "-- De outros cereais"
+            }
+          ]
+        },
+        {
+          "item": 7,
+          "descricao": "Amido de milho do código 1108.12.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "135",
+          "condicao": "NCM no Anexo VII. Homarus/1209 excluídos mesmo se lookup listar; semeadura vs consumo humano → dúvida. Anexo VI ≠ este artigo (vai 133 §1º).",
+          "ncm_sh_lei": [
+            "11081200"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "11081200"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "11081200",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "11081200",
+              "descricao": "-- Amido de milho"
+            }
+          ]
+        },
+        {
+          "item": 8,
+          "descricao": "Óleos de soja, de milho, canola e demais óleos vegetais, em conformidade com os requisitos da legislação específica relativos ao consumo como alimento, classificados na subposição 1507.90 e nas pos…",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "135",
+          "condicao": "NCM no Anexo VII. Homarus/1209 excluídos mesmo se lookup listar; semeadura vs consumo humano → dúvida. Anexo VI ≠ este artigo (vai 133 §1º).",
+          "ncm_sh_lei": [
+            "150790",
+            "1508",
+            "1511",
+            "1512",
+            "1513",
+            "1514",
+            "1515"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "15079011",
+            "15079019",
+            "15079090",
+            "15081000",
+            "15089000",
+            "15111000",
+            "15119000",
+            "15121110",
+            "15121120",
+            "15121911",
+            "15121919",
+            "15121920",
+            "15122100",
+            "15122910",
+            "15122990",
+            "15131100",
+            "15131900",
+            "15132111",
+            "15132119",
+            "15132120",
+            "15132911",
+            "15132919",
+            "15132920",
+            "15141100",
+            "15141910",
+            "15141990",
+            "15149100",
+            "15149910",
+            "15149990",
+            "15151100",
+            "15151900",
+            "15152100",
+            "15152910",
+            "15152990",
+            "15153000",
+            "15155000",
+            "15156000",
+            "15159010",
+            "15159021",
+            "15159022",
+            "15159090"
+          ],
+          "totais": {
+            "prefixos_lei": 7,
+            "ncms_8dig": 41,
+            "no_redutor_v2": 7
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "1508",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "1511",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "1512",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "1513",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "1514",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "1515",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "150790",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "15079011",
+              "descricao": "Em recipientes com capacidade inferior ou igual a 5 l"
+            },
+            {
+              "ncm": "15079019",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "15079090",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "15081000",
+              "descricao": "- Óleo em bruto"
+            },
+            {
+              "ncm": "15089000",
+              "descricao": "- Outros"
+            },
+            {
+              "ncm": "15111000",
+              "descricao": "- Óleo em bruto"
+            },
+            {
+              "ncm": "15119000",
+              "descricao": "- Outros"
+            },
+            {
+              "ncm": "15121110",
+              "descricao": "De girassol"
+            }
+          ]
+        },
+        {
+          "item": 9,
+          "descricao": "Massas alimentícias dos códigos 1902.20.00 e 1902.30.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "135",
+          "condicao": "NCM no Anexo VII. Homarus/1209 excluídos mesmo se lookup listar; semeadura vs consumo humano → dúvida. Anexo VI ≠ este artigo (vai 133 §1º).",
+          "ncm_sh_lei": [
+            "19022000",
+            "19023000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "19022000",
+            "19023000"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "19022000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "19023000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "19022000",
+              "descricao": "- Massas alimentícias recheadas (mesmo cozidas ou preparadas de outro modo)"
+            },
+            {
+              "ncm": "19023000",
+              "descricao": "- Outras massas alimentícias"
+            }
+          ]
+        },
+        {
+          "item": 10,
+          "descricao": "Sucos naturais de fruta ou de produtos hortícolas sem adição de açúcar ou de outros edulcorantes e sem conservantes classificados na posição 20.09",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "135",
+          "condicao": "NCM no Anexo VII. Homarus/1209 excluídos mesmo se lookup listar; semeadura vs consumo humano → dúvida. Anexo VI ≠ este artigo (vai 133 §1º).",
+          "ncm_sh_lei": [
+            "2009"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "20091100",
+            "20091200",
+            "20091900",
+            "20092100",
+            "20092900",
+            "20093100",
+            "20093900",
+            "20094100",
+            "20094900",
+            "20095000",
+            "20096100",
+            "20096900",
+            "20097100",
+            "20097900",
+            "20098100",
+            "20098911",
+            "20098912",
+            "20098913",
+            "20098919",
+            "20098921",
+            "20098922",
+            "20098990",
+            "20099000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 23,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "2009",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "20091100",
+              "descricao": "-- Congelado"
+            },
+            {
+              "ncm": "20091200",
+              "descricao": "-- Não congelado, com valor Brix não superior a 20"
+            },
+            {
+              "ncm": "20091900",
+              "descricao": "-- Outros"
+            },
+            {
+              "ncm": "20092100",
+              "descricao": "-- Com valor Brix não superior a 20"
+            },
+            {
+              "ncm": "20092900",
+              "descricao": "-- Outros"
+            },
+            {
+              "ncm": "20093100",
+              "descricao": "-- Com valor Brix não superior a 20"
+            },
+            {
+              "ncm": "20093900",
+              "descricao": "-- Outros"
+            },
+            {
+              "ncm": "20094100",
+              "descricao": "-- Com valor Brix não superior a 20"
+            }
+          ]
+        },
+        {
+          "item": 11,
+          "descricao": "Polpas de frutas ou de produtos hortícolas sem adição de açúcar ou de outros edulcorantes e sem conservantes classificadas na posição 20.08",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "135",
+          "condicao": "NCM no Anexo VII. Homarus/1209 excluídos mesmo se lookup listar; semeadura vs consumo humano → dúvida. Anexo VI ≠ este artigo (vai 133 §1º).",
+          "ncm_sh_lei": [
+            "2008"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "20081100",
+            "20081900",
+            "20082010",
+            "20082090",
+            "20083000",
+            "20084010",
+            "20084090",
+            "20085000",
+            "20086010",
+            "20086090",
+            "20087010",
+            "20087020",
+            "20087090",
+            "20088000",
+            "20089100",
+            "20089300",
+            "20089710",
+            "20089790",
+            "20089900"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 19,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "2008",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "20081100",
+              "descricao": "-- Amendoins"
+            },
+            {
+              "ncm": "20081900",
+              "descricao": "-- Outros, incluindo as misturas"
+            },
+            {
+              "ncm": "20082010",
+              "descricao": "Em água edulcorada, incluindo os xaropes"
+            },
+            {
+              "ncm": "20082090",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "20083000",
+              "descricao": "- Citros (citrinos)"
+            },
+            {
+              "ncm": "20084010",
+              "descricao": "Em água edulcorada, incluindo os xaropes"
+            },
+            {
+              "ncm": "20084090",
+              "descricao": "Outras"
+            },
+            {
+              "ncm": "20085000",
+              "descricao": "- Damascos"
+            }
+          ]
+        },
+        {
+          "item": 12,
+          "descricao": "Pão de Forma do código 1905.90.10",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "135",
+          "condicao": "NCM no Anexo VII. Homarus/1209 excluídos mesmo se lookup listar; semeadura vs consumo humano → dúvida. Anexo VI ≠ este artigo (vai 133 §1º).",
+          "ncm_sh_lei": [
+            "19059010"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "19059010"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "19059010",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "19059010",
+              "descricao": "Pão de forma"
+            }
+          ]
+        },
+        {
+          "item": 13,
+          "descricao": "Extrato de tomate classificado no código 2002.90.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "135",
+          "condicao": "NCM no Anexo VII. Homarus/1209 excluídos mesmo se lookup listar; semeadura vs consumo humano → dúvida. Anexo VI ≠ este artigo (vai 133 §1º).",
+          "ncm_sh_lei": [
+            "20029000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "20029000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "20029000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "20029000",
+              "descricao": "- Outros"
+            }
+          ]
+        },
+        {
+          "item": 14,
+          "descricao": "Frutas, produtos hortícolas e demais produtos vegetais, sem adição de açúcar ou de outros edulcorantes, classificados nos capítulos 7 e 8 , ressalvados as frutas de casca rija não regionais e os pr…",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "135",
+          "condicao": "NCM no Anexo VII. Homarus/1209 excluídos mesmo se lookup listar; semeadura vs consumo humano → dúvida. Anexo VI ≠ este artigo (vai 133 §1º).",
+          "ncm_sh_lei": [
+            "07",
+            "08"
+          ],
+          "ncm_excluidos_lei": [
+            "08140000",
+            "0711",
+            "0812"
+          ],
+          "ncm_universo_expandidos": [
+            "07011000",
+            "07019000",
+            "07020000",
+            "07031011",
+            "07031019",
+            "07031021",
+            "07031029",
+            "07032010",
+            "07032090",
+            "07039010",
+            "07039090",
+            "07041000",
+            "07042000",
+            "07049000",
+            "07051100",
+            "07051900",
+            "07052100",
+            "07052900",
+            "07061000",
+            "07069000",
+            "07070000",
+            "07081000",
+            "07082000",
+            "07089000",
+            "07092000",
+            "07093000",
+            "07094000",
+            "07095100",
+            "07095200",
+            "07095300",
+            "07095400",
+            "07095500",
+            "07095600",
+            "07095900",
+            "07096000",
+            "07097000",
+            "07099100",
+            "07099200",
+            "07099300",
+            "07099911",
+            "07099919",
+            "07099990",
+            "07101000",
+            "07102100",
+            "07102200",
+            "07102900",
+            "07103000",
+            "07104000",
+            "07108000",
+            "07109000",
+            "07122000",
+            "07123100",
+            "07123200",
+            "07123300",
+            "07123400",
+            "07123900",
+            "07129020",
+            "07129090",
+            "07131010",
+            "07131090",
+            "07132010",
+            "07132090",
+            "07133110",
+            "07133190",
+            "07133210",
+            "07133290",
+            "07133311",
+            "07133319",
+            "07133321",
+            "07133329",
+            "07133391",
+            "07133399",
+            "07133410",
+            "07133490",
+            "07133510",
+            "07133590",
+            "07133910",
+            "07133990",
+            "07134010",
+            "07134090",
+            "07135010",
+            "07135090",
+            "07136010",
+            "07136090",
+            "07139010",
+            "07139090",
+            "07141000",
+            "07142000",
+            "07143000",
+            "07144000",
+            "07145000",
+            "07149000",
+            "08011100",
+            "08011200",
+            "08011900",
+            "08012100",
+            "08012200",
+            "08013100",
+            "08013200",
+            "08021100",
+            "08021200",
+            "08022100",
+            "08022200",
+            "08023100",
+            "08023200",
+            "08024100",
+            "08024200",
+            "08025100",
+            "08025200",
+            "08026100",
+            "08026200",
+            "08027000",
+            "08028000",
+            "08029100",
+            "08029200",
+            "08029900",
+            "08031000",
+            "08039000",
+            "08041010",
+            "08041020",
+            "08042010",
+            "08042020",
+            "08043000",
+            "08044000",
+            "08045010",
+            "08045020",
+            "08045030",
+            "08051000",
+            "08052100",
+            "08052200",
+            "08052900",
+            "08054000",
+            "08055000",
+            "08059000",
+            "08061000",
+            "08062000",
+            "08071100",
+            "08071900",
+            "08072000",
+            "08081000",
+            "08083000",
+            "08084000",
+            "08091000",
+            "08092100",
+            "08092900",
+            "08093010",
+            "08093020",
+            "08094000",
+            "08101000",
+            "08102000",
+            "08103000",
+            "08104000",
+            "08105000",
+            "08106000",
+            "08107000",
+            "08109011",
+            "08109012",
+            "08109013",
+            "08109014",
+            "08109015",
+            "08109016",
+            "08109017",
+            "08109090",
+            "08111000",
+            "08112000",
+            "08119000",
+            "08131000",
+            "08132010",
+            "08132020",
+            "08133000",
+            "08134010",
+            "08134090",
+            "08135000"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 173,
+            "no_redutor_v2": 5
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "07",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "08",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "08140000",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "0711",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "0812",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "07011000",
+              "descricao": "- Batata-semente"
+            },
+            {
+              "ncm": "07019000",
+              "descricao": "- Outras"
+            },
+            {
+              "ncm": "07020000",
+              "descricao": "Tomates, frescos ou refrigerados."
+            },
+            {
+              "ncm": "07031011",
+              "descricao": "Para semeadura (sementeira)"
+            },
+            {
+              "ncm": "07031019",
+              "descricao": "Outras"
+            },
+            {
+              "ncm": "07031021",
+              "descricao": "Para semeadura (sementeira)"
+            },
+            {
+              "ncm": "07031029",
+              "descricao": "Outras"
+            },
+            {
+              "ncm": "07032010",
+              "descricao": "Para semeadura (sementeira)"
+            }
+          ]
+        },
+        {
+          "item": 15,
+          "descricao": "Cereais , ressalvados os produtos relacionados no Anexo I",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "135",
+          "condicao": "NCM no Anexo VII. Homarus/1209 excluídos mesmo se lookup listar; semeadura vs consumo humano → dúvida. Anexo VI ≠ este artigo (vai 133 §1º).",
+          "ncm_sh_lei": [
+            "10",
+            "12"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "10011100",
+            "10011900",
+            "10019100",
+            "10019900",
+            "10021000",
+            "10029000",
+            "10031000",
+            "10039010",
+            "10039080",
+            "10039090",
+            "10041000",
+            "10049000",
+            "10051000",
+            "10059010",
+            "10059090",
+            "10061010",
+            "10061091",
+            "10061092",
+            "10062010",
+            "10062020",
+            "10063011",
+            "10063019",
+            "10063021",
+            "10063029",
+            "10064000",
+            "10071000",
+            "10079000",
+            "10081010",
+            "10081090",
+            "10082110",
+            "10082190",
+            "10082910",
+            "10082990",
+            "10083010",
+            "10083090",
+            "10084010",
+            "10084090",
+            "10085010",
+            "10085090",
+            "10086010",
+            "10086090",
+            "10089010",
+            "10089090",
+            "12011000",
+            "12019000",
+            "12023000",
+            "12024100",
+            "12024200",
+            "12030000",
+            "12040010",
+            "12040090",
+            "12051010",
+            "12051090",
+            "12059010",
+            "12059090",
+            "12060010",
+            "12060090",
+            "12071010",
+            "12071090",
+            "12072100",
+            "12072900",
+            "12073010",
+            "12073090",
+            "12074010",
+            "12074090",
+            "12075010",
+            "12075090",
+            "12076010",
+            "12076090",
+            "12077010",
+            "12077090",
+            "12079110",
+            "12079190",
+            "12079910",
+            "12079990",
+            "12081000",
+            "12089000",
+            "12091000",
+            "12092100",
+            "12092200",
+            "12092300",
+            "12092400",
+            "12092500",
+            "12092900",
+            "12093000",
+            "12099100",
+            "12099900",
+            "12101000",
+            "12102010",
+            "12102020",
+            "12112000",
+            "12113000",
+            "12114000",
+            "12115000",
+            "12116000",
+            "12119010",
+            "12119090",
+            "12122100",
+            "12122900",
+            "12129100",
+            "12129200",
+            "12129300",
+            "12129400",
+            "12129910",
+            "12129990",
+            "12130000",
+            "12141000",
+            "12149000"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 108,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "10",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "12",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "10011100",
+              "descricao": "-- Para semeadura (sementeira)"
+            },
+            {
+              "ncm": "10011900",
+              "descricao": "-- Outros"
+            },
+            {
+              "ncm": "10019100",
+              "descricao": "-- Para semeadura (sementeira)"
+            },
+            {
+              "ncm": "10019900",
+              "descricao": "-- Outros"
+            },
+            {
+              "ncm": "10021000",
+              "descricao": "- Para semeadura (sementeira)"
+            },
+            {
+              "ncm": "10029000",
+              "descricao": "- Outros"
+            },
+            {
+              "ncm": "10031000",
+              "descricao": "- Para semeadura (sementeira)"
+            },
+            {
+              "ncm": "10039010",
+              "descricao": "Cervejeira"
+            }
+          ]
+        },
+        {
+          "item": 16,
+          "descricao": "Produtos hortícolas, mesmo misturados entre si, apenas pré-cozidos ou cozidos em água ou vapor, sem adição de sal ou de quaisquer outros produtos e substâncias, classificados nas posições 20.04 e 2…",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "135",
+          "condicao": "NCM no Anexo VII. Homarus/1209 excluídos mesmo se lookup listar; semeadura vs consumo humano → dúvida. Anexo VI ≠ este artigo (vai 133 §1º).",
+          "ncm_sh_lei": [
+            "20021000",
+            "2004",
+            "2005"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "20021000",
+            "20041000",
+            "20049000",
+            "20051000",
+            "20052000",
+            "20054000",
+            "20055100",
+            "20055900",
+            "20056000",
+            "20057000",
+            "20058000",
+            "20059100",
+            "20059900"
+          ],
+          "totais": {
+            "prefixos_lei": 3,
+            "ncms_8dig": 13,
+            "no_redutor_v2": 3
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "2004",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "2005",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            },
+            {
+              "prefixo": "20021000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "20021000",
+              "descricao": "- Tomates inteiros ou em pedaços"
+            },
+            {
+              "ncm": "20041000",
+              "descricao": "- Batatas"
+            },
+            {
+              "ncm": "20049000",
+              "descricao": "- Outros produtos hortícolas e misturas de produtos hortícolas"
+            },
+            {
+              "ncm": "20051000",
+              "descricao": "- Produtos hortícolas homogeneizados"
+            },
+            {
+              "ncm": "20052000",
+              "descricao": "- Batatas"
+            },
+            {
+              "ncm": "20054000",
+              "descricao": "- Ervilhas (<i>Pisum sativum</i>)"
+            },
+            {
+              "ncm": "20055100",
+              "descricao": "-- Feijões em grãos"
+            },
+            {
+              "ncm": "20055900",
+              "descricao": "-- Outros"
+            }
+          ]
+        },
+        {
+          "item": 17,
+          "descricao": "Fruta de casca rija regional, amendoins e outras sementes, mesmo misturados entre si, apenas torrados ou cozidos, sem adição de sal ou de quaisquer outros produtos e substâncias, classificados na s…",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "135",
+          "condicao": "NCM no Anexo VII. Homarus/1209 excluídos mesmo se lookup listar; semeadura vs consumo humano → dúvida. Anexo VI ≠ este artigo (vai 133 §1º).",
+          "ncm_sh_lei": [
+            "20081"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "20081100",
+            "20081900"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "20081",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "20081100",
+              "descricao": "-- Amendoins"
+            },
+            {
+              "ncm": "20081900",
+              "descricao": "-- Outros, incluindo as misturas"
+            }
+          ]
+        }
+      ],
+      "totais": {
+        "itens_lei": 17,
+        "ncms_8dig_unicos": 424,
+        "prefixos_redutor_v2": 53
+      }
+    }
+  ],
+  "totais_artigo": {
+    "prefixos_no_redutor_v2_tag": 112,
+    "ncms_8dig_unicos": 424,
+    "anexos": [
+      {
+        "anexo": "VII",
+        "itens": 17,
+        "ncms": 424
+      }
+    ]
+  },
+  "metadata": {
+    "tipo": "PRODUTO_NCM_LISTA_LEGAL",
+    "tema": "Alimentos consumo humano — Anexo VII (NÃO Anexo VI)",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "origem_migracao": "Envelope auditável aplicado sobre extração determinística preexistente; itens e cruzamentos preservados."
+  },
+  "regra_tributaria": {
+    "tipo": "reducao",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "objeto": "Alimentos consumo humano — Anexo VII (NÃO Anexo VI)",
+    "condicoes": [
+      {
+        "anexo": "VII",
+        "artigo_efeito": "135",
+        "condicao": "NCM no Anexo VII. Homarus/1209 excluídos mesmo se lookup listar; semeadura vs consumo humano → dúvida. Anexo VI ≠ este artigo (vai 133 §1º)."
+      }
+    ],
+    "regra_operacional": {
+      "entra": "NCM no lookup VII com −60% claro → fator 0,4.",
+      "duvida": "Semeadura / residual / tipificação estreita → dúvida + flag.",
+      "excluido": "Homarus; posição 1209; fora do VII; NCM com zero 125/148.",
+      "prioridade": "Zero 125/148 vence; VI não entra aqui."
+    }
+  },
+  "base_normativa": {
+    "principal": {
+      "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+      "caput": "Art. 135 — redução de 60% sobre alimentos destinados ao consumo humano do Anexo VII (NCM/SH).",
+      "paragrafos": [],
+      "artigos_relacionados": [
+        {
+          "artigo": "125",
+          "papel": "Zero I vence 135."
+        },
+        {
+          "artigo": "148",
+          "papel": "Zero XV vence 135."
+        },
+        {
+          "artigo": "133",
+          "papel": "Anexo VI = 133 §1º, não 135."
+        }
+      ]
+    },
+    "fontes_oficiais": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    ],
+    "data_consulta": "2026-08-19",
+    "correlacionada": [
+      {
+        "artigo": "125",
+        "papel": "Zero I vence 135."
+      },
+      {
+        "artigo": "148",
+        "papel": "Zero XV vence 135."
+      },
+      {
+        "artigo": "133",
+        "papel": "Anexo VI = 133 §1º, não 135."
+      }
+    ],
+    "anexos": [
+      "VII"
+    ]
+  },
+  "pdf": {
+    "resumo_cliente": "Alimentos consumo humano — Anexo VII (NÃO Anexo VI)",
+    "mostrar": [
+      "artigo e percentual",
+      "produto/NCM e descrição",
+      "anexo legal",
+      "condições e documentos de confirmação"
+    ],
+    "alerta": "NCM é evidência do produto; descrição, destinação, regularização e demais gates legais devem ser confirmados."
+  },
+  "auditoria": {
+    "status": "codigos_literais_conferidos_expansoes_a_validar",
+    "data_consulta_fontes": "2026-08-19",
+    "fontes_oficiais": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    ],
+    "limites": [
+      "Expansão de prefixo para NCM de 8 dígitos deve ser amostrada.",
+      "A presença do NCM não substitui a destinação ao consumo humano.",
+      "Exceções literais e conflito com alíquota zero dos arts. 125, 147 e 148 devem ser aplicados antes da redução."
+    ]
+  },
+  "pendencias": [
+    {
+      "id": "legado_1",
+      "status": "pendente",
+      "descricao": "Validar amostra de itens × TXT do anexo."
+    },
+    {
+      "id": "legado_2",
+      "status": "pendente",
+      "descricao": "Ainda NÃO plugado no motor / catálogo / PDF."
+    }
+  ]
+}

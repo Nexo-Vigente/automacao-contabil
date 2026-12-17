@@ -1,0 +1,386 @@
+/*
+ * Financeiro do escritório.
+ * Casca = padrão das páginas do escritório: faixa ③ no topo com
+ * título + abas em chip (.eh-chip-btn) e ações à direita, corpo com --body-gap.
+ * Nenhuma medida de faixa/botão própria: tudo sai dos tokens --strip-* / --ctrl-*.
+ */
+
+/* Faixa fixa no topo: a casca não rola, só o corpo (.fin-body.ui-scroll-y). */
+.app-main:has(.fin-page) {
+  display: flex;
+  flex-direction: column;
+  max-width: none;
+  padding: 0;
+  overflow: hidden;
+}
+
+.fin-page {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  color: var(--text-primary);
+}
+
+.fin-strip { flex: 0 0 auto; }
+
+/* ---- Faixa ③ ---- */
+.fin-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--strip-gap);
+  min-height: var(--strip-min-h);
+  padding: var(--strip-pad);
+  border-bottom: var(--strip-border);
+  background: var(--strip-bg-subabas);
+}
+
+.fin-strip__lead,
+.fin-strip__acoes {
+  display: flex;
+  align-items: center;
+  gap: var(--strip-gap);
+  min-width: 0;
+}
+
+.fin-strip__lead {
+  flex: 1 1 auto;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.fin-strip__lead::-webkit-scrollbar { display: none; }
+
+.fin-strip__acoes { flex: 0 0 auto; }
+
+.fin-strip__lead > *,
+.fin-strip__acoes > * { flex: 0 0 auto; }
+
+.fin-strip h1 {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: var(--fs-strip);
+  font-weight: 700;
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* Link com a cara do chip (Cadastrar cliente abre outra página). */
+a.eh-chip-btn {
+  display: inline-flex;
+  align-items: center;
+  height: var(--ctrl-h);
+  text-decoration: none;
+}
+
+/* ---- Corpo ---- */
+.fin-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--body-gap);
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  /* O Chrome volta a lista pro topo quando a linha focada some (Pagar/Salvar). */
+  overflow-anchor: none;
+  padding: var(--body-gap) var(--strip-pad-x) 24px;
+}
+
+.fin-body .fis-card { margin: 0; }
+
+.fin-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--card-head-gap);
+  margin-bottom: var(--body-gap);
+}
+
+.fin-card-head h2 {
+  margin: 0;
+  font-size: var(--fs-sm);
+  font-weight: 700;
+}
+
+.fin-card-head p {
+  margin: 2px 0 0;
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+}
+
+.fin-card-head__acoes {
+  display: flex;
+  align-items: center;
+  gap: var(--strip-gap);
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+/* ---- KPIs ---- */
+.fin-kpis {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+}
+
+.fin-kpis--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: var(--body-gap); }
+.fin-kpis--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-bottom: var(--body-gap); }
+
+.fin-kpi {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  padding: var(--space-4);
+  border-right: 1px solid var(--border-subtle);
+}
+
+.fin-kpi:last-child { border-right: 0; }
+
+.fin-kpi__label,
+.fin-kpi__hint {
+  margin: 0;
+  overflow: hidden;
+  color: var(--text-tertiary);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  line-height: 1.4;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fin-kpi__value {
+  margin: 4px 0;
+  color: var(--accent-text);
+  font-size: var(--fs-xl);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.02em;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+.fin-kpi--erro .fin-kpi__value { color: var(--error); }
+.fin-kpi--ok .fin-kpi__value { color: var(--success); }
+
+.fin-aviso {
+  margin: var(--body-gap) 0 0;
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+}
+
+/* ---- Breakdown ---- */
+.fin-breakdown-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--body-gap);
+}
+
+.fin-breakdown__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--card-head-gap);
+  margin-bottom: var(--body-gap);
+}
+
+.fin-breakdown__head .fis-sectiontitle { margin: 0; }
+
+.fin-breakdown__sub,
+.fin-breakdown__qtd {
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+}
+
+.fin-breakdown__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3, 12px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fin-breakdown__row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--card-head-gap);
+}
+
+.fin-breakdown__rotulo {
+  max-width: 70%;
+  overflow: hidden;
+  font-size: var(--fs-sm);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fin-breakdown__valor {
+  color: var(--accent-text);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.fin-bar {
+  height: 6px;
+  margin: 6px 0 4px;
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: var(--bg-well);
+}
+
+.fin-bar__fill {
+  height: 100%;
+  min-width: 3px;
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+}
+
+.fin-muted {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+/* ---- Tabela ---- */
+.fin-table-wrap { overflow-x: auto; }
+.fin-table { min-width: 760px; }
+.fin-table td { vertical-align: middle; border-bottom-color: var(--border-subtle); }
+.fin-col-num { text-align: right; white-space: nowrap; }
+/* .fis-table th (esquerda) vence .fin-col-num sozinho: o cabeçalho numérico precisa alinhar com os valores. */
+.fin-table th.fin-col-num { text-align: right; }
+
+.fin-nome {
+  display: block;
+  font-weight: 600;
+}
+
+.fin-sub {
+  display: block;
+  margin-top: 2px;
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+}
+
+.fin-valor {
+  color: var(--text-primary);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.fin-row--vencido .fin-data { color: var(--error); font-weight: 600; }
+.fin-row--apagado td { opacity: .55; }
+
+/* Ações da linha: mesmos chips da faixa, alinhados à direita e na mesma altura. */
+.fin-acoes {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--strip-gap);
+  white-space: nowrap;
+}
+
+.fin-acoes .eh-chip-btn { height: var(--ctrl-h); }
+.eh-chip-btn.fin-chip--perigo { color: var(--error); }
+.eh-chip-btn.fin-chip--perigo:hover:not(:disabled) { border-color: var(--error); color: var(--error); }
+
+.fin-total td {
+  border-bottom: 0;
+  font-weight: 700;
+}
+
+/* ---- Formulário no modal ---- */
+.fin-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--body-gap);
+  margin: var(--body-gap) 0 0;
+  text-align: left;
+}
+
+.fin-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+}
+
+.fin-form__full { grid-column: 1 / -1; }
+
+.fin-form__check {
+  flex-direction: row !important;
+  align-items: center;
+  gap: var(--strip-gap) !important;
+}
+
+.fin-form__erro {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: var(--error);
+  font-size: var(--fs-xs);
+}
+
+@media (max-width: 1100px) {
+  .fin-kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .fin-kpis .fin-kpi:nth-child(3n) { border-right: 0; }
+  .fin-kpis .fin-kpi:nth-child(-n+3) { border-bottom: 1px solid var(--border-subtle); }
+}
+
+@media (max-width: 640px) {
+  .fin-strip { flex-direction: column; align-items: stretch; }
+  .fin-strip__acoes { justify-content: flex-end; }
+  .fin-kpis,
+  .fin-kpis--3,
+  .fin-kpis--4 { grid-template-columns: 1fr; }
+  .fin-kpi { border-right: 0; border-bottom: 1px solid var(--border-subtle); }
+  .fin-kpi:last-child { border-bottom: 0; }
+  .fin-form { grid-template-columns: 1fr; }
+}
+
+/* Contas a receber em dois grupos (mensalidades × títulos) */
+.fin-kpis--sem-margem { margin-bottom: 0; }
+.fin-subtotal {
+  color: var(--text-secondary);
+  font-size: var(--fs-xs);
+  white-space: nowrap;
+}
+.fin-subtotal strong { color: var(--text-primary); }
+/* Colunas com a mesma largura nas duas tabelas, para alinharem uma embaixo da outra. */
+.fin-table--receber { table-layout: fixed; }
+.fin-table--receber .fin-col-data { width: 96px; }
+.fin-table--receber .fin-col-status { width: 96px; }
+.fin-table--receber .fin-col-acoes { width: 200px; }
+.fin-table--receber th:nth-child(2) { width: 28%; }
+.fin-table--receber th:nth-child(4) { width: 110px; }
+
+/* Contas a pagar por grupo + projeção de 12 meses */
+.fin-table--receber .fin-col-conta { width: 28%; }
+.fin-sub--obs { margin: 0; white-space: normal; }
+.fin-table--proj { min-width: 640px; }
+.fin-row--atual td { background: var(--accent-soft); }
+.fin-neg { color: var(--error); }
+.fin-pos { color: var(--success); }
+.fin-link-mes {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--accent-text);
+  font: inherit;
+  font-weight: 600;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+.fin-link-mes:hover { text-decoration: underline; }

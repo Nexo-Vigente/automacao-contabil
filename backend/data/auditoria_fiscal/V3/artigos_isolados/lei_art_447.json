@@ -1,0 +1,135 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "447",
+  "metadata": {
+    "bloco_normativo": "zona_franca_manaus",
+    "tema": "Zona Franca de Manaus",
+    "papel": "complementar_gate",
+    "camada": "territorial",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "credito_presumido_aquisicao_zfm",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Crédito presumido de IBS de 7,5% ou 13,5%, conforme região de origem, sobre aquisição nacional beneficiada pelo art. 445."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "447",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 447.\nFica concedido ao contribuinte sujeito ao regime regular do IBS e\nhabilitado nos termos do art. 442 desta Lei Complementar crédito\npresumido de IBS relativo à aquisição de bem material industrializado de\norigem nacional contemplado pela redução a zero da alíquota do IBS nos\ntermos do art. 445 desta Lei Complementar.\nProdução de efeitos\n§ 1º O\ncrédito presumido de que trata o caput será calculado\nmediante aplicação dos seguintes percentuais sobre o valor da operação\ncontemplada pela redução a zero da alíquota do IBS nos termos do art.\n445 desta Lei Complementar:\nI - 7,5%\n(sete inteiros e cinco décimos por cento), no caso de bens provenientes\ndas regiões Sul e Sudeste, exceto do Estado do Espírito Santo; e\nII - 13,5%\n(treze inteiros e cinco décimos por cento), no caso de bens provenientes\ndas regiões Norte, Nordeste e Centro-Oeste e do Estado do Espírito\nSanto.\n§ 2º O\ncrédito presumido deverá ser estornado caso:\nI - não se\ncomprove o ingresso do bem no estabelecimento de destino na Zona Franca\nde Manaus nos prazos estabelecidos em regulamento, exigindo-se os\nacréscimos legais cabíveis nos termos do§ 2º do art. 29 desta Lei\nComplementar;\nII - o bem\nseja revendido para fora da ZFM ou transferido para fora da ZFM, não se\nexigindo acréscimos legais caso o estorno seja efetuado tempestivamente.\n§ 3º Quando\ndo retorno ao encomendante, de bens submetidos a industrialização por\nencomenda, o crédito presumido de que trata o caput se\naplica, tão somente, ao valor agregado neste processo de\nindustrialização."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "artigo": "442",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "445",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "29",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra os requisitos materiais, territoriais e documentais do art. 447."
+    ],
+    "duvida": [
+      "Operação sem prova territorial/documental suficiente ou dependente de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo ou que descumpra gate expresso do art. 447."
+    ],
+    "gates": [
+      "Exigir regime regular, habilitação, origem regional e ingresso; encomenda limitada ao valor agregado."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Crédito presumido de IBS de 7,5% ou 13,5%, conforme região de origem, sobre aquisição nacional beneficiada pelo art. 445.",
+    "explicacao_cliente": "Crédito presumido de IBS de 7,5% ou 13,5%, conforme região de origem, sobre aquisição nacional beneficiada pelo art. 445. A aplicação exige confirmar operação, território, habilitação e documentos.",
+    "documentos_para_confirmar": [
+      "Documento e origem",
+      "Habilitação e ingresso",
+      "Valor agregado"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e recaptura"
+    ],
+    "decisoes": [
+      "Crédito presumido de IBS de 7,5% ou 13,5%, conforme região de origem, sobre aquisição nacional beneficiada pelo art. 445.",
+      "Exigir regime regular, habilitação, origem regional e ingresso; encomenda limitada ao valor agregado.",
+      "Estorno por falta de ingresso ou saída; acréscimos conforme hipótese.",
+      "CNAE, NCM, descrição ou localização isolada não substituem enquadramento material e documental."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar documentação, habilitação, território e atos regulamentares no caso concreto.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Crédito presumido de IBS de 7,5% ou 13,5%, conforme região de origem, sobre aquisição nacional beneficiada pelo art. 445.",
+    "papel_no_bloco": "regra territorial específica",
+    "condicoes_e_gates": [
+      "Exigir regime regular, habilitação, origem regional e ingresso; encomenda limitada ao valor agregado."
+    ],
+    "remissoes_expressas": [
+      "442",
+      "445",
+      "29 §2º"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": true,
+      "trechos": [
+        "Estorno por falta de ingresso ou saída; acréscimos conforme hipótese."
+      ],
+      "nota": "Estorno por falta de ingresso ou saída; acréscimos conforme hipótese."
+    },
+    "producao_de_efeitos": {
+      "expressa": true,
+      "nota": "Validar a data operacional no bloco de vigência da norma."
+    }
+  }
+}

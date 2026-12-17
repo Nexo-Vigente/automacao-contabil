@@ -1,0 +1,3851 @@
+{
+  "schema": "ncm_art_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "131",
+  "tipo": "LISTA",
+  "status": "pronto_para_auditoria_humana",
+  "plugado_no_motor": false,
+  "gerado_em": "2026-08-12",
+  "gerado_como": "gerar-ncm-art-por-artigo.js — LC_214 + helpers reforma-gerar-ncm-redutor-v2 + universo Siscomex + cruzamento ncm_redutor_v2 — SEM OpenAI",
+  "fonte_decisoes": "decisoes_estudo_enquadramento.md § 0-NCM-ART",
+  "ideia": {
+    "o_que": "Dispositivos médicos — Anexo IV (redução de 60%)",
+    "porque_arquivo_separado": "Um JSON por artigo de produto para auditar e, depois, plugar sem misturar com atividade/CNAE.",
+    "camada": "PRODUTO (NCM) — CNAE não concede o redutor.",
+    "nao_confundir": [
+      "132 acessibilidade",
+      "144 zero XII",
+      "133 medicamento"
+    ]
+  },
+  "lei": {
+    "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+    "caput": "Art. 131 — redução de 60% sobre dispositivos médicos do Anexo IV (NCM/SH), regularizados na Anvisa.",
+    "paragrafos": [
+      {
+        "id": "§1º",
+        "texto": "Somente dispositivos do Anexo IV regularizados perante a Anvisa."
+      },
+      {
+        "id": "§2º",
+        "texto": "Revisão conjunta a cada 120 dias (inclusão de dispositivos novos)."
+      }
+    ],
+    "artigos_relacionados": [
+      {
+        "artigo": "144",
+        "papel": "Zero Anexo XII (+ IV se comprador público/CEBAS)."
+      },
+      {
+        "artigo": "132",
+        "papel": "Acessibilidade = outro artigo."
+      }
+    ]
+  },
+  "regra_operacional": {
+    "entra": "NCM Anexo IV + Anvisa → 0,4 (131).",
+    "duvida": "Sem prova Anvisa / prefixo residual → dúvida.",
+    "excluido": "Acessibilidade 132; fora dos anexos.",
+    "prioridade": "Zero 144 vence 131 quando condição 144 provada."
+  },
+  "anexos": [
+    {
+      "anexo": "IV",
+      "titulo": "Dispositivos médicos −60% (Anexo IV)",
+      "artigo_caput": "131",
+      "redutor": "reducao_60",
+      "fator": 0.4,
+      "itens": [
+        {
+          "item": 1,
+          "descricao": "Bolsa para drenagem 3926.90.30",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "39269030"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "39269030"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "39269030",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "39269030",
+              "descricao": "Bolsas para uso em medicina (hemodiálise e usos semelhantes)"
+            }
+          ]
+        },
+        {
+          "item": 2,
+          "descricao": "Sistema para drenagem com conjunto intermediário para medição contínua da diurese 9018.90.99",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90189099"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90189099"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90189099",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 3,
+          "descricao": "Chapas e filmes para raios-X, sensibilizados em uma face 3701.10.10",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "37011010"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "37011010"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "37011010",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "37011010",
+              "descricao": "Sensibilizados em uma face"
+            }
+          ]
+        },
+        {
+          "item": 4,
+          "descricao": "Cimentos para reconstituição óssea 3006.40.20",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "30064020"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "30064020"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "30064020",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "30064020",
+              "descricao": "Cimentos para reconstituição óssea"
+            }
+          ]
+        },
+        {
+          "item": 5,
+          "descricao": "Substitutos de enxerto ósseo 3004.90.99",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "30049099"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "30049099"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "30049099",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "30049099",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 6,
+          "descricao": "Coletor para unidade de drenagem externa 3926.90.40",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "39269040"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "39269040"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "39269040",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "39269040",
+              "descricao": "Artigos de laboratório ou de farmácia"
+            }
+          ]
+        },
+        {
+          "item": 7,
+          "descricao": "Conector completo com tampa 3917.40",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "391740"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "39174010",
+            "39174090"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "391740",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "39174010",
+              "descricao": "Do tipo utilizado em linhas de sangue para hemodiálise"
+            },
+            {
+              "ncm": "39174090",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 8,
+          "descricao": "Conector em Y 3917.40",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "391740"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "39174010",
+            "39174090"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "39174010",
+              "descricao": "Do tipo utilizado em linhas de sangue para hemodiálise"
+            },
+            {
+              "ncm": "39174090",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 9,
+          "descricao": "Conjuntos de troca e concentrados polieletrolíticos para diálise 3004.90.99",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "30049099"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "30049099"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "30049099",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 10,
+          "descricao": "Conjunto para autotransfusão 9018.90.10",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90189010"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90189010"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90189010",
+              "descricao": "Para transfusão de sangue ou infusão intravenosa"
+            }
+          ]
+        },
+        {
+          "item": 11,
+          "descricao": "Conjunto para hidrocefalia de baixo perfil 9021.90.19",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90219019"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90219019"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90219019",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 12,
+          "descricao": "Conjunto para hidrocefalia standard 9021.90.19 9021.90.80",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90219019",
+            "90219080"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90219019",
+            "90219080"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90219080",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90219019",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "90219080",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 13,
+          "descricao": "Eletrodo endocárdico definitivo 9021.90.91",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90219091"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90219091"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90219091",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90219091",
+              "descricao": "De marca-passos cardíacos"
+            }
+          ]
+        },
+        {
+          "item": 14,
+          "descricao": "Eletrodo epicárdico definitivo 9021.90.91",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90219091"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90219091"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90219091",
+              "descricao": "De marca-passos cardíacos"
+            }
+          ]
+        },
+        {
+          "item": 15,
+          "descricao": "Eletrodo para marcapasso temporário endocárdico 9021.90.91",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90219091"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90219091"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90219091",
+              "descricao": "De marca-passos cardíacos"
+            }
+          ]
+        },
+        {
+          "item": 16,
+          "descricao": "Eletrodo para marcapasso temporário epicárdico 9021.90.91",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90219091"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90219091"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90219091",
+              "descricao": "De marca-passos cardíacos"
+            }
+          ]
+        },
+        {
+          "item": 17,
+          "descricao": "Espaçador de tendão 9021.90.19",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90219019"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90219019"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90219019",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 18,
+          "descricao": "Filmes especiais para raios-X sensibilizados em ambas as faces 3702.10.20",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "37021020"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "37021020"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "37021020",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "37021020",
+              "descricao": "Sensibilizados em ambas as faces"
+            }
+          ]
+        },
+        {
+          "item": 19,
+          "descricao": "Filmes especiais para raios-X sensibilizados em uma face 3702.10.10",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "37021010"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "37021010"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "37021010",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "37021010",
+              "descricao": "Sensibilizados em uma face"
+            }
+          ]
+        },
+        {
+          "item": 20,
+          "descricao": "Filtro de linha arterial e venoso 8421.29.90",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "84212990"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "84212990"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "84212990",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "84212990",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 21,
+          "descricao": "Filtro de sangue arterial e venoso para recirculação 8421.29.90",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "84212990"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "84212990"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "84212990",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 22,
+          "descricao": "Filtro para cardioplegia 8421.29.90",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "84212990"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "84212990"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "84212990",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 23,
+          "descricao": "Categutes esterilizados, materiais esterilizados semelhantes para suturas cirúrgicas (incluídos os fios absorvíveis esterilizados para cirurgia ou odontologia) e adesivos esterilizados para tecidos…",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "300610"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "30061010",
+            "30061020",
+            "30061090"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 3,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "300610",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "30061010",
+              "descricao": "Materiais para suturas cirúrgicas, de polidioxanona"
+            },
+            {
+              "ncm": "30061020",
+              "descricao": "Materiais para suturas cirúrgicas, de aço inoxidável"
+            },
+            {
+              "ncm": "30061090",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 24,
+          "descricao": "Hemoconcentrador para circulação extracorpórea 9018.90.40",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90189040"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90189040"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90189040",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90189040",
+              "descricao": "Rins artificiais"
+            }
+          ]
+        },
+        {
+          "item": 25,
+          "descricao": "Hemodialisador capilar 8421.29.11",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "84212911"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "84212911"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "84212911",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "84212911",
+              "descricao": "Capilares"
+            }
+          ]
+        },
+        {
+          "item": 26,
+          "descricao": "Marcapasso cardíaco câmara dupla 9021.50.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90215000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90215000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90215000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90215000",
+              "descricao": "- Marca-passos cardíacos (Estimuladores cardíacos*), exceto as partes e acessórios"
+            }
+          ]
+        },
+        {
+          "item": 27,
+          "descricao": "Marcapasso cardíaco multiprogramável com telemetria 9021.50.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90215000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90215000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90215000",
+              "descricao": "- Marca-passos cardíacos (Estimuladores cardíacos*), exceto as partes e acessórios"
+            }
+          ]
+        },
+        {
+          "item": 28,
+          "descricao": "Outras chapas e filmes para raios-X 3701.10.29",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "37011029"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "37011029"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "37011029",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "37011029",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 29,
+          "descricao": "Oxigenador de bolha com tubos para circulação extracorpórea 9018.90.99",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90189099"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90189099"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90189099",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 30,
+          "descricao": "Oxigenador de membrana com tubos para circulação extracorpórea 9018.90.99",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90189099"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90189099"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90189099",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 31,
+          "descricao": "Reservatório de cardiotomia 9018.90.99",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90189099"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90189099"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90189099",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 32,
+          "descricao": "Reservatório para cardioplegia com tubo sem filtro 9018.90.99",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90189099"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90189099"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90189099",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 33,
+          "descricao": "Rins artificiais 9018.90.40",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90189040"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90189040"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90189040",
+              "descricao": "Rins artificiais"
+            }
+          ]
+        },
+        {
+          "item": 34,
+          "descricao": "Shunt lombo-peritonal 9021.90.19",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90219019"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90219019"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90219019",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 35,
+          "descricao": "Substituto temporário de pele (biológica/sintética) (por cm2) 3005.90.90",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "30059090"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "30059090"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "30059090",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "30059090",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 36,
+          "descricao": "Tela inorgânica 3006.10.90",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "30061090"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "30061090"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "30061090",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "30061090",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 37,
+          "descricao": "Válvula para hidrocefalia 9021.90.19 9021.90.89",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90219019",
+            "90219089"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90219019",
+            "90219089"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90219089",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90219019",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "90219089",
+              "descricao": ""
+            }
+          ]
+        },
+        {
+          "item": 38,
+          "descricao": "Válvula para tratamento de ascite 9021.90.19",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90219019"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90219019"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90219019",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 39,
+          "descricao": "Fonte de irídio 192 2844.43.90",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "28444390"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "28444390"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "28444390",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "28444390",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 40,
+          "descricao": "Stent vascular 9021.90.12",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90219012"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90219012"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90219012",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90219012",
+              "descricao": "Implantes expansíveis (<i>stents</i>), mesmo montados sobre cateter do tipo balão"
+            }
+          ]
+        },
+        {
+          "item": 41,
+          "descricao": "Reprocessador de filtros utilizados em hemodiálise 8479.89.99",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "84798999"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "84798999"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "84798999",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "84798999",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 42,
+          "descricao": "Implantes osseointegráveis, na forma de parafuso, e seus componentes manufaturados, tais como tampas de proteção, montadores, conjuntos, pilares (cicatrizador, conector, de transferência ou temporá…",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90211010",
+            "90211020",
+            "90212900"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90211010",
+            "90211020",
+            "90212900"
+          ],
+          "totais": {
+            "prefixos_lei": 3,
+            "ncms_8dig": 3,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90212900",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90211010",
+              "descricao": "Artigos e aparelhos ortopédicos"
+            },
+            {
+              "ncm": "90211020",
+              "descricao": "Artigos e aparelhos para fraturas"
+            },
+            {
+              "ncm": "90212900",
+              "descricao": "-- Outros"
+            }
+          ]
+        },
+        {
+          "item": 43,
+          "descricao": "Cardiodesfibrilador implantável 9021.90.11",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90219011"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90219011"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90219011",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90219011",
+              "descricao": "Cardiodesfibriladores automáticos"
+            }
+          ]
+        },
+        {
+          "item": 44,
+          "descricao": "Espiral para embolização 9021.90.12",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90219012"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90219012"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90219012",
+              "descricao": "Implantes expansíveis (<i>stents</i>), mesmo montados sobre cateter do tipo balão"
+            }
+          ]
+        },
+        {
+          "item": 45,
+          "descricao": "Imunoglobulina anti-Rh 3002.12.21",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "30021221"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "30021221"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "30021221",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "30021221",
+              "descricao": "Imunoglobulina anti-Rh"
+            }
+          ]
+        },
+        {
+          "item": 46,
+          "descricao": "Outras imunoglobulinas séricas 3002.12.22",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "30021222"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "30021222"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "30021222",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "30021222",
+              "descricao": "Outras imunoglobulinas séricas"
+            }
+          ]
+        },
+        {
+          "item": 47,
+          "descricao": "Concentrado de fator VIII 3002.12.23",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "30021223"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "30021223"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "30021223",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "30021223",
+              "descricao": "Concentrado de fator VIII"
+            }
+          ]
+        },
+        {
+          "item": 48,
+          "descricao": "Outras frações do sangue, exceto as preparadas como medicamentos, as imunoglobulinas séricas, o concentrado de fator VIII e a soroalbumina sob a forma de gel para preparação de reagentes de diagnós…",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "30021221",
+            "30021229"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "30021221",
+            "30021229"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "30021229",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "30021221",
+              "descricao": "Imunoglobulina anti-Rh"
+            },
+            {
+              "ncm": "30021229",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 49,
+          "descricao": "Reagentes de diagnóstico ou de laboratório em qualquer suporte e reagentes de diagnóstico ou de laboratório preparados, mesmo em um suporte, mesmo apresentados sob a forma de estojos, exceto os da …",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "38221"
+          ],
+          "ncm_excluidos_lei": [
+            "3006"
+          ],
+          "ncm_universo_expandidos": [
+            "38221100",
+            "38221200",
+            "38221300",
+            "38221910",
+            "38221920",
+            "38221930",
+            "38221940",
+            "38221990"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 8,
+            "no_redutor_v2": 2
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "3006",
+              "redutor": null,
+              "fator": null,
+              "excluido": true
+            },
+            {
+              "prefixo": "38221",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "38221100",
+              "descricao": "-- Para a malária (paludismo)"
+            },
+            {
+              "ncm": "38221200",
+              "descricao": "-- Para a zika e outras doenças transmitidas por mosquitos do gênero <i>Aedes</i>"
+            },
+            {
+              "ncm": "38221300",
+              "descricao": "-- Para a determinação dos grupos ou dos fatores sanguíneos"
+            },
+            {
+              "ncm": "38221910",
+              "descricao": "Reagentes para determinação de componentes do sangue ou da urina, sobre suporte de papel, em rolos, sem suporte adicional hidrófobo, impróprios para uso direto"
+            },
+            {
+              "ncm": "38221920",
+              "descricao": "Reagentes para determinação de glicose no sangue, sobre suporte em tiras, para uso direto"
+            },
+            {
+              "ncm": "38221930",
+              "descricao": "Reagentes de origem microbiana para diagnóstico"
+            },
+            {
+              "ncm": "38221940",
+              "descricao": "Anticorpos monoclonais em solução tampão, que contenham albumina bovina"
+            },
+            {
+              "ncm": "38221990",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 50,
+          "descricao": "Reagentes de diagnóstico concebidos para serem administrados ao paciente, à base de somatoliberina 3006.30.21",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "30063021"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "30063021"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "30063021",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "30063021",
+              "descricao": "À base de somatoliberina"
+            }
+          ]
+        },
+        {
+          "item": 51,
+          "descricao": "Produtos para obturação dentária, exceto cimentos 3006.40.12",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "30064012"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "30064012"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "30064012",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "30064012",
+              "descricao": "Outros produtos para obturação dentária"
+            }
+          ]
+        },
+        {
+          "item": 52,
+          "descricao": "Preparações em gel, concebidas para uso em medicina humana ou veterinária como lubrificante para certas partes do corpo em intervenções cirúrgicas ou exames médicos ou como agente de ligação entre …",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "30067000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "30067000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "30067000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "30067000",
+              "descricao": "- Preparações apresentadas sob a forma de gel concebidas para uso em medicina humana ou veterinária como lubrificante para determinadas partes do corpo em intervenções cirúrgicas ou exames médicos ou como meio de ligação entre o corpo e os instrumentos médicos"
+            }
+          ]
+        },
+        {
+          "item": 53,
+          "descricao": "Bolsas para uso em colostomia, ileostomia e urostomia 3006.91.10",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "30069110"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "30069110"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "30069110",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "30069110",
+              "descricao": "Bolsas para colostomia, ileostomia e urostomia"
+            }
+          ]
+        },
+        {
+          "item": 54,
+          "descricao": "Equipamentos identificáveis para ostomia, exceto bolsas para uso em colostomia, ileostomia e urostomia 3006.91.90",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "30069190"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "30069190"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "30069190",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "30069190",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 55,
+          "descricao": "Bolsas para uso em medicina (hemodiálise e usos semelhantes) 3926.90.30",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "39269030"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "39269030"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "39269030",
+              "descricao": "Bolsas para uso em medicina (hemodiálise e usos semelhantes)"
+            }
+          ]
+        },
+        {
+          "item": 56,
+          "descricao": "Artigos exclusivamente de laboratório de análises clínicas 3926.90.40",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "39269040"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "39269040"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "39269040",
+              "descricao": "Artigos de laboratório ou de farmácia"
+            }
+          ]
+        },
+        {
+          "item": 57,
+          "descricao": "Acessórios de plástico do tipo utilizado em linhas de sangue para hemodiálise, tais como: obturadores, incluídos os reguláveis (clamps), clipes e similares 3926.90.50",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "39269050"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "39269050"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "39269050",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "39269050",
+              "descricao": "Acessórios do tipo utilizado em linhas de sangue para hemodiálise, tais como: obturadores, incluindo os reguláveis (clamps), clipes e semelhantes"
+            }
+          ]
+        },
+        {
+          "item": 58,
+          "descricao": "Luvas cirúrgicas e luvas de procedimento 4015.1",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "40151"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "40151200",
+            "40151900"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "40151",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "40151200",
+              "descricao": "-- Do tipo utilizado em medicina, cirurgia, odontologia ou veterinária"
+            },
+            {
+              "ncm": "40151900",
+              "descricao": "-- Outras"
+            }
+          ]
+        },
+        {
+          "item": 59,
+          "descricao": "Seringas, mesmo com agulhas 9018.31",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "901831"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90183111",
+            "90183119",
+            "90183190"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 3,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "901831",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90183111",
+              "descricao": "De capacidade inferior ou igual a 2 cm<sup>3</sup>"
+            },
+            {
+              "ncm": "90183119",
+              "descricao": "Outras"
+            },
+            {
+              "ncm": "90183190",
+              "descricao": "Outras"
+            }
+          ]
+        },
+        {
+          "item": 60,
+          "descricao": "Agulhas tubulares de metal e agulhas para suturas 9018.32",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "901832"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90183211",
+            "90183212",
+            "90183213",
+            "90183219",
+            "90183220"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 5,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "901832",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90183211",
+              "descricao": "Gengivais"
+            },
+            {
+              "ncm": "90183212",
+              "descricao": "De aço cromo-níquel, bisel trifacetado e diâmetro exterior igual ou superior a 1,6 mm, do tipo utilizado com bolsas de sangue"
+            },
+            {
+              "ncm": "90183213",
+              "descricao": "Agulhas ponta de lápis, do tipo utilizado em anestesia epidural ou raquidiana"
+            },
+            {
+              "ncm": "90183219",
+              "descricao": "Outras"
+            },
+            {
+              "ncm": "90183220",
+              "descricao": "Para suturas"
+            }
+          ]
+        },
+        {
+          "item": 61,
+          "descricao": "Agulhas, exceto as de metal e as para suturas 9018.39.10",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90183910"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90183910"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90183910",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90183910",
+              "descricao": "Agulhas"
+            }
+          ]
+        },
+        {
+          "item": 62,
+          "descricao": "Sondas, cateteres e cânulas, individualmente ou em conjunto 9018.39.2",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "9018392"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90183921",
+            "90183922",
+            "90183923",
+            "90183925",
+            "90183926",
+            "90183929"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 6,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "9018392",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90183921",
+              "descricao": "De borracha"
+            },
+            {
+              "ncm": "90183922",
+              "descricao": "Cateteres de poli(cloreto de vinila), para embolectomia arterial"
+            },
+            {
+              "ncm": "90183923",
+              "descricao": "Cateteres de poli(cloreto de vinila), para termodiluição"
+            },
+            {
+              "ncm": "90183925",
+              "descricao": "Sondas vesicais estéreis de poliuretano, com revestimento hidrofílico, de uso intermitente, apresentadas em embalagens com solução salina"
+            },
+            {
+              "ncm": "90183926",
+              "descricao": "Cateteres intravenosos periféricos, de plástico"
+            },
+            {
+              "ncm": "90183929",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 63,
+          "descricao": "Lancetas para vacinação e cautérios 9018.39.30",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90183930"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90183930"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90183930",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90183930",
+              "descricao": "Lancetas para vacinação e cautérios"
+            }
+          ]
+        },
+        {
+          "item": 64,
+          "descricao": "Instrumentos semelhantes a seringas, a agulhas, a cateteres e a cânulas 9018.39.9",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "9018399"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90183991",
+            "90183999"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "9018399",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90183991",
+              "descricao": "Artigo para fístula arteriovenosa, composto de agulha, base de fixação tipo borboleta, tubo plástico com conector e obturador"
+            },
+            {
+              "ncm": "90183999",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 65,
+          "descricao": "Brocas para odontologia 9018.49.1",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "9018491"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90184911",
+            "90184912",
+            "90184919"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 3,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "9018491",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90184911",
+              "descricao": "De carboneto de tungstênio (volfrâmio)"
+            },
+            {
+              "ncm": "90184912",
+              "descricao": "De aço-vanádio"
+            },
+            {
+              "ncm": "90184919",
+              "descricao": "Outras"
+            }
+          ]
+        },
+        {
+          "item": 66,
+          "descricao": "Limas 9018.49.20",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90184920"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90184920"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90184920",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90184920",
+              "descricao": "Limas"
+            }
+          ]
+        },
+        {
+          "item": 67,
+          "descricao": "Grampos e clipes, seus aplicadores e extratores 9018.90.95",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90189095"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90189095"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90189095",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90189095",
+              "descricao": "Grampos e clipes, seus aplicadores e extratores"
+            }
+          ]
+        },
+        {
+          "item": 68,
+          "descricao": "Outros instrumentos e aparelhos para medicina, cirurgia e odontologia, excluídas seringas e agulhas, das posições 9018.31 e 9018.32 9018.39.99 9018.90.99",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "901831",
+            "901832",
+            "90183999",
+            "90189099"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90183111",
+            "90183119",
+            "90183190",
+            "90183211",
+            "90183212",
+            "90183213",
+            "90183219",
+            "90183220",
+            "90183999",
+            "90189099"
+          ],
+          "totais": {
+            "prefixos_lei": 4,
+            "ncms_8dig": 10,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90183999",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90183111",
+              "descricao": "De capacidade inferior ou igual a 2 cm<sup>3</sup>"
+            },
+            {
+              "ncm": "90183119",
+              "descricao": "Outras"
+            },
+            {
+              "ncm": "90183190",
+              "descricao": "Outras"
+            },
+            {
+              "ncm": "90183211",
+              "descricao": "Gengivais"
+            },
+            {
+              "ncm": "90183212",
+              "descricao": "De aço cromo-níquel, bisel trifacetado e diâmetro exterior igual ou superior a 1,6 mm, do tipo utilizado com bolsas de sangue"
+            },
+            {
+              "ncm": "90183213",
+              "descricao": "Agulhas ponta de lápis, do tipo utilizado em anestesia epidural ou raquidiana"
+            },
+            {
+              "ncm": "90183219",
+              "descricao": "Outras"
+            },
+            {
+              "ncm": "90183220",
+              "descricao": "Para suturas"
+            }
+          ]
+        },
+        {
+          "item": 69,
+          "descricao": "Mesas de operação e para exames, camas hospitalares e de uso clínico 9402.90",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "940290"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "94029010",
+            "94029020",
+            "94029090"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 3,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "940290",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "94029010",
+              "descricao": "Mesas de operação"
+            },
+            {
+              "ncm": "94029020",
+              "descricao": "Camas dotadas de mecanismos para usos clínicos"
+            },
+            {
+              "ncm": "94029090",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 70,
+          "descricao": "Fotocoagulador a laser 9018.20.10",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90182010"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90182010"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90182010",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90182010",
+              "descricao": "Para cirurgia, que operem por laser"
+            }
+          ]
+        },
+        {
+          "item": 71,
+          "descricao": "Bisturi elétrico 9018.90.21",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90189021"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90189021"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90189021",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90189021",
+              "descricao": "Elétricos"
+            }
+          ]
+        },
+        {
+          "item": 72,
+          "descricao": "Aparelho de anestesia com monitor multiparâmetros 9018.90.99",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90189099"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90189099"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90189099",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 73,
+          "descricao": "Autoclave 8419.81.10",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "84198110"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "84198110"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "84198110",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "84198110",
+              "descricao": "Autoclaves"
+            }
+          ]
+        },
+        {
+          "item": 74,
+          "descricao": "Retinógrafo 9018.50.90",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90185090"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90185090"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90185090",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90185090",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 75,
+          "descricao": "Meios de cultura 3821.00.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "38210000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "38210000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "38210000",
+              "descricao": "Meios de cultura preparados para o desenvolvimento e a manutenção de microrganismos (incluindo os vírus e os organismos similares) ou de células vegetais, humanas ou animais."
+            }
+          ]
+        },
+        {
+          "item": 76,
+          "descricao": "Termocicladores utilizados em diagnóstico e na pesquisa científica 8419.89.99",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "84198999"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "84198999"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "84198999",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "84198999",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 77,
+          "descricao": "Partes e peças de termocicladores 8419.90.40",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "84199040"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "84199040"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "84199040",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "84199040",
+              "descricao": "De aparelhos ou dispositivos das subposições 8419.81 ou 8419.89"
+            }
+          ]
+        },
+        {
+          "item": 78,
+          "descricao": "Pipetadores laboratoriais para diagnóstico e pesquisa científica 8479.89.12",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "84798912"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "84798912"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "84798912",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "84798912",
+              "descricao": "Distribuidores e doseadores de sólidos ou de líquidos"
+            }
+          ]
+        },
+        {
+          "item": 79,
+          "descricao": "Cromatógrafo de fase líquida 9027.20.12",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90272012"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90272012"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90272012",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90272012",
+              "descricao": "De fase líquida"
+            }
+          ]
+        },
+        {
+          "item": 80,
+          "descricao": "Sequenciadores automáticos de ADN mediante eletroforese capilar 9027.20.21",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90272021"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90272021"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90272021",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90272021",
+              "descricao": "Sequenciadores automáticos de ADN mediante eletroforese capilar"
+            }
+          ]
+        },
+        {
+          "item": 81,
+          "descricao": "Aparelhos de eletroforese para diagnóstico e pesquisa científica 9027.20.29",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90272029"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90272029"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90272029",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90272029",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 82,
+          "descricao": "Analisadores por espectrofotometria para diagnóstico e pesquisa científica 9027.30",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "902730"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90273011",
+            "90273019",
+            "90273020"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 3,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "902730",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90273011",
+              "descricao": "De emissão atômica"
+            },
+            {
+              "ncm": "90273019",
+              "descricao": "Outros"
+            },
+            {
+              "ncm": "90273020",
+              "descricao": "Espectrofotômetros"
+            }
+          ]
+        },
+        {
+          "item": 83,
+          "descricao": "Analisadores por fotometria para diagnóstico e pesquisa científica 9027.50.20",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90275020"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90275020"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90275020",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90275020",
+              "descricao": "Fotômetros"
+            }
+          ]
+        },
+        {
+          "item": 84,
+          "descricao": "Citômetro de fluxo 9027.50.50",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90275050"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90275050"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90275050",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90275050",
+              "descricao": "Citômetro de fluxo"
+            }
+          ]
+        },
+        {
+          "item": 85,
+          "descricao": "Analisadores por radiações ópticas para diagnóstico e pesquisa científica 9027.50.90",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90275090"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90275090"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90275090",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90275090",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 86,
+          "descricao": "Outros analisadores para diagnóstico e pesquisa científica 9027.89.99",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90278999"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90278999"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90278999",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90278999",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 87,
+          "descricao": "Espectrômetro de massa 9027.81.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90278100"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90278100"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90278100",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90278100",
+              "descricao": "-- Espectrômetros de massa"
+            }
+          ]
+        },
+        {
+          "item": 88,
+          "descricao": "Outros analisadores para diagnóstico 9027.89.99",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90278999"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90278999"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90278999",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 89,
+          "descricao": "Micrótomo 9027.90.10",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90279010"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90279010"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90279010",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90279010",
+              "descricao": "Micrótomos"
+            }
+          ]
+        },
+        {
+          "item": 90,
+          "descricao": "Partes e peças de equipamentos analisadores laboratoriais 9027.90.9",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "9027909"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90279091",
+            "90279093",
+            "90279099"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 3,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "9027909",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90279091",
+              "descricao": "De espectrômetros e espectrógrafos, de emissão atômica"
+            },
+            {
+              "ncm": "90279093",
+              "descricao": "De polarógrafos"
+            },
+            {
+              "ncm": "90279099",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 91,
+          "descricao": "Preservativo 4014.10.00",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "40141000"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "40141000"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "40141000",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "40141000",
+              "descricao": "- Preservativos"
+            }
+          ]
+        },
+        {
+          "item": 92,
+          "descricao": "Dispositivo intrauterino (DIU) 9018.90.99",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90189099"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90189099"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90189099",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 93,
+          "descricao": "Substância para conservação de órgãos e tecidos 3824.99.89",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "38249989"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "38249989"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "38249989",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 94,
+          "descricao": "Introdutor de punção para implante de eletrodo endocárdico 9021.90.91",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90219091"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90219091"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90219091",
+              "descricao": "De marca-passos cardíacos"
+            }
+          ]
+        },
+        {
+          "item": 95,
+          "descricao": "Enxerto tubular de politetrafluoretileno - PTFE (por cm2) 9021.90.99",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90219099"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90219099"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90219099",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90219099",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 96,
+          "descricao": "Enxerto arterial e venoso tubular inorgânico 9021.90.99",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90219099"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90219099"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90219099",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 97,
+          "descricao": "Botão para crânio 9021.90.99",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90219099"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90219099"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90219099",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 98,
+          "descricao": "Guia metálico para introdução de cateter duplo lumen 9018.39.29",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90183929"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90183929"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90183929",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90183929",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 99,
+          "descricao": "Dilatador para implante de cateter duplo lumen 9018.39.29",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90183929"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90183929"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90183929",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 100,
+          "descricao": "Guia de troca para angioplastia 9018.39.29",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90183929"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90183929"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90183929",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 101,
+          "descricao": "Introdutor para cateter com e sem válvula 9018.39.29",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90183929"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90183929"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90183929",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 102,
+          "descricao": "Kit cânula 9018.39.99 9018.39.91",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90183991",
+            "90183999"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90183991",
+            "90183999"
+          ],
+          "totais": {
+            "prefixos_lei": 2,
+            "ncms_8dig": 2,
+            "no_redutor_v2": 1
+          },
+          "cruzamento_redutor_v2": [
+            {
+              "prefixo": "90183991",
+              "redutor": "reducao_60",
+              "fator": 0.4,
+              "excluido": false
+            }
+          ],
+          "amostra_ncms": [
+            {
+              "ncm": "90183991",
+              "descricao": "Artigo para fístula arteriovenosa, composto de agulha, base de fixação tipo borboleta, tubo plástico com conector e obturador"
+            },
+            {
+              "ncm": "90183999",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 103,
+          "descricao": "Dreno para sucção 9018.39.29",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90183929"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90183929"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90183929",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 104,
+          "descricao": "Sistema de drenagem mediastinal 9018.39.29",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90183929"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90183929"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90183929",
+              "descricao": "Outros"
+            }
+          ]
+        },
+        {
+          "item": 105,
+          "descricao": "Conjunto descartável de balão intra-aórtico 9018.90.99",
+          "redutor": "reducao_60",
+          "fator": 0.4,
+          "rotulo": "−60%",
+          "artigo_efeito": "131",
+          "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado.",
+          "ncm_sh_lei": [
+            "90189099"
+          ],
+          "ncm_excluidos_lei": [],
+          "ncm_universo_expandidos": [
+            "90189099"
+          ],
+          "totais": {
+            "prefixos_lei": 1,
+            "ncms_8dig": 1,
+            "no_redutor_v2": 0
+          },
+          "cruzamento_redutor_v2": [],
+          "amostra_ncms": [
+            {
+              "ncm": "90189099",
+              "descricao": "Outros"
+            }
+          ]
+        }
+      ],
+      "totais": {
+        "itens_lei": 105,
+        "ncms_8dig_unicos": 103,
+        "prefixos_redutor_v2": 70
+      }
+    }
+  ],
+  "totais_artigo": {
+    "prefixos_no_redutor_v2_tag": 99,
+    "ncms_8dig_unicos": 103,
+    "anexos": [
+      {
+        "anexo": "IV",
+        "itens": 105,
+        "ncms": 103
+      }
+    ]
+  },
+  "metadata": {
+    "tipo": "PRODUTO_NCM_LISTA_LEGAL",
+    "tema": "Dispositivos médicos — Anexo IV (redução de 60%)",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "ultima_auditoria": "2026-08-19",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "origem_migracao": "Envelope auditável aplicado sobre extração determinística preexistente; itens e cruzamentos preservados."
+  },
+  "regra_tributaria": {
+    "tipo": "reducao",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "objeto": "Dispositivos médicos — Anexo IV (redução de 60%)",
+    "condicoes": [
+      {
+        "anexo": "IV",
+        "artigo_efeito": "131",
+        "condicao": "Anvisa (art.131 §1º) — dispositivo regularizado."
+      }
+    ],
+    "regra_operacional": {
+      "entra": "NCM Anexo IV + Anvisa → 0,4 (131).",
+      "duvida": "Sem prova Anvisa / prefixo residual → dúvida.",
+      "excluido": "Acessibilidade 132; fora dos anexos.",
+      "prioridade": "Zero 144 vence 131 quando condição 144 provada."
+    }
+  },
+  "base_normativa": {
+    "principal": {
+      "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+      "caput": "Art. 131 — redução de 60% sobre dispositivos médicos do Anexo IV (NCM/SH), regularizados na Anvisa.",
+      "paragrafos": [
+        {
+          "id": "§1º",
+          "texto": "Somente dispositivos do Anexo IV regularizados perante a Anvisa."
+        },
+        {
+          "id": "§2º",
+          "texto": "Revisão conjunta a cada 120 dias (inclusão de dispositivos novos)."
+        }
+      ],
+      "artigos_relacionados": [
+        {
+          "artigo": "144",
+          "papel": "Zero Anexo XII (+ IV se comprador público/CEBAS)."
+        },
+        {
+          "artigo": "132",
+          "papel": "Acessibilidade = outro artigo."
+        }
+      ]
+    },
+    "fontes_oficiais": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    ],
+    "data_consulta": "2026-08-19",
+    "correlacionada": [
+      {
+        "artigo": "144",
+        "papel": "Zero Anexo XII (+ IV se comprador público/CEBAS)."
+      },
+      {
+        "artigo": "132",
+        "papel": "Acessibilidade = outro artigo."
+      }
+    ],
+    "anexos": [
+      "IV"
+    ]
+  },
+  "pdf": {
+    "resumo_cliente": "Dispositivos médicos — Anexo IV (−60% art.131); XII zero = art.144",
+    "mostrar": [
+      "artigo e percentual",
+      "produto/NCM e descrição",
+      "anexo legal",
+      "condições e documentos de confirmação"
+    ],
+    "alerta": "NCM é evidência do produto; descrição, destinação, regularização e demais gates legais devem ser confirmados."
+  },
+  "auditoria": {
+    "status": "extracao_deterministica_preservada_aguarda_auditoria_humana",
+    "data_consulta_fontes": "2026-08-19",
+    "fontes_oficiais": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    ],
+    "limites": [
+      "Expansão de prefixo para NCM de 8 dígitos deve ser amostrada.",
+      "A presença do NCM não substitui gates de destinação, registro ou adquirente."
+    ]
+  },
+  "pendencias": [
+    {
+      "id": "legado_1",
+      "status": "pendente",
+      "descricao": "Validar amostra de itens × TXT do anexo."
+    },
+    {
+      "id": "legado_2",
+      "status": "pendente",
+      "descricao": "Ainda NÃO plugado no motor / catálogo / PDF."
+    }
+  ]
+}

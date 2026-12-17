@@ -1,0 +1,105 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "103",
+  "metadata": {
+    "bloco_normativo": "aduaneiro_capital",
+    "tema": "Exportação, regimes aduaneiros e bens de capital",
+    "papel": "complementar_gate",
+    "camada": "excepcional",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "aliquota_zero_transporte_zpe",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Zera IBS/CBS do transporte de bens destinados à ZPE e dos bens exportados a partir dela.",
+    "producao_efeitos": "Observar o cronograma constitucional e legal do IBS/CBS e os marcos específicos expressos no artigo; não há data autônoma inferida neste arquivo.",
+    "efeito_credito": "Na alíquota zero, o adquirente não se credita da operação (art. 49) e o fornecedor mantém os créditos das operações anteriores (art. 52)."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "103",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 103.\nFicam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre os\nserviços de transporte:\nI - dos bens\nde que tratam os arts. 99 e 100 desta Lei Complementar, até as zonas de\nprocessamento de exportação; e\nII - dos bens\nexportados a partir das zonas de processamento de exportação."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "artigo": "99",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Vincular o transporte aos bens dos arts. 99/100 ou à exportação originada na ZPE."
+    ],
+    "duvida": [
+      "Comprovar origem, destino, bem transportado e exportação."
+    ],
+    "excluido": [
+      "Aplicação automática por CNAE, NCM, NBS, descrição genérica ou analogia sem confirmação da operação e dos requisitos legais."
+    ],
+    "gates": [
+      "Comprovar origem, destino, bem transportado e exportação."
+    ],
+    "estado": "auditado_com_duvidas_deliberadas"
+  },
+  "pdf": {
+    "resumo_curto": "Zera IBS/CBS do transporte de bens destinados à ZPE e dos bens exportados a partir dela.",
+    "explicacao_cliente": "Zera IBS/CBS do transporte de bens destinados à ZPE e dos bens exportados a partir dela. A aplicação depende da operação real, dos documentos e dos requisitos expressos na lei.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e descrição completa da operação.",
+      "Comprovar origem, destino, bem transportado e exportação."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada localmente.",
+      "LC 227/2026 e fontes oficiais indicadas no arquivo."
+    ],
+    "decisoes": [
+      "Vincular o transporte aos bens dos arts. 99/100 ou à exportação originada na ZPE."
+    ],
+    "ultima_revisao": "2026-08-19",
+    "status": "auditado_com_duvidas_deliberadas",
+    "certeza": {
+      "texto_normativo": "conferido",
+      "aplicacao_automatica": "bloqueada",
+      "aplicacao_empresa": "depende_da_operacao_documentos_competencia_e_regulamentacao"
+    }
+  },
+  "pendencias": [
+    "Confirmar atos, listas, habilitações e documentação vigentes na competência quando exigidos.",
+    "Integração ao motor bloqueada; nenhum código, alíquota ou enquadramento foi inferido."
+  ]
+}

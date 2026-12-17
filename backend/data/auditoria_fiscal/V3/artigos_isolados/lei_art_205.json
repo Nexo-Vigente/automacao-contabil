@@ -1,0 +1,89 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.1-auditado",
+  "artigo": "205",
+  "metadata": {
+    "bloco_normativo": "servicos_financeiros",
+    "tema": "Regime específico de serviços financeiros",
+    "papel": "direito_credito",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "direito_credito",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Adquirente no regime regular pode apropriar crédito sobre administração de consórcio com base no IBS/CBS pago pelo fornecedor. Pagamento do tributo pelo fornecedor e vínculo com o serviço são gates."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "205",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 205. O\ncontribuinte do IBS e da CBS no regime regular que adquirir serviços de\nadministração de consórcio poderá apropriar créditos do IBS e da CBS com\nbase nos valores pagos pelo fornecedor sobre esses serviços."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "O contribuinte do IBS e da CBS no regime regular que adquirir serviços de administração de consórcio poderá apropriar créditos do IBS e da CBS com base nos valores pagos pelo fornecedor sobre esses serviços."
+    ],
+    "duvida": [
+      "Comprovar IBS/CBS pago pelo fornecedor."
+    ],
+    "excluido": [],
+    "gates": [
+      "Comprovar IBS/CBS pago pelo fornecedor."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Adquirente no regime regular pode apropriar crédito sobre administração de consórcio com base no IBS/CBS pago pelo fornecedor.",
+    "explicacao_cliente": "Art. 205: Adquirente no regime regular pode apropriar crédito sobre administração de consórcio com base no IBS/CBS pago pelo fornecedor. Pagamento do tributo pelo fornecedor e vínculo com o serviço são gates. A aplicação depende da confirmação dos documentos e gates indicados.",
+    "documentos_para_confirmar": [
+      "Comprovar IBS/CBS pago pelo fornecedor."
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada localmente, confrontada com alterações da LC 227/2026.",
+      "Fontes oficiais do Planalto em base_normativa, consultadas em 2026-08-19."
+    ],
+    "decisoes": [
+      "Adquirente no regime regular pode apropriar crédito sobre administração de consórcio com base no IBS/CBS pago pelo fornecedor.",
+      "Pagamento do tributo pelo fornecedor e vínculo com o serviço são gates."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Comprovar IBS/CBS pago pelo fornecedor.",
+    "Manter fora do motor até revisão humana e autorização expressa."
+  ]
+}

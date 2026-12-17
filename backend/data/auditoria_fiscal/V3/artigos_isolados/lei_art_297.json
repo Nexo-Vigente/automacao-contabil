@@ -1,0 +1,119 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "297",
+  "metadata": {
+    "bloco_normativo": "missoes_tratados",
+    "tema": "Tratados e missões diplomáticas",
+    "papel": "ancora",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "regime_especifico_tratados_missoes",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Submete ao regime específico as operações alcançadas por tratado ou convenção internacional internalizado, inclusive missões, consulados, organismos e funcionários acreditados."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "297",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 297.\nAs operações com bens e com serviços alcançadas por tratado ou\nconvenção internacional celebrados pela União e referendados pelo\nCongresso Nacional, nos termos do\ninciso VIII do art. 84 da Constituição\nFederal, inclusive referentes a missões diplomáticas, repartições\nconsulares, representações de organismos internacionais e respectivos\nfuncionários acreditados, ficam sujeitas a regime específico de\nincidência do IBS e da CBS, de acordo com o disposto neste Capítulo."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "84",
+        "origem": "remissao_expressa_no_texto"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra cumulativamente os requisitos materiais do art. 297."
+    ],
+    "duvida": [
+      "Operação sem prova documental suficiente, conflito entre regimes ou dependência de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo material ou que descumpra gate expresso do art. 297."
+    ],
+    "gates": [
+      "O tratado ou convenção deve ter sido celebrado pela União e referendado pelo Congresso Nacional.",
+      "Confirmar que a operação e o beneficiário estão efetivamente alcançados pelo instrumento internacional.",
+      "Para missões, representações e funcionários, confirmar acreditação e escopo do benefício."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Submete ao regime específico as operações alcançadas por tratado ou convenção internacional internalizado, inclusive missões, consulados, organismos e funcionários acreditados.",
+    "explicacao_cliente": "Submete ao regime específico as operações alcançadas por tratado ou convenção internacional internalizado, inclusive missões, consulados, organismos e funcionários acreditados. A aplicação exige validar os requisitos e documentos do caso concreto.",
+    "documentos_para_confirmar": [],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e sanções"
+    ],
+    "decisoes": [
+      "Não existe alíquota geral autônoma neste artigo; o tratamento deriva do instrumento internacional e dos arts. 298 e 299.",
+      "A condição pessoal do beneficiário e o objeto da operação são gates, não inferências por CNAE/NBS/NCM."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Identificar o tratado internalizado e a documentação de acreditação aplicável à operação.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Submete a regime específico as operações alcançadas por tratado ou convenção internacional internalizados.",
+    "papel_no_bloco": "abre e delimita o tratamento do bloco",
+    "condicoes_e_gates": [
+      "O tratado ou convenção deve ter sido celebrado pela União e referendado pelo Congresso Nacional.",
+      "Confirmar que a operação e o beneficiário estão efetivamente alcançados pelo instrumento internacional.",
+      "Para missões, representações e funcionários, confirmar acreditação e escopo do benefício."
+    ],
+    "remissoes_expressas": [
+      "84"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

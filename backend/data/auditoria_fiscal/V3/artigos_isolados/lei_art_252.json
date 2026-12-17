@@ -1,0 +1,139 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "252",
+  "metadata": {
+    "bloco_normativo": "imoveis",
+    "tema": "Operações com bens imóveis",
+    "papel": "ancora",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "escopo_incidencia_imobiliaria",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Regra auditada contra a redação compilada da LC 214/2025, com alterações da LC 227/2026. Aplicação depende dos gates documentais e regulamentares expressos."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "252",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 252. O\nIBS e a CBS incidem, nos termos deste Capítulo, sobre as seguintes\noperações com bens imóveis:\nI -\nalienação, inclusive decorrente de incorporação imobiliária e de\nparcelamento de solo;\nII - cessão e\nato translativo ou constitutivo onerosos de direitos reais;\nIII -\nlocação, cessão onerosa e arrendamento;\nIV - serviços\nde administração e intermediação; e\nV - serviços\nde construção civil.\n§ 1º\nSujeitam-se à tributação pelo IBS e pela CBS pelas mesmas regras da\nlocação, cessão onerosa e arrendamento de bens imóveis:\nI - a\nservidão, a cessão de uso ou de espaço;\nII - a\npermissão de uso, o direito de passagem; e\nIII -\n(VETADO).\n§ 2º O IBS e\na CBS não incidem nas seguintes hipóteses:\nI - nas\noperações de permuta de bens imóveis, exceto sobre a torna, que será\ntributada nos termos deste Capítulo;\nI - nas operações de permuta entre bens imóveis, exceto sobre a\ntorna, que será tributada nos termos deste Capítulo;\n(Redação dada pela Lei Complementar nº\n227, de 2026)\nII - na\nconstituição ou transmissão de direitos reais de garantia; e\nIII - nas\noperações previstas neste artigo, quando realizadas por organizações\ngestoras de fundo patrimonial, constituídas nos termos da\nLei nº 13.800,\nde 4 de janeiro de 2019, para fins de investimento do fundo patrimonial.\n§ 3º Na\nhipótese de que trata o inciso I do § 2º deste artigo, o valor permutado\nnão será considerado no valor da operação para o cálculo do redutor de\najuste de que trata o art. 258 desta Lei Complementar.\n§ 4º Para\nfins do disposto neste Capítulo, as operações com bens imóveis de que\ntrata o inciso III do § 2º deste artigo, não são consideradas operações\nde contribuinte sujeito ao regime regular do IBS e da CBS.\n§ 5º Nas\npermutas de imóveis realizadas entre contribuintes do regime regular do\nIBS e da CBS:\n§ 5º Nas permutas entre bens imóveis realizadas entre contribuintes\ndo regime regular do IBS e da CBS:\n(Redação dada pela Lei Complementar nº\n227, de 2026)\nI - fica\nmantido o valor do redutor de ajuste do imóvel dado em permuta, que\npoderá ser utilizado em operações futuras com o imóvel recebido em\npermuta; e\nII - no caso\nde permuta para entrega de unidades a construir, o redutor de ajuste\nserá aplicado proporcionalmente à operação de cada permutante,\ntomando-se por base a fração ideal das unidades permutadas.\n§ 5º-A. Nas permutas entre imóveis realizadas entre contribuinte do\nregime regular do IBS e da CBS e não contribuinte do regime regular:\n(Incluído pela Lei Complementar nº\n227, de 2026)\nI - não será constituído redutor de ajuste para o imóvel recebido em\npermuta pelo não contribuinte do regime regular; e\n(Incluído pela Lei Complementar nº\n227, de 2026)\nII - o valor do redutor de ajuste do imóvel recebido em permuta pelo\ncontribuinte do regime regular corresponderá:\n(Incluído pela Lei Complementar nº\n227, de 2026)\na) se não houver torna, ao valor do redutor de ajuste do imóvel por\nele dado em permuta;\n(Incluída pela Lei Complementar nº\n227, de 2026)\nb) se houver pagamento de torna por parte do contribuinte do regime\nregular, ao valor do redutor do ajuste do imóvel por ele dado em\npermuta, acrescido do valor da torna; e\n(Incluída pela Lei Complementar nº\n227, de 2026)\nc) se houver pagamento de torna por parte do não contribuinte do\nregime regular, ao valor do redutor de ajuste do imóvel dado em\npermuta pelo contribuinte do regime regular, com a dedução do valor\nda torna, não podendo o valor do redutor de ajuste ser negativo.\n(Incluída pela Lei Complementar nº\n227, de 2026)\n§ 6º O\ndisposto no inciso I do § 2º e § 5º deste artigo também se aplica às\noperações quitadas de compra e venda de imóvel seguidas de confissão de\ndívida e promessa de dação, em pagamento, de unidade imobiliária\nconstruída ou a construir, desde que a alienação do imóvel e o\ncompromisso de dação em pagamento sejam levados a efeito na mesma data,\nmediante instrumento público.\n§ 7º\nAplica-se o disposto no § 4º do art. 57 desta Lei Complementar às\noperações de alienação, locação, cessão onerosa e arrendamento de bem\nimóvel de propriedade de pessoa física sujeita ao regime regular do IBS\ne da CBS que não estejam relacionadas ao desenvolvimento de sua\natividade econômica.\n§ 8º O\ndisposto no § 6º deste artigo não se aplica caso a quantidade e o valor\ndas operações com os imóveis nele referidos caracterizem atividade\neconômica do contribuinte, nos termos dos §§ 1º e 2º do art. 251.\n§ 8º O disposto no § 7º deste artigo não se aplica caso a quantidade\ne o valor das operações com os imóveis nele referidos caracterizem\natividade econômica do contribuinte, nos termos dos §§ 1º e 2º do\nart. 251.\n(Redação dada pela Lei Complementar nº\n227, de 2026)\n§ 9º Na\nalienação de imóveis que tenham sido objeto de garantia constituída em\nfavor de credor sujeito ao regime específico deste Capítulo, cuja\npropriedade tenha sido por ele consolidada ou a ele transmitida em\npagamento ou amortização da dívida, deverá ser observado o disposto no\nart. 200 desta Lei Complementar."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "258",
+        "origem": "remissao_expressa_no_texto"
+      },
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "57",
+        "origem": "remissao_expressa_no_texto"
+      },
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "251",
+        "origem": "remissao_expressa_no_texto"
+      },
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "200",
+        "origem": "remissao_expressa_no_texto"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "Classificar a operação real entre alienação/incorporação/parcelamento, direito real oneroso, locação/cessão/arrendamento, administração/intermediação ou construção civil.",
+      "Permuta entre imóveis: não incidência, exceto sobre a torna; preservar e transportar o redutor de ajuste conforme a composição e os sujeitos.",
+      "Direito real de garantia e operação de fundo patrimonial legalmente qualificado: não incidência nas hipóteses expressas.",
+      "Consolidação/transmissão de imóvel em garantia para credor do regime específico exige o tratamento do art. 200."
+    ],
+    "estado": "auditado_com_duvidas_deliberadas"
+  },
+  "pdf": {
+    "resumo_curto": "Disciplina a base e os redutores próprios das operações com bens imóveis.",
+    "explicacao_cliente": "Disciplina a base e os redutores próprios das operações com bens imóveis. A aplicação depende da leitura conjunta das condições e remissões expressas, com validação do contador responsável.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e memória de cálculo da operação",
+      "Contrato, matrícula e histórico de aquisição do imóvel"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "Texto compilado local preservado integralmente",
+      "Resumo, gates e remissões derivados do próprio artigo",
+      "LC 214/2025 compilada com alterações da LC 227/2026",
+      "Fontes oficiais do Planalto registradas na base normativa"
+    ],
+    "decisoes": [
+      "O artigo delimita incidência e não incidência; a redução de alíquota vem do art. 261.",
+      "Permuta não zera a torna e não autoriza perder, duplicar ou tornar negativo o redutor de ajuste.",
+      "CNAE/NBS/cClassTrib são evidências; contrato, escritura e natureza econômica confirmam a hipótese."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Regulamentação operacional da transferência/alocação do redutor nas permutas.",
+    "Validação documental das 45 dúvidas de construção já preservadas no catálogo canônico.",
+    "Integração ao motor bloqueada até deliberação."
+  ],
+  "leitura_operacional": {
+    "objeto": "Disciplina a base e os redutores próprios das operações com bens imóveis.",
+    "papel_no_bloco": "abre e delimita o tratamento do bloco",
+    "condicoes_e_gates": [
+      "Classificar a operação real entre alienação/incorporação/parcelamento, direito real oneroso, locação/cessão/arrendamento, administração/intermediação ou construção civil.",
+      "Permuta entre imóveis: não incidência, exceto sobre a torna; preservar e transportar o redutor de ajuste conforme a composição e os sujeitos.",
+      "Direito real de garantia e operação de fundo patrimonial legalmente qualificado: não incidência nas hipóteses expressas.",
+      "Consolidação/transmissão de imóvel em garantia para credor do regime específico exige o tratamento do art. 200."
+    ],
+    "remissoes_expressas": [
+      "258",
+      "57",
+      "251",
+      "200"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

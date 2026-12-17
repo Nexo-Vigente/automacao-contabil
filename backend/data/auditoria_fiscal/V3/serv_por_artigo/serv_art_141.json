@@ -1,0 +1,119 @@
+{
+  "schema": "serv_art_v1",
+  "versao": "1.0.0-pre-auditoria",
+  "artigo": "141",
+  "metadata": {
+    "tipo": "SERVICO_ISOLADO_LEI",
+    "tema": "Atividades desportivas",
+    "status_auditoria": "auditado",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "fonte_metodo": "LC 214/2025 compilada local + fontes oficiais registradas; sem inferência CNAE"
+  },
+  "regra_tributaria": {
+    "tipo": "reducao_aliquota_servico_nbs_e_entidade",
+    "rotulo": "redução de 60%",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "condicoes": [
+      "Educação desportiva deve estar classificada no código NBS expresso.",
+      "Gestão e exploração do desporto exige associação ou clube esportivo filiado ao órgão estadual ou federal responsável pela coordenação dos desportos.",
+      "Na hipótese do inciso II, o tratamento acompanha as operações enumeradas, inclusive ingressos, programas de sócio-torcedor, direitos desportivos e transferências de atletas, desde que praticadas pela entidade elegível."
+    ],
+    "excecoes": [
+      "Educação desportiva fora da classificação NBS expressa.",
+      "Entidade desportiva sem filiação exigida para a hipótese do inciso II."
+    ],
+    "regra_operacional": "NBS, descrição ou grupo são evidência de escopo, nunca concessão automática; validar operação, destinatário, prestador e documentação."
+  },
+  "base_normativa": {
+    "principal": [
+      {
+        "norma": "LC 214/2025, compilada com alterações posteriores",
+        "artigo": "141",
+        "texto": "Art. 141.\nFicam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da\nCBS incidentes sobre as seguintes operações relacionadas a atividades\ndesportivas:\nI -\nfornecimento de serviço de educação desportiva, classificado no código\n1.2205.12.00 da NBS;\nII - gestão e\nexploração do desporto por associações e clubes esportivos filiados ao\nórgão estadual ou federal responsável pela coordenação dos desportos,\ninclusive por meio de venda de ingressos para eventos desportivos,\nfornecimento oneroso ou não de bens e serviços, inclusive ingressos, por\nmeio de programas de sócio-torcedor, cessão dos direitos desportivos dos\natletas e transferência de atletas para outra entidade desportiva ou seu\nretorno à atividade em outra entidade desportiva.\nSeção XIV\nDa Soberania e da Segurança Nacional, da Segurança da Informação e da\nSegurança Cibernética",
+        "fonte": "backend/data/base_legal/federal/LC_214_2025.txt",
+        "fontes_oficiais": [
+          "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+          "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+        ]
+      }
+    ],
+    "correlacionada": [],
+    "anexos": [
+      {
+        "anexo": null,
+        "tipo_classificacao": "NBS",
+        "itens": [
+          {
+            "codigo": "1.2205.12.00",
+            "descricao": "Serviço de educação desportiva",
+            "status": "expresso_artigo"
+          }
+        ]
+      }
+    ]
+  },
+  "mapa_operacional": {
+    "modelo": "lei_operacao_primeiro",
+    "entra": [
+      "Operação que satisfaça cumulativamente os gates do art. 141."
+    ],
+    "duvida": [
+      "Descrição fiscal genérica, classificação incompleta, ausência de prova do destinatário/prestador ou conflito entre regimes."
+    ],
+    "excluido": [
+      "Educação desportiva fora da classificação NBS expressa.",
+      "Entidade desportiva sem filiação exigida para a hipótese do inciso II."
+    ],
+    "gates": [
+      "Educação desportiva deve estar classificada no código NBS expresso.",
+      "Gestão e exploração do desporto exige associação ou clube filiado ao órgão estadual ou federal responsável."
+    ],
+    "prioridade": "Operação e lei prevalecem; NBS é prova de escopo; CNAE não foi inferido."
+  },
+  "codigos_expressos": {
+    "nbs": [
+      {
+        "codigo": "1.2205.12.00",
+        "descricao": "Serviço de educação desportiva",
+        "status": "expresso_artigo"
+      }
+    ],
+    "cnae": []
+  },
+  "pdf": {
+    "resumo_curto": "Atividades desportivas",
+    "explicacao_cliente": "O art. 141 reduz em 60% as alíquotas de IBS e CBS em duas hipóteses distintas: educação desportiva classificada na NBS 1.2205.12.00; e operações de gestão e exploração do desporto realizadas por associação ou clube esportivo com a filiação exigida.",
+    "documentos_para_confirmar": [
+      "Nota fiscal e descrição do serviço.",
+      "Contrato e identificação de prestador e adquirente.",
+      "NBS 1.2205.12.00, quando se tratar de educação desportiva.",
+      "Estatuto, cadastro e prova atual de filiação ao órgão estadual ou federal competente, quando se tratar do inciso II.",
+      "Contrato, ingresso, programa de sócio-torcedor ou instrumento de cessão/transferência que identifique a operação."
+    ],
+    "disclaimer": "Material tecnológico e informativo; a aplicação deve ser validada pelo contador responsável com base na operação e na legislação vigente."
+  },
+  "teses": [],
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material por artigo"],
+    "evidencias": [
+      "backend/data/base_legal/federal/LC_214_2025.txt"
+    ],
+    "decisoes": [
+      "Confirmado redutor de 60% (fator 0,4) para IBS e CBS.",
+      "O inciso I possui código NBS literal 1.2205.12.00 e não autoriza expansão por CNAE.",
+      "O inciso II não contém código fiscal: a elegibilidade decorre da natureza da associação ou clube, da filiação exigida e da operação desportiva descrita.",
+      "Fornecimento oneroso ou não pode estar abrangido no inciso II; a ausência de preço não elimina por si só o gate da operação."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Não criar ponte CNAE para o inciso II sem fonte oficial e auditoria específica.",
+    "Manter desligado do motor até deliberação."
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "413",
+  "metadata": {
+    "bloco_normativo": "imposto_seletivo",
+    "tema": "Imposto Seletivo — exceções relevantes",
+    "papel": "ancora",
+    "camada": "imposto_seletivo",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19", "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "nao_incidencia_imposto_seletivo",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IS"
+    ],
+    "observacao": "Não incidência de IS sobre energia elétrica, telecomunicações e bens/serviços com alíquota reduzida nos termos do § 1º do art. 9º da EC 132/2023. O inciso I permanece vetado."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "413",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 413. O\nImposto Seletivo não incide sobre:\nI - (VETADO);\nII - as\noperações com energia elétrica e com telecomunicações; e\nIII - os bens\ne serviços cujas alíquotas sejam reduzidas nos termos do\n§ 1º do art. 9º\nda Emenda Constitucional nº 132, de 20 de dezembro de 2023.\nCAPÍTULO III\nDA BASE DE CÁLCULO"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "artigo": "9",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Operações com energia elétrica ou telecomunicações.", "Bens e serviços cuja redução de alíquota esteja amparada pelo § 1º do art. 9º da EC 132/2023."],
+    "duvida": ["O enquadramento do inciso III depende da comprovação do benefício constitucional aplicável ao bem ou serviço concreto."],
+    "excluido": ["Itens sujeitos ao IS que não se enquadrem nos incisos II e III; o inciso I vetado não produz hipótese autônoma."],
+    "gates": ["Confirmar a natureza da operação.", "No inciso III, demonstrar o enquadramento exato no § 1º do art. 9º da EC 132/2023; CNAE/NCM/NBS isolado não basta."],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Afasta o Imposto Seletivo de energia elétrica, telecomunicações e hipóteses constitucionalmente reduzidas.",
+    "explicacao_cliente": "A não incidência é exclusiva do Imposto Seletivo e depende da operação real. Para bens e serviços reduzidos, é necessário comprovar o enquadramento constitucional específico.",
+    "documentos_para_confirmar": ["Documento fiscal e descrição da operação", "Fundamento da redução do § 1º do art. 9º da EC 132/2023, quando aplicável", "Classificação fiscal apenas como evidência auxiliar"],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material artigo a artigo"],
+    "evidencias": [
+      {
+        "tipo": "texto_legal_local_versionado",
+        "artigo": "413",
+        "total_ocorrencias": 1
+      }
+    ],
+    "decisoes": ["Distinguir não incidência de IS de alíquota zero ou redução de IBS/CBS.", "Não preencher o inciso vetado.", "Não criar lista de códigos sem fonte legal oficial específica."],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Validar o enquadramento constitucional do inciso III no caso concreto.",
+    "Manter desligado do motor até teste e deliberação."
+  ],
+  "leitura_operacional": {"objeto":"Hipóteses de não incidência do Imposto Seletivo.","papel_no_bloco":"exclusão material de incidência","condicoes_e_gates":["Energia elétrica ou telecomunicações; ou benefício do § 1º do art. 9º da EC 132/2023 comprovado."],"remissoes_expressas":["EC 132/2023, art. 9º, § 1º"],"efeito_sobre_creditos":{"expresso":false,"nota":"O artigo não disciplina créditos de IBS, CBS ou IS."},"producao_de_efeitos":{"expressa":false,"nota":"Confirmar o cronograma constitucional do IS antes da automação."}}
+}

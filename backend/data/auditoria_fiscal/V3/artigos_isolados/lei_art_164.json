@@ -1,0 +1,98 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "164",
+  "metadata": {
+    "bloco_normativo": "creditos_presumidos",
+    "tema": "Não contribuintes e créditos presumidos",
+    "papel": "ancora",
+    "camada": "credito_presumido",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "nao_contribuinte_por_receita",
+    "reducao_percentual": null,
+    "fator": null,
+    "objeto": "Condição de não contribuinte do produtor rural abaixo do limite anual e do produtor rural integrado.",
+    "efeito_credito": "fundamenta_credito_presumido_do_adquirente_no_art_168",
+    "producao_efeitos": "A partir de 1º de janeiro de 2026, conforme art. 544, VI.",
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Não contribuinte: produtor rural PF/PJ com receita inferior ao limite anual atualizado ou produtor rural integrado; excesso, início, cooperativas e participações seguem os §§ 2º a 6º."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "164",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 164.\nO produtor rural pessoa física ou jurídica que auferir receita\ninferior a R$ 3.600.000,00 (três milhões e seiscentos mil reais) no\nano-calendário e o produtor rural integrado não serão considerados\ncontribuintes do IBS e da CBS.\n§ 1º\nConsidera-se produtor rural integrado o produtor agrossilvipastoril,\npessoa física ou jurídica, que, individualmente ou de forma associativa,\ncom ou sem a cooperação laboral de empregados, vincula-se ao integrador\npor meio de contrato de integração vertical, recebendo bens ou serviços\npara a produção e para o fornecimento de matéria-prima, bens\nintermediários ou bens de consumo final.\n§ 2º Caso\ndurante o ano-calendário o produtor rural exceda o limite de receita\nanual previsto no caput deste artigo, passará a ser\ncontribuinte a partir do segundo mês subsequente à ocorrência do\nexcesso.\n§ 3º Os\nefeitos previstos no § 2º dar-se-ão no ano-calendário subsequente caso o\nexcesso verificado em relação à receita anual não seja superior a 20%\n(vinte por cento) do limite de que trata o caput deste\nartigo.\n§ 4º No caso\nde início de atividade, o limite a que se refere o caput\ndeste artigo será proporcional ao número de meses em que o produtor\nhouver exercido atividade, consideradas as frações de meses como um mês\ninteiro.\n§ 5º Para\nfins do disposto no caput, considera-se pessoa jurídica\ninclusive a associação ou cooperativa de produtores rurais:\nI - cuja\nreceita seja inferior a R$ 3.600.000,00 (três milhões e seiscentos mil\nreais) no ano-calendário; e\nII - seja\nintegrada exclusivamente por produtores rurais pessoas físicas cuja\nreceita seja inferior a R$ 3.600.000,00 (três milhões e seiscentos mil\nreais) no ano-calendário.\n§ 6º Caso o\nprodutor rural, pessoa física ou jurídica, tenha participação societária\nem outra pessoa jurídica que desenvolva atividade agropecuária, o limite\nprevisto no caput deste artigo será verificado em relação\nà soma das receitas auferidas no ano-calendário por todas essas pessoas."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Produtor rural com receita anual inferior a R$ 3.600.000,00.",
+      "Produtor rural integrado definido no § 1º."
+    ],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "Apurar receita anual e excesso conforme os §§ 2º e seguintes.",
+      "Confirmar contrato de integração vertical para produtor integrado.",
+      "Considerar atualização anual do limite pelo art. 167."
+    ],
+    "estado": "auditado_com_gates_de_receita_e_vinculo"
+  },
+  "pdf": {
+    "resumo_curto": "Afasta a condição de contribuinte do produtor rural abaixo do limite anual e do produtor integrado.",
+    "explicacao_cliente": "A condição depende da receita agregada, do momento do excesso e, para integrado, do contrato de integração vertical; o CNAE rural sozinho não decide.",
+    "documentos_para_confirmar": [
+      "Receitas do ano-calendário e de pessoas jurídicas agropecuárias participadas",
+      "Contrato de integração vertical",
+      "Data de início da atividade",
+      "Composição de associação ou cooperativa, quando aplicável"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada, art. 164",
+      "LC 227/2026, conferência das alterações"
+    ],
+    "decisoes": [
+      "Limite-base legal de R$ 3.600.000,00, atualizado pelo IPCA conforme art. 167",
+      "Excesso superior a 20% torna contribuinte no segundo mês subsequente; excesso de até 20% produz efeito no ano seguinte",
+      "No início, limite proporcional por meses, contando fração como mês inteiro",
+      "Receitas de participações agropecuárias são somadas"
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Obter o limite atualizado do ano e consolidar receitas e vínculos do produtor.",
+    "Integração ao motor bloqueada até autorização expressa."
+  ]
+}

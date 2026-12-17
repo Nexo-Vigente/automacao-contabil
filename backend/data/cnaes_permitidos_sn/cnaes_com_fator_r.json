@@ -1,0 +1,1769 @@
+{
+  "fonte": "Resolução CGSN nº 140/2018 - CNAEs com Fator R",
+  "atualizado_em": "2026-08-04",
+  "descricao": "CNAEs que aplicam Fator R: se (Folha/Receita) >= 28% usa anexo_fator_r, senão usa anexo padrão",
+  "regra": "Fator R = (Folha de Salários últimos 12 meses) / (Receita Bruta últimos 12 meses)",
+  "itens": [
+    {
+      "codigo_cnae": "8630501",
+      "descricao": "Atividade médica ambulatorial com recursos para realização de procedimentos cirúrgicos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8630502",
+      "descricao": "Atividade médica ambulatorial com recursos para realização de exames complementares",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8630503",
+      "descricao": "Atividade médica ambulatorial restrita a consultas",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8630504",
+      "descricao": "Atividade odontológica",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8630506",
+      "descricao": "Serviços de vacinação e imunização humana",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8630507",
+      "descricao": "Atividades de reprodução humana assistida",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8630599",
+      "descricao": "Atividades de atenção ambulatorial não especificadas anteriormente",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8650001",
+      "descricao": "Atividades de enfermagem",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8650002",
+      "descricao": "Atividades de profissionais da nutrição",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8650003",
+      "descricao": "Atividades de psicologia e psicanálise",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8650004",
+      "descricao": "Atividades de fisioterapia",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8650005",
+      "descricao": "Atividades de terapia ocupacional",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8650006",
+      "descricao": "Atividades de fonoaudiologia",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8650007",
+      "descricao": "Atividades de terapia de nutrição enteral e parenteral",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8650099",
+      "descricao": "Atividades de profissionais da área de saúde não especificadas anteriormente",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8690901",
+      "descricao": "Atividades de práticas integrativas e complementares em saúde humana",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8690903",
+      "descricao": "Atividades de acupuntura",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8690904",
+      "descricao": "Atividades de podologia",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "6911701",
+      "descricao": "Serviços advocatícios",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7111100",
+      "descricao": "Serviços de arquitetura",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7112000",
+      "descricao": "Serviços de engenharia",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7119701",
+      "descricao": "Serviços de cartografia, topografia e geodésia",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7119702",
+      "descricao": "Atividades de estudos geológicos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7119703",
+      "descricao": "Serviços de desenho técnico relacionados à arquitetura e engenharia",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7119704",
+      "descricao": "Serviços de perícia técnica relacionados à segurança do trabalho",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7119799",
+      "descricao": "Atividades técnicas relacionadas à engenharia e arquitetura não especificadas anteriormente",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7490103",
+      "descricao": "Serviços de agronomia e de consultoria às atividades agrícolas e pecuárias",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7500100",
+      "descricao": "Atividades veterinárias",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8011101",
+      "descricao": "Atividades de vigilância e segurança privada",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8012900",
+      "descricao": "Atividades de transporte de valores",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8020001",
+      "descricao": "Atividades de monitoramento de sistemas de segurança",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8121400",
+      "descricao": "Limpeza em prédios e em domicílios",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8122200",
+      "descricao": "Imunização e controle de pragas urbanas",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8129000",
+      "descricao": "Atividades de limpeza não especificadas anteriormente",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9602501",
+      "descricao": "Cabeleireiros, manicure e pedicure",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9602502",
+      "descricao": "Atividades de estética e outros serviços de cuidados com a beleza",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4120400",
+      "descricao": "Construção de edifícios",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4211101",
+      "descricao": "Construção de rodovias e ferrovias",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4212000",
+      "descricao": "Construção de obras de arte especiais",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4213800",
+      "descricao": "Obras de urbanização - ruas, praças e calçadas",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4221901",
+      "descricao": "Construção de barragens e represas para geração de energia elétrica",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4221902",
+      "descricao": "Construção de estações e redes de distribuição de energia elétrica",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4221903",
+      "descricao": "Manutenção de redes de distribuição de energia elétrica",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4221904",
+      "descricao": "Construção de estações e redes de telecomunicações",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4221905",
+      "descricao": "Manutenção de estações e redes de telecomunicações",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4222701",
+      "descricao": "Construção de redes de abastecimento de água, coleta de esgoto e construções correlatas, exceto obras de irrigação",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4222702",
+      "descricao": "Obras de irrigação",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4291000",
+      "descricao": "Obras portuárias, marítimas e fluviais",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4292801",
+      "descricao": "Montagem de estruturas metálicas",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4292802",
+      "descricao": "Obras de montagem industrial",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4299501",
+      "descricao": "Construção de instalações esportivas e recreativas",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4311801",
+      "descricao": "Demolição de edifícios e outras estruturas",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4321500",
+      "descricao": "Instalação e manutenção elétrica",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4322301",
+      "descricao": "Instalações hidráulicas, sanitárias e de gás",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4330401",
+      "descricao": "Impermeabilização em obras de engenharia civil",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4330404",
+      "descricao": "Serviços de pintura de edifícios em geral",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4391600",
+      "descricao": "Obras de fundações",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4399101",
+      "descricao": "Administração de obras",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4399103",
+      "descricao": "Obras de alvenaria",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4322302",
+      "descricao": "Instalação e manutenção de sistemas centrais de ar condicionado, de ventilação e refrigeração",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4322303",
+      "descricao": "Instalações de sistema de prevenção contra incêndio",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4329103",
+      "descricao": "Instalação, manutenção e reparação de elevadores, escadas e esteiras rolantes, exceto de fabricação própria",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4330402",
+      "descricao": "Instalação de portas, janelas, tetos, divisórias e armários embutidos de qualquer material",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4330403",
+      "descricao": "Obras de acabamento em gesso e estuque",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4330405",
+      "descricao": "Aplicação de revestimentos e de resinas em interiores e exteriores",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8111700",
+      "descricao": "Serviços combinados para apoio a edifícios, exceto condomínios prediais",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8130300",
+      "descricao": "Atividades paisagísticas",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8220200",
+      "descricao": "Atividades de teleatendimento",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7820500",
+      "descricao": "Locação de mão-de-obra temporária",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7830200",
+      "descricao": "Fornecimento e gestão de recursos humanos para terceiros",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8511200",
+      "descricao": "Educação infantil - creche",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8512100",
+      "descricao": "Educação infantil - pré-escola",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8513900",
+      "descricao": "Ensino fundamental",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8520100",
+      "descricao": "Ensino médio",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8531700",
+      "descricao": "Educação superior - graduação",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8532500",
+      "descricao": "Educação superior - graduação e pós-graduação",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8533300",
+      "descricao": "Educação superior - pós-graduação e extensão",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8541400",
+      "descricao": "Educação profissional de nível técnico",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8591100",
+      "descricao": "Ensino de esportes",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8592901",
+      "descricao": "Ensino de dança",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8592902",
+      "descricao": "Ensino de artes cênicas, exceto dança",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8592903",
+      "descricao": "Ensino de música",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8592999",
+      "descricao": "Ensino de arte e cultura não especificado anteriormente",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8593700",
+      "descricao": "Ensino de idiomas",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8599601",
+      "descricao": "Formação de condutores",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8599603",
+      "descricao": "Treinamento em informática",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8599604",
+      "descricao": "Treinamento em desenvolvimento profissional e gerencial",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8599605",
+      "descricao": "Cursos preparatórios para concursos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8599699",
+      "descricao": "Outras atividades de ensino não especificadas anteriormente",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8610101",
+      "descricao": "Atividades de atendimento hospitalar, exceto pronto-socorro e unidades para atendimento a urgências",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8610102",
+      "descricao": "Atividades de atendimento em pronto-socorro e unidades hospitalares para atendimento a urgências",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8621601",
+      "descricao": "UTI móvel",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8621602",
+      "descricao": "Serviços móveis de atendimento a urgências, exceto por UTI móvel",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8622400",
+      "descricao": "Serviços de remoção de pacientes, exceto os serviços móveis de atendimento a urgências",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8640201",
+      "descricao": "Laboratórios de anatomia patológica e citológica",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8640202",
+      "descricao": "Laboratórios clínicos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8640203",
+      "descricao": "Serviços de diálise e nefrologia",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8640204",
+      "descricao": "Serviços de tomografia",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8640205",
+      "descricao": "Serviços de diagnóstico por imagem com uso de radiação ionizante, exceto tomografia",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8640206",
+      "descricao": "Serviços de ressonância magnética",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8640207",
+      "descricao": "Serviços de diagnóstico por imagem sem uso de radiação ionizante, exceto ressonância magnética",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8640208",
+      "descricao": "Serviços de diagnóstico por registro gráfico - ECG, EEG e outros exames análogos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8640209",
+      "descricao": "Serviços de diagnóstico por métodos ópticos - endoscopia e outros exames análogos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8640210",
+      "descricao": "Serviços de quimioterapia",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8640211",
+      "descricao": "Serviços de radioterapia",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8640212",
+      "descricao": "Serviços de hemoterapia",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8640213",
+      "descricao": "Serviços de litotripsia",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8640214",
+      "descricao": "Serviços de bancos de células e tecidos humanos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8640299",
+      "descricao": "Atividades de serviços de complementação diagnóstica e terapêutica não especificadas anteriormente",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8690902",
+      "descricao": "Atividades de bancos de leite humano",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8690999",
+      "descricao": "Outras atividades de atenção à saúde humana não especificadas anteriormente",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "6911702",
+      "descricao": "Atividades auxiliares da justiça",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "6911703",
+      "descricao": "Agente de propriedade industrial",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7020400",
+      "descricao": "Atividades de consultoria em gestão empresarial, exceto consultoria técnica específica",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7120100",
+      "descricao": "Testes e análises técnicas",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7210000",
+      "descricao": "Pesquisa e desenvolvimento experimental em ciências físicas e naturais",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7220700",
+      "descricao": "Pesquisa e desenvolvimento experimental em ciências sociais e humanas",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7311400",
+      "descricao": "Agências de publicidade",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7319004",
+      "descricao": "Consultoria em publicidade",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7320300",
+      "descricao": "Pesquisas de mercado e de opinião pública",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7410201",
+      "descricao": "Design",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7410202",
+      "descricao": "Design de interiores",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7410203",
+      "descricao": "Design de produto",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7420001",
+      "descricao": "Atividades de produção de fotografias, exceto aérea e submarina",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7420002",
+      "descricao": "Atividades de produção de fotografias aéreas e submarinas",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7420003",
+      "descricao": "Laboratórios fotográficos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7420004",
+      "descricao": "Filmagem de festas e eventos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7490101",
+      "descricao": "Serviços de tradução, interpretação e similares",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7490104",
+      "descricao": "Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7490105",
+      "descricao": "Agenciamento de profissionais para atividades esportivas, culturais e artísticas",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "6201501",
+      "descricao": "Desenvolvimento de programas de computador sob encomenda",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "6201502",
+      "descricao": "Web design",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "6202300",
+      "descricao": "Desenvolvimento e licenciamento de programas de computador customizáveis",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "6204000",
+      "descricao": "Consultoria em tecnologia da informação",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "6209100",
+      "descricao": "Suporte técnico, manutenção e outros serviços em tecnologia da informação",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9313100",
+      "descricao": "Atividades de condicionamento físico",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9319101",
+      "descricao": "Produção e promoção de eventos esportivos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9601701",
+      "descricao": "Lavanderias",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9601702",
+      "descricao": "Tinturarias",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9609201",
+      "descricao": "Clínicas de estética e similares",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9609207",
+      "descricao": "Alojamento, higiene e embelezamento de animais",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4520101",
+      "descricao": "Serviços de manutenção e reparação mecânica de veículos automotores",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4520102",
+      "descricao": "Serviços de lanternagem ou funilaria e pintura de veículos automotores",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4520103",
+      "descricao": "Serviços de manutenção e reparação elétrica de veículos automotores",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4543900",
+      "descricao": "Manutenção e reparação de motocicletas e motonetas",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9511800",
+      "descricao": "Reparação e manutenção de computadores e de equipamentos periféricos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9512600",
+      "descricao": "Reparação e manutenção de equipamentos de comunicação",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9521500",
+      "descricao": "Reparação e manutenção de equipamentos eletroeletrônicos de uso pessoal e doméstico",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9529101",
+      "descricao": "Reparação de calçados, bolsas e artigos de viagem",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9529102",
+      "descricao": "Chaveiros",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9529103",
+      "descricao": "Reparação de relógios",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9529104",
+      "descricao": "Reparação de bicicletas, triciclos e outros veículos não-motorizados",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9529105",
+      "descricao": "Reparação de artigos do mobiliário",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9529106",
+      "descricao": "Reparação de jóias",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9529199",
+      "descricao": "Reparação e manutenção de outros objetos e equipamentos pessoais e domésticos não especificados anteriormente",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3250706",
+      "descricao": "Serviços de prótese dentária",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7810800",
+      "descricao": "Seleção e agenciamento de mão-de-obra",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8211300",
+      "descricao": "Serviços combinados de escritório e apoio administrativo",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8219999",
+      "descricao": "Preparação de documentos e serviços especializados de apoio administrativo não especificados anteriormente",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8230001",
+      "descricao": "Serviços de organização de feiras, congressos, exposições e festas",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8230002",
+      "descricao": "Casas de festas e eventos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8291100",
+      "descricao": "Atividades de cobrança e informações cadastrais",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8550302",
+      "descricao": "Atividades de apoio à educação, exceto caixas escolares",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8660700",
+      "descricao": "Atividades de apoio à gestão de saúde",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9311500",
+      "descricao": "Gestão de instalações de esportes",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9312300",
+      "descricao": "Clubes sociais, esportivos e similares",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9319199",
+      "descricao": "Outras atividades esportivas não especificadas anteriormente",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4312600",
+      "descricao": "Perfurações e sondagens",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4313400",
+      "descricao": "Obras de terraplenagem",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4319300",
+      "descricao": "Serviços de preparação do terreno não especificados anteriormente",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4329101",
+      "descricao": "Instalação de painéis publicitários",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4329104",
+      "descricao": "Montagem e instalação de sistemas e equipamentos de iluminação e sinalização em vias públicas, portos e aeroportos",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4329199",
+      "descricao": "Outras obras de instalações em construções não especificadas anteriormente",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4330499",
+      "descricao": "Outras obras de acabamento da construção",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4399102",
+      "descricao": "Montagem e desmontagem de andaimes e outras estruturas temporárias",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4399104",
+      "descricao": "Serviços de operação e fornecimento de equipamentos para transporte e elevação de cargas e pessoas para uso em obras",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4399105",
+      "descricao": "Perfuração e construção de poços de água",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4399199",
+      "descricao": "Serviços especializados para construção não especificados anteriormente",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4223500",
+      "descricao": "Construção de redes de transportes por dutos, exceto para água e esgoto",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4299599",
+      "descricao": "Outras obras de engenharia civil não especificadas anteriormente",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3311200",
+      "descricao": "Manutenção e reparação de tanques, reservatórios metálicos e caldeiras, exceto para veículos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3312102",
+      "descricao": "Manutenção e reparação de aparelhos e instrumentos de medida, teste e controle",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3313901",
+      "descricao": "Manutenção e reparação de geradores, transformadores e motores elétricos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3313902",
+      "descricao": "Manutenção e reparação de baterias e acumuladores elétricos, exceto para veículos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3313999",
+      "descricao": "Manutenção e reparação de máquinas, aparelhos e materiais elétricos não especificados anteriormente",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314701",
+      "descricao": "Manutenção e reparação de máquinas motrizes não-elétricas",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314702",
+      "descricao": "Manutenção e reparação de equipamentos hidráulicos e pneumáticos, exceto válvulas",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314703",
+      "descricao": "Manutenção e reparação de válvulas industriais",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314704",
+      "descricao": "Manutenção e reparação de compressores",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314705",
+      "descricao": "Manutenção e reparação de equipamentos de transmissão para fins industriais",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314706",
+      "descricao": "Manutenção e reparação de máquinas, aparelhos e equipamentos para instalações térmicas",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314707",
+      "descricao": "Manutenção e reparação de máquinas e aparelhos de refrigeração e ventilação para uso industrial e comercial",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314708",
+      "descricao": "Manutenção e reparação de máquinas, equipamentos e aparelhos para transporte e elevação de cargas",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314709",
+      "descricao": "Manutenção e reparação de máquinas de escrever, calcular e de outros equipamentos não-eletrônicos para escritório",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314710",
+      "descricao": "Manutenção e reparação de máquinas e equipamentos para uso geral não especificados anteriormente",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314711",
+      "descricao": "Manutenção e reparação de máquinas e equipamentos para agricultura e pecuária",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314712",
+      "descricao": "Manutenção e reparação de tratores agrícolas",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314713",
+      "descricao": "Manutenção e reparação de máquinas-ferramenta",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314714",
+      "descricao": "Manutenção e reparação de máquinas e equipamentos para a prospecção e extração de petróleo",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314715",
+      "descricao": "Manutenção e reparação de máquinas e equipamentos para uso na extração mineral, exceto na extração de petróleo",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314716",
+      "descricao": "Manutenção e reparação de tratores, exceto agrícolas",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314717",
+      "descricao": "Manutenção e reparação de máquinas e equipamentos de terraplenagem, pavimentação e construção, exceto tratores",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314718",
+      "descricao": "Manutenção e reparação de máquinas para a indústria metalúrgica, exceto máquinas-ferramenta",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314719",
+      "descricao": "Manutenção e reparação de máquinas e equipamentos para as indústrias de alimentos, bebidas e fumo",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314720",
+      "descricao": "Manutenção e reparação de máquinas e equipamentos para a indústria têxtil, do vestuário, do couro e calçados",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314721",
+      "descricao": "Manutenção e reparação de máquinas e aparelhos para a indústria de celulose, papel e papelão e artefatos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314722",
+      "descricao": "Manutenção e reparação de máquinas e aparelhos para a indústria do plástico",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3314799",
+      "descricao": "Manutenção e reparação de outras máquinas e equipamentos para usos industriais não especificados anteriormente",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3315500",
+      "descricao": "Manutenção e reparação de veículos ferroviários",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3316301",
+      "descricao": "Manutenção e reparação de aeronaves, exceto a manutenção na pista",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3316302",
+      "descricao": "Manutenção de aeronaves na pista",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3317101",
+      "descricao": "Manutenção e reparação de embarcações e estruturas flutuantes",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3317102",
+      "descricao": "Manutenção e reparação de embarcações para esporte e lazer",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3319800",
+      "descricao": "Manutenção e reparação de equipamentos e produtos não especificados anteriormente",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8020002",
+      "descricao": "Outras atividades de serviços de segurança",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8011102",
+      "descricao": "Serviços de adestramento de cães de guarda",
+      "anexo": "IV",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8030700",
+      "descricao": "Atividades de investigação particular",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9603301",
+      "descricao": "Gestão e manutenção de cemitérios",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9603304",
+      "descricao": "Serviços de funerárias",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9603305",
+      "descricao": "Serviços de somatoconservação",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9609205",
+      "descricao": "Atividades de sauna e banhos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9609206",
+      "descricao": "Serviços de tatuagem e colocação de piercing",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9609208",
+      "descricao": "Higienização de aeronaves, trens, embarcações e outros equipamentos de transporte",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "5620101",
+      "descricao": "Fornecimento de alimentos preparados preponderantemente para empresas",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "5620102",
+      "descricao": "Serviços de alimentação para eventos e recepções - bufê",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "5620103",
+      "descricao": "Cantinas - serviços de alimentação privativos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7911200",
+      "descricao": "Agências de viagens",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7912100",
+      "descricao": "Operadores turísticos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7990200",
+      "descricao": "Serviços de reservas e outros serviços de turismo não especificados anteriormente",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4751202",
+      "descricao": "Recarga de cartuchos para equipamentos de informática",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3312101",
+      "descricao": "Manutenção e reparação de equipamentos transmissores de comunicação",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3329501",
+      "descricao": "Serviços de montagem de móveis de qualquer material",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3329599",
+      "descricao": "Instalação de outros equipamentos não especificados anteriormente",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "5510801",
+      "descricao": "Hotéis",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "5510802",
+      "descricao": "Apart-hotéis",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "5510803",
+      "descricao": "Motéis",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "5590601",
+      "descricao": "Albergues, exceto assistenciais",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "5590603",
+      "descricao": "Pensões (alojamento)",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9329801",
+      "descricao": "Discotecas, danceterias, salões de dança e similares",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9329802",
+      "descricao": "Exploração de boliches",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9329803",
+      "descricao": "Exploração de jogos de sinuca, bilhar e similares",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9329804",
+      "descricao": "Exploração de jogos eletrônicos recreativos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9329899",
+      "descricao": "Outras atividades de recreação e lazer não especificadas anteriormente",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3600601",
+      "descricao": "Captação, tratamento e distribuição de água",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3701100",
+      "descricao": "Gestão de redes de esgoto",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3821100",
+      "descricao": "Tratamento e disposição de resíduos não-perigosos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3822000",
+      "descricao": "Tratamento e disposição de resíduos perigosos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "3900500",
+      "descricao": "Descontaminação e outros serviços de gestão de resíduos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4512901",
+      "descricao": "Representantes comerciais e agentes do comércio de veículos automotores",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4530706",
+      "descricao": "Representantes comerciais e agentes do comércio de peças e acessórios novos e usados para veículos automotores",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4542101",
+      "descricao": "Representantes comerciais e agentes do comércio de motocicletas e motonetas, peças e acessórios",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4611700",
+      "descricao": "Representantes comerciais e agentes do comércio de matérias-primas agrícolas e animais vivos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4612500",
+      "descricao": "Representantes comerciais e agentes do comércio de combustíveis, minerais, produtos siderúrgicos e químicos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4613300",
+      "descricao": "Representantes comerciais e agentes do comércio de madeira, material de construção e ferragens",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4614100",
+      "descricao": "Representantes comerciais e agentes do comércio de máquinas, equipamentos, embarcações e aeronaves",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4615000",
+      "descricao": "Representantes comerciais e agentes do comércio de eletrodomésticos, móveis e artigos de uso doméstico",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4616800",
+      "descricao": "Representantes comerciais e agentes do comércio de têxteis, vestuário, calçados e artigos de viagem",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4617600",
+      "descricao": "Representantes comerciais e agentes do comércio de produtos alimentícios, bebidas e fumo",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4618401",
+      "descricao": "Representantes comerciais e agentes do comércio de medicamentos, cosméticos e produtos de perfumaria",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4618402",
+      "descricao": "Representantes comerciais e agentes do comércio de instrumentos e materiais odonto-médico-hospitalares",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4618403",
+      "descricao": "Representantes comerciais e agentes do comércio de jornais, revistas e outras publicações",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4618499",
+      "descricao": "Outros representantes comerciais e agentes do comércio especializado em produtos não especificados anteriormente",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "4619200",
+      "descricao": "Representantes comerciais e agentes do comércio de mercadorias em geral não especializado",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "5222200",
+      "descricao": "Terminais rodoviários e ferroviários",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "5231101",
+      "descricao": "Administração da infra-estrutura portuária",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "5231103",
+      "descricao": "Gestão de terminais aquaviários",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "5232000",
+      "descricao": "Atividades de agenciamento marítimo",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "5240101",
+      "descricao": "Operação dos aeroportos e campos de aterrissagem",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "5250801",
+      "descricao": "Comissaria de despachos",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "5250802",
+      "descricao": "Atividades de despachantes aduaneiros",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "5250803",
+      "descricao": "Agenciamento de cargas, exceto para o transporte marítimo",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "5250804",
+      "descricao": "Organização logística do transporte de carga",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "5250805",
+      "descricao": "Operador de transporte multimodal - OTM",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "6022502",
+      "descricao": "Atividades relacionadas à televisão por assinatura, exceto programadoras",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "6311900",
+      "descricao": "Tratamento de dados, provedores de serviços de aplicação e serviços de hospedagem na internet",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8299702",
+      "descricao": "Emissão de vales-alimentação, vales-transporte e similares",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8299705",
+      "descricao": "Serviços de levantamento de fundos sob contrato",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8711501",
+      "descricao": "Clínicas e residências geriátricas",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8711503",
+      "descricao": "Atividades de assistência a deficientes físicos, imunodeprimidos e convalescentes",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8711504",
+      "descricao": "Centros de apoio a pacientes com câncer e com AIDS",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8720401",
+      "descricao": "Atividades de centros de assistência psicossocial",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8720499",
+      "descricao": "Atividades de assistência psicossocial e à saúde a portadores de distúrbios psíquicos, deficiência mental e dependência química não especificadas anteriormente",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8730199",
+      "descricao": "Atividades de assistência social prestadas em residências coletivas e particulares não especificadas anteriormente",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "8800600",
+      "descricao": "Serviços de assistência social sem alojamento",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "9002701",
+      "descricao": "Atividades de artistas plásticos, jornalistas independentes e escritores",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7319001",
+      "descricao": "Criação de estandes para feiras e exposições",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "7410299",
+      "descricao": "Atividades de design não especificadas anteriormente",
+      "anexo": "V",
+      "anexo_fator_r": "III"
+    },
+    {
+      "codigo_cnae": "6622300",
+      "descricao": "Corretores e agentes de seguros, de planos de previdência complementar e de saúde",
+      "anexo": "V",
+      "anexo_fator_r": "III",
+      "observacoes": "Permitido Simples (Fator R: Anexo V ou III). Não permitido MEI."
+    },
+    {
+      "codigo_cnae": "6822600",
+      "descricao": "Gestão e administração da propriedade imobiliária",
+      "anexo": "V",
+      "anexo_fator_r": "III",
+      "fonte": "lc123_art18_§5D_§5M"
+    },
+    {
+      "codigo_cnae": "6203100",
+      "descricao": "DESENVOLVIMENTO E LICENCIAMENTO DE PROGRAMAS DE COMPUTADOR NÃO CUSTOMIZÁVEIS",
+      "fonte": "lc123_5D_V+cosit_271_2024"
+    },
+    {
+      "codigo_cnae": "6621501",
+      "descricao": "PERITOS E AVALIADORES DE SEGUROS",
+      "fonte": "lc123_5I_VIII"
+    },
+    {
+      "codigo_cnae": "6621502",
+      "descricao": "AUDITORIA E CONSULTORIA ATUARIAL",
+      "fonte": "lc123_5I_IX"
+    },
+    {
+      "codigo_cnae": "7740300",
+      "descricao": "GESTÃO DE ATIVOS INTANGÍVEIS NÃO FINANCEIROS",
+      "fonte": "lc123_5I_IX"
+    },
+    {
+      "codigo_cnae": "7490199",
+      "descricao": "OUTRAS ATIVIDADES PROFISSIONAIS, CIENTÍFICAS E TÉCNICAS NÃO ESPECIFICADAS ANTERIORMENTE",
+      "fonte": "lc123_5I_XII"
+    }
+  ]
+}

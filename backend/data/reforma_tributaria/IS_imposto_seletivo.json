@@ -1,0 +1,170 @@
+{
+  "tema": "IS",
+  "nome": "Imposto Seletivo (IS) - Imposto do Pecado",
+  "atualizado_em": "2026-08-07",
+  "o_que_e": "Imposto federal com caráter extrafiscal (não apenas arrecadatório) sobre produtos e serviços cujo consumo se pretende desincentivar por razões de saúde pública ou proteção ambiental. Substitui parte do papel do antigo IPI.",
+  "competencia": "União (Receita Federal do Brasil)",
+  "substitui": {
+    "tributo": "IPI (parte extrafiscal)",
+    "nome_completo": "Imposto sobre Produtos Industrializados",
+    "observacao": "O IS assume a função extrafiscal (desestímulo ao consumo) que antes era exercida parcialmente pelo IPI"
+  },
+  "objetivo_principal": "Desincentivar o consumo de produtos nocivos à saúde ou ao meio ambiente através de tributação seletiva",
+  "produtos_alcancados": [
+    {
+      "categoria": "Produtos fumígenos",
+      "exemplos": [
+        "Cigarros",
+        "Charutos",
+        "Cigarrilhas",
+        "Fumo"
+      ],
+      "justificativa": "Saúde pública - combate ao tabagismo"
+    },
+    {
+      "categoria": "Bebidas alcoólicas",
+      "exemplos": [
+        "Cerveja",
+        "Vinho",
+        "Destilados",
+        "Outras bebidas alcoólicas"
+      ],
+      "justificativa": "Saúde pública - combate ao alcoolismo"
+    },
+    {
+      "categoria": "Bebidas açucaradas",
+      "exemplos": [
+        "Refrigerantes",
+        "Sucos industrializados com açúcar adicionado",
+        "Bebidas energéticas"
+      ],
+      "justificativa": "Saúde pública - combate à obesidade e diabetes",
+      "teto_proposto": "Até 2% (proposta histórica na tramitação do PLP 108 — não vigente)"
+    },
+    {
+      "categoria": "Veículos",
+      "exemplos": [
+        "Automóveis",
+        "Motocicletas",
+        "Outros veículos automotores"
+      ],
+      "justificativa": "Meio ambiente - redução de emissões e consumo de combustíveis fósseis"
+    },
+    {
+      "categoria": "Bens minerais",
+      "exemplos": [
+        "Minério de ferro",
+        "Petróleo",
+        "Gás natural",
+        "Outros recursos minerais extraídos"
+      ],
+      "justificativa": "Meio ambiente - preservação de recursos naturais",
+      "teto_proposto": "Até 0,25% (proposta histórica na tramitação do PLP 108 — não vigente)"
+    },
+    {
+      "categoria": "Concursos de prognósticos e fantasy sports",
+      "exemplos": [
+        "Apostas esportivas (bets)",
+        "Jogos de azar regulados",
+        "Fantasy sports"
+      ],
+      "justificativa": "Saúde pública - controle de vícios e ludopatia"
+    },
+    {
+      "categoria": "Embarcações e aeronaves",
+      "exemplos": [
+        "Iates",
+        "Lanchas",
+        "Jatos particulares",
+        "Helicópteros"
+      ],
+      "justificativa": "Tributação de bens de luxo com alto impacto ambiental"
+    }
+  ],
+  "situacao_legislativa_2026": {
+    "status": "Alíquotas definitivas AGUARDANDO aprovação legislativa específica",
+    "cronograma": "LC 214 instituiu o IS; LC 227 (ex-PLP 108) fechou governança do IBS/ajustes — alíquotas definitivas do IS seguem em aberto",
+    "motivo_adiamento": "Calibragem política da carga e definição de lista/alíquotas por categoria",
+    "previsao_aprovacao": "Monitorar projetos e regulamentos ao longo de 2026"
+  },
+  "base_legal_atual": {
+    "norma": "LC 214/2025 (+ LC 227/2026 para ajustes correlatos)",
+    "status": "Instituiu o Imposto Seletivo e definiu produtos sujeitos",
+    "pendente": "Lei complementar / ato específico com alíquotas definitivas e lista operacional exaustiva"
+  },
+  "tetos_propostos_plp108": {
+    "descricao": "Durante a tramitação do PLP 108/2024 (hoje LC 227/2026) circularam propostas de tetos para algumas categorias; isso NÃO equivale a alíquotas vigentes do IS",
+    "observacao": "Alíquotas finais do IS ainda dependem de norma específica; não usar tetos de tramitação como regra fechada",
+    "exemplos": [
+      {
+        "produto": "Bebidas açucaradas",
+        "teto": "Até 2% (proposta histórica — não vigente)",
+        "status": "Histórico de tramitação"
+      },
+      {
+        "produto": "Bens minerais",
+        "teto": "Até 0,25% (proposta histórica — não vigente)",
+        "status": "Histórico de tramitação"
+      }
+    ]
+  },
+  "impacto_2026": {
+    "vigencia": "IS sem aplicação prática plena em 2026",
+    "motivo": "Aguardando definição operacional das alíquotas",
+    "obrigacao_2026": "Acompanhar LC 214 (Livro do IS) + atos futuros; foco operacional 2026 está em IBS/CBS"
+  },
+  "diferenca_ipi": [
+    {
+      "aspecto": "Foco",
+      "IPI": "Proteção da indústria nacional (caráter também fiscal)",
+      "IS": "Extrafiscalidade pura - desestímulo ao consumo nocivo"
+    },
+    {
+      "aspecto": "Amplitude",
+      "IPI": "Produtos industrializados em geral",
+      "IS": "Produtos e serviços específicos com externalidades negativas"
+    },
+    {
+      "aspecto": "Alíquotas",
+      "IPI": "Diversas faixas conforme produto",
+      "IS": "Alíquotas específicas por categoria de produto (a definir)"
+    },
+    {
+      "aspecto": "Base constitucional",
+      "IPI": "Art. 153, IV da CF/88",
+      "IS": "EC 132/2023 (novo tributo criado pela reforma)"
+    }
+  ],
+  "setores_afetados": [
+    "Indústria de tabaco e fumo",
+    "Indústria de bebidas (alcoólicas e açucaradas)",
+    "Indústria automobilística e de veículos",
+    "Setor de mineração e extração",
+    "Casas de apostas e plataformas de bets",
+    "Indústria náutica e aeronáutica (bens de luxo)"
+  ],
+  "fonte": "LC 214/2025 | LC 227/2026 | Portal Reforma Tributária | Receita Federal | CGIBS",
+  "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp214.htm",
+  "links_oficiais": [
+    {
+      "titulo": "LC 214/2025 - Planalto (institui o IS)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp214.htm"
+    },
+    {
+      "titulo": "PLP 68/2024 - Câmara (origem da LC 214/2025)",
+      "url": "https://www.planalto.gov.br/CCIVIL_03/Projetos/Ato_2023_2026/2024/PLP/plp-068.htm"
+    },
+    {
+      "titulo": "Reforma do Consumo - Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-consumo"
+    },
+    {
+      "titulo": "Notícias sobre IS - Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/74181/imposto-seletivo-governo-decide-adiar-projeto-das-aliquotas-para-2026/"
+    }
+  ],
+  "acompanhamento": {
+    "recomendacao": "Setores potencialmente afetados devem acompanhar a tramitação do projeto de lei das alíquotas do IS no Congresso Nacional em 2026",
+    "impacto_esperado": "Aumento de carga tributária para produtos listados quando IS entrar em vigor (pós-2026)"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "315",
+  "metadata": {
+    "bloco_normativo": "automotivo_regional",
+    "tema": "Projetos automotivos regionais",
+    "papel": "complementar_gate",
+    "camada": "credito_presumido",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "devolucao_credito_cancelamento",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Disciplina devolução proporcional do crédito após cancelamento, com fórmula F1/F2/F3, juros, prazos administrativos e prazo de cobrança."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "315",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 315.\nO cancelamento da habilitação poderá ser aplicado na hipótese de\ndescumprimento dos requisitos e condições de que tratam o art. 309,\nainda que ocorrido após o período de apropriação do crédito presumido.\nProdução\nde efeitos\n§ 1º O\ncancelamento da habilitação implicará a devolução de parcela do crédito\npresumido apurado no período e os seus acréscimos legais, a qual\ncorresponderá ao produto da multiplicação dos seguintes fatores:\nI - total do\ncrédito presumido apurado no período fixado no ato concessório;\nII - 100%\n(cem por cento) diminuído do produto da multiplicação dos seguintes\nvalores percentuais:\na) F1%:\nresultado da divisão do somatório de investimentos realizados pelo\nestabelecimento no período do crédito, pelo volume mínimo de\ninvestimentos no período do crédito fixado no ato concessório do\nbenefício, de modo que F1% não poderá ser superior a 100,0% (cem por\ncento);\nb) F2%:\nresultado da divisão do somatório dos volumes de produção realizados\npelo estabelecimento no período do crédito, pelo volume mínimo de\nprodução no período do crédito fixado no ato concessório do benefício,\nde modo que F2% não poderá ser superior a 100,0% (cem por cento); e\nc) F3%:\nresultado da divisão do prazo de manutenção da produção no\nestabelecimento, inclusive após o encerramento do benefício, pelo prazo\nmínimo de produção fixado no ato concessório do benefício, incluído o\nperíodo após o encerramento do benefício, de modo que F3% não poderá ser\nsuperior a 100,0% (cem por cento).\n§ 2º A\nparcela do crédito presumido a devolver de que trata o § 1º:\nI - será\napurada pelo MDIC, no encerramento do processo de cancelamento da\nhabilitação, que deverá ser iniciado em até 5 (cinco) anos contados da\nciência do descumprimento dos requisitos e condições de que trata o art.\n309;\nII - sofrerá\nincidência de juros de mora na mesma forma calculada sobre os tributos\nfederais, nos termos da lei, contados a partir do período de apuração em\nque ocorrer o fato que deu causa ao cancelamento da habilitação; e\nIII - deverá\nser recolhida até o último dia útil do mês seguinte ao cancelamento da\nhabilitação.\n§ 3º O\ndireito de a administração tributária cobrar a devolução da parcela do\ncrédito presumido de que trata este artigo será de 5 (cinco) anos\ncontados a partir do primeiro dia do mês seguinte àquele em que o\nrecolhimento deveria ter sido efetuado, na forma do inciso III do § 2º."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "309",
+        "origem": "remissao_expressa_no_texto"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra cumulativamente os requisitos materiais do art. 315."
+    ],
+    "duvida": [
+      "Operação sem prova documental suficiente, conflito entre regimes ou dependência de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo material ou que descumpra gate expresso do art. 315."
+    ],
+    "gates": [
+      "Cancelamento pode decorrer de descumprimento do art. 309 mesmo após o período de apropriação.",
+      "MDIC apura a parcela pelo crédito total e pelos fatores de investimento, produção e manutenção, cada um limitado a 100%.",
+      "Processo deve iniciar em até cinco anos da ciência do descumprimento.",
+      "Aplicar juros desde o período do fato causador e recolher até o último dia útil do mês seguinte ao cancelamento.",
+      "Prazo de cobrança é de cinco anos a partir do primeiro dia do mês seguinte ao vencimento."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Disciplina devolução proporcional do crédito após cancelamento, com fórmula F1/F2/F3, juros, prazos administrativos e prazo de cobrança.",
+    "explicacao_cliente": "Disciplina devolução proporcional do crédito após cancelamento, com fórmula F1/F2/F3, juros, prazos administrativos e prazo de cobrança. A aplicação exige validar os requisitos e documentos do caso concreto.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e memória de cálculo da operação",
+      "Ato de habilitação, projeto, investimentos e produção comprovados"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e sanções"
+    ],
+    "decisoes": [
+      "A fórmula mede cumprimento cumulativo de investimento, produção e manutenção; não pode ser simplificada para devolução integral automática.",
+      "Preservar separados o prazo para iniciar o processo e o prazo para cobrança tributária."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar produção de efeitos, ato concessório e memória validada pelo MDIC para F1, F2 e F3.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Define devolução proporcional do crédito presumido após cancelamento da habilitação.",
+    "papel_no_bloco": "estabelece condição, limite ou consequência complementar",
+    "condicoes_e_gates": [
+      "Cancelamento pode decorrer de descumprimento do art. 309 mesmo após o período de apropriação.",
+      "MDIC apura a parcela pelo crédito total e pelos fatores de investimento, produção e manutenção, cada um limitado a 100%.",
+      "Processo deve iniciar em até cinco anos da ciência do descumprimento.",
+      "Aplicar juros desde o período do fato causador e recolher até o último dia útil do mês seguinte ao cancelamento.",
+      "Prazo de cobrança é de cinco anos a partir do primeiro dia do mês seguinte ao vencimento."
+    ],
+    "remissoes_expressas": [
+      "309"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": true,
+      "trechos": [
+        "Art. 315.\nO cancelamento da habilitação poderá ser aplicado na hipótese de\ndescumprimento dos requisitos e condições de que tratam o art. 309,\nainda que ocorrido após o período de apropriação do crédito presumido.\nProdução\nde efeitos\n§ 1º O\ncancelamento da habilitação implicará a devolução de parcela do crédito\npresumido apurado no período e os seus acréscimos legais, a qual\ncorresponderá ao produto da multiplicação dos seguintes fatores:\nI - total do\ncrédito presumido apurado no período fixado no ato concessório;\nII - 100%\n(cem por cento) diminuído do produto da multiplicação dos seguintes\nvalores percentuais:\na) F1%:\nresultado da divisão do somatório de investimentos realizados pelo\nestabelecimento no período do crédito, pelo volume mínimo de\ninvestimentos no período do crédito fixado no ato concessório do\nbenefício, de modo que F1% não poderá ser superior a 100,0% (cem por\ncento);\nb) F2%:\nresultado da divisão do somatório dos volumes de produção realizados\npelo estabelecimento no período do crédito, pelo volume mínimo de\nprodução no período do crédito fixado no ato concessório do benefício,\nde modo que F2% não poderá ser superior a 100,0% (cem por cento); e\nc) F3%:\nresultado da divisão do prazo de manutenção da produção no\nestabelecimento, inclusive após o encerramento do benefício, pelo prazo\nmínimo de produção fixado no ato concessório do benefício, incluído o\nperíodo após o encerramento do benefício, de modo que F3% não poderá ser\nsuperior a 100,0% (cem por cento).\n§ 2º A\nparcela do crédito presumido a devolver de que trata o § 1º:\nI - será\napurada pelo MDIC, no encerramento do processo de cancelamento da\nhabilitação, que deverá ser iniciado em até 5 (cinco) anos contados da\nciência do descumprimento dos requisitos e condições de que trata o art.\n309;\nII - sofrerá\nincidência de juros de mora na mesma forma calculada sobre os tributos\nfederais, nos termos da lei, contados a partir do período de apuração em\nque ocorrer o fato que deu causa ao cancelamento da habilitação; e\nIII - deverá\nser recolhida até o último dia útil do mês seguinte ao cancelamento da\nhabilitação.\n§ 3º O\ndireito de a administração tributária cobrar a devolução da parcela do\ncrédito presumido de que trata este artigo será de 5 (cinco) anos\ncontados a partir do primeiro dia do mês seguinte àquele em que o\nrecolhimento deveria ter sido efetuado, na forma do inciso III do § 2º."
+      ],
+      "nota": "Disciplina devolução proporcional do crédito após cancelamento, com fórmula F1/F2/F3, juros, prazos administrativos e prazo de cobrança."
+    },
+    "producao_de_efeitos": {
+      "expressa": true,
+      "nota": "O texto compilado contém marcador de produção de efeitos; confirmar a nota oficial de vigência antes da automação."
+    }
+  }
+}

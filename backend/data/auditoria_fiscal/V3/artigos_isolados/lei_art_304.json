@@ -1,0 +1,108 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "304",
+  "metadata": {
+    "bloco_normativo": "comuns_regimes_especificos",
+    "tema": "Regras comuns dos regimes específicos",
+    "papel": "regra_geral",
+    "camada": "geral_operacional",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "operacao_fora_regime_especifico",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Submete às normas gerais as operações, importações e exportações do fornecedor que não sejam objeto de seu regime específico."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "304",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 304.\nAplicam-se as normas gerais de incidência do IBS e da CBS de que trata o\nTítulo I deste Livro para as operações, importações e exportações com\nbens e serviços realizadas pelos fornecedores sujeitos a regimes\nespecíficos e que não forem objeto de um desses regimes específicos."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra cumulativamente os requisitos materiais do art. 304."
+    ],
+    "duvida": [
+      "Operação sem prova documental suficiente, conflito entre regimes ou dependência de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo material ou que descumpra gate expresso do art. 304."
+    ],
+    "gates": [
+      "Classificar a operação concreta antes do fornecedor.",
+      "Se o objeto não integra o regime específico, aplicar integralmente as regras gerais do Título I."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Submete às normas gerais as operações, importações e exportações do fornecedor que não sejam objeto de seu regime específico.",
+    "explicacao_cliente": "Submete às normas gerais as operações, importações e exportações do fornecedor que não sejam objeto de seu regime específico. A aplicação exige validar os requisitos e documentos do caso concreto.",
+    "documentos_para_confirmar": [],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e sanções"
+    ],
+    "decisoes": [
+      "Ser fornecedor sujeito a regime específico não contamina toda a sua atividade.",
+      "CNAE do fornecedor não substitui a classificação da operação."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Aplica as normas gerais às operações do fornecedor que não estejam abrangidas por seu regime específico.",
+    "papel_no_bloco": "cumpre o papel regra_geral no bloco comuns_regimes_especificos",
+    "condicoes_e_gates": [
+      "Classificar a operação concreta antes do fornecedor.",
+      "Se o objeto não integra o regime específico, aplicar integralmente as regras gerais do Título I."
+    ],
+    "remissoes_expressas": [],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

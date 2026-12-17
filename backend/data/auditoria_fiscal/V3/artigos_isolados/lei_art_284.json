@@ -1,0 +1,121 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "284",
+  "metadata": {
+    "bloco_normativo": "transporte_passageiros",
+    "tema": "Transporte coletivo de passageiros",
+    "papel": "ancora",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "regime_especifico_transportes",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Delimita modalidades de transporte coletivo sujeitas ao regime. Incisos I a III exigem transporte público coletivo sob autorização, permissão ou concessão; aéreo regional depende de rota qualificada e ato conjunto. Crédito do adquirente é permitido pelas regras gerais."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "284",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 284.\nFicam sujeitos a regime específico de incidência do IBS e da CBS, de\nacordo com o disposto nesta Seção, os seguintes serviços de transporte\ncoletivo de passageiros:\nI -\nrodoviário intermunicipal e interestadual;\nII -\nferroviário e hidroviário intermunicipal e interestadual;\nIII -\nferroviário e hidroviário de caráter urbano, semiurbano e metropolitano;\ne\nIV - aéreo\nregional.\n§ 1º Para\nfins desta Lei Complementar, consideram-se:\nI -\ntransporte coletivo de passageiros o serviço de deslocamento de pessoas\nacessível a toda a população mediante cobrança individualizada;\nII -\ntransporte intermunicipal de passageiros o serviço de deslocamento de\npessoas entre Municípios circunscritos a um mesmo Estado ou ao Distrito\nFederal;\nIII -\ntransporte interestadual de passageiros o serviço de deslocamento de\npessoas entre Municípios de Estados distintos ou de Estado e do Distrito\nFederal;\nIV -\ntransporte rodoviário de passageiros aquele definido conforme o disposto\nno inciso II do parágrafo único do art. 157 desta Lei Complementar;\nV -\ntransporte ferroviário de passageiros o serviço de deslocamento de\npessoas executado por meio de locomoção de trens ou comboios sobre\ntrilhos;\nVI -\ntransporte hidroviário de passageiros o serviço de deslocamento de\npessoas executado por meio de rotas para o tráfego aquático;\nVII -\ntransporte de caráter urbano, semiurbano e metropolitano o definido\nconforme o disposto nos incisos IV a VI do parágrafo único do\nart. 157 desta Lei Complementar, com itinerários e preços fixados pelo\npoder público; e\nVIII -\ntransporte aéreo regional a aviação doméstica com voos com origem ou\ndestino na Amazônia Legal ou em capitais regionais, centros\nsub-regionais, centros de zona ou centros locais, assim definidos pelo\nIBGE, e na forma regulamentada pelo Ministério de Portos e Aeroportos.\n§ 2º Ficam\npermitidas a apropriação e a utilização de créditos de IBS e de CBS para\nos adquirentes dos serviços de transporte, obedecido o disposto nos\narts. 47 a 56 desta Lei Complementar.\n§ 3º As rotas\nprevistas no inciso VIII do § 1º serão definidas por ato conjunto do\nComitê Geral do IBS e do Ministro de Estado da Fazenda, com base em\nclassificação da Agência Nacional de Aviação Civil (ANAC), vedada a\nexclusão de rotas em prazo inferior a 2 (dois) anos de sua inclusão.\n§ 4º O regime\nespecífico de que tratam os incisos I a III do caput\naplica-se apenas ao transporte público coletivo de passageiros, assim\nentendido como aquele sob regime de autorização, permissão ou concessão\npública."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "157",
+        "origem": "remissao_expressa_no_texto"
+      },
+      {
+        "diploma": "LC 214/2025 compilada",
+        "artigo": "47 a 56",
+        "origem": "remissao_expressa_no_texto"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "§ 3º As rotas previstas no inciso VIII do § 1º serão definidas por ato conjunto do Comitê Geral do IBS e do Ministro de Estado da Fazenda, com base em classificação da Agência Nacional de Aviação Civil (ANAC), vedada a exclusão de rotas em prazo inferior a 2 (dois) anos de sua inclusão.",
+      "§ 4º O regime específico de que tratam os incisos I a III do caput aplica-se apenas ao transporte público coletivo de passageiros, assim entendido como aquele sob regime de autorização, permissão ou concessão pública."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Delimita as modalidades de transporte coletivo abrangidas, seus conceitos, créditos e exigência de outorga pública.",
+    "explicacao_cliente": "Delimita as modalidades de transporte coletivo abrangidas, seus conceitos, créditos e exigência de outorga pública. A aplicação depende da leitura conjunta das condições e remissões expressas, com validação do contador responsável.",
+    "documentos_para_confirmar": [
+      "Documento fiscal e memória de cálculo da operação",
+      "Título de autorização, permissão ou concessão e identificação da rota/modal"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex - reauditoria material"
+    ],
+    "evidencias": [
+      "Texto compilado local preservado integralmente",
+      "Resumo, gates e remissões derivados do próprio artigo"
+    ],
+    "decisoes": [
+      "Incisos I–III exigem transporte público coletivo com outorga pública.",
+      "Aéreo regional depende de rota elegível e ato conjunto; sem a lista, manter gate.",
+      "Crédito do adquirente permitido nos termos gerais."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Incorporar o ato conjunto/lista oficial de rotas aéreas regionais quando disponível.",
+    "Confirmar outorga pública nos transportes dos incisos I a III.",
+    "Integração técnica futura."
+  ],
+  "leitura_operacional": {
+    "objeto": "Delimita as modalidades de transporte coletivo abrangidas, seus conceitos, créditos e exigência de outorga pública.",
+    "papel_no_bloco": "abre e delimita o tratamento do bloco",
+    "condicoes_e_gates": [
+      "§ 3º As rotas previstas no inciso VIII do § 1º serão definidas por ato conjunto do Comitê Geral do IBS e do Ministro de Estado da Fazenda, com base em classificação da Agência Nacional de Aviação Civil (ANAC), vedada a exclusão de rotas em prazo inferior a 2 (dois) anos de sua inclusão.",
+      "§ 4º O regime específico de que tratam os incisos I a III do caput aplica-se apenas ao transporte público coletivo de passageiros, assim entendido como aquele sob regime de autorização, permissão ou concessão pública."
+    ],
+    "remissoes_expressas": [
+      "157",
+      "47 a 56"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": true,
+      "trechos": [
+        "§ 2º Ficam permitidas a apropriação e a utilização de créditos de IBS e de CBS para os adquirentes dos serviços de transporte, obedecido o disposto nos arts. 47 a 56 desta Lei Complementar."
+      ]
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

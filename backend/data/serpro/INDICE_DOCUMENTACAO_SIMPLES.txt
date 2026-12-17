@@ -1,0 +1,25 @@
+# Índice — documentação Simples Nacional / PGDAS (espelho local)
+# Atualizado: 2026-06-11
+
+## Operacional
+- ../../../documentacao-sistema/simples-nacional/SISTEMA_DAS_SIMPLES_NACIONAL.md ← DAS completo (com/sem movimento)
+- ../../../documentacao-sistema/simples-nacional/PASSO_A_PASSO_SIMPLES_NACIONAL.md ← rotina mensal SN
+- ../../../documentacao-sistema/simples-nacional/DUVIDA_VALIDACAO_GUISA_DAS_API.md ← validação API Serpro + guia duplicada
+
+## Manual oficial
+- MANUAL_PGDAS_D_2018_V4.pdf ← PDF Receita Federal
+- MANUAL_PGDAS_D_2018.txt ← manual completo convertido
+- PGDAS_MANUAL_ATIVIDADES_FULL.txt ← item 6.5 (atividades)
+- PGDAS_MANUAL_ATIVIDADES_EXCERPT.txt ← trecho prompt IA
+- PGDAS_REGRAS_ATIVIDADE.txt ← árvore decisão + mapa ids
+- PGDAS_DECISAO_ATIVIDADE.txt ← o que precisamos para tributar
+
+## Base legal (já no projeto)
+- ../base_legal/federal/LC_123_2006.txt
+- ../base_legal/federal/LC_116_2003.txt
+
+## Código
+- ../utils/pgdasAtividadesDominio.js — domínio idAtividade 1–43
+- ../utils/pgdasClassificacaoServico.js — NFS-e → LC 116 → item Manual
+
+URL: https://www8.receita.fazenda.gov.br/simplesnacional/arquivos/manual/manual_pgdas-d_2018_v4.pdf

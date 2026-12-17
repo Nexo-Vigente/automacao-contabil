@@ -1,0 +1,93 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "166",
+  "metadata": {
+    "bloco_normativo": "creditos_presumidos",
+    "tema": "Não contribuintes e créditos presumidos",
+    "papel": "complementar_gate",
+    "camada": "credito_presumido",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "renuncia_de_opcao",
+    "reducao_percentual": null,
+    "fator": null,
+    "objeto": "Renúncia do produtor rural à opção pelo regime regular.",
+    "efeito_credito": "deixa_regime_regular_quando_eficaz",
+    "producao_efeitos": "Deixa de ser contribuinte no primeiro dia do ano seguinte à renúncia, se atendido o art. 164.",
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "A renúncia segue o regulamento e o art. 41, § 5º; somente produz saída do regime no primeiro dia do ano seguinte e se o produtor atender ao art. 164."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "166",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 166.\nO produtor rural ou o produtor rural integrado poderão renunciar à\nopção de que trata o art. 165 na forma do regulamento, observado o\ndisposto no § 5º do art. 41 desta Lei Complementar.\nParágrafo\núnico. Na hipótese do caput deste artigo, o produtor rural\nou o produtor rural integrado deixarão de ser contribuintes do IBS e da\nCBS a partir do primeiro dia do ano-calendário seguinte à renúncia da\nopção, observado o disposto no art. 164 desta Lei Complementar."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Produtor optante que renuncie conforme regulamento e permaneça elegível pelo art. 164."
+    ],
+    "duvida": [],
+    "excluido": [],
+    "gates": [
+      "Observar regulamento, art. 41, § 5º, e art. 164."
+    ],
+    "estado": "auditado_com_gate_de_renuncia"
+  },
+  "pdf": {
+    "resumo_curto": "Permite renunciar ao regime regular com efeito no ano seguinte, mantidos os requisitos de não contribuinte.",
+    "explicacao_cliente": "A renúncia não retira o produtor imediatamente: ela vale no ano seguinte e apenas se ele ainda puder ser não contribuinte.",
+    "documentos_para_confirmar": [
+      "Pedido formal de renúncia",
+      "Comprovação dos requisitos do art. 164",
+      "Regulamento aplicável e data de eficácia"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada, art. 166",
+      "LC 227/2026, conferência das alterações"
+    ],
+    "decisoes": [
+      "Sem efeito retroativo ou dentro do mesmo ano",
+      "Saída condicionada aos requisitos do art. 164",
+      "Artigo não cria percentual ou crédito autônomo"
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar forma regulamentar, data da renúncia e elegibilidade pelo art. 164.",
+    "Integração ao motor bloqueada até autorização expressa."
+  ]
+}

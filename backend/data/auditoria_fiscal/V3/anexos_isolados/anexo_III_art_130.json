@@ -1,0 +1,105 @@
+{
+  "schema": "reforma_anexo_isolado_v1",
+  "versao": "1.0.0",
+  "anexo": "III",
+  "artigo": "130",
+  "metadata": {
+    "diploma": "Lei Complementar 214/2025 compilada com alterações da LC 227/2026",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "auditado_em": "2026-08-19",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "tratamento": {
+    "tipo": "reducao",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ]
+  },
+  "objeto": "Serviços de saúde",
+  "gates": [
+    "Confirmar a descrição do serviço e a referência literal de NBS no Anexo III; não expandir 1.2302 sem classificação oficial.",
+    "Os itens 18 a 26 e 28 compartilham literalmente a NBS 1.2301.99.00, mas permanecem serviços materiais distintos; não usar a NBS isolada para afirmar a descrição.",
+    "O item 29 usa literalmente 1.2301.99.0 no texto publicado; eventual normalização exige correlação oficial e decisão humana.",
+    "Excluir da base apenas valores glosados pela auditoria médica dos planos de assistência à saúde e efetivamente não pagos, conforme art. 130, parágrafo único."
+  ],
+  "parametros_especificos": {
+    "itens_no_anexo": 30,
+    "efeito": "redução de 60% das alíquotas do IBS e da CBS sobre o fornecimento dos serviços de saúde listados",
+    "exclusao_base_art_130_paragrafo_unico": "valores glosados pela auditoria médica dos planos de assistência à saúde e não pagos",
+    "duvidas_deliberadas": [
+      "A referência agregada 1.2302 não foi expandida.",
+      "A grafia 1.2301.99.0 do item 29 foi mantida por fidelidade ao texto legal compilado."
+    ]
+  },
+  "codigos_expressos": {
+    "ncm_referencias_expressas": [],
+    "nbs_referencias_expressas": [
+      "1.2301.11.00",
+      "1.2301.12.00",
+      "1.2301.13.00",
+      "1.2301.14.00",
+      "1.2301.15.00",
+      "1.2301.19.00",
+      "1.2301.21.00",
+      "1.2301.22.00",
+      "1.2301.23.00",
+      "1.2301.91.00",
+      "1.2301.92.00",
+      "1.2301.93.00",
+      "1.2301.94.00",
+      "1.2301.95.00",
+      "1.2301.96.00",
+      "1.2301.97.00",
+      "1.2301.98.00",
+      "1.2301.99.00",
+      "1.2302",
+      "1.2301.99.0",
+      "1.2603.00.00"
+    ],
+    "capitulos_ncm_expressos": []
+  },
+  "linhas_com_referencias": [
+    "NBS",
+    "1.2301.11.00",
+    "1.2301.12.00",
+    "1.2301.13.00",
+    "1.2301.14.00",
+    "1.2301.15.00",
+    "1.2301.19.00",
+    "1.2301.21.00",
+    "1.2301.22.00",
+    "1.2301.23.00",
+    "1.2301.91.00",
+    "1.2301.92.00",
+    "1.2301.93.00",
+    "1.2301.94.00",
+    "1.2301.95.00",
+    "1.2301.96.00",
+    "1.2301.97.00",
+    "1.2301.98.00",
+    "1.2301.99.00",
+    "1.2301.99.00",
+    "1.2301.99.00",
+    "1.2301.99.00",
+    "1.2301.99.00",
+    "1.2301.99.00",
+    "1.2301.99.00",
+    "1.2301.99.00",
+    "1.2301.99.00",
+    "1.2301.99.00",
+    "1.2301.99.0",
+    "1.2603.00.00"
+  ],
+  "linhas_com_excecoes_ou_ressalvas": [],
+  "fonte": {
+    "local": "data/base_legal/federal/LC_214_2025.txt",
+    "oficial_lc214": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+    "oficial_lc227": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
+    "sha256_trecho": "65b59b6c029aa783d9889daa5a5aab69c3f5edd009f8d0793a959da9b618e233"
+  },
+  "alerta": "Referências são literais e não foram expandidas para códigos-filhos; exige auditoria humana do anexo e da operação."
+}

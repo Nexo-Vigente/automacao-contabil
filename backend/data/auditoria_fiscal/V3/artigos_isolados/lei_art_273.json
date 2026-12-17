@@ -1,0 +1,101 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "273",
+  "metadata": {
+    "bloco_normativo": "bares_restaurantes",
+    "tema": "Bares e restaurantes",
+    "papel": "ancora",
+    "camada": "regime_especifico",
+    "prioridade": "P1",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "regime_especifico",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Abrange alimentação preparada por bares, restaurantes e lanchonetes e bebida não alcoólica preparada no estabelecimento. Exclui alimentação contratada para pessoa jurídica nas NBS/CNAE expressos, revenda sem preparo e bebida alcoólica."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "273",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 273.\nAs operações de fornecimento de alimentação por bares e\nrestaurantes, inclusive lanchonetes, ficam sujeitas a regime específico\nde incidência do IBS e da CBS, de acordo com o disposto nesta Seção.\n§ 1º O regime\nespecífico de que trata esta Seção aplica-se também ao fornecimento de\nbebidas não alcoólicas preparadas no estabelecimento.\n§ 2º Não está\nsujeito ao regime específico de que trata esta Seção o fornecimento de:\nI -\nalimentação para pessoa jurídica, sob contrato, classificada nas\nposições 1.0301.31.00, 1.0301.32.00 e 1.0301.39.00 da NBS ou por empresa\nclassificada na posição 5620-1/01 da Classificação Nacional de\nAtividades Econômicas (CNAE);\nII - produtos\nalimentícios e bebidas não alcoólicas adquiridos de terceiros, não\nsubmetidos a preparo no estabelecimento; e\nIII - bebidas\nalcoólicas, ainda que preparadas no estabelecimento."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [
+      "1.0301.31.00",
+      "1.0301.32.00",
+      "1.0301.39.00"
+    ],
+    "cnae": [
+      "5620-1/01"
+    ],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [],
+    "duvida": [],
+    "excluido": [],
+    "gates": [],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Define as operações de bares e restaurantes abrangidas e as exclusões do regime específico.",
+    "explicacao_cliente": "Define as operações de bares e restaurantes abrangidas e as exclusões do regime específico. A aplicação depende da leitura conjunta das condições e remissões expressas, com validação do contador responsável.",
+    "documentos_para_confirmar": [],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex - reauditoria material"
+    ],
+    "evidencias": [
+      "Texto compilado local preservado integralmente",
+      "Resumo, gates e remissões derivados do próprio artigo"
+    ],
+    "decisoes": [
+      "Aplicar por operação preparada no estabelecimento; CNAE é indício.",
+      "Registrar como exclusões expressas NBS 1.0301.31.00, 1.0301.32.00, 1.0301.39.00 e CNAE 5620-1/01.",
+      "Bebida alcoólica e revenda sem preparo permanecem fora do redutor."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Integração técnica futura, sujeita à aprovação; nenhuma classificação foi plugada no motor."
+  ],
+  "leitura_operacional": {
+    "objeto": "Define as operações de bares e restaurantes abrangidas e as exclusões do regime específico.",
+    "papel_no_bloco": "abre e delimita o tratamento do bloco",
+    "condicoes_e_gates": [],
+    "remissoes_expressas": [],
+    "efeito_sobre_creditos": {
+      "expresso": false,
+      "trechos": [],
+      "nota": "O artigo isolado não contém regra expressa de crédito; verificar artigos correlatos do bloco."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Sem marcador expresso de produção de efeitos no recorte local deste artigo."
+    }
+  }
+}

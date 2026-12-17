@@ -1,0 +1,223 @@
+{
+  "tema": "referencias_legais",
+  "nome": "Referências Legais – Reforma Tributária do Consumo",
+  "atualizado_em": "2026-08-07",
+  "descricao": "Compilação das normas legais, atos normativos e links oficiais da Reforma Tributária do Consumo (IBS, CBS e IS) — EC 132/2023, LC 214/2025, LC 227/2026 e regulamentos infralegais (CBS/IBS).",
+  "arquivo_local_lc227": "backend/data/base_legal/federal/LC_227_2026.txt",
+  "pasta_infralegais": "backend/data/base_legal/infralegais/",
+  "atos_normativos": [
+    {
+      "numero": "EC 132/2023",
+      "tipo": "Emenda Constitucional",
+      "data_publicacao": "20/12/2023",
+      "ementa_resumida": "Institui a reforma do consumo: IBS (Imposto sobre Bens e Serviços), CBS (Contribuição sobre Bens e Serviços) e Imposto Seletivo; disciplina o cronograma de transição (2026–2033) e a extinção faseada de ICMS, ISS, PIS e COFINS.",
+      "importancia": "Marco constitucional da reforma tributária brasileira",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm"
+    },
+    {
+      "numero": "LC 214/2025",
+      "tipo": "Lei Complementar",
+      "data_publicacao": "16/01/2025",
+      "ementa_resumida": "Normas gerais do IBS, da CBS e do Imposto Seletivo (IS); definição de fornecimento, fornecedor, adquirente; regras de transição e alíquotas iniciais; período educativo em 2026; apuração assistida; regras para Simples Nacional; regimes especiais; Zona Franca de Manaus.",
+      "importancia": "Principal regulamentação infraconstitucional da reforma; 'Código do IVA Brasileiro'",
+      "estrutura": "Organizada em 4 livros: Livro I (normas gerais IBS, CBS, IS), Livro II (IPI), Livro III (avaliação), Livro IV (zonas de processamento de exportação)",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp214.htm"
+    },
+    {
+      "numero": "LC 227/2026",
+      "tipo": "Lei Complementar",
+      "data_publicacao": "13/01/2026",
+      "publicacao_dou": "14/01/2026 (republicada 15/01/2026; retificada 23/01/2026)",
+      "ementa_resumida": "Institui o Comitê Gestor do IBS (CGIBS); disciplina o processo administrativo tributário do IBS e a distribuição da arrecadação aos entes; institui normas gerais do ITCMD; altera o CTN, a LC 123, a LC 214/2025 e outros diplomas.",
+      "importancia": "Segunda etapa da regulamentação da reforma — governança do IBS, contencioso, repartição e ajustes na LC 214",
+      "origem": "PLP 108/2024 (convertido)",
+      "arquivo_local": "backend/data/base_legal/federal/LC_227_2026.txt",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    },
+    {
+      "numero": "Lei 14.789/2023",
+      "tipo": "Lei Federal",
+      "data_publicacao": "29/12/2023",
+      "ementa_resumida": "Disposições sobre o IVA dual (IBS e CBS) e o regime de transição da reforma tributária do consumo; cronograma de implementação; regras de coexistência de tributos antigos e novos.",
+      "importancia": "Complementa a EC 132/2023 com regras operacionais de transição",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14789.htm"
+    },
+    {
+      "numero": "Ato Conjunto RFB/CGIBS nº 1/2025",
+      "tipo": "Ato Normativo Conjunto",
+      "data_publicacao": "22/12/2025",
+      "publicacao_dou": "23/12/2025 (retificação 24/12/2025)",
+      "vigencia": "01/01/2026",
+      "ementa_resumida": "Regras de obrigações acessórias para apuração do IBS e da CBS em 2026; disciplina o período de adaptação; dispensa aplicação de penalidades até o 4º mês após publicação dos regulamentos completos do IBS e da CBS; define documentos fiscais eletrônicos abrangidos (NF-e, NFC-e, CT-e, NFS-e, etc.).",
+      "importancia": "Define o 'período educativo' de 2026 - ano de testes sem penalidades",
+      "observacao": "Apuração de IBS/CBS em 2026 é meramente informativa - sem efeitos tributários desde que cumpridas as obrigações acessórias",
+      "arquivo_local": "backend/data/base_legal/infralegais/ATO_CONJUNTO_RFB_CGIBS_1_2025.txt",
+      "fonte_url": "https://www.in.gov.br/en/web/dou/-/ato-conjunto-rfb/cgibs-n-1-de-22-de-dezembro-de-2025-677624586"
+    },
+    {
+      "numero": "Decreto nº 12.955/2026",
+      "tipo": "Decreto (regulamento da CBS)",
+      "data_publicacao": "29/04/2026",
+      "publicacao_dou": "30/04/2026",
+      "ementa_resumida": "Regulamenta a Contribuição Social sobre Bens e Serviços (CBS).",
+      "importancia": "Regulamento federal da CBS — detalha regras da LC 214 para operação",
+      "arquivo_local": "backend/data/base_legal/infralegais/DECRETO_12955_2026.txt",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm"
+    },
+    {
+      "numero": "Resolução CGIBS nº 6/2026",
+      "tipo": "Resolução (regulamento do IBS)",
+      "data_publicacao": "30/04/2026",
+      "ementa_resumida": "Regulamenta o Imposto sobre Bens e Serviços (IBS).",
+      "importancia": "Regulamento do IBS editado pelo CGIBS — espelho operacional da LC 214/227",
+      "arquivo_local": "backend/data/base_legal/infralegais/RESOLUCAO_CGIBS_6_2026.txt",
+      "fonte_url": "https://cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf"
+    },
+    {
+      "numero": "Portaria Conjunta MF/CGIBS nº 7/2026",
+      "tipo": "Portaria Conjunta",
+      "data_publicacao": "30/04/2026",
+      "ementa_resumida": "Formaliza o reconhecimento das disposições comuns à CBS e ao IBS nos respectivos regulamentos (Livro I do Decreto 12.955 e Resolução CGIBS 6).",
+      "importancia": "Amarras juridicamente as regras comuns dos dois regulamentos",
+      "arquivo_local": "backend/data/base_legal/infralegais/PORTARIA_CONJUNTA_MF_CGIBS_7_2026.txt",
+      "fonte_url": "https://www.cgibs.gov.br/upload/arquivos/202604/30094136-sei-mgi-60959979-portaria-conjunta.pdf"
+    },
+    {
+      "numero": "Decreto nº 13.075/2026",
+      "tipo": "Decreto (altera regulamento da CBS)",
+      "data_publicacao": "21/07/2026",
+      "publicacao_dou": "22/07/2026",
+      "ementa_resumida": "Altera o Decreto nº 12.955/2026: adia para 01/01/2027 a obrigatoriedade de CNPJ e de emissão de documentos fiscais para certas pessoas físicas e produtores rurais PF.",
+      "importancia": "Atualização necessária do regulamento da CBS",
+      "arquivo_local": "backend/data/base_legal/infralegais/DECRETO_13075_2026.txt",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13075.htm"
+    },
+    {
+      "numero": "PLP 68/2024",
+      "tipo": "Projeto de Lei Complementar (convertido em LC 214/2025)",
+      "data_apresentacao": "2024",
+      "ementa_resumida": "Projeto original que deu origem à LC 214/2025; tramitou na Câmara e Senado com diversas emendas antes da sanção presidencial.",
+      "importancia": "Origem legislativa da LC 214/2025",
+      "fonte_url": "https://www.planalto.gov.br/CCIVIL_03/Projetos/Ato_2023_2026/2024/PLP/plp-068.htm"
+    },
+    {
+      "numero": "PLP 108/2024",
+      "tipo": "Projeto de Lei Complementar (convertido em LC 227/2026)",
+      "data_apresentacao": "2024",
+      "ementa_resumida": "Projeto que deu origem à LC 227/2026: CGIBS, processo administrativo do IBS, distribuição da arrecadação, normas gerais de ITCMD e alterações na LC 214/2025.",
+      "situacao": "Convertido na LC 227/2026 (sancionada em 13/01/2026; DOU 14/01/2026). Vetos parciais (VET 8/2026) ainda podem tramitar no Congresso.",
+      "importancia": "Origem legislativa da LC 227/2026",
+      "fonte_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+    }
+  ],
+  "projeto_aliquotas_is_2026": {
+    "situacao": "AGUARDANDO ENVIO E APROVAÇÃO",
+    "descricao": "Ainda se aguarda lei complementar específica com alíquotas definitivas do Imposto Seletivo (IS). A LC 227/2026 (ex-PLP 108) regulamentou CGIBS/processo/ITCMD e alterou a LC 214 — não encerrou sozinha a calibragem plena das alíquotas do IS.",
+    "motivo_adiamento": "Calibragem política da carga e regulamentação infralegais ainda em curso",
+    "previsao": "Monitorar projetos e regulamentos RFB/CGIBS ao longo de 2026",
+    "impacto": "IS sem aplicação prática plena em 2026; vigência efetiva depende de alíquotas e atos regulamentares"
+  },
+  "orgaos_responsaveis": [
+    {
+      "orgao": "Receita Federal do Brasil (RFB)",
+      "competencia": "Administração da CBS; fiscalização federal; regulamentação técnica; integração com eSocial e SPED",
+      "site": "https://www.gov.br/receitafederal/",
+      "portal_reforma": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-consumo"
+    },
+    {
+      "orgao": "Comitê Gestor do IBS (CGIBS)",
+      "competencia": "Administração, arrecadação e fiscalização do IBS em todo território nacional; regulamentação do IBS; distribuição de receitas entre Estados, DF e Municípios",
+      "composicao": "Representantes de Estados, Distrito Federal e Municípios",
+      "site": "https://cgibs.gov.br/"
+    },
+    {
+      "orgao": "Ministério da Fazenda",
+      "competencia": "Coordenação geral da reforma tributária; envio de projetos de lei; articulação política",
+      "site": "https://www.gov.br/fazenda/",
+      "portal_reforma": "https://www.reformatributaria.fazenda.gov.br/"
+    },
+    {
+      "orgao": "Congresso Nacional (Câmara e Senado)",
+      "competencia": "Aprovação de leis complementares e projetos relacionados à reforma; acompanhamento de vetos (ex.: VET 8/2026 da LC 227) e futuro projeto das alíquotas do IS",
+      "site": "https://www.congressonacional.leg.br/"
+    }
+  ],
+  "links_oficiais": [
+    {
+      "titulo": "Portal Reforma do Consumo - Receita Federal",
+      "descricao": "Portal oficial com orientações, cronogramas, FAQs e documentos técnicos da reforma tributária",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-consumo"
+    },
+    {
+      "titulo": "Orientações para 2026 - Receita Federal",
+      "descricao": "Orientações específicas para o ano de 2026: período educativo, obrigações acessórias, destaque em documentos fiscais",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-consumo/orientacoes-2026"
+    },
+    {
+      "titulo": "Comitê Gestor do IBS (CGIBS) - Site oficial",
+      "descricao": "Portal do órgão responsável pela administração do IBS; regulamentos, orientações e comunicados oficiais",
+      "url": "https://cgibs.gov.br/"
+    },
+    {
+      "titulo": "Portal da Reforma Tributária - Ministério da Fazenda",
+      "descricao": "Informações institucionais sobre a reforma tributária, documentos, apresentações e material educativo",
+      "url": "https://www.reformatributaria.fazenda.gov.br/"
+    },
+    {
+      "titulo": "EC 132/2023 - Planalto",
+      "descricao": "Texto oficial da Emenda Constitucional que institui a reforma tributária do consumo",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm"
+    },
+    {
+      "titulo": "LC 214/2025 - Planalto",
+      "descricao": "Texto oficial da Lei Complementar regulamentadora do IBS, CBS e IS",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp214.htm"
+    },
+    {
+      "titulo": "LC 227/2026 - Planalto",
+      "descricao": "Texto oficial: CGIBS, processo administrativo do IBS, distribuição da arrecadação, ITCMD e alterações na LC 214",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
+      "arquivo_local": "backend/data/base_legal/federal/LC_227_2026.txt"
+    },
+    {
+      "titulo": "Lei 14.789/2023 - Planalto",
+      "descricao": "Texto oficial da Lei sobre o IVA dual e regime de transição",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14789.htm"
+    },
+    {
+      "titulo": "Notícia Ato Conjunto RFB/CGIBS - Receita Federal",
+      "descricao": "Notícia oficial sobre o Ato Conjunto que define obrigações acessórias para 2026",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/dezembro/receita-federal-e-comite-gestor-do-ibs-definem-regras-relativas-a-obrigacoes-acessorias-da-reforma-tributaria-para-inicio-de-2026"
+    },
+    {
+      "titulo": "DOU - Diário Oficial da União",
+      "descricao": "Publicação oficial de todas as normas, atos e regulamentos da reforma tributária",
+      "url": "https://www.in.gov.br/leiturajornal"
+    }
+  ],
+  "documentos_tecnicos": [
+    {
+      "tipo": "Nota Técnica",
+      "numero": "Nota Técnica 2025.002 v1.33",
+      "descricao": "Especificações técnicas dos leiautes de documentos fiscais eletrônicos para destaque de CBS e IBS",
+      "responsavel": "Receita Federal",
+      "observacao": "Postergação de regras de validação técnica em 2026; ambiente de homologação disponível"
+    },
+    {
+      "tipo": "Manual",
+      "titulo": "Manual de Orientação do Contribuinte - Reforma Tributária",
+      "descricao": "Guia prático para contribuintes sobre CBS, IBS, obrigações acessórias e cronograma de transição",
+      "responsavel": "Receita Federal e CGIBS",
+      "disponibilidade": "Portais oficiais da RFB e CGIBS"
+    },
+    {
+      "tipo": "FAQ",
+      "titulo": "Perguntas Frequentes - Reforma Tributária",
+      "descricao": "Respostas oficiais sobre dúvidas comuns dos contribuintes relacionadas à reforma",
+      "responsavel": "Receita Federal e CGIBS",
+      "disponibilidade": "Portais oficiais da RFB e CGIBS"
+    }
+  ],
+  "fonte": "DOU | Planalto | Receita Federal | CGIBS | Ministério da Fazenda",
+  "fonte_url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-consumo"
+}

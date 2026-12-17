@@ -1,0 +1,15 @@
+.platform-statusbar {
+  min-height: var(--ide-menubar-h); flex: 0 0 auto; display: flex; align-items: center;
+  gap: var(--strip-gap); padding: var(--strip-pad); border-top: var(--strip-border);
+  color: var(--text-tertiary); font-size: var(--fs-strip); background: var(--bg-main);
+}
+.platform-statusbar__item { display: inline-flex; align-items: center; gap: 5px; padding: 2px 7px; border-radius: var(--radius-pill); white-space: nowrap; }
+.platform-statusbar__item b { color: var(--text-secondary); font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-weight: 600; }
+.platform-statusbar__item--acc { color: var(--accent-text); background: var(--accent-soft); }
+.platform-statusbar__link { color: var(--text-tertiary); text-decoration: none; }
+.platform-statusbar__link:hover { color: var(--accent-text); background: var(--accent-soft); }
+.platform-statusbar__push { margin-left: auto; }
+@media (max-width: 640px) {
+  .platform-statusbar { overflow-x: auto; }
+  .platform-statusbar__opcional, .platform-statusbar__item:nth-child(2), .platform-statusbar__item--acc { display: none; }
+}

@@ -1,0 +1,203 @@
+{
+  "tema": "transicao",
+  "nome": "Transição da Reforma Tributária (2026–2033)",
+  "atualizado_em": "2026-02-11",
+  "resumo": "Período de 8 anos em que convivem os tributos antigos (ICMS, ISS, PIS, COFINS) e os novos (IBS, CBS, IS). Transição gradual e faseada com reduções progressivas dos tributos antigos e aumento dos novos até extinção completa em 2033.",
+  "cronograma_detalhado": [
+    {
+      "ano": "2026",
+      "fase": "Ano 1 - Início operacional e testes",
+      "tributos_vigentes": {
+        "antigos": ["PIS", "COFINS", "ICMS", "ISS", "IPI"],
+        "novos_em_teste": ["CBS (0,9%)", "IBS (0,1%)"],
+        "IS": "Aguardando aprovação de alíquotas"
+      },
+      "acontecimentos": [
+        "01/01/2026: Destaque obrigatório de CBS e IBS em todos os documentos fiscais eletrônicos (NF-e, NFC-e, CT-e, NFS-e, etc.)",
+        "Alíquotas reduzidas: CBS a 0,9% e IBS a 0,1% (meramente informativas)",
+        "Ato Conjunto RFB/CGIBS nº 1 (22/12/2025): período educativo sem aplicação de penalidades até o 4º mês após publicação dos regulamentos completos",
+        "Apuração de CBS e IBS é meramente informativa - sem recolhimento efetivo em 2026",
+        "PIS, COFINS, ICMS e ISS continuam plenamente vigentes com todas as obrigações",
+        "Julho/2026: Pessoas físicas contribuintes devem obter CNPJ para apuração de CBS/IBS",
+        "Primeiro semestre/2026: Governo deve enviar projeto de lei com alíquotas do Imposto Seletivo (IS)"
+      ],
+      "obrigacoes_praticas": [
+        "Manter 100% das obrigações de PIS, COFINS, ICMS e ISS (EFD, SPED Fiscal, GIA, etc.)",
+        "Ajustar ERPs para incluir campos de CBS e IBS nos documentos fiscais",
+        "Realizar testes de emissão de documentos com CBS/IBS destacados",
+        "Não há recolhimento efetivo de CBS/IBS em 2026"
+      ]
+    },
+    {
+      "ano": "2027",
+      "fase": "Ano 2 - Entrada em vigor da CBS",
+      "tributos_vigentes": {
+        "antigos_em_extincao": ["PIS (redução gradual)", "COFINS (redução gradual)", "ICMS", "ISS", "IPI (parcial)"],
+        "novos_em_vigor": ["CBS (alíquota crescente)", "IBS (alíquota crescente)"],
+        "IS": "Possível entrada em vigor conforme aprovação legislativa"
+      },
+      "acontecimentos": [
+        "CBS entra em vigor substituindo gradualmente PIS e COFINS",
+        "IBS cobrado efetivamente (parcelas estadual e municipal separadas)",
+        "Início da coexistência tributária: empresas pagam CBS + IBS + ICMS + ISS parciais",
+        "Aumento gradual das alíquotas de CBS e IBS conforme cronograma da LC 214/2025",
+        "PIS e COFINS começam a ser reduzidos proporcionalmente ao aumento da CBS"
+      ],
+      "obrigacoes_praticas": [
+        "Apurar e recolher CBS mensalmente",
+        "Apurar e recolher IBS mensalmente (estadual + municipal)",
+        "Manter apuração de PIS/COFINS (com alíquotas reduzidas)",
+        "Manter apuração de ICMS e ISS integralmente",
+        "Destaque de CBS e IBS obrigatório em documentos fiscais"
+      ]
+    },
+    {
+      "ano": "2028",
+      "fase": "Ano 3 - Continuação da transição",
+      "tributos_vigentes": {
+        "antigos_em_extincao": ["PIS (redução)", "COFINS (redução)", "ICMS (100%)", "ISS (100%)", "IPI (parcial)"],
+        "novos_em_vigor": ["CBS (aumento)", "IBS (aumento)", "IS (se aprovado)"]
+      },
+      "acontecimentos": [
+        "Aumento progressivo das alíquotas de CBS e IBS",
+        "Redução correspondente de PIS e COFINS",
+        "ICMS e ISS ainda vigentes em sua integralidade",
+        "IS potencialmente em vigor com alíquotas definidas"
+      ],
+      "obrigacoes_praticas": [
+        "Regime dual pleno: CBS + IBS + PIS/COFINS reduzidos + ICMS + ISS",
+        "Apuração de múltiplos tributos sobre consumo simultaneamente",
+        "Manter sistemas atualizados para ambos os regimes"
+      ]
+    },
+    {
+      "ano": "2029",
+      "fase": "Ano 4 - Primeira redução de ICMS/ISS",
+      "tributos_vigentes": {
+        "antigos_em_extincao": ["PIS (muito reduzido)", "COFINS (muito reduzido)", "ICMS (redução 10%)", "ISS (redução 10%)", "IPI (mínimo)"],
+        "novos_predominantes": ["CBS (aumento)", "IBS (aumento)", "IS"]
+      },
+      "acontecimentos": [
+        "Primeira redução de 10% nas bases de cálculo de ICMS e ISS",
+        "PIS e COFINS próximos da extinção completa",
+        "CBS e IBS assumem gradualmente a carga tributária total sobre consumo",
+        "IPI com papel residual mínimo"
+      ],
+      "obrigacoes_praticas": [
+        "Apurar ICMS e ISS com bases reduzidas em 10%",
+        "Apurar CBS e IBS com alíquotas aumentadas",
+        "PIS/COFINS com alíquotas mínimas ou já extintos"
+      ]
+    },
+    {
+      "ano": "2030",
+      "fase": "Ano 5 - Segunda redução de ICMS/ISS",
+      "tributos_vigentes": {
+        "antigos_em_extincao": ["ICMS (redução adicional 10%)", "ISS (redução adicional 10%)"],
+        "novos_predominantes": ["CBS (aumento)", "IBS (aumento)", "IS"],
+        "extintos": ["PIS", "COFINS", "IPI (parte)"]
+      },
+      "acontecimentos": [
+        "Segunda redução de 10% nas bases de cálculo de ICMS e ISS",
+        "PIS e COFINS oficialmente extintos",
+        "CBS e IBS próximos das alíquotas de referência finais",
+        "IPI mantido apenas para proteção excepcional da indústria nacional (se aplicável)"
+      ],
+      "obrigacoes_praticas": [
+        "Apurar ICMS e ISS com bases reduzidas em 20% acumulado",
+        "Apurar CBS e IBS com alíquotas próximas do regime pleno",
+        "Fim das obrigações de PIS e COFINS"
+      ]
+    },
+    {
+      "ano": "2031-2032",
+      "fase": "Anos 6-7 - Transição final",
+      "tributos_vigentes": {
+        "antigos_em_extincao": ["ICMS (redução progressiva)", "ISS (redução progressiva)"],
+        "novos_predominantes": ["CBS (próximo ao pleno)", "IBS (próximo ao pleno)", "IS"]
+      },
+      "acontecimentos": [
+        "Redução progressiva adicional de ICMS e ISS conforme cronograma",
+        "CBS e IBS atingem ou aproximam-se das alíquotas de referência finais",
+        "Ajustes finos no sistema de apuração assistida"
+      ],
+      "obrigacoes_praticas": [
+        "Regime dual com ICMS/ISS residuais e CBS/IBS predominantes",
+        "Preparação para extinção completa dos tributos antigos"
+      ]
+    },
+    {
+      "ano": "2033",
+      "fase": "Ano 8 - Conclusão da transição",
+      "tributos_vigentes": {
+        "extintos": ["ICMS", "ISS", "PIS", "COFINS", "IPI (parte extrafiscal para IS)"],
+        "regime_pleno": ["CBS", "IBS", "IS"]
+      },
+      "acontecimentos": [
+        "Extinção completa de ICMS e ISS",
+        "Extinção completa de PIS e COFINS (se ainda não extintos)",
+        "IBS e CBS em regime pleno com alíquotas de referência definidas",
+        "Sistema de IVA dual totalmente implementado",
+        "Apuração assistida consolidada e automatizada",
+        "Fim da transição - novo sistema tributário do consumo plenamente operacional"
+      ],
+      "obrigacoes_praticas": [
+        "Apurar e recolher apenas CBS, IBS e IS (quando aplicável)",
+        "Obrigações acessórias unificadas e simplificadas",
+        "Sistema de apuração assistida automatizado",
+        "Documentos fiscais eletrônicos com apenas CBS e IBS"
+      ]
+    }
+  ],
+  "regime_dual_explicacao": {
+    "conceito": "Durante a transição (2026-2033), contribuintes cumprem obrigações dos tributos antigos (ICMS, ISS, PIS, COFINS) simultaneamente aos novos (CBS, IBS)",
+    "complexidade": "Período de maior complexidade tributária - empresas devem gerenciar dois sistemas tributários paralelos",
+    "vantagem": "Transição gradual permite adaptação dos sistemas e minimiza choques econômicos",
+    "desvantagem": "Aumento temporário da carga burocrática e necessidade de investimento em sistemas"
+  },
+  "simples_nacional_na_transicao": {
+    "situacao": "Simples Nacional terá regras específicas na reforma tributária",
+    "mudancas_previstas": [
+      "Análise de 'realidade econômica' ao invés de apenas separações formais",
+      "Novo conceito de 'grupo econômico' para agregação de receitas",
+      "Definição expandida de receita bruta para enquadramento",
+      "Regras específicas de apuração de CBS e IBS para optantes do Simples"
+    ],
+    "observacao": "LC 214/2025 prevê ajustes; aguardar regulamentação específica do Comitê Gestor (CGIBS) e da Receita Federal",
+    "nota": "Não há previsão de 'monotributo' na LC 214/2025; conceito não confirmado oficialmente"
+  },
+  "impacto_empresas": {
+    "2026": "Investimento em sistemas e adaptação de ERPs; manutenção de obrigações antigas + destaque de CBS/IBS",
+    "2027-2029": "Regime dual completo - maior complexidade tributária e contábil; necessidade de equipe capacitada",
+    "2030-2033": "Simplificação gradual com extinção dos tributos antigos; foco em CBS e IBS",
+    "pos_2033": "Simplificação tributária consolidada - apenas CBS, IBS e IS (quando aplicável)"
+  },
+  "recomendacoes_contadores": [
+    "Acompanhar publicações da Receita Federal e do CGIBS sobre regulamentações",
+    "Capacitar equipes para o novo sistema tributário (CBS, IBS, apuração assistida)",
+    "Investir em sistemas de gestão fiscal atualizados e compatíveis com a reforma",
+    "Orientar clientes sobre o impacto da transição em seu fluxo de caixa",
+    "Monitorar aprovação legislativa do Imposto Seletivo (IS) e seus impactos setoriais",
+    "Manter compliance rigoroso durante todo o período de transição"
+  ],
+  "fonte": "EC 132/2023 | LC 214/2025 | Ato Conjunto RFB/CGIBS nº 1/2025 | Receita Federal | CGIBS",
+  "fonte_url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-consumo",
+  "links_oficiais": [
+    {
+      "titulo": "EC 132/2023 - Emenda Constitucional da Reforma",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm"
+    },
+    {
+      "titulo": "LC 214/2025 - Lei Complementar regulamentadora",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp214.htm"
+    },
+    {
+      "titulo": "Cronograma Reforma - Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-consumo/orientacoes-2026"
+    },
+    {
+      "titulo": "Comitê Gestor do IBS",
+      "url": "https://cgibs.gov.br/"
+    }
+  ]
+}

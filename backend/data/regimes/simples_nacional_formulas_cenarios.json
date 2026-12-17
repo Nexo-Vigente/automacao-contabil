@@ -1,0 +1,147 @@
+{
+  "regime": "simples_nacional",
+  "nome": "Simples Nacional - Fórmulas e Cenários",
+  "inputs_required": [
+    "receita_bruta_12m",
+    "folha_12m",
+    "receita_mes",
+    "anexo_cnae",
+    "cnae_tem_fator_r",
+    "cnae_impedido_simples"
+  ],
+  "formulas": {
+    "fator_r": "fator_r = folha_12m / receita_bruta_12m",
+    "aplica_fator_r": "aplica_fator_r = (fator_r >= 0.28)",
+    "anexo_efetivo": "Se (anexo_cnae == 'V') E (cnae_tem_fator_r == true) E (fator_r >= 0.28) → anexo_efetivo = 'III'; Caso contrário → anexo_efetivo = anexo_cnae. Fator R só move do Anexo V para o III.",
+    "faixa_obj": "faixa_obj = selecionar_faixa(receita_bruta_12m, tables['anexo_'+anexo_efetivo])",
+    "aliquota_nominal": "aliquota_nominal = faixa_obj.aliquota_nominal",
+    "parcela_a_deduzir": "parcela_a_deduzir = faixa_obj.parcela_a_deduzir",
+    "aliquota_efetiva": "aliquota_efetiva = (RBT12 * aliquota_nominal - parcela_a_deduzir) / RBT12",
+    "DAS_mes": "DAS_mes = receita_mes * aliquota_efetiva"
+  },
+  "tables": {
+    "anexo_I": [
+      { "faixa": 1, "RBT12_de": 0, "RBT12_ate": 180000.00, "aliquota_nominal": 0.04, "parcela_a_deduzir": 0 },
+      { "faixa": 2, "RBT12_de": 180000.01, "RBT12_ate": 360000.00, "aliquota_nominal": 0.073, "parcela_a_deduzir": 5940.00 },
+      { "faixa": 3, "RBT12_de": 360000.01, "RBT12_ate": 720000.00, "aliquota_nominal": 0.095, "parcela_a_deduzir": 13860.00 },
+      { "faixa": 4, "RBT12_de": 720000.01, "RBT12_ate": 1800000.00, "aliquota_nominal": 0.107, "parcela_a_deduzir": 22500.00 },
+      { "faixa": 5, "RBT12_de": 1800000.01, "RBT12_ate": 3600000.00, "aliquota_nominal": 0.143, "parcela_a_deduzir": 87300.00 },
+      { "faixa": 6, "RBT12_de": 3600000.01, "RBT12_ate": 4800000.00, "aliquota_nominal": 0.19, "parcela_a_deduzir": 378000.00 }
+    ],
+    "anexo_II": [
+      { "faixa": 1, "RBT12_de": 0, "RBT12_ate": 180000.00, "aliquota_nominal": 0.045, "parcela_a_deduzir": 0 },
+      { "faixa": 2, "RBT12_de": 180000.01, "RBT12_ate": 360000.00, "aliquota_nominal": 0.078, "parcela_a_deduzir": 5940.00 },
+      { "faixa": 3, "RBT12_de": 360000.01, "RBT12_ate": 720000.00, "aliquota_nominal": 0.10, "parcela_a_deduzir": 13860.00 },
+      { "faixa": 4, "RBT12_de": 720000.01, "RBT12_ate": 1800000.00, "aliquota_nominal": 0.112, "parcela_a_deduzir": 22500.00 },
+      { "faixa": 5, "RBT12_de": 1800000.01, "RBT12_ate": 3600000.00, "aliquota_nominal": 0.147, "parcela_a_deduzir": 85500.00 },
+      { "faixa": 6, "RBT12_de": 3600000.01, "RBT12_ate": 4800000.00, "aliquota_nominal": 0.30, "parcela_a_deduzir": 720000.00 }
+    ],
+    "anexo_III": [
+      { "faixa": 1, "RBT12_de": 0, "RBT12_ate": 180000.00, "aliquota_nominal": 0.06, "parcela_a_deduzir": 0 },
+      { "faixa": 2, "RBT12_de": 180000.01, "RBT12_ate": 360000.00, "aliquota_nominal": 0.112, "parcela_a_deduzir": 9360.00 },
+      { "faixa": 3, "RBT12_de": 360000.01, "RBT12_ate": 720000.00, "aliquota_nominal": 0.135, "parcela_a_deduzir": 17640.00 },
+      { "faixa": 4, "RBT12_de": 720000.01, "RBT12_ate": 1800000.00, "aliquota_nominal": 0.16, "parcela_a_deduzir": 35640.00 },
+      { "faixa": 5, "RBT12_de": 1800000.01, "RBT12_ate": 3600000.00, "aliquota_nominal": 0.21, "parcela_a_deduzir": 125640.00 },
+      { "faixa": 6, "RBT12_de": 3600000.01, "RBT12_ate": 4800000.00, "aliquota_nominal": 0.33, "parcela_a_deduzir": 648000.00 }
+    ],
+    "anexo_V": [
+      { "faixa": 1, "RBT12_de": 0, "RBT12_ate": 180000.00, "aliquota_nominal": 0.155, "parcela_a_deduzir": 0 },
+      { "faixa": 2, "RBT12_de": 180000.01, "RBT12_ate": 360000.00, "aliquota_nominal": 0.18, "parcela_a_deduzir": 4500.00 },
+      { "faixa": 3, "RBT12_de": 360000.01, "RBT12_ate": 720000.00, "aliquota_nominal": 0.195, "parcela_a_deduzir": 9900.00 },
+      { "faixa": 4, "RBT12_de": 720000.01, "RBT12_ate": 1800000.00, "aliquota_nominal": 0.205, "parcela_a_deduzir": 17100.00 },
+      { "faixa": 5, "RBT12_de": 1800000.01, "RBT12_ate": 3600000.00, "aliquota_nominal": 0.23, "parcela_a_deduzir": 62100.00 },
+      { "faixa": 6, "RBT12_de": 3600000.01, "RBT12_ate": 4800000.00, "aliquota_nominal": 0.305, "parcela_a_deduzir": 540000.00 }
+    ]
+  },
+  "scenarios": [
+    {
+      "name": "Serviço Fator R >= 28% (Anexo III)",
+      "assumptions": "CNAE com Fator R; folha 12m >= 28% da receita 12m.",
+      "inputs": { "receita_bruta_12m": 300000.00, "folha_12m": 90000.00, "receita_mes": 25000.00, "anexo_cnae": "V", "cnae_tem_fator_r": true },
+      "steps": [
+        "fator_r = 90000 / 300000 = 0.30",
+        "anexo_cnae = V, cnae_tem_fator_r = true, fator_r >= 0.28 → anexo_efetivo = III",
+        "faixa_obj = selecionar_faixa(300000, tables.anexo_III)",
+        "aliquota_nominal = faixa_obj.aliquota_nominal; parcela_a_deduzir = faixa_obj.parcela_a_deduzir",
+        "aliquota_efetiva = (300000*0.112 - 9360)/300000 = 0.0648",
+        "DAS_mes = 25000 * 0.0648 = 1620.00"
+      ],
+      "result": { "DAS_mes": 1620.00, "aliquota_efetiva": 0.0648, "anexo": "III" },
+      "validation": { "fator_r_aplica": true, "anexo_correto": true, "not_eligible": false }
+    },
+    {
+      "name": "Serviço Fator R < 28% (Anexo V)",
+      "assumptions": "CNAE com Fator R; folha 12m < 28% da receita 12m.",
+      "inputs": { "receita_bruta_12m": 300000.00, "folha_12m": 60000.00, "receita_mes": 25000.00, "anexo_cnae": "V", "cnae_tem_fator_r": true },
+      "steps": [
+        "fator_r = 60000 / 300000 = 0.20",
+        "anexo_cnae = V, fator_r < 0.28 → anexo_efetivo = V",
+        "faixa_obj = selecionar_faixa(300000, tables.anexo_V)",
+        "aliquota_nominal = faixa_obj.aliquota_nominal; parcela_a_deduzir = faixa_obj.parcela_a_deduzir",
+        "aliquota_efetiva = (300000*0.18 - 4500)/300000 = 0.165",
+        "DAS_mes = 25000 * 0.165 = 4125.00"
+      ],
+      "result": { "DAS_mes": 4125.00, "aliquota_efetiva": 0.165, "anexo": "V" },
+      "validation": { "fator_r_aplica": false, "anexo_correto": true, "not_eligible": false }
+    },
+    {
+      "name": "Comércio Anexo I - receita 10000",
+      "assumptions": "Comércio; RBT12 na 1ª faixa.",
+      "inputs": { "receita_bruta_12m": 120000.00, "receita_mes": 10000.00, "anexo_cnae": "I" },
+      "steps": [
+        "anexo_efetivo = I",
+        "faixa_obj = selecionar_faixa(120000, tables.anexo_I)",
+        "aliquota_nominal = faixa_obj.aliquota_nominal; parcela_a_deduzir = faixa_obj.parcela_a_deduzir",
+        "aliquota_efetiva = 0.04",
+        "DAS_mes = 10000 * 0.04 = 400.00"
+      ],
+      "result": { "DAS_mes": 400.00, "aliquota_efetiva": 0.04, "anexo": "I" },
+      "validation": { "anexo_correto": true, "not_eligible": false }
+    },
+    {
+      "name": "Indústria Anexo II - receita 100000",
+      "assumptions": "Indústria; RBT12 1,2M; mês 100k.",
+      "inputs": { "receita_bruta_12m": 1200000.00, "receita_mes": 100000.00, "anexo_cnae": "II" },
+      "steps": [
+        "anexo_efetivo = II",
+        "faixa_obj = selecionar_faixa(1200000, tables.anexo_II)",
+        "aliquota_nominal = faixa_obj.aliquota_nominal; parcela_a_deduzir = faixa_obj.parcela_a_deduzir",
+        "aliquota_efetiva = (1200000*0.112 - 22500)/1200000 = 0.09325",
+        "DAS_mes = 100000 * 0.09325 = 9325.00"
+      ],
+      "result": { "DAS_mes": 9325.00, "aliquota_efetiva": 0.09325, "anexo": "II" },
+      "validation": { "anexo_correto": true, "not_eligible": false }
+    },
+    {
+      "name": "Serviço Anexo III direto (sem Fator R)",
+      "assumptions": "CNAE enquadrado direto no Anexo III (ex.: locação).",
+      "inputs": { "receita_bruta_12m": 500000.00, "receita_mes": 40000.00, "anexo_cnae": "III", "cnae_tem_fator_r": false },
+      "steps": [
+        "anexo_efetivo = III",
+        "faixa_obj = selecionar_faixa(500000, tables.anexo_III)",
+        "aliquota_nominal = faixa_obj.aliquota_nominal; parcela_a_deduzir = faixa_obj.parcela_a_deduzir",
+        "aliquota_efetiva = (500000*0.135 - 17640)/500000 = 0.09972",
+        "DAS_mes = 40000 * 0.09972 = 3988.80"
+      ],
+      "result": { "DAS_mes": 3988.80, "aliquota_efetiva": 0.09972, "anexo": "III" },
+      "validation": { "anexo_correto": true, "not_eligible": false }
+    },
+    {
+      "name": "CNAE impedido do Simples",
+      "assumptions": "Atividade no Art. 17 LC 123/2006 (ex.: banco, cigarros).",
+      "inputs": { "cnae_impedido_simples": true },
+      "steps": [
+        "Verificação: CNAE na lista de impedidos",
+        "Não pode optar pelo Simples Nacional"
+      ],
+      "result": { "not_eligible": true, "motivo": "CNAE impedido pela LC 123/2006 Art. 17" },
+      "validation": { "not_eligible": true, "impedimento_explicado": true }
+    }
+  ],
+  "notes": [
+    "Limite RBT12: 4,8 milhões/ano.",
+    "Fator R: apenas CNAEs do Anexo V podem migrar para III se folha_12m/receita_bruta_12m >= 0.28.",
+    "DAS unifica IRPJ, CSLL, PIS, COFINS, IPI, ICMS, ISS (sublimites).",
+    "Faixas e parcelas conforme Resolução CGSN 140/2018 e alterações."
+  ]
+}

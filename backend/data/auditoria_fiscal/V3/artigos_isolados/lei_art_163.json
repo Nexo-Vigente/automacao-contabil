@@ -1,0 +1,92 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "163",
+  "metadata": {
+    "bloco_normativo": "reabilitacao_urbana",
+    "tema": "Reabilitação urbana",
+    "papel": "complementar_gate",
+    "camada": "beneficio_setorial",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "dependencia_legislativa",
+    "reducao_percentual": null,
+    "fator": null,
+    "objeto": "Matérias reservadas à lei ordinária federal para operacionalizar a reabilitação urbana.",
+    "efeito_credito": "nao_aplicavel_diretamente",
+    "producao_efeitos": "O dispositivo produz efeitos a partir de 1º de janeiro de 2026 (art. 544, VI), mas a aplicação operacional depende da lei ordinária federal nele prevista.",
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "A operacionalização depende de lei ordinária federal para conceitos, competências, critérios de aprovação e governança."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "163",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 163.\nLei ordinária federal estabelecerá:\nI - os\nconceitos de preservação, recuperação, reconversão e reabilitação\nurbana;\nII - a\nvinculação institucional e as competências da Comissão Tripartite;\nIII - os\ncritérios para aprovação dos projetos apresentados à Comissão\nTripartite; e\nIV - a\ngovernança a ser adotada para recebimento e avaliação dos projetos.\nCAPÍTULO VII\nDO PRODUTOR RURAL E DO PRODUTOR RURAL INTEGRADO NÃO CONTRIBUINTE"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [],
+    "duvida": [
+      "Confirmar a edição e vigência da lei ordinária federal regulamentadora antes de aplicar o benefício."
+    ],
+    "excluido": [],
+    "gates": [
+      "Verificar norma federal posterior que discipline os quatro incisos."
+    ],
+    "estado": "auditado_com_dependencia_de_lei_ordinaria"
+  },
+  "pdf": {
+    "resumo_curto": "Remete a lei federal os conceitos, competências, critérios de aprovação e governança do regime urbano.",
+    "explicacao_cliente": "O benefício exige a lei federal complementar de operacionalização; sem confirmar sua edição, vigência e aderência, o sistema não deve cravar o enquadramento.",
+    "documentos_para_confirmar": [
+      "Lei ordinária federal regulamentadora vigente",
+      "Atos de governança e critérios expedidos com base nela"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada, art. 163",
+      "LC 227/2026, conferência das alterações"
+    ],
+    "decisoes": [
+      "Artigo sem percentual autônomo",
+      "Dependência normativa é gate expresso, não simples recomendação",
+      "Sem regra especial de crédito"
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Identificar e validar a lei ordinária federal prevista no artigo e sua vigência na competência.",
+    "Integração ao motor bloqueada até autorização expressa."
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "455",
+  "metadata": {
+    "bloco_normativo": "zona_franca_manaus",
+    "tema": "Zona Franca de Manaus",
+    "papel": "complementar_gate",
+    "camada": "territorial",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19",
+    "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "ipi_e_credito_nova_producao_zfm",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Disciplina nova produção na ZFM: sem similar nacional, crédito CBS de 6% ou IPI mínimo de 6,5%; com similar, preserva incentivos salvo alternativas do caput."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "455",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 455.\nEm relação a bens sem similar nacional cuja produção venha a ser\ninstalada na Zona Franca de Manaus:\nI - o crédito\npresumido de CBS de que trata o art. 450 desta Lei Complementar será\ncalculado mediante aplicação do percentual estabelecido pelo inciso I do\n§ 2º do referido artigo; ou\nII - a\nalíquota do IPI será de, no mínimo, 6,5% (seis inteiros e cinco décimos\npor cento), podendo o chefe do Poder Executivo da União majorá-la ou\nrestabelecê-la, atendidas as seguintes condições:\na) a\nmajoração da alíquota será de, no máximo, trinta pontos percentuais;\nb) a alíquota\nresultante do restabelecimento não poderá ser inferior à prevista no\ninciso II do caput deste artigo;\nc) a redução\nou restabelecimento não poderá ser efetivada antes de decorridos 60\n(sessenta) meses da fixação ou majoração da alíquota do IPI;\nd) a redução\ndeverá ser feita de forma gradual, limitada a, no máximo, cinco pontos\npercentuais por ano.\n§ 1º No caso\nde bens com similar nacional cuja produção venha a ser instalada na Zona\nFranca de Manaus, ficam assegurados os incentivos tributários de que\ntrata esta Lei, salvo os previstos nos incisos I e II do caput\ndeste artigo.\n§ 2º\nAplicam-se as condições previstas no inciso II do caput e\nsuas alíneas para os produtos industrializados na Zona Franca de Manaus\nque possuam alíquota positiva de IPI."
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [
+      {
+        "artigo": "450",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": [
+      "Hipótese que cumpra os requisitos materiais, territoriais e documentais do art. 455."
+    ],
+    "duvida": [
+      "Operação sem prova territorial/documental suficiente ou dependente de ato regulamentar ainda não validado."
+    ],
+    "excluido": [
+      "Hipótese fora do escopo ou que descumpra gate expresso do art. 455."
+    ],
+    "gates": [
+      "Comprovar instalação e similar nacional; observar limites, intervalo de 60 meses e redução gradual do IPI."
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Disciplina nova produção na ZFM: sem similar nacional, crédito CBS de 6% ou IPI mínimo de 6,5%; com similar, preserva incentivos salvo alternativas do caput.",
+    "explicacao_cliente": "Disciplina nova produção na ZFM: sem similar nacional, crédito CBS de 6% ou IPI mínimo de 6,5%; com similar, preserva incentivos salvo alternativas do caput. A aplicação exige confirmar operação, território, habilitação e documentos.",
+    "documentos_para_confirmar": [
+      "Instalação produtiva",
+      "Similar nacional",
+      "Atos do IPI"
+    ],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": [
+      "Codex — auditoria material artigo a artigo"
+    ],
+    "evidencias": [
+      "LC 214/2025 compilada local, com alterações posteriores preservadas no recorte",
+      "Fontes oficiais Planalto da LC 214/2025 e LC 227/2026 consultadas em 2026-08-19",
+      "Leitura material do caput, parágrafos, incisos, remissões, créditos, transição e recaptura"
+    ],
+    "decisoes": [
+      "Disciplina nova produção na ZFM: sem similar nacional, crédito CBS de 6% ou IPI mínimo de 6,5%; com similar, preserva incentivos salvo alternativas do caput.",
+      "Comprovar instalação e similar nacional; observar limites, intervalo de 60 meses e redução gradual do IPI.",
+      "Enquadramento depende de prova e atos oficiais, não de NCM inferido.",
+      "CNAE, NCM, descrição ou localização isolada não substituem enquadramento material e documental."
+    ],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Confirmar documentação, habilitação, território e atos regulamentares no caso concreto.",
+    "Manter desligado do motor até deliberação e teste do lote auditado."
+  ],
+  "leitura_operacional": {
+    "objeto": "Disciplina nova produção na ZFM: sem similar nacional, crédito CBS de 6% ou IPI mínimo de 6,5%; com similar, preserva incentivos salvo alternativas do caput.",
+    "papel_no_bloco": "regra territorial específica",
+    "condicoes_e_gates": [
+      "Comprovar instalação e similar nacional; observar limites, intervalo de 60 meses e redução gradual do IPI."
+    ],
+    "remissoes_expressas": [
+      "450 §2º I"
+    ],
+    "efeito_sobre_creditos": {
+      "expresso": true,
+      "trechos": [
+        "Enquadramento depende de prova e atos oficiais, não de NCM inferido."
+      ],
+      "nota": "Enquadramento depende de prova e atos oficiais, não de NCM inferido."
+    },
+    "producao_de_efeitos": {
+      "expressa": false,
+      "nota": "Validar a data operacional no bloco de vigência da norma."
+    }
+  }
+}

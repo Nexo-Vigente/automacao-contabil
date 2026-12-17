@@ -1,0 +1,104 @@
+{
+  "schema": "reforma_anexo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "anexo": "XII",
+  "artigo": "144",
+  "metadata": {
+    "diploma": "Lei Complementar 214/2025 compilada com alterações da LC 227/2026",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "auditado_em": "2026-08-19",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "tratamento": {
+    "tipo": "aliquota_zero",
+    "reducao_percentual": 100,
+    "fator": 0,
+    "tributos": [
+      "IBS",
+      "CBS"
+    ]
+  },
+  "objeto": "Dispositivos médicos",
+  "gates": [
+    "Confirmar NCM/SH no Anexo XII e requisitos Anvisa."
+  ],
+  "parametros_especificos": null,
+  "codigos_expressos": {
+    "ncm_referencias_expressas": [
+      "9018.11.00",
+      "9018.19.80",
+      "9018.12.10",
+      "9018.12.90",
+      "9018.13.00",
+      "9018.14.10",
+      "9018.14.20",
+      "9018.14.90",
+      "9018.19.10",
+      "9018.19.20",
+      "9018.20",
+      "9021.10.10",
+      "9021.10.20",
+      "9021.39.91",
+      "9021.39.99",
+      "9021.3",
+      "9022.12.00",
+      "9022.19.91",
+      "9022.13",
+      "9022.14",
+      "9022.19",
+      "9022.21.10",
+      "9018.90.99",
+      "9022.21.20",
+      "9022.21.90",
+      "90.25",
+      "9019.20.40",
+      "9018.90.10",
+      "9018.12"
+    ],
+    "nbs_referencias_expressas": [],
+    "capitulos_ncm_expressos": []
+  },
+  "linhas_com_referencias": [
+    "NCM/SH",
+    "9018.11.00",
+    "9018.19.80",
+    "9018.11.00, 9018.12.10, 9018.12.90, 9018.13.00, 9018.14.10,",
+    "9018.14.20, 9018.14.90, 9018.19.10 e 9018.19.20",
+    "9018.19.80",
+    "9018.20",
+    "9021.10.10",
+    "9021.10.20",
+    "9021.39.91 e 9021.39.99",
+    "9021.3",
+    "9022.12.00",
+    "móveis, exceto os produtos classificados no código 9022.19.91",
+    "9022.13",
+    "9022.14",
+    "9022.19",
+    "9022.21.10",
+    "9018.90.99",
+    "9022.21.20",
+    "classificados nos códigos 9022.21.10 e 9022.21.20",
+    "9022.21.90",
+    "90.25",
+    "9019.20.40",
+    "9018.19.80",
+    "9018.90.10",
+    "9018.13.00",
+    "9018.12"
+  ],
+  "linhas_com_excecoes_ou_ressalvas": [
+    "eletrodiagnóstico, exceto os produtos classificados nos códigos",
+    "prótese, exceto os dentários e os produtos classificados nos códigos",
+    "móveis, exceto os produtos classificados no código 9022.19.91",
+    "aparelhos de radiofotografia ou de radioterapia, exceto os produtos"
+  ],
+  "fonte": {
+    "local": "data/base_legal/federal/LC_214_2025.txt",
+    "oficial_lc214": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+    "oficial_lc227": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
+    "sha256_trecho": "93a6a0b7e94f0f90c9f2fbf32eda82677e6de6c1e58808b5f96edb0e3cf0f5c6"
+  },
+  "alerta": "Referências são literais e não foram expandidas para códigos-filhos; exige auditoria humana do anexo e da operação."
+}

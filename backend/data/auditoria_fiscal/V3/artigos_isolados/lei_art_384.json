@@ -1,0 +1,108 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0-auditado",
+  "artigo": "384",
+  "metadata": {
+    "bloco_normativo": "estoque_abertura",
+    "tema": "Transição e estoque de abertura",
+    "papel": "complementar_gate",
+    "camada": "transicao",
+    "prioridade": "P2",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19", "ultima_auditoria": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "compensacao_reducao_beneficios_onerosos_icms",
+    "reducao_percentual": null,
+    "fator": null,
+    "tributos": [
+      "ICMS"
+    ],
+    "observacao": "Compensação, pelo Fundo constitucional, da redução entre 2029 e 2032 de benefícios onerosos de ICMS, conforme redação vigente da LC 227/2026."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "384",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 384.\nAs pessoas físicas ou jurídicas titulares de benefícios onerosos\nrelativos ao ICMS, em função da redução do nível desses benefícios\nprevista no\n§ 1º do art. 128 do ADCT, no período entre 1º de janeiro de\n2029 e 31 de dezembro de 2032, serão compensadas por recursos do Fundo\nde Compensação de Benefícios Fiscais ou Financeiro-Fiscais instituído\npelo art. 12 da Emenda Constitucional nº 132, de 20 de dezembro de 2023,\nde acordo com os critérios e limites para apuração do nível de\nbenefícios e de sua redução e com os procedimentos de análise dos\nrequisitos para habilitação do requerente à compensação estabelecidos\nnesta Lei Complementar.",
+      "Art. 384. As pessoas físicas ou jurídicas titulares de benefícios\nonerosos relativos ao ICMS, em função da redução do nível desses\nbenefícios decorrente do disposto no\nart. 128 do ADCT, no período\nentre 1º de janeiro de 2029 e 31 de dezembro de 2032, serão\ncompensadas por recursos do Fundo de Compensação de Benefícios\nFiscais ou Financeiro-Fiscais instituído pelo\nart. 12 da Emenda\nConstitucional nº 132, de 20 de dezembro de 2023, de acordo com os\ncritérios e limites para apuração do nível de benefícios e de sua\nredução e com os procedimentos de análise dos requisitos para\nhabilitação do requerente à compensação estabelecidos nesta Lei\nComplementar.\n(Redação dada pela Lei Complementar nº\n227, de 2026)\nParágrafo\núnico. A compensação de que trata o caput:\nI - aplica-se\naos titulares de benefícios onerosos regularmente concedidos até 31 de\nmaio de 2023, sem prejuízo de ulteriores prorrogações ou renovações,\nobservados o prazo de 31 de dezembro de 2032 e, se aplicável, a\nexigência de registro e depósito estabelecida pelo\nart. 3º, inciso II,\nda Lei Complementar nº 160, de 7 de agosto de 2017, que tenham cumprido\ntempestivamente as condições exigidas pela norma concessiva do\nbenefício;\nII -\naplica-se ainda a outros programas ou benefícios que tenham migrado por\nforça de mudanças na legislação estadual entre 31 de maio de 2023 e a\ndata de promulgação da\nEmenda Constitucional nº 132, de 20 de dezembro\nde 2023, ou que estavam em processo de migração na data de promulgação\nda referida Emenda Constitucional, desde que seu ato concessivo seja\nemitido pela unidade federada em até 90 (noventa) dias após a publicação\ndesta Lei Complementar;\nIII - não se\naplica aos titulares de benefícios decorrentes do disposto no\n§ 2º-A do\nart. 3º da Lei Complementar nº 160, de 7 de agosto de 2017.\nIV - adotará como parâmetro para o cálculo da redução do nível de\nbenefícios fiscais ou financeiro-fiscais a legislação vigente em 31\nde maio de 2023, ou, quando for o caso, na data de início de\nprodução de efeitos dos benefícios que migraram nos termos do inciso\nII deste parágrafo.\n(Incluído pela Lei Complementar nº 227,\nde 2026)"
+    ],
+    "alerta_consolidacao": "Há mais de uma ocorrência no texto compilado local (redação anterior e nova). A auditoria deve consolidar a redação vigente.",
+    "correlacionada": [
+      {
+        "artigo": "128",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "12",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      },
+      {
+        "artigo": "3",
+        "origem": "remissao_expressa_no_texto",
+        "papel": "a_classificar_na_auditoria"
+      }
+    ],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Titular de benefício oneroso de ICMS regularmente concedido até 31/5/2023, com condições tempestivamente cumpridas, ou programa migrado enquadrado no inciso II do parágrafo único."],
+    "duvida": ["Habilitação, critérios, limites e cálculo dependem do restante do Capítulo e da atuação da RFB."],
+    "excluido": ["Benefícios do § 2º-A do art. 3º da LC 160/2017 e hipóteses sem os requisitos legais de benefício oneroso."],
+    "gates": [
+      {
+        "id": "gate_textual_1",
+        "texto": "A compensação de que trata o caput: I - aplica-se aos titulares de benefícios onerosos regularmente concedidos até 31 de maio de 2023, sem prejuízo de ulteriores prorrogações ou renovações, observados o prazo de 31 de dezembro de 2032 e, se aplicável, a exigência de registro e depósito estabelecida pelo art. 3º, inciso II, da Lei Complementar nº 160, de 7 de agosto de 2017, que tenham cumprido tempestivamente as condições exigidas pela norma concessiva do benefício;",
+        "origem": "extraido_literalmente_sem_interpretacao",
+        "status": "confirmado"
+      },
+      {
+        "id": "gate_textual_2",
+        "texto": "II - aplica-se ainda a outros programas ou benefícios que tenham migrado por força de mudanças na legislação estadual entre 31 de maio de 2023 e a data de promulgação da Emenda Constitucional nº 132, de 20 de dezembro de 2023, ou que estavam em processo de migração na data de promulgação da referida Emenda Constitucional, desde que seu ato concessivo seja emitido pela unidade federada em até 90 (noventa) dias após a publicação desta Lei Complementar;",
+        "origem": "extraido_literalmente_sem_interpretacao",
+        "status": "confirmado"
+      }
+    ],
+    "estado": "auditado_nao_plugado"
+  },
+  "pdf": {
+    "resumo_curto": "Prevê compensação da redução de benefícios onerosos de ICMS entre 2029 e 2032, sujeita a habilitação e critérios legais.",
+    "explicacao_cliente": "A regra não concede redução de IBS/CBS. Ela cria compensação financeira para titulares elegíveis de benefícios onerosos de ICMS reduzidos na transição, com recursos do Fundo constitucional.",
+    "documentos_para_confirmar": ["Ato concessivo e norma estadual/distrital", "Registro e depósito da LC 160/2017, quando aplicável", "Prova do cumprimento tempestivo das condições", "Memória da redução do nível do benefício entre 2029 e 2032"],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material artigo a artigo"],
+    "evidencias": [
+      {
+        "tipo": "texto_legal_local_versionado",
+        "artigo": "384",
+        "total_ocorrencias": 2
+      }
+    ],
+    "decisoes": ["Adotar a ocorrência consolidada pela LC 227/2026 como redação vigente.", "Classificar como compensação financeira de benefício de ICMS, não crédito ou redução de IBS/CBS.", "Preservar as datas e exclusões expressas."],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Validar habilitação e cálculo nos demais artigos do Capítulo e atos da RFB.",
+    "Manter desligado do motor até teste documental e deliberação."
+  ],
+  "leitura_operacional": {"objeto":"Compensação pela redução de benefícios onerosos de ICMS na transição.","papel_no_bloco":"âncora de elegibilidade","condicoes_e_gates":["Benefício oneroso e titular conforme art. 385.","Concessão regular até 31/5/2023 ou migração válida.","Cumprimento tempestivo das condições e registro/deposito quando aplicável.","Redução ocorrida entre 1º/1/2029 e 31/12/2032."],"remissoes_expressas":["385"],"efeito_sobre_creditos":{"expresso":false,"nota":"Trata de compensação financeira de benefício de ICMS; não cria crédito de IBS/CBS."},"producao_de_efeitos":{"expressa":true,"nota":"Compensação vinculada à redução do benefício no período de 1º/1/2029 a 31/12/2032."}}
+}

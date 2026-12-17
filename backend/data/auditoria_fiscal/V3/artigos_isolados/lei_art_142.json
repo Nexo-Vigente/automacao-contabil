@@ -1,0 +1,78 @@
+{
+  "schema": "reforma_artigo_isolado_v1",
+  "versao": "1.0.0",
+  "artigo": "142",
+  "metadata": {
+    "bloco_normativo": "regimes_diferenciados",
+    "tema": "Regimes diferenciados e alíquota zero",
+    "papel": "ancora",
+    "camada": "beneficio_setorial",
+    "prioridade": "P0",
+    "status_auditoria": "auditado_com_duvidas_deliberadas",
+    "plugado_no_motor": false,
+    "gerado_em": "2026-08-19"
+  },
+  "regra_tributaria": {
+    "tipo": "reducao",
+    "reducao_percentual": 60,
+    "fator": 0.4,
+    "objeto": "Bens e serviços de soberania, segurança nacional, segurança da informação e segurança cibernética relacionados no Anexo XI.",
+    "efeito_credito": "sem_regra_especial_no_artigo_aplicar_regras_gerais",
+    "producao_efeitos": null,
+    "anexos": [
+      "XI"
+    ],
+    "tributos": [
+      "IBS",
+      "CBS"
+    ],
+    "observacao": "Redutor confirmado com a redação da LC 227/2026. Bens/NCM somente entram no inciso I com adquirente público; inciso II ficou restrito a serviços/NBS e participação societária brasileira mínima."
+  },
+  "base_normativa": {
+    "principal": {
+      "diploma": "Lei Complementar 214/2025, compilada com alterações posteriores",
+      "artigo": "142",
+      "fonte_local": "data/base_legal/federal/LC_214_2025.txt",
+      "fontes_oficiais": [
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
+      ],
+      "data_consulta": "2026-08-19"
+    },
+    "ocorrencias_no_texto_compilado_local": [
+      "Art. 142.\nFicam reduzidas em 60% (sessenta por cento) as alíquotas do IBS e da CBS\nsobre:\nI -\nfornecimento à administração pública direta, autarquias e fundações\npúbicas dos serviços e dos bens relativos à soberania e à segurança\nnacional, à segurança da informação e à segurança cibernética\nrelacionados no Anexo XI desta Lei Complementar, com a especificação das\nrespectivas classificações da NBS e da NCM/SH; e\nII - operações e prestações de serviços de segurança da informação e\nsegurança cibernética desenvolvidos por sociedade que tenha sócio\nbrasileiro com o mínimo de 20% (vinte por cento) do seu capital social,\nrelacionados no Anexo XI desta Lei Complementar,\ncom a especificação das respectivas classificações da NBS e da NCM/SH.\nII - fornecimento de serviços de segurança da informação e segurança\ncibernética desenvolvidos por sociedade que tenha sócio brasileiro\ncom o mínimo de 20% (vinte por cento) do seu capital social,\nrelacionados no\nAnexo XI desta Lei Complementar, com a especificação\ndas respectivas classificações da NBS.\n(Redação dada pela Lei Complementar nº\n227, de 2026)\nCAPÍTULO IV\nDA REDUÇÃO A ZERO DAS ALÍQUOTAS DO IBS E DA CBS\nSeção I\nDisposições Gerais"
+    ],
+    "alerta_consolidacao": null,
+    "correlacionada": [],
+    "regulamentar": []
+  },
+  "codigos_expressos": {
+    "ncm": [],
+    "nbs": [],
+    "cnae": [],
+    "cclasstrib": []
+  },
+  "mapa_operacional": {
+    "entra": ["Fornecimento ao destinatário público previsto de bem ou serviço do Anexo XI.", "Serviço de segurança da informação ou cibernética do Anexo XI prestado por sociedade que cumpra o requisito de participação brasileira previsto na redação vigente."],
+    "duvida": ["O trecho compilado contém redação anterior e redação dada pela LC 227/2026; confirmar a redação vigente integral do inciso II na auditoria."],
+    "excluido": ["Operação fora do Anexo XI ou que não cumpra o destinatário/requisito societário aplicável."],
+    "gates": ["Confirmar classificação NBS ou NCM/SH no Anexo XI.", "Confirmar destinatário público no inciso I.", "Confirmar participação societária brasileira mínima exigida no inciso II vigente."],
+    "estado": "aguarda_interpretacao_e_mapeamento"
+  },
+  "pdf": {
+    "resumo_curto": "Reduz em 60% IBS e CBS de bens e serviços de soberania e segurança do Anexo XI, sujeitos a destinatário ou requisito societário.",
+    "explicacao_cliente": "A redução de 60% possui duas rotas distintas. A aquisição pública pode abranger bens e serviços do Anexo XI; a rota societária abrange apenas serviços de segurança da informação e cibernética e exige participação mínima de sócio brasileiro.",
+    "documentos_para_confirmar": ["Nota e classificação literal do Anexo XI", "Identificação do adquirente público, no inciso I", "Contrato social e participação brasileira mínima, no inciso II", "Descrição técnica do serviço, no inciso II"],
+    "disclaimer": "Estudo tecnológico e informativo sujeito à validação do contador responsável e à confirmação da operação, documentação e regulamentação vigentes."
+  },
+  "auditoria": {
+    "revisado_por": ["Codex — auditoria material por artigo"],
+    "evidencias": ["LC 214/2025 compilada local, art. 142 e Anexo XI", "LC 227/2026, nova redação do inciso II"],
+    "decisoes": ["Confirmado fator 0,4.", "Inciso I: bem ou serviço do Anexo XI + adquirente público expresso.", "Inciso II vigente: somente serviço de segurança da informação/cibernética por sociedade com sócio brasileiro de ao menos 20% do capital + NBS do Anexo XI.", "NCM não pode usar a rota societária do inciso II.", "Itens vetados e itens sem classificação não geram associação automática."],
+    "ultima_revisao": "2026-08-19"
+  },
+  "pendencias": [
+    "Deliberar tratamento informativo dos serviços do Anexo XI ainda pendentes de classificação.",
+    "Não inferir NBS, NCM ou CNAE."
+  ]
+}

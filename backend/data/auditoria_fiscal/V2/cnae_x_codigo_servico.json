@@ -1,0 +1,2548 @@
+{
+  "tema": "cnae_x_codigo_servico",
+  "atualizado_em": "2026-08-05",
+  "fonte": "Correlação CNAE×item LC 116/2003 — (1) tabela pública tipicamente usada por prefeituras/emissores (Omie e equivalentes); (2) CONCLA/IBGE — classes CNAE 2.3 (base plataforma_referencia, populada via API IBGE v2 servicodados.ibge.gov.br/api/v2/cnae) cruzada por correspondência semântica com a descrição oficial de cada item da Lista Anexa à LC 116/2003. Auditoria interna (26/07): ampliação de 32→199/200 itens (não há tabela CNAE×serviço nacional única e pública item a item — o Anexo VIII da NFS-e nacional correlaciona item×NBS×cClassTrib, não item×CNAE; por isso o método de correspondência descritiva CONCLA/IBGE, já usado na base auditada, foi estendido a todo o catálogo).",
+  "fonte_url": [
+    "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm",
+    "https://www.omie.com.br/blog/tabela-cnae-e-codigo-de-servico-cruze-dados-sem-erros/",
+    "https://concla.ibge.gov.br/",
+    "https://servicodados.ibge.gov.br/api/v2/cnae/",
+    "https://servicodados.ibge.gov.br/api/v2/cnae/classes/58123",
+    "https://servicodados.ibge.gov.br/api/v2/cnae/classes/58131",
+    "https://servicodados.ibge.gov.br/api/v2/cnae/classes/73114"
+  ],
+  "correcoes": [
+    {
+      "data": "2026-07-28",
+      "tarefa": "auditoria interna",
+      "itens": [
+        "03.05"
+      ],
+      "motivo": "NFS-e código municipal 305 (= item 03.05) com discriminação LOCAÇÃO de andaimes/plataformas; CNAE 7732201/7732202. Mapa só tinha 7739 → interseção vazia → Aud 100%. CONCLA 7732 = aluguel de máquinas/equipamentos para construção (inclui andaimes 7732-2/02); 7739 = outros aluguéis não especificados. Incluído 7732 mantendo 7739.",
+      "fonte": "Lista Anexa LC 116/2003 item 3.05 (cessão de direito de uso de bens móveis). CONCLA/IBGE 77.32 — aluguel de máquinas e equipamentos para construção sem operador. Pasta 0203 / P42 baseline."
+    },
+    {
+      "data": "2026-07-27",
+      "tarefa": "auditoria interna",
+      "itens": [
+        "16.01"
+      ],
+      "motivo": "NFS-e municipal código 1601 (= item 16.01) com discriminação LOCAÇÃO DE VEÍCULO; CNAE 4923002 (+ 7711000/4929901). O normalizador força 1601→cTribNac 160101 (coletivo rodoviário → só 4921), interseção vazia → Aud 100%. Municípios usam 16.01 também para táxi/locação com motorista (4923). Entrada item 16.01→4923 + fallback no motor quando cTrib não casa com o CNPJ. Art. 157 no catálogo restrito a 4921 (coletivo urbano real).",
+      "fonte": "CONCLA 4923-0/02 locação de automóveis com motorista ≠ 4921-3 coletivo itinerário fixo municipal. LC 214 art. 157 = transporte público coletivo urbano. Pasta 0171 / P38 baseline."
+    },
+    {
+      "data": "2026-07-26",
+      "tarefa": "auditoria interna",
+      "itens": [
+        "04.03"
+      ],
+      "motivo": "Caso de regressão municipal: o código 403 deve resolver no item 04.03 para o CNAE 8630-5/02 de clínica ambulatorial, que antes caía indevidamente em Auditoria. O mapa só tinha 8610 (hospital) e 8640 (lab), omitindo 8630. Incluído 8630 no item amplo 04.03. Não há entradas cTribNac 040301/02/03: o normalizador transforma 403→040301 e, se existisse entrada só-hospital, clínica ambulatorial voltaria a sem_match.",
+      "fonte": "Lista Anexa LC 116/2003 item 4.03: \"Hospitais, clínicas, laboratórios… ambulatórios e congêneres\" (Planalto). CONCLA/IBGE grupo 86.3 = atenção ambulatorial. O CNAE 8610101 continua resolvendo no 8610 por interseção + CNAE principal."
+    },
+    {
+      "data": "2026-07-26",
+      "tarefa": "auditoria interna",
+      "itens": [
+        "10.08",
+        "17.25"
+      ],
+      "motivo": "Veículo de comunicação (CNAE 58.12-3) que vende o próprio espaço publicitário no item 10.08: o mapa só tinha as agências (73.11/73.19/73.20), então a interseção ficava vazia e a receita caía em \"não resolvido\". O veículo que vende o próprio espaço também emite nesses itens.",
+      "fonte": "CONCLA/IBGE, notas explicativas das classes: 58.12-3 e 58.13-1 (\"a receita das unidades nesta categoria inclui também a venda de espaço para publicidade\"); 73.11-4 (exclui \"a operação de páginas de publicidade na internet (63.19-4)\"). Radiodifusão livre e gratuita (60.10/60.21) deliberadamente fora — ressalva expressa do item 17.25 da Lista Anexa à LC 116/2003."
+    },
+    {
+      "data": "2026-07-26",
+      "tarefa": "auditoria interna",
+      "itens": [
+        "07.02",
+        "14.01"
+      ],
+      "motivo": "Serviços de construção emitem no item 07.02 com CNAE 43.99-1/43.30-4, e oficinas (CNAE 95.29-1) e elétrica (95.21-5) emitem no item 14.01. Nenhum desses prefixos estava no mapa, então a receita ia inteira para \"não resolvido\". O 07.02 tinha só uma amostra das divisões 42/43 e o 14.01 só veículos (45.20) e o grupo 33.1 parcial.",
+      "fonte": "Texto da própria Lista Anexa à LC 116/2003: o item 07.02 enumera \"sondagem, perfuração de poços, escavação, drenagem e irrigação, terraplanagem, pavimentação, concretagem e a instalação e montagem de produtos, peças e equipamentos\", verbos que correspondem 1:1 às classes das divisões CNAE 42/43; o item 14.01 termina em \"ou de qualquer objeto\", que alcança a divisão CNAE 95 (\"Reparação e manutenção de equipamentos de informática e comunicação e de objetos pessoais e domésticos\") e o grupo 33.1 (\"Manutenção e reparação de máquinas e equipamentos\") completos. 33.21 (instalação de máquinas e equipamentos industriais) ficou fora do 14.01 de propósito: instalação/montagem é o item 14.06."
+    },
+    {
+      "data": "2026-08-05",
+      "tarefa": "auditoria interna",
+      "itens": [
+        "01.04",
+        "01.08",
+        "04.04",
+        "11.03",
+        "12.12",
+        "14.07",
+        "15.14",
+        "17.13",
+        "17.24",
+        "24.01",
+        "04.03",
+        "07.05",
+        "10.09",
+        "14.01",
+        "16.01",
+        "17.01",
+        "17.02",
+        "17.12",
+        "04.05",
+        "04.09",
+        "04.19",
+        "04.21",
+        "05.08",
+        "06.03",
+        "07.01",
+        "07.09",
+        "07.10",
+        "10.02",
+        "10.03",
+        "13.04",
+        "13.05",
+        "14.05",
+        "14.09",
+        "14.13",
+        "15.01",
+        "15.03",
+        "15.10",
+        "16.02",
+        "17.05",
+        "17.09",
+        "17.20",
+        "19.01",
+        "20.01",
+        "25.03",
+        "26.01",
+        "32.01"
+      ],
+      "motivo": "Verificação item a item do mapa contra o texto da LC 116/2003 e a descrição oficial da subclasse CNAE 2.3 (CONCLA/IBGE), usando a triangulação TRI3 (auditoria interna) como lista de suspeitos. 46 itens corrigidos: 68 CNAEs incluídos e 6 removidos. Detalhe por item, incluindo o que foi REJEITADO e por quê, em `correcoes_t_map_ver1`.",
+      "fonte": "Lista Anexa LC 116/2003 (texto do subitem) + CONCLA/IBGE CNAE 2.3 (subclasses) + Caraguatatuba/SP SIGISS + Montes Claros/MG (de-para municipal). Nenhum par veio de fonte comercial sem confirmação no texto da lei."
+    }
+  ],
+  "aviso": "auditoria interna (auditoria interna): 200/201 item_lc116 do catálogo nacional vivo (Anexo VI v1.04.00) com ≥1 prefixo CNAE — cobertura completa exceto o gap documentado (99.01, categoria residual). auditoria interna (histórico): Resolução do motor = interseção mapa × CNAEs do CNPJ da nota (reforma-codigo-servico.service.js); preferência por cTribNac específico quando o item é ambíguo entre CNAEs com fator LC 214 diferente (padrão já usado em 35.01/03.03/03.04/16.01). Fator/perfil LC 214 final é resolvido pelo motor de enquadramento (catalogo_enquadramento.json / reforma-enquadramento.service.js) a partir do CNAE completo do CNPJ — este JSON só define candidatos, não fixa o fator.",
+  "gaps": [
+    {
+      "item_lc116": "99.01",
+      "motivo": "Categoria residual da Lista Anexa (\"serviços sem a incidência de ISSQN e ICMS\") — por definição cobre qualquer atividade fora do escopo normal de ISS/ICMS (ex. locação de bens móveis, cessão de direitos), sem uma família de CNAE própria. Mapear para um CNAE específico seria chute. Sem match no motor → cai em sem_match/fallback (comportamento pré-auditoria interna, não quebra nada)."
+    }
+  ],
+  "entradas": [
+    {
+      "item_lc116": "01.01",
+      "cnaes": [
+        "6201",
+        "6202",
+        "6203"
+      ],
+      "nota": "Análise/desenvolvimento de sistemas"
+    },
+    {
+      "item_lc116": "01.02",
+      "cnaes": [
+        "6201",
+        "6202"
+      ],
+      "nota": "Programação"
+    },
+    {
+      "item_lc116": "01.03",
+      "cnaes": [
+        "6311",
+        "6319",
+        "6209"
+      ],
+      "nota": "Processamento / hospedagem"
+    },
+    {
+      "item_lc116": "01.04",
+      "cnaes": [
+        "6201",
+        "6202",
+        "6203"
+      ],
+      "nota": "Elaboração de programas"
+    },
+    {
+      "item_lc116": "01.05",
+      "cnaes": [
+        "6201",
+        "6202",
+        "6203"
+      ],
+      "nota": "Licenciamento de programas"
+    },
+    {
+      "item_lc116": "01.06",
+      "cnaes": [
+        "6204",
+        "6209"
+      ],
+      "nota": "Assessoria/consultoria em informática"
+    },
+    {
+      "item_lc116": "01.07",
+      "cnaes": [
+        "6209",
+        "9511"
+      ],
+      "nota": "Suporte técnico em informática"
+    },
+    {
+      "item_lc116": "01.08",
+      "cnaes": [
+        "6209",
+        "6201"
+      ],
+      "nota": "Planejamento/confecção/manutenção página eletrônica"
+    },
+    {
+      "item_lc116": "07.02",
+      "cnaes": [
+        "4120",
+        "4211",
+        "4212",
+        "4213",
+        "4221",
+        "4222",
+        "4223",
+        "4291",
+        "4292",
+        "4299",
+        "4311",
+        "4312",
+        "4313",
+        "4319",
+        "4321",
+        "4322",
+        "4329",
+        "4330",
+        "4391",
+        "4399"
+      ],
+      "nota": "Execução de obras / construção. auditoria interna: as divisões CNAE 42 (obras de infraestrutura) e 43 (serviços especializados para construção) estão inteiras aqui porque o item 07.02 cobre 'obras de construção civil, hidráulica ou elétrica e de outras obras semelhantes, inclusive sondagem, perfuração de poços, escavação, drenagem e irrigação, terraplanagem, pavimentação, concretagem e a instalação e montagem de produtos, peças e equipamentos' — cada verbo desse texto corresponde a uma classe dessas divisões (ex. sondagem/perfuração = 43.12-6; terraplanagem = 43.13-4; instalações = 43.21/43.22/43.29; acabamento e demais serviços especializados = 43.30/43.99)."
+    },
+    {
+      "item_lc116": "07.04",
+      "cnaes": [
+        "4311",
+        "4399"
+      ],
+      "nota": "Demolição",
+      "_antes": {
+        "cnaes": [
+          "7111",
+          "7112"
+        ],
+        "nota": "Engenharia / arquitetura"
+      },
+      "_corrigido": "auditoria interna auditoria mapa (nota×LC116 oficial)"
+    },
+    {
+      "item_lc116": "07.05",
+      "cnaes": [
+        "4120",
+        "4330",
+        "4399",
+        "4211",
+        "4213",
+        "4322",
+        "4321"
+      ],
+      "nota": "Reparação, conservação e reforma de edifícios, estradas, pontes, portos",
+      "_antes": {
+        "cnaes": [
+          "7112"
+        ],
+        "nota": "Elaboração de projetos"
+      },
+      "_corrigido": "auditoria interna auditoria mapa (nota×LC116 oficial)"
+    },
+    {
+      "item_lc116": "10.05",
+      "cnaes": [
+        "6821"
+      ],
+      "nota": "LC 116 10.05 — agenciamento, corretagem ou intermediação de bens móveis ou imóveis (ex.: 6821801 corretagem de imóveis). Publicidade é 10.08 / 17.06.",
+      "_antes": {
+        "cnaes": [
+          "7311",
+          "7319"
+        ],
+        "nota": "Agenciamento de publicidade"
+      },
+      "_corrigido": "falso Tipagem C em corretagem de imóveis"
+    },
+    {
+      "item_lc116": "10.08",
+      "cnaes": [
+        "7311",
+        "7312",
+        "7319",
+        "7320",
+        "5812",
+        "5813",
+        "5819",
+        "6319"
+      ],
+      "nota": "Agenciamento de publicidade e propaganda, inclusive o agenciamento de veiculação por quaisquer meios. auditoria interna: além das agências (73.11/73.12/73.19/73.20), inclui o próprio veículo de comunicação que vende o espaço publicitário — CONCLA/IBGE, notas explicativas: 58.12-3 e 58.13-1 “a receita das unidades nesta categoria inclui também a venda de espaço para publicidade”; 63.19-4 “a operação de páginas de publicidade na internet” (exclusão citada em 73.11-4). Radiodifusão livre e gratuita (60.10/60.21) NÃO entra: a veiculação nessa modalidade está expressamente fora da Lista (ressalva do item 17.25)."
+    },
+    {
+      "item_lc116": "10.09",
+      "cnaes": [
+        "4611",
+        "4612",
+        "4613",
+        "4614",
+        "4615",
+        "4616",
+        "4617",
+        "4618",
+        "4619",
+        "7490",
+        "4512",
+        "4530",
+        "4542"
+      ],
+      "nota": "Representação de qualquer natureza, inclusive comercial",
+      "_antes": {
+        "cnaes": [
+          "7319"
+        ],
+        "nota": "Publicidade"
+      },
+      "_corrigido": "auditoria interna auditoria mapa (nota×LC116 oficial)"
+    },
+    {
+      "item_lc116": "12.01",
+      "cnaes": [
+        "9001",
+        "9002"
+      ],
+      "nota": "Espetáculos teatrais"
+    },
+    {
+      "item_lc116": "12.02",
+      "cnaes": [
+        "5914",
+        "9001"
+      ],
+      "nota": "Exibições cinematográficas"
+    },
+    {
+      "item_lc116": "12.04",
+      "cnaes": [
+        "9001",
+        "6021",
+        "6010"
+      ],
+      "nota": "Programas de auditório"
+    },
+    {
+      "item_lc116": "12.13",
+      "cnaes": [
+        "9001",
+        "9002",
+        "9003"
+      ],
+      "nota": "Produção de eventos"
+    },
+    {
+      "item_lc116": "12.14",
+      "cnaes": [
+        "9001",
+        "5920"
+      ],
+      "nota": "Fornecimento de música para ambientes (sonorização)",
+      "_antes": {
+        "cnaes": [
+          "9001",
+          "9002"
+        ],
+        "nota": "Shows / espetáculos"
+      },
+      "_corrigido": "auditoria interna auditoria mapa (nota×LC116 oficial)"
+    },
+    {
+      "item_lc116": "13.02",
+      "cnaes": [
+        "5920",
+        "5912"
+      ],
+      "nota": "Fonografia / gravação"
+    },
+    {
+      "item_lc116": "13.03",
+      "cnaes": [
+        "5911",
+        "5912",
+        "7420"
+      ],
+      "nota": "Fotografia e cinematografia"
+    },
+    {
+      "item_lc116": "13.04",
+      "cnaes": [
+        "8211",
+        "1813",
+        "7420",
+        "8219"
+      ],
+      "nota": "Reprografia / digitalização"
+    },
+    {
+      "item_lc116": "13.05",
+      "cnaes": [
+        "1811",
+        "1813",
+        "5821",
+        "1821",
+        "1822"
+      ],
+      "nota": "Composição gráfica"
+    },
+    {
+      "item_lc116": "17.01",
+      "cnaes": [
+        "6920",
+        "7020",
+        "7490",
+        "8299"
+      ],
+      "nota": "Assessoria / consultoria"
+    },
+    {
+      "item_lc116": "17.02",
+      "cnaes": [
+        "8211",
+        "8219",
+        "7490",
+        "8220"
+      ],
+      "nota": "Datilografia, digitação, secretaria e apoio administrativo",
+      "_antes": {
+        "cnaes": [
+          "6911",
+          "6912"
+        ],
+        "nota": "Assessoria jurídica"
+      },
+      "_corrigido": "auditoria interna auditoria mapa (nota×LC116 oficial)"
+    },
+    {
+      "item_lc116": "17.06",
+      "cnaes": [
+        "7311",
+        "7319"
+      ],
+      "nota": "Propaganda e publicidade"
+    },
+    {
+      "item_lc116": "17.12",
+      "cnaes": [
+        "8211",
+        "7020",
+        "6822",
+        "7010",
+        "8299"
+      ],
+      "nota": "Administração em geral, inclusive de bens e negócios de terceiros",
+      "_antes": {
+        "cnaes": [
+          "7112",
+          "7111"
+        ],
+        "nota": "Desenvolvimento de projetos"
+      },
+      "_corrigido": "auditoria interna auditoria mapa (nota×LC116 oficial)"
+    },
+    {
+      "item_lc116": "17.14",
+      "cnaes": [
+        "6911"
+      ],
+      "nota": "Advocacia",
+      "_antes": {
+        "cnaes": [
+          "7490",
+          "7020"
+        ],
+        "nota": "Consultoria / perícias"
+      },
+      "_corrigido": "auditoria interna auditoria mapa (nota×LC116 oficial)"
+    },
+    {
+      "item_lc116": "17.19",
+      "cnaes": [
+        "6920"
+      ],
+      "nota": "Contabilidade, inclusive serviços técnicos e auxiliares",
+      "_antes": {
+        "cnaes": [
+          "7490",
+          "7112"
+        ],
+        "nota": "Perícias / laudos"
+      },
+      "_corrigido": "auditoria interna auditoria mapa (nota×LC116 oficial)"
+    },
+    {
+      "item_lc116": "17.24",
+      "cnaes": [
+        "7490",
+        "8599",
+        "8230"
+      ],
+      "nota": "Apresentação de palestras"
+    },
+    {
+      "item_lc116": "35.01",
+      "cnaes": [
+        "5811",
+        "5812",
+        "5813"
+      ],
+      "nota": "Reportagem / jornalismo (edição) — fallback item; preferir cTribNac 350101/102/103"
+    },
+    {
+      "cTribNac": "350101",
+      "item_lc116": "35.01",
+      "cnaes": [
+        "5811",
+        "5812",
+        "5813"
+      ],
+      "nota": "Reportagem e jornalismo (edição)"
+    },
+    {
+      "cTribNac": "350102",
+      "item_lc116": "35.01",
+      "cnaes": [
+        "7020",
+        "7319",
+        "6399"
+      ],
+      "nota": "Assessoria de imprensa"
+    },
+    {
+      "cTribNac": "350103",
+      "item_lc116": "35.01",
+      "cnaes": [
+        "7020",
+        "7319"
+      ],
+      "nota": "Relações públicas"
+    },
+    {
+      "cTribNac": "130301",
+      "item_lc116": "13.03",
+      "cnaes": [
+        "5911",
+        "5912"
+      ],
+      "nota": "Cinematografia / produção audiovisual"
+    },
+    {
+      "cTribNac": "130201",
+      "item_lc116": "13.02",
+      "cnaes": [
+        "5920",
+        "5912"
+      ],
+      "nota": "Fonografia"
+    },
+    {
+      "cTribNac": "120401",
+      "item_lc116": "12.04",
+      "cnaes": [
+        "6021",
+        "6010",
+        "9001"
+      ],
+      "nota": "Programas de auditório / TV"
+    },
+    {
+      "item_lc116": "31.01",
+      "cnaes": [
+        "6110",
+        "6120",
+        "6130",
+        "6190"
+      ],
+      "nota": "Serviços técnicos em telecomunicações"
+    },
+    {
+      "item_lc116": "01.09",
+      "cnaes": [
+        "6319",
+        "6311"
+      ],
+      "nota": "Disponibilização sem cessão definitiva de conteúdo de áudio/vídeo/imagem/texto pela internet (streaming — portais/provedores de conteúdo)"
+    },
+    {
+      "item_lc116": "02.01",
+      "cnaes": [
+        "7210",
+        "7220"
+      ],
+      "nota": "Pesquisa e desenvolvimento experimental (ciências físicas/naturais/sociais)"
+    },
+    {
+      "item_lc116": "03.02",
+      "cnaes": [
+        "7740"
+      ],
+      "nota": "Gestão de ativos intangíveis não financeiros (cessão de marcas)"
+    },
+    {
+      "cTribNac": "030301",
+      "item_lc116": "03.03",
+      "cnaes": [
+        "8230"
+      ],
+      "nota": "Exploração de salão de festas/stands para eventos"
+    },
+    {
+      "cTribNac": "030302",
+      "item_lc116": "03.03",
+      "cnaes": [
+        "8211"
+      ],
+      "nota": "Exploração de escritórios virtuais"
+    },
+    {
+      "cTribNac": "030303",
+      "item_lc116": "03.03",
+      "cnaes": [
+        "9311"
+      ],
+      "nota": "Gestão de instalações de esportes (quadras/estádios/ginásios)"
+    },
+    {
+      "cTribNac": "030304",
+      "item_lc116": "03.03",
+      "cnaes": [
+        "9003"
+      ],
+      "nota": "Gestão de espaços para artes cênicas/espetáculos (auditórios)"
+    },
+    {
+      "cTribNac": "030305",
+      "item_lc116": "03.03",
+      "cnaes": [
+        "9321"
+      ],
+      "nota": "Parques de diversão e parques temáticos"
+    },
+    {
+      "cTribNac": "030401",
+      "item_lc116": "03.04",
+      "cnaes": [
+        "4911",
+        "4912"
+      ],
+      "nota": "Transporte ferroviário (infraestrutura correlata — baixa confiança, sem CNAE de locação de via específico)"
+    },
+    {
+      "cTribNac": "030402",
+      "item_lc116": "03.04",
+      "cnaes": [
+        "5221"
+      ],
+      "nota": "Concessionárias de rodovias, pontes, túneis"
+    },
+    {
+      "cTribNac": "030403",
+      "item_lc116": "03.04",
+      "cnaes": [
+        "3512",
+        "6110"
+      ],
+      "nota": "Transmissão de energia / telecomunicações por fio (passagem de postes/cabos/dutos — baixa confiança)"
+    },
+    {
+      "item_lc116": "03.05",
+      "cnaes": [
+        "7732",
+        "7739"
+      ],
+      "nota": "auditoria interna: aluguel de máquinas/equipamentos p/ construção (7732, incl. andaimes 7732202) + residual 7739 (outros não especificados). LC 116 03.05. Evidência: NFS-e de locação de andaimes."
+    },
+    {
+      "item_lc116": "04.01",
+      "cnaes": [
+        "8630"
+      ],
+      "nota": "Atenção ambulatorial médica (medicina/biomedicina)"
+    },
+    {
+      "item_lc116": "04.02",
+      "cnaes": [
+        "8640"
+      ],
+      "nota": "Complementação diagnóstica e terapêutica (análises clínicas/radiologia/etc.)"
+    },
+    {
+      "item_lc116": "04.03",
+      "cnaes": [
+        "8610",
+        "8630",
+        "8640",
+        "8711"
+      ],
+      "nota": "Hospitais (8610) · clínicas/ambulatórios (8630) · laboratórios (8640) — LC 116 4.03. Sem entradas cTribNac 040301/02/03 aqui: código municipal 403 sintetiza 040301 e estreitaria só hospital."
+    },
+    {
+      "item_lc116": "04.04",
+      "cnaes": [
+        "8610",
+        "8650"
+      ],
+      "nota": "Instrumentação cirúrgica (apoio hospitalar)"
+    },
+    {
+      "item_lc116": "04.05",
+      "cnaes": [
+        "8650",
+        "8690"
+      ],
+      "nota": "Profissionais de saúde, exceto médicos/odontólogos (acupuntura)"
+    },
+    {
+      "item_lc116": "04.06",
+      "cnaes": [
+        "8650"
+      ],
+      "nota": "Enfermagem"
+    },
+    {
+      "item_lc116": "04.07",
+      "cnaes": [
+        "8650"
+      ],
+      "nota": "Serviços farmacêuticos"
+    },
+    {
+      "item_lc116": "04.08",
+      "cnaes": [
+        "8650"
+      ],
+      "nota": "Terapia ocupacional/fisioterapia/fonoaudiologia"
+    },
+    {
+      "item_lc116": "04.09",
+      "cnaes": [
+        "8650",
+        "8720",
+        "8640",
+        "8690"
+      ],
+      "nota": "Terapias diversas / assistência psicossocial"
+    },
+    {
+      "item_lc116": "04.10",
+      "cnaes": [
+        "8650"
+      ],
+      "nota": "Nutrição"
+    },
+    {
+      "item_lc116": "04.11",
+      "cnaes": [
+        "8630",
+        "8650"
+      ],
+      "nota": "Obstetrícia"
+    },
+    {
+      "item_lc116": "04.12",
+      "cnaes": [
+        "8630"
+      ],
+      "nota": "Odontologia (atenção ambulatorial médicos/odontólogos)"
+    },
+    {
+      "item_lc116": "04.13",
+      "cnaes": [
+        "8650"
+      ],
+      "nota": "Ortóptica"
+    },
+    {
+      "item_lc116": "04.14",
+      "cnaes": [
+        "3250"
+      ],
+      "nota": "Fabricação de instrumentos/materiais médico-odontológicos (próteses sob encomenda — art. 131)"
+    },
+    {
+      "item_lc116": "04.15",
+      "cnaes": [
+        "8650"
+      ],
+      "nota": "Psicanálise"
+    },
+    {
+      "item_lc116": "04.16",
+      "cnaes": [
+        "8650"
+      ],
+      "nota": "Psicologia"
+    },
+    {
+      "item_lc116": "04.17",
+      "cnaes": [
+        "8711",
+        "8712",
+        "8720",
+        "8730",
+        "8511"
+      ],
+      "nota": "Casas de repouso/recuperação/creches/asilos (residências coletivas / educação infantil-creche)"
+    },
+    {
+      "item_lc116": "04.18",
+      "cnaes": [
+        "8630",
+        "8640"
+      ],
+      "nota": "Inseminação artificial/fertilização in vitro (humana)"
+    },
+    {
+      "item_lc116": "04.19",
+      "cnaes": [
+        "8640",
+        "8690"
+      ],
+      "nota": "Bancos de sangue/leite/pele/olhos/sêmen"
+    },
+    {
+      "item_lc116": "04.20",
+      "cnaes": [
+        "8640"
+      ],
+      "nota": "Coleta de sangue/leite/tecidos/sêmen/órgãos"
+    },
+    {
+      "item_lc116": "04.21",
+      "cnaes": [
+        "8621",
+        "8622",
+        "8712"
+      ],
+      "nota": "Unidade de atendimento móvel (SAMU/remoção de pacientes)"
+    },
+    {
+      "item_lc116": "04.22",
+      "cnaes": [
+        "6550"
+      ],
+      "nota": "Planos de medicina de grupo/convênios (regime específico art. 234)"
+    },
+    {
+      "item_lc116": "04.23",
+      "cnaes": [
+        "6550"
+      ],
+      "nota": "Outros planos de saúde (regime específico art. 234)"
+    },
+    {
+      "item_lc116": "05.01",
+      "cnaes": [
+        "7500"
+      ],
+      "nota": "Medicina veterinária/zootecnia"
+    },
+    {
+      "item_lc116": "05.02",
+      "cnaes": [
+        "7500"
+      ],
+      "nota": "Hospitais/clínicas veterinárias"
+    },
+    {
+      "item_lc116": "05.03",
+      "cnaes": [
+        "7500"
+      ],
+      "nota": "Laboratórios de análise veterinária"
+    },
+    {
+      "item_lc116": "05.04",
+      "cnaes": [
+        "7500",
+        "0162"
+      ],
+      "nota": "Inseminação artificial veterinária / apoio à pecuária"
+    },
+    {
+      "item_lc116": "05.05",
+      "cnaes": [
+        "7500"
+      ],
+      "nota": "Bancos de sangue/órgãos veterinária"
+    },
+    {
+      "item_lc116": "05.06",
+      "cnaes": [
+        "7500"
+      ],
+      "nota": "Coleta de sangue/leite/tecidos veterinária"
+    },
+    {
+      "item_lc116": "05.07",
+      "cnaes": [
+        "7500"
+      ],
+      "nota": "Unidade de atendimento móvel veterinária"
+    },
+    {
+      "item_lc116": "05.08",
+      "cnaes": [
+        "7500",
+        "9609",
+        "8011"
+      ],
+      "nota": "Guarda/adestramento/embelezamento de animais"
+    },
+    {
+      "item_lc116": "05.09",
+      "cnaes": [
+        "7500"
+      ],
+      "nota": "Planos de atendimento médico-veterinário"
+    },
+    {
+      "item_lc116": "06.01",
+      "cnaes": [
+        "9602"
+      ],
+      "nota": "Barbearia/cabeleireiros/manicure/pedicure"
+    },
+    {
+      "item_lc116": "06.02",
+      "cnaes": [
+        "9602"
+      ],
+      "nota": "Esteticistas/depilação"
+    },
+    {
+      "item_lc116": "06.03",
+      "cnaes": [
+        "9602",
+        "9313",
+        "9609"
+      ],
+      "nota": "Banhos/duchas/sauna/massagens"
+    },
+    {
+      "item_lc116": "06.04",
+      "cnaes": [
+        "9313"
+      ],
+      "nota": "Ginástica/dança/esportes/natação/artes marciais (condicionamento físico)"
+    },
+    {
+      "item_lc116": "06.05",
+      "cnaes": [
+        "9602"
+      ],
+      "nota": "Centros de emagrecimento/spa"
+    },
+    {
+      "item_lc116": "06.06",
+      "cnaes": [
+        "9609"
+      ],
+      "nota": "Aplicação de tatuagens, piercings e congêneres",
+      "_antes": {
+        "cnaes": [
+          "9602"
+        ],
+        "nota": "Tatuagem/piercing"
+      },
+      "_corrigido": "auditoria interna auditoria mapa (nota×LC116 oficial)"
+    },
+    {
+      "item_lc116": "07.01",
+      "cnaes": [
+        "7111",
+        "7112",
+        "7119",
+        "7490103"
+      ],
+      "nota": "Engenharia/arquitetura/agronomia/agrimensura/geologia/paisagismo auditoria interna (auditoria interna): o 7490 estava aqui pela subclasse 7490-1/03 (agronomia e consultoria às atividades agrícolas) — mas a classe inteira arrastava 7490-1/99 (outras atividades profissionais NE), que não é engenharia nem agronomia. Num CNPJ que tem 7490199 como principal e 7112000 (engenharia) como secundário, a nota de item 07.01 resolvia no genérico e perdia o −30% do art. 127. Restringido à subclasse."
+    },
+    {
+      "item_lc116": "07.03",
+      "cnaes": [
+        "7112",
+        "7119"
+      ],
+      "nota": "Planos diretores/estudos de viabilidade (engenharia)"
+    },
+    {
+      "item_lc116": "07.06",
+      "cnaes": [
+        "4330"
+      ],
+      "nota": "Colocação de tapetes/carpetes/vidros/divisórias/gesso (obras de acabamento)"
+    },
+    {
+      "item_lc116": "07.07",
+      "cnaes": [
+        "4330"
+      ],
+      "nota": "Recuperação/polimento/lustração de pisos (acabamento)"
+    },
+    {
+      "item_lc116": "07.08",
+      "cnaes": [
+        "4330",
+        "4399"
+      ],
+      "nota": "Calafetação"
+    },
+    {
+      "item_lc116": "07.09",
+      "cnaes": [
+        "3811",
+        "3812",
+        "3821",
+        "3822",
+        "3831",
+        "3839"
+      ],
+      "nota": "Coleta/tratamento/disposição de resíduos"
+    },
+    {
+      "item_lc116": "07.10",
+      "cnaes": [
+        "8121",
+        "8130",
+        "8129"
+      ],
+      "nota": "Limpeza de vias/imóveis/parques (limpeza predial / paisagismo)"
+    },
+    {
+      "item_lc116": "07.11",
+      "cnaes": [
+        "7410",
+        "8130"
+      ],
+      "nota": "Decoração / jardinagem"
+    },
+    {
+      "item_lc116": "07.12",
+      "cnaes": [
+        "3701",
+        "3702",
+        "3822"
+      ],
+      "nota": "Controle e tratamento de efluentes"
+    },
+    {
+      "item_lc116": "07.13",
+      "cnaes": [
+        "8122"
+      ],
+      "nota": "Dedetização/desinfecção/desratização (imunização e controle de pragas urbanas)"
+    },
+    {
+      "item_lc116": "07.16",
+      "cnaes": [
+        "0210",
+        "0220",
+        "0230"
+      ],
+      "nota": "Florestamento/reflorestamento/silvicultura"
+    },
+    {
+      "item_lc116": "07.17",
+      "cnaes": [
+        "4319",
+        "4391"
+      ],
+      "nota": "Escoramento/contenção de encostas (preparação de terreno/fundações)"
+    },
+    {
+      "item_lc116": "07.18",
+      "cnaes": [
+        "4291"
+      ],
+      "nota": "Limpeza e dragagem de rios/portos/canais (obras portuárias/fluviais)"
+    },
+    {
+      "item_lc116": "07.19",
+      "cnaes": [
+        "7112",
+        "7119"
+      ],
+      "nota": "Acompanhamento/fiscalização de obras de engenharia"
+    },
+    {
+      "item_lc116": "07.20",
+      "cnaes": [
+        "7119"
+      ],
+      "nota": "Aerofotogrametria/cartografia/topografia (atividades técnicas de engenharia)"
+    },
+    {
+      "item_lc116": "07.21",
+      "cnaes": [
+        "0910",
+        "0990"
+      ],
+      "nota": "Pesquisa/perfuração relacionadas a petróleo/gás/minerais (apoio à extração)"
+    },
+    {
+      "item_lc116": "07.22",
+      "cnaes": [
+        "7490"
+      ],
+      "nota": "Nucleação e bombardeamento de nuvens (atividade técnica não especificada)"
+    },
+    {
+      "item_lc116": "08.01",
+      "cnaes": [
+        "8511",
+        "8512",
+        "8513",
+        "8520",
+        "8531",
+        "8532",
+        "8533"
+      ],
+      "nota": "Ensino regular (infantil/fundamental/médio/superior)"
+    },
+    {
+      "item_lc116": "08.02",
+      "cnaes": [
+        "8541",
+        "8542",
+        "8550",
+        "8591",
+        "8592",
+        "8593",
+        "8599"
+      ],
+      "nota": "Instrução/treinamento/cursos livres (educação profissional e apoio à educação)"
+    },
+    {
+      "item_lc116": "09.01",
+      "cnaes": [
+        "5510",
+        "5590"
+      ],
+      "nota": "Hospedagem em hotéis/pensões/motéis"
+    },
+    {
+      "item_lc116": "09.02",
+      "cnaes": [
+        "7911",
+        "7912"
+      ],
+      "nota": "Agenciamento/intermediação de turismo (agências de viagens/operadores)"
+    },
+    {
+      "item_lc116": "09.03",
+      "cnaes": [
+        "7990"
+      ],
+      "nota": "Guias de turismo"
+    },
+    {
+      "item_lc116": "10.01",
+      "cnaes": [
+        "6621",
+        "6622",
+        "6612"
+      ],
+      "nota": "Agenciamento/corretagem de câmbio/seguros/cartões/previdência"
+    },
+    {
+      "item_lc116": "10.02",
+      "cnaes": [
+        "6612",
+        "7490"
+      ],
+      "nota": "Agenciamento de títulos/valores mobiliários e contratos"
+    },
+    {
+      "item_lc116": "10.03",
+      "cnaes": [
+        "7490",
+        "6911"
+      ],
+      "nota": "Agenciamento de direitos de propriedade industrial/artística/literária"
+    },
+    {
+      "item_lc116": "10.04",
+      "cnaes": [
+        "6440",
+        "6491"
+      ],
+      "nota": "Agenciamento de leasing/franchising/factoring"
+    },
+    {
+      "item_lc116": "10.06",
+      "cnaes": [
+        "5232"
+      ],
+      "nota": "Agenciamento marítimo"
+    },
+    {
+      "item_lc116": "10.07",
+      "cnaes": [
+        "6391"
+      ],
+      "nota": "Agenciamento de notícias"
+    },
+    {
+      "item_lc116": "10.10",
+      "cnaes": [
+        "4619"
+      ],
+      "nota": "Distribuição de bens de terceiros (representação comercial)"
+    },
+    {
+      "item_lc116": "11.01",
+      "cnaes": [
+        "5223"
+      ],
+      "nota": "Guarda e estacionamento de veículos"
+    },
+    {
+      "item_lc116": "11.02",
+      "cnaes": [
+        "8011",
+        "8020"
+      ],
+      "nota": "Vigilância/segurança/monitoramento"
+    },
+    {
+      "item_lc116": "11.03",
+      "cnaes": [
+        "8012",
+        "5229",
+        "8011"
+      ],
+      "nota": "Escolta de veículos e cargas (transporte de valores)"
+    },
+    {
+      "item_lc116": "11.04",
+      "cnaes": [
+        "5211",
+        "5212"
+      ],
+      "nota": "Armazenamento/depósito/carga e descarga"
+    },
+    {
+      "item_lc116": "11.05",
+      "cnaes": [
+        "8020"
+      ],
+      "nota": "auditoria interna (auditoria interna): item ÓRFÃO encontrado — rastreamento/monitoramento a distância de veículos, cargas e pessoas (subitem incluído pela LC 183/2021). 8020-0/01 ATIVIDADES DE MONITORAMENTO DE SISTEMAS DE SEGURANÇA ELETRÔNICO é a subclasse das empresas de rastreamento veicular. 6190 (telecom) fica de fora de propósito: o próprio texto do 11.05 separa o serviço de rastreamento da infraestrutura de telecomunicações."
+    },
+    {
+      "item_lc116": "12.03",
+      "cnaes": [
+        "9001"
+      ],
+      "nota": "Espetáculos circenses"
+    },
+    {
+      "item_lc116": "12.05",
+      "cnaes": [
+        "9321",
+        "9329"
+      ],
+      "nota": "Parques de diversões/centros de lazer"
+    },
+    {
+      "item_lc116": "12.06",
+      "cnaes": [
+        "9329"
+      ],
+      "nota": "Boates/taxi-dancing (recreação e lazer não especificada)"
+    },
+    {
+      "item_lc116": "12.07",
+      "cnaes": [
+        "9001",
+        "9002"
+      ],
+      "nota": "Shows/ballet/danças/óperas/concertos"
+    },
+    {
+      "item_lc116": "12.08",
+      "cnaes": [
+        "8230"
+      ],
+      "nota": "Feiras/exposições/congressos (organização de eventos)"
+    },
+    {
+      "item_lc116": "12.09",
+      "cnaes": [
+        "9329"
+      ],
+      "nota": "Bilhares/boliches/diversões eletrônicas"
+    },
+    {
+      "item_lc116": "12.10",
+      "cnaes": [
+        "9319"
+      ],
+      "nota": "Corridas e competições de animais"
+    },
+    {
+      "item_lc116": "12.11",
+      "cnaes": [
+        "9312",
+        "9319"
+      ],
+      "nota": "Competições esportivas ou de destreza"
+    },
+    {
+      "item_lc116": "12.12",
+      "cnaes": [
+        "9001"
+      ],
+      "nota": "Execução de música"
+    },
+    {
+      "item_lc116": "12.15",
+      "cnaes": [
+        "9001"
+      ],
+      "nota": "Desfiles de blocos carnavalescos/folclóricos"
+    },
+    {
+      "item_lc116": "12.16",
+      "cnaes": [
+        "5914",
+        "9001"
+      ],
+      "nota": "Exibição de filmes/musicais/espetáculos/competições"
+    },
+    {
+      "item_lc116": "12.17",
+      "cnaes": [
+        "8230",
+        "9329"
+      ],
+      "nota": "Recreação e animação em festas e eventos"
+    },
+    {
+      "item_lc116": "14.01",
+      "cnaes": [
+        "4520",
+        "3311",
+        "3312",
+        "3313",
+        "3314",
+        "3315",
+        "3316",
+        "3317",
+        "3319",
+        "9511",
+        "9512",
+        "9521",
+        "9529",
+        "4543",
+        "4751"
+      ],
+      "nota": "Manutenção/conservação/conserto de máquinas/veículos/equipamentos. auditoria interna: o item 14.01 termina em 'ou de qualquer objeto', então também alcança a divisão CNAE 95 ('Reparação e manutenção de equipamentos de informática e comunicação e de objetos pessoais e domésticos') e o grupo 33.1 inteiro ('Manutenção e reparação de máquinas e equipamentos'), não só veículos (45.20) — é por 14.01 que oficinas de bicicleta (95.29-1) e de eletroeletrônicos (95.21-5) emitem. Esses CNAEs também constam de 14.02 (Assistência técnica): quem decide o item é a nota, não o cadastro."
+    },
+    {
+      "item_lc116": "14.02",
+      "cnaes": [
+        "9511",
+        "9512",
+        "9521",
+        "9529"
+      ],
+      "nota": "Assistência técnica (reparação de equipamentos)"
+    },
+    {
+      "item_lc116": "14.03",
+      "cnaes": [
+        "2950"
+      ],
+      "nota": "Recondicionamento e recuperação de motores para veículos automotores"
+    },
+    {
+      "item_lc116": "14.04",
+      "cnaes": [
+        "2212"
+      ],
+      "nota": "Reforma de pneumáticos usados (recauchutagem)"
+    },
+    {
+      "item_lc116": "14.05",
+      "cnaes": [
+        "9529",
+        "1340",
+        "2391",
+        "2539",
+        "2599"
+      ],
+      "nota": "Restauração/pintura/lavagem/tingimento/polimento de objetos"
+    },
+    {
+      "item_lc116": "14.06",
+      "cnaes": [
+        "3321",
+        "3329"
+      ],
+      "nota": "Instalação/montagem de máquinas e equipamentos industriais"
+    },
+    {
+      "item_lc116": "14.07",
+      "cnaes": [
+        "9529",
+        "1629"
+      ],
+      "nota": "Colocação de molduras"
+    },
+    {
+      "item_lc116": "14.08",
+      "cnaes": [
+        "1822"
+      ],
+      "nota": "Encadernação/gravação/douração de livros (acabamentos gráficos)"
+    },
+    {
+      "item_lc116": "14.09",
+      "cnaes": [
+        "9529",
+        "1412",
+        "1413"
+      ],
+      "nota": "Alfaiataria e costura (material do usuário final)"
+    },
+    {
+      "item_lc116": "14.10",
+      "cnaes": [
+        "9601"
+      ],
+      "nota": "Tinturaria e lavanderia"
+    },
+    {
+      "item_lc116": "14.11",
+      "cnaes": [
+        "9529"
+      ],
+      "nota": "Tapeçaria e reforma de estofamentos"
+    },
+    {
+      "item_lc116": "14.12",
+      "cnaes": [
+        "4520"
+      ],
+      "nota": "Funilaria e lanternagem (manutenção de veículos automotores)"
+    },
+    {
+      "item_lc116": "14.13",
+      "cnaes": [
+        "1622",
+        "2542",
+        "2512"
+      ],
+      "nota": "Carpintaria/serralheria"
+    },
+    {
+      "item_lc116": "14.14",
+      "cnaes": [
+        "4930",
+        "5229"
+      ],
+      "nota": "Guincho/guindaste/içamento (transporte de carga / atividades auxiliares)"
+    },
+    {
+      "item_lc116": "15.01",
+      "cnaes": [
+        "6470",
+        "6493",
+        "6613",
+        "6630"
+      ],
+      "nota": "Administração de fundos/consórcio/cartão"
+    },
+    {
+      "item_lc116": "15.02",
+      "cnaes": [
+        "6421",
+        "6422"
+      ],
+      "nota": "Abertura/manutenção de conta corrente/investimento/poupança"
+    },
+    {
+      "item_lc116": "15.03",
+      "cnaes": [
+        "6422",
+        "6619"
+      ],
+      "nota": "Locação/manutenção de cofres/terminais eletrônicos"
+    },
+    {
+      "item_lc116": "15.04",
+      "cnaes": [
+        "6422"
+      ],
+      "nota": "Fornecimento de atestados (idoneidade/capacidade financeira)"
+    },
+    {
+      "item_lc116": "15.05",
+      "cnaes": [
+        "6499"
+      ],
+      "nota": "Cadastro/ficha cadastral/CCF"
+    },
+    {
+      "item_lc116": "15.06",
+      "cnaes": [
+        "6422"
+      ],
+      "nota": "Emissão de avisos/comprovantes/documentos bancários"
+    },
+    {
+      "item_lc116": "15.07",
+      "cnaes": [
+        "6422"
+      ],
+      "nota": "Acesso/movimentação/consulta a contas"
+    },
+    {
+      "item_lc116": "15.08",
+      "cnaes": [
+        "6422"
+      ],
+      "nota": "Emissão/alteração de contrato de crédito"
+    },
+    {
+      "item_lc116": "15.09",
+      "cnaes": [
+        "6440"
+      ],
+      "nota": "Arrendamento mercantil (leasing)"
+    },
+    {
+      "item_lc116": "15.10",
+      "cnaes": [
+        "6499",
+        "6619"
+      ],
+      "nota": "Cobranças/recebimentos/pagamentos por conta de terceiros"
+    },
+    {
+      "item_lc116": "15.11",
+      "cnaes": [
+        "6499"
+      ],
+      "nota": "Devolução/protesto/sustação de títulos"
+    },
+    {
+      "item_lc116": "15.12",
+      "cnaes": [
+        "6612",
+        "6619"
+      ],
+      "nota": "Custódia de títulos e valores mobiliários"
+    },
+    {
+      "item_lc116": "15.13",
+      "cnaes": [
+        "6438"
+      ],
+      "nota": "Operações de câmbio"
+    },
+    {
+      "item_lc116": "15.14",
+      "cnaes": [
+        "6613",
+        "6619",
+        "8299"
+      ],
+      "nota": "Cartão magnético/crédito/débito/salário"
+    },
+    {
+      "item_lc116": "15.15",
+      "cnaes": [
+        "6422"
+      ],
+      "nota": "Compensação de cheques e títulos"
+    },
+    {
+      "item_lc116": "15.16",
+      "cnaes": [
+        "6422"
+      ],
+      "nota": "Ordens de pagamento/crédito"
+    },
+    {
+      "item_lc116": "15.17",
+      "cnaes": [
+        "6422"
+      ],
+      "nota": "Emissão/devolução/sustação de cheques"
+    },
+    {
+      "item_lc116": "15.18",
+      "cnaes": [
+        "6435"
+      ],
+      "nota": "Crédito imobiliário (avaliação/análise/contrato/quitação)"
+    },
+    {
+      "cTribNac": "160101",
+      "item_lc116": "16.01",
+      "cnaes": [
+        "4921"
+      ],
+      "nota": "Transporte coletivo municipal rodoviário (isenção art. 157)"
+    },
+    {
+      "cTribNac": "160102",
+      "item_lc116": "16.01",
+      "cnaes": [
+        "4912"
+      ],
+      "nota": "Transporte coletivo municipal metroviário"
+    },
+    {
+      "cTribNac": "160103",
+      "item_lc116": "16.01",
+      "cnaes": [
+        "4912"
+      ],
+      "nota": "Transporte coletivo municipal ferroviário"
+    },
+    {
+      "cTribNac": "160104",
+      "item_lc116": "16.01",
+      "cnaes": [
+        "5091"
+      ],
+      "nota": "Transporte coletivo municipal aquaviário (navegação de travessia)"
+    },
+    {
+      "item_lc116": "16.01",
+      "cnaes": [
+        "4923"
+      ],
+      "nota": "auditoria interna: táxi / locação de automóveis com motorista (4923). NFS-e municipal costuma emitir 16.01/1601 sem cTribNac fino — não confundir com coletivo 4921/art. 157."
+    },
+    {
+      "item_lc116": "16.02",
+      "cnaes": [
+        "4929",
+        "4930",
+        "3600"
+      ],
+      "nota": "Outros serviços de transporte municipal (fretamento e não especificados)"
+    },
+    {
+      "item_lc116": "17.03",
+      "cnaes": [
+        "7020"
+      ],
+      "nota": "Planejamento/coordenação/organização técnica-financeira-administrativa"
+    },
+    {
+      "item_lc116": "17.04",
+      "cnaes": [
+        "7810"
+      ],
+      "nota": "Recrutamento/agenciamento/seleção de mão de obra"
+    },
+    {
+      "item_lc116": "17.05",
+      "cnaes": [
+        "7820",
+        "7830"
+      ],
+      "nota": "Fornecimento de mão de obra temporária"
+    },
+    {
+      "item_lc116": "17.08",
+      "cnaes": [
+        "7740"
+      ],
+      "nota": "Franquia (franchising) — gestão de ativos intangíveis"
+    },
+    {
+      "item_lc116": "17.09",
+      "cnaes": [
+        "7490",
+        "7120",
+        "7119"
+      ],
+      "nota": "Perícias/laudos/exames técnicos"
+    },
+    {
+      "item_lc116": "17.10",
+      "cnaes": [
+        "8230"
+      ],
+      "nota": "Planejamento/organização de feiras/exposições/congressos"
+    },
+    {
+      "item_lc116": "17.11",
+      "cnaes": [
+        "8230",
+        "5620"
+      ],
+      "nota": "Organização de festas e recepções / bufê"
+    },
+    {
+      "item_lc116": "17.13",
+      "cnaes": [
+        "8299"
+      ],
+      "nota": "Leilão e congêneres"
+    },
+    {
+      "item_lc116": "17.15",
+      "cnaes": [
+        "6911"
+      ],
+      "nota": "Arbitragem (atividades jurídicas)"
+    },
+    {
+      "item_lc116": "17.16",
+      "cnaes": [
+        "6920"
+      ],
+      "nota": "Auditoria (contabilidade/auditoria contábil e tributária — art. 127 contabilistas)"
+    },
+    {
+      "item_lc116": "17.17",
+      "cnaes": [
+        "7020"
+      ],
+      "nota": "Análise de Organização e Métodos"
+    },
+    {
+      "item_lc116": "17.18",
+      "cnaes": [
+        "6621",
+        "7490"
+      ],
+      "nota": "Atuária e cálculos técnicos"
+    },
+    {
+      "item_lc116": "17.20",
+      "cnaes": [
+        "7020",
+        "6619",
+        "6920"
+      ],
+      "nota": "Consultoria e assessoria econômica/financeira"
+    },
+    {
+      "item_lc116": "17.21",
+      "cnaes": [
+        "7490"
+      ],
+      "nota": "Estatística"
+    },
+    {
+      "item_lc116": "17.22",
+      "cnaes": [
+        "8291"
+      ],
+      "nota": "Cobrança em geral"
+    },
+    {
+      "item_lc116": "17.23",
+      "cnaes": [
+        "6491"
+      ],
+      "nota": "Assessoria relacionada a factoring (fomento mercantil)"
+    },
+    {
+      "item_lc116": "17.25",
+      "cnaes": [
+        "7311",
+        "7319",
+        "6319"
+      ],
+      "nota": "Inserção de textos, desenhos e outros materiais de propaganda e publicidade em qualquer meio. auditoria interna: acrescido 73.11 (agências) e 63.19 (páginas de publicidade na internet — CONCLA/IBGE, exclusão citada em 73.11-4). Jornais/periódicos e radiodifusão de recepção livre e gratuita ficam fora por ressalva expressa do próprio item 17.25 (a veiculação nesses meios não é serviço da Lista) — o jornal que vende espaço publicitário emite no item 10.08."
+    },
+    {
+      "item_lc116": "18.01",
+      "cnaes": [
+        "6621"
+      ],
+      "nota": "Regulação de sinistros/avaliação de riscos e perdas"
+    },
+    {
+      "item_lc116": "19.01",
+      "cnaes": [
+        "9200",
+        "8299"
+      ],
+      "nota": "Distribuição/venda de loteria/bingos (exploração de jogos de azar e apostas)"
+    },
+    {
+      "item_lc116": "20.01",
+      "cnaes": [
+        "5231",
+        "5232",
+        "5211",
+        "5030",
+        "5239"
+      ],
+      "nota": "Serviços portuários (gestão de portos/agenciamento marítimo/armazenamento)"
+    },
+    {
+      "item_lc116": "20.02",
+      "cnaes": [
+        "5240"
+      ],
+      "nota": "Serviços aeroportuários (atividades auxiliares dos transportes aéreos)"
+    },
+    {
+      "item_lc116": "20.03",
+      "cnaes": [
+        "5222"
+      ],
+      "nota": "Terminais rodoviários/ferroviários/metroviários"
+    },
+    {
+      "item_lc116": "21.01",
+      "cnaes": [
+        "6912"
+      ],
+      "nota": "Registros públicos, cartorários e notariais (cartórios)"
+    },
+    {
+      "item_lc116": "22.01",
+      "cnaes": [
+        "5221"
+      ],
+      "nota": "Exploração de rodovia com cobrança de pedágio"
+    },
+    {
+      "item_lc116": "23.01",
+      "cnaes": [
+        "7410"
+      ],
+      "nota": "Programação e comunicação visual / desenho industrial (design)"
+    },
+    {
+      "item_lc116": "24.01",
+      "cnaes": [
+        "9529",
+        "8299",
+        "3299"
+      ],
+      "nota": "Chaveiros/confecção de carimbos/placas (serviços pessoais não especificados)"
+    },
+    {
+      "item_lc116": "25.01",
+      "cnaes": [
+        "9603"
+      ],
+      "nota": "Funerais (atividades funerárias)"
+    },
+    {
+      "item_lc116": "25.02",
+      "cnaes": [
+        "9603"
+      ],
+      "nota": "Translado/cremação de corpos"
+    },
+    {
+      "item_lc116": "25.03",
+      "cnaes": [
+        "9603",
+        "6511"
+      ],
+      "nota": "Planos ou convênio funerários"
+    },
+    {
+      "item_lc116": "25.04",
+      "cnaes": [
+        "9603"
+      ],
+      "nota": "Manutenção/conservação de jazigos e cemitérios"
+    },
+    {
+      "item_lc116": "25.05",
+      "cnaes": [
+        "9603"
+      ],
+      "nota": "Cessão de uso de espaços em cemitérios"
+    },
+    {
+      "item_lc116": "26.01",
+      "cnaes": [
+        "5310",
+        "5320",
+        "8012"
+      ],
+      "nota": "Coleta/remessa/entrega de correspondências (correio/courrier)"
+    },
+    {
+      "item_lc116": "27.01",
+      "cnaes": [
+        "8800"
+      ],
+      "nota": "Serviços de assistência social (art. 127 assistentes sociais)"
+    },
+    {
+      "item_lc116": "28.01",
+      "cnaes": [
+        "6621",
+        "7490"
+      ],
+      "nota": "Avaliação de bens e serviços de qualquer natureza"
+    },
+    {
+      "item_lc116": "29.01",
+      "cnaes": [
+        "9101"
+      ],
+      "nota": "Biblioteconomia (art. 127 bibliotecários)"
+    },
+    {
+      "item_lc116": "30.01",
+      "cnaes": [
+        "7210",
+        "7120"
+      ],
+      "nota": "Biologia/biotecnologia/química (pesquisa científica / testes e análises técnicas)"
+    },
+    {
+      "item_lc116": "32.01",
+      "cnaes": [
+        "7119",
+        "7410"
+      ],
+      "nota": "Desenhos técnicos (atividades técnicas de arquitetura/engenharia)"
+    },
+    {
+      "item_lc116": "33.01",
+      "cnaes": [
+        "5250"
+      ],
+      "nota": "Desembaraço aduaneiro/despachantes (organização do transporte de carga)"
+    },
+    {
+      "item_lc116": "34.01",
+      "cnaes": [
+        "8030"
+      ],
+      "nota": "Investigações particulares/detetives"
+    },
+    {
+      "item_lc116": "36.01",
+      "cnaes": [
+        "7490"
+      ],
+      "nota": "Meteorologia (atividade técnica não especificada)"
+    },
+    {
+      "item_lc116": "37.01",
+      "cnaes": [
+        "9002",
+        "9312"
+      ],
+      "nota": "Artistas/atletas/modelos/manequins (criação artística/clubes esportivos)"
+    },
+    {
+      "item_lc116": "38.01",
+      "cnaes": [
+        "9102"
+      ],
+      "nota": "Museologia (art. 127 museólogos)"
+    },
+    {
+      "item_lc116": "39.01",
+      "cnaes": [
+        "3211"
+      ],
+      "nota": "Ourivesaria e lapidação (material do tomador)"
+    },
+    {
+      "item_lc116": "40.01",
+      "cnaes": [
+        "9002"
+      ],
+      "nota": "Obras de arte sob encomenda (criação artística)"
+    }
+  ],
+  "correcoes_273": "Corrigidos 9 itens com CNAE incompatível (copy-paste de engenharia/publicidade): 07.04, 07.05, 10.09, 17.02, 17.12, 17.14, 17.19, 12.14, 06.06. Fonte: LC 116/2003 lista anexa.",
+  "correcoes_t_map_ver1": {
+    "data": "2026-08-05",
+    "tarefa": "auditoria interna",
+    "autorizacao": "05/08/2026 no chat — \"você pensa o correto e aplica; só pergunta se for algo que eu preciso de análise mesmo\".",
+    "metodo": "Triangulação TRI3 (auditoria interna): base interna × Webmania × Vago × Caraguatatuba/SP SIGISS × GitHub consulta-cnae × Montes Claros/MG. Cada par foi conferido contra o TEXTO do subitem da LC 116/2003 e contra a descrição oficial da subclasse CNAE 2.3 (CONCLA/IBGE).",
+    "regra_de_seguranca": "Só entrou CNAE cujo fator LC 214 (catalogo_enquadramento) é IGUAL ao dos que já estavam no item — nenhuma alteração desta leva pode criar, tirar ou embaralhar redutor. Consensos municipais que cruzavam fronteira de fator ficaram FORA e estão listados em rejeitados_por_fator.",
+    "rejeitados_por_fator": [
+      {
+        "item": "07.02",
+        "cnae": "2330",
+        "motivo": "fabricação de pré-moldados/concreto = indústria fator 1 dentro de item construção fator 0,5 — construtora com 2330 secundário cairia em ambiguidade e perderia o −50%."
+      },
+      {
+        "item": "14.01",
+        "cnae": "4221",
+        "motivo": "construção/manutenção de redes de energia e telecom = construção fator 0,5 dentro de item hoje todo fator 1."
+      },
+      {
+        "item": "14.06",
+        "cnae": "4292, 4329",
+        "motivo": "obras de montagem industrial/instalações = construção fator 0,5 dentro de item fator 1. Textualmente defensável — decisão de produto."
+      },
+      {
+        "item": "17.01",
+        "cnae": "6399, 8660",
+        "motivo": "6399 é art. 139 (0,4) e 8660 é saúde (0,4) dentro de item fator 1."
+      },
+      {
+        "item": "04.07",
+        "cnae": "4771",
+        "motivo": "farmácia = comércio fator 1 dentro de item saúde fator 0,4; drogaria com farmacêutico (8650+4771) passaria de resolvida a ambígua."
+      },
+      {
+        "item": "06.01",
+        "cnae": "8690",
+        "motivo": "podologia = saúde fator 0,4 dentro de item de barbearia/cabeleireiro fator 1."
+      },
+      {
+        "item": "09.02",
+        "cnae": "4929, 7990",
+        "motivo": "item de turismo fator 0,6 (art. 288); 4929 é o item 16.02. Achado separado: 7990 (serviços de reservas/turismo) está \"não mapeado\" no catalogo_enquadramento — deveria ser turismo 0,6."
+      },
+      {
+        "item": "14.05",
+        "cnae": "3250",
+        "motivo": "dispositivos médicos art. 131 (0,4) dentro de item fator 1."
+      },
+      {
+        "item": "17.05",
+        "cnae": "9700",
+        "motivo": "rejeitado por mérito, não por fator: 9700 é o CNAE do empregador doméstico PF, não de prestador de mão de obra."
+      }
+    ],
+    "mudancas": [
+      {
+        "item": "01.04",
+        "incluidos": [
+          "6201",
+          "6202",
+          "6203"
+        ],
+        "removidos": [
+          "6209",
+          "9511"
+        ],
+        "motivo": "6209 é suporte técnico (item 01.07) e 9511 é reparação de computador (14.01/14.02). Quem elabora programa é 6201/6202/6203 — consenso Caraguá + Montes Claros.",
+        "_antes": "6209,9511",
+        "_corrigido": "6201,6202,6203"
+      },
+      {
+        "item": "01.08",
+        "incluidos": [
+          "6201"
+        ],
+        "removidos": [],
+        "motivo": "6201-5/02 é literalmente WEB DESIGN (consenso Caraguá + Montes Claros). 6209 fica para \"manutenção e atualização\".",
+        "_antes": "6209",
+        "_corrigido": "6209,6201"
+      },
+      {
+        "item": "04.04",
+        "incluidos": [
+          "8650"
+        ],
+        "removidos": [],
+        "motivo": "Instrumentador cirúrgico é 8650-0/99 (profissional da área de saúde) — consenso Caraguá + Montes Claros. 8610 (hospital) fica porque hospital também fatura instrumentação.",
+        "_antes": "8610",
+        "_corrigido": "8610,8650"
+      },
+      {
+        "item": "11.03",
+        "incluidos": [
+          "5229",
+          "8011"
+        ],
+        "removidos": [],
+        "motivo": "Não existe subclasse \"escolta\": batedor/apoio ao transporte é 5229-0/99 (Caraguá) e escolta armada é 8011-1/01. 8012 (carro-forte) fica.",
+        "_antes": "8012",
+        "_corrigido": "8012,5229,8011"
+      },
+      {
+        "item": "12.12",
+        "incluidos": [
+          "9001"
+        ],
+        "removidos": [
+          "9002"
+        ],
+        "motivo": "9002 é artista plástico/jornalista/escritor — não executa música. Música é 9001 (9001-9/02 produção musical). Consenso Caraguá + Montes Claros. 9002 segue nos itens 12.01/12.13/37.01/40.01.",
+        "_antes": "9002",
+        "_corrigido": "9001"
+      },
+      {
+        "item": "14.07",
+        "incluidos": [
+          "1629"
+        ],
+        "removidos": [],
+        "motivo": "Não há CNAE de \"colocação de molduras\"; Caraguá aponta 1629 (moldureira). 9529 fica para o serviço avulso.",
+        "_antes": "9529",
+        "_corrigido": "9529,1629"
+      },
+      {
+        "item": "15.14",
+        "incluidos": [
+          "6619",
+          "8299"
+        ],
+        "removidos": [],
+        "motivo": "6619-3/05 OPERADORAS DE CARTÕES DE DÉBITO (Montes Claros) e 8299-7/02 EMISSÃO DE VALES = o \"cartão salário\" do texto (Caraguá).",
+        "_antes": "6613",
+        "_corrigido": "6613,6619,8299"
+      },
+      {
+        "item": "17.13",
+        "incluidos": [
+          "8299"
+        ],
+        "removidos": [
+          "4619"
+        ],
+        "motivo": "Subclasse exata: 8299-7/04 LEILOEIROS INDEPENDENTES (consenso Caraguá + Montes Claros). 4619 é representante comercial = item 10.09, onde permanece.",
+        "_antes": "4619",
+        "_corrigido": "8299"
+      },
+      {
+        "item": "17.24",
+        "incluidos": [
+          "8599",
+          "8230"
+        ],
+        "removidos": [],
+        "motivo": "Palestrante/treinamento é 8599-6/04 (Caraguá) e organização de congresso/seminário é 8230-0/01. 859x não pega o −60% do art. 129 (auditoria interna).",
+        "_antes": "7490",
+        "_corrigido": "7490,8599,8230"
+      },
+      {
+        "item": "24.01",
+        "incluidos": [
+          "9529",
+          "8299",
+          "3299"
+        ],
+        "removidos": [
+          "9609"
+        ],
+        "motivo": "A Lista tem subclasse para cada palavra: chaveiro 9529-1/02, gravação de carimbo 8299-7/03, letreiros/placas 3299-0/03 e /04. Consenso Caraguá + Montes Claros. 9609 (sauna/ag. matrimonial/tatuagem) segue nos itens 05.08 e 06.06.",
+        "_antes": "9609",
+        "_corrigido": "9529,8299,3299"
+      },
+      {
+        "item": "04.03",
+        "incluidos": [
+          "8711"
+        ],
+        "removidos": [],
+        "motivo": "Consenso Caraguá + Montes Claros. Pela letra da Lista 8711 é o item 04.17 (que continua o preferido); entra como candidato secundário para não gerar acusação falsa em \"sanatórios/casas de saúde\".",
+        "_antes": "8610,8630,8640",
+        "_corrigido": "8610,8630,8640,8711"
+      },
+      {
+        "item": "07.05",
+        "incluidos": [
+          "4322",
+          "4321"
+        ],
+        "removidos": [],
+        "motivo": "4322 (instalações hidráulicas/climatização) é consenso das duas prefeituras; 4321 (instalações elétricas) vem de Montes Claros pela mesma lógica de reforma de edifício.",
+        "_antes": "4120,4330,4399,4211,4213",
+        "_corrigido": "4120,4330,4399,4211,4213,4322,4321"
+      },
+      {
+        "item": "10.09",
+        "incluidos": [
+          "4512",
+          "4530",
+          "4542"
+        ],
+        "removidos": [],
+        "motivo": "São os representantes das divisões de veículos: 4512-9/01, 4530-7/06 e 4542-1/01. Consenso Caraguá + Montes Claros; nosso mapa só tinha os da divisão 46.",
+        "_antes": "4611,4612,4613,4614,4615,4616,4617,4618,4619,7490",
+        "_corrigido": "4611,4612,4613,4614,4615,4616,4617,4618,4619,7490,4512,4530,4542"
+      },
+      {
+        "item": "14.01",
+        "incluidos": [
+          "4543",
+          "4751"
+        ],
+        "removidos": [],
+        "motivo": "4543 é MANUTENÇÃO E REPARAÇÃO DE MOTOCICLETAS e 4751-2/02 é RECARGA DE CARTUCHOS (a \"carga e recarga\" do texto). Consenso das duas prefeituras.",
+        "_antes": "4520,3311,3312,3313,3314,3315,3316,3317,3319,9511,9512,9521,9529",
+        "_corrigido": "4520,3311,3312,3313,3314,3315,3316,3317,3319,9511,9512,9521,9529,4543,4751"
+      },
+      {
+        "item": "16.01",
+        "incluidos": [],
+        "removidos": [
+          "4911"
+        ],
+        "motivo": "4911-6/00 é transporte ferroviário de CARGA; o item 16.01 é de PASSAGEIROS (ferroviário municipal = 4912-4/02, já no mapa).",
+        "_antes": "4921 | 4912 | 4911,4912 | 5091 | 4923",
+        "_corrigido": "4921 | 4912 | 4912 | 5091 | 4923"
+      },
+      {
+        "item": "17.01",
+        "incluidos": [
+          "7490",
+          "8299"
+        ],
+        "removidos": [],
+        "motivo": "Consenso Caraguá + Montes Claros, mesmo fator dos atuais. 6399 e 8660 (também consenso) ficaram FORA: têm fator 0,4 e criariam ambiguidade num item hoje fator 1.",
+        "_antes": "6920,7020",
+        "_corrigido": "6920,7020,7490,8299"
+      },
+      {
+        "item": "17.02",
+        "incluidos": [
+          "7490",
+          "8220"
+        ],
+        "removidos": [],
+        "motivo": "7490-1/02 SERVIÇOS DE TRADUÇÃO E INTERPRETAÇÃO (= \"interpretação, tradução\") e 8220-2/00 TELEATENDIMENTO (= \"resposta audível\"). As editoras 58xx ficaram fora: \"redação, edição, revisão\" é o serviço prestado a terceiros, não edição por conta própria — e 5812/5813 já estão no 10.08 (auditoria interna).",
+        "_antes": "8211,8219",
+        "_corrigido": "8211,8219,7490,8220"
+      },
+      {
+        "item": "17.12",
+        "incluidos": [
+          "8299"
+        ],
+        "removidos": [],
+        "motivo": "Consenso Caraguá + Montes Claros, mesmo fator. 7010/7020/8211 (só nossos) descrevem literalmente \"administração em geral\" e ficam.",
+        "_antes": "8211,7020,6822,7010",
+        "_corrigido": "8211,7020,6822,7010,8299"
+      },
+      {
+        "item": "04.05",
+        "incluidos": [
+          "8690"
+        ],
+        "removidos": [],
+        "motivo": "8690-9/03 ATIVIDADES DE ACUPUNTURA — subclasse exata do item.",
+        "_antes": "8650",
+        "_corrigido": "8650,8690"
+      },
+      {
+        "item": "04.09",
+        "incluidos": [
+          "8640",
+          "8690"
+        ],
+        "removidos": [],
+        "motivo": "Terapias de qualquer espécie: consenso das duas prefeituras, mesmo fator saúde.",
+        "_antes": "8650,8720",
+        "_corrigido": "8650,8720,8640,8690"
+      },
+      {
+        "item": "04.19",
+        "incluidos": [
+          "8690"
+        ],
+        "removidos": [],
+        "motivo": "8690-9/02 ATIVIDADES DE BANCO DE LEITE HUMANO — subclasse exata (\"bancos de sangue, leite...\").",
+        "_antes": "8640",
+        "_corrigido": "8640,8690"
+      },
+      {
+        "item": "04.21",
+        "incluidos": [
+          "8712"
+        ],
+        "removidos": [],
+        "motivo": "8712-3/00 (infraestrutura de apoio e assistência a paciente no domicílio) = atendimento/assistência móvel.",
+        "_antes": "8621,8622",
+        "_corrigido": "8621,8622,8712"
+      },
+      {
+        "item": "05.08",
+        "incluidos": [
+          "8011"
+        ],
+        "removidos": [],
+        "motivo": "8011-1/02 SERVIÇOS DE ADESTRAMENTO DE CÃES DE GUARDA = o \"amestramento\" do texto.",
+        "_antes": "7500,9609",
+        "_corrigido": "7500,9609,8011"
+      },
+      {
+        "item": "06.03",
+        "incluidos": [
+          "9609"
+        ],
+        "removidos": [],
+        "motivo": "9609-2/05 ATIVIDADES DE SAUNA E BANHOS — subclasse exata (\"banhos, duchas, sauna\").",
+        "_antes": "9602,9313",
+        "_corrigido": "9602,9313,9609"
+      },
+      {
+        "item": "07.01",
+        "incluidos": [
+          "7490"
+        ],
+        "removidos": [],
+        "motivo": "7490-1/03 SERVIÇOS DE AGRONOMIA E CONSULTORIA ÀS ATIVIDADES AGRÍCOLAS = \"agronomia e congêneres\".",
+        "_antes": "7111,7112,7119",
+        "_corrigido": "7111,7112,7119,7490"
+      },
+      {
+        "item": "07.09",
+        "incluidos": [
+          "3831",
+          "3839"
+        ],
+        "removidos": [],
+        "motivo": "3831/3839 (recuperação de materiais, usinas de compostagem) = \"reciclagem, separação e destinação final\".",
+        "_antes": "3811,3812,3821,3822",
+        "_corrigido": "3811,3812,3821,3822,3831,3839"
+      },
+      {
+        "item": "07.10",
+        "incluidos": [
+          "8129"
+        ],
+        "removidos": [],
+        "motivo": "8129-0/00 ATIVIDADES DE LIMPEZA NÃO ESPECIFICADAS — consenso das duas prefeituras.",
+        "_antes": "8121,8130",
+        "_corrigido": "8121,8130,8129"
+      },
+      {
+        "item": "10.02",
+        "incluidos": [
+          "7490"
+        ],
+        "removidos": [],
+        "motivo": "7490-1/04 INTERMEDIAÇÃO E AGENCIAMENTO DE SERVIÇOS E NEGÓCIOS EM GERAL = \"corretagem ou intermediação de contratos quaisquer\".",
+        "_antes": "6612",
+        "_corrigido": "6612,7490"
+      },
+      {
+        "item": "10.03",
+        "incluidos": [
+          "6911"
+        ],
+        "removidos": [],
+        "motivo": "6911-7/03 AGENTE DE PROPRIEDADE INDUSTRIAL — subclasse exata do item.",
+        "_antes": "7490",
+        "_corrigido": "7490,6911"
+      },
+      {
+        "item": "13.04",
+        "incluidos": [
+          "7420",
+          "8219"
+        ],
+        "removidos": [],
+        "motivo": "7420-0/05 SERVIÇOS DE MICROFILMAGEM e 8219-9/01 FOTOCÓPIAS — subclasses exatas (\"reprografia, microfilmagem\").",
+        "_antes": "8211,1813",
+        "_corrigido": "8211,1813,7420,8219"
+      },
+      {
+        "item": "13.05",
+        "incluidos": [
+          "1821",
+          "1822"
+        ],
+        "removidos": [],
+        "motivo": "1821-1/00 SERVIÇOS DE PRÉ-IMPRESSÃO (= composição gráfica/fotolito) e 1822 acabamentos gráficos.",
+        "_antes": "1811,1813,5821",
+        "_corrigido": "1811,1813,5821,1821,1822"
+      },
+      {
+        "item": "14.05",
+        "incluidos": [
+          "1340",
+          "2391",
+          "2539",
+          "2599"
+        ],
+        "removidos": [],
+        "motivo": "1340 (tingimento têxtil), 2391 (trabalhos em mármore/granito), 2539 (usinagem/tratamento e revestimento em metais = galvanoplastia/anodização) e 2599 (corte e dobra) — cada um é um verbo do item. 3250 ficou fora: fator 0,4 (dispositivos médicos art. 131).",
+        "_antes": "9529",
+        "_corrigido": "9529,1340,2391,2539,2599"
+      },
+      {
+        "item": "14.09",
+        "incluidos": [
+          "1412",
+          "1413"
+        ],
+        "removidos": [],
+        "motivo": "Confecção sob medida de vestuário e de roupas profissionais = \"alfaiataria e costura\".",
+        "_antes": "9529",
+        "_corrigido": "9529,1412,1413"
+      },
+      {
+        "item": "14.13",
+        "incluidos": [
+          "2512"
+        ],
+        "removidos": [],
+        "motivo": "2512-8/00 FABRICAÇÃO DE ESQUADRIAS DE METAL = serralheria.",
+        "_antes": "1622,2542",
+        "_corrigido": "1622,2542,2512"
+      },
+      {
+        "item": "15.01",
+        "incluidos": [
+          "6630"
+        ],
+        "removidos": [],
+        "motivo": "6630-4/00 ADMINISTRAÇÃO DE FUNDOS POR CONTRATO OU COMISSÃO = \"administração de fundos quaisquer\".",
+        "_antes": "6470,6493,6613",
+        "_corrigido": "6470,6493,6613,6630"
+      },
+      {
+        "item": "15.03",
+        "incluidos": [
+          "6619"
+        ],
+        "removidos": [],
+        "motivo": "6619-3/04 CAIXAS ELETRÔNICOS = \"locação e manutenção de terminais eletrônicos/de atendimento\".",
+        "_antes": "6422",
+        "_corrigido": "6422,6619"
+      },
+      {
+        "item": "15.10",
+        "incluidos": [
+          "6619"
+        ],
+        "removidos": [],
+        "motivo": "6619-3/02 CORRESPONDENTES DE INSTITUIÇÕES FINANCEIRAS = recebimento de contas/carnês por conta de terceiros.",
+        "_antes": "6499",
+        "_corrigido": "6499,6619"
+      },
+      {
+        "item": "16.02",
+        "incluidos": [
+          "4930",
+          "3600"
+        ],
+        "removidos": [],
+        "motivo": "Transporte rodoviário de carga municipal (4930-2/01) e distribuição de água por caminhões (3600-6/02) = \"outros serviços de transporte de natureza municipal\".",
+        "_antes": "4929",
+        "_corrigido": "4929,4930,3600"
+      },
+      {
+        "item": "17.05",
+        "incluidos": [
+          "7830"
+        ],
+        "removidos": [],
+        "motivo": "7830-2/00 FORNECIMENTO E GESTÃO DE RECURSOS HUMANOS PARA TERCEIROS — subclasse exata. 9700 (serviços domésticos) ficou fora: é o CNAE do empregador doméstico PF, não de prestador.",
+        "_antes": "7820",
+        "_corrigido": "7820,7830"
+      },
+      {
+        "item": "17.09",
+        "incluidos": [
+          "7119"
+        ],
+        "removidos": [],
+        "motivo": "7119-7/04 SERVIÇOS DE PERÍCIA TÉCNICA — subclasse exata do item (\"perícias, laudos, exames técnicos\").",
+        "_antes": "7490,7120",
+        "_corrigido": "7490,7120,7119"
+      },
+      {
+        "item": "17.20",
+        "incluidos": [
+          "6920"
+        ],
+        "removidos": [],
+        "motivo": "6920-6/02 CONSULTORIA E AUDITORIA CONTÁBIL E TRIBUTÁRIA — consenso das duas prefeituras. O item 17.19 continua o preferido para contabilidade.",
+        "_antes": "7020,6619",
+        "_corrigido": "7020,6619,6920"
+      },
+      {
+        "item": "19.01",
+        "incluidos": [
+          "8299"
+        ],
+        "removidos": [],
+        "motivo": "8299-7/06 CASAS LOTÉRICAS — subclasse exata (\"distribuição e venda de bilhetes... de loteria\").",
+        "_antes": "9200",
+        "_corrigido": "9200,8299"
+      },
+      {
+        "item": "20.01",
+        "incluidos": [
+          "5030",
+          "5239"
+        ],
+        "removidos": [],
+        "motivo": "5030 (navegação de apoio marítimo/portuário e rebocadores) e 5239-7/01 SERVIÇOS DE PRATICAGEM — ambos citados nominalmente no texto do item.",
+        "_antes": "5231,5232,5211",
+        "_corrigido": "5231,5232,5211,5030,5239"
+      },
+      {
+        "item": "25.03",
+        "incluidos": [
+          "6511"
+        ],
+        "removidos": [],
+        "motivo": "6511-1/02 PLANOS DE AUXÍLIO FUNERAL — subclasse exata (\"planos ou convênio funerários\").",
+        "_antes": "9603",
+        "_corrigido": "9603,6511"
+      },
+      {
+        "item": "26.01",
+        "incluidos": [
+          "8012"
+        ],
+        "removidos": [],
+        "motivo": "8012-9/00 TRANSPORTE DE VALORES = a \"entrega de... bens ou valores\" do texto.",
+        "_antes": "5310,5320",
+        "_corrigido": "5310,5320,8012"
+      },
+      {
+        "item": "32.01",
+        "incluidos": [
+          "7410"
+        ],
+        "removidos": [],
+        "motivo": "Consenso Caraguá + Montes Claros para desenho/design técnico; mesmo fator do 7119 que já está.",
+        "_antes": "7119",
+        "_corrigido": "7119,7410"
+      },
+      {
+        "item": "11.05",
+        "incluidos": [
+          "8020"
+        ],
+        "removidos": [],
+        "motivo": "Item órfão: existia no catálogo nacional vivo (Anexo VI v1.04.00) e não tinha CNAE nenhum. Passava despercebido porque o gate de cobertura media contra a cópia velha do catálogo, que só tinha 200 itens.",
+        "_antes": "(item inexistente no mapa)",
+        "_corrigido": "8020"
+      },
+      {
+        "item": "07.01",
+        "incluidos": [
+          "7490103"
+        ],
+        "removidos": [
+          "7490"
+        ],
+        "motivo": "Restringir à subclasse de agronomia: a classe 7490 inteira trazia \"outras atividades profissionais NE\", que competia com o CNAE de engenharia e fazia a nota do item 07.01 perder o art. 127.",
+        "_antes": "7111,7112,7119,7490",
+        "_corrigido": "7111,7112,7119,7490103"
+      }
+    ],
+    "orfao_11_05": {
+      "achado": "O catálogo vivo (auditoria_fiscal/codigos_servico_lc116.json, Anexo VI v1.04.00 · 201 itens) tem o subitem 11.05 (LC 183/2021 — rastreamento veicular). A cópia usada pelo gate _audit-ref47 era a antiga de reforma_tributaria (200 itens), sem o 11.05 — por isso a cobertura aparecia como 100% com um item sem CNAE nenhum.",
+      "efeito_antes": "empresa de rastreamento de frota emitindo 11.05 dava sem_match: receita no balde não resolvido do PDF e achado falso no laudo.",
+      "correcao": "11.05 → 8020 no mapa + gate passa a medir contra o catálogo vivo.",
+      "atencao_versao_assets": "Os dois assets nacionais estão em versões diferentes e DISCORDAM na numeração: codigos_servico_lc116.json é Anexo VI v1.04.00 (NT009) e traz 11.05 = rastreamento a distância (LC 183/2021); nbs_x_codigo_servico.json é Anexo VIII v1.01.00 e traz 11.05 = vigilância/segurança (texto do 11.02, redação LC 157/2016). O CNAE 8020 (monitoramento eletrônico) serve nas duas leituras, por isso a correção é segura nos dois cenários — mas o asset NBS precisa ser atualizado para a versão nova."
+    }
+  }
+}

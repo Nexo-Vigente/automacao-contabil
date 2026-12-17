@@ -1,0 +1,30 @@
+/* Botão Excluir conta na página de exclusão */
+.exclusao-page__btn {
+  display: inline-block;
+  padding: 14px 28px;
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  color: #ffffff;
+  background: var(--error);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.exclusao-page__btn:hover {
+  background: var(--error);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.4);
+}
+
+.exclusao-page__btn:active {
+  transform: translateY(0);
+}
+
+.exclusao-page__login-msg {
+  color: var(--text-secondary);
+  margin-top: 12px;
+  font-size: var(--fs-lg);
+}
