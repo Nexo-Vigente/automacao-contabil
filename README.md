@@ -1,6 +1,33 @@
 # Nexo Automação Contábil
 
-Olá, seja bem-vindo.
+![Nexo Automação Contábil](docs/imagens/capa.png)
+
+**Sistema contábil completo para o seu escritório, com código disponível e uso interno grátis.**
+Simples Nacional, Lucro Presumido, MEI, eSocial, contabilidade, auditoria e Reforma Tributária num sistema só, rodando no computador do escritório.
+
+**[Instalar](INSTALACAO.md)** · **[Licença](LICENSE)** · **[Site](https://nexovigente.com.br/automacao-contabil-gratuita)** · **[Quero ajuda para implementar](https://wa.me/5511996976290?text=Ol%C3%A1!%20Quero%20uma%20proposta%20para%20implementar%20a%20Nexo%20Automa%C3%A7%C3%A3o%20Cont%C3%A1bil%20no%20meu%20escrit%C3%B3rio.)**
+
+> Se o projeto for útil para você, deixe uma ⭐ no alto da página. É assim que outros escritórios o encontram.
+
+## Veja por dentro
+
+**Carteira de clientes:** faturamento, impostos, obrigações e prazos de todas as empresas numa tela.
+
+![Carteira de clientes](docs/imagens/carteira.png)
+
+**Leitor de Lei:** a LC 214/2025 da Reforma artigo por artigo, com tradução em linguagem simples e as citações cruzadas.
+
+![Leitor de Lei](docs/imagens/leitor-de-lei.png)
+
+**Agenda de obrigações:** o que vence no mês, para qual regime e com a base legal.
+
+![Agenda de obrigações](docs/imagens/agenda.png)
+
+**Consultor IA:** pergunte em português e ele responde com os dados da sua carteira e a base legal.
+
+![Consultor IA](docs/imagens/consultor-ia.png)
+
+<sub>Telas de um escritório de demonstração; os nomes de empresa são fictícios.</sub>
 
 ## De onde veio
 

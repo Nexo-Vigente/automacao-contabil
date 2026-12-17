@@ -12,7 +12,8 @@ Mapa do repositório. Cada linha nomeia um arquivo e diz o que ele faz.
 - `.node-version` — fixa a versão do Node em 24.22.1.
 - `.npmrc` — obriga a versão do Node declarada no projeto e aceita dependências com peer antigo.
 - `.nvmrc` — repete a versão do Node, 24.22.1, para quem usa nvm.
-- `README.md` — apresentação: de onde veio a Nexo, o que resolve, o que o sistema faz e como começar.
+- `README.md` — apresentação com capa e telas: de onde veio a Nexo, o que resolve, o que o sistema faz e como começar.
+- `docs/imagens/` — capa e fotos das telas usadas no README (escritório de demonstração, nomes fictícios).
 - `INSTALACAO.md` — instalação do zero, no Mac ou no Windows, até o primeiro login.
 - `AGENTS.md` — instruções para a IA que ajuda o escritório: seguir o `INSTALACAO.md` e as regras que não se quebram (segredos fora do chat, nunca `--recriar`, ficar no Simulado).
 - `CLAUDE.md` — só aponta para o `AGENTS.md`, para o Claude Code ler as mesmas regras.
