@@ -227,10 +227,22 @@ async function createSession(userId, jwtToken, metadata = {}) {
       [userId, jwtToken, ipAddress, userAgent, expiresAt]
     );
   } catch (error) {
+    // Sem sessão gravada o token não passaria no validateJWT: falha o login aqui,
+    // em vez de entregar um token que não funciona.
     console.error('❌ Erro ao criar sessão:', error.message);
+    throw error;
   } finally {
     client.release();
   }
+}
+
+/** Sessão ainda aberta para este token (o logout apaga a linha). */
+async function sessaoAtiva(jwtToken) {
+  const r = await poolCentral.query(
+    'SELECT 1 FROM user_sessions WHERE jwt_token = $1 AND expires_at > NOW() LIMIT 1',
+    [jwtToken]
+  );
+  return r.rowCount > 0;
 }
 
 async function getUserById(userId) {
@@ -333,6 +345,7 @@ module.exports = {
   canSendChatMessage,
   incrementChatMessagesUsed,
   invalidateSession,
+  sessaoAtiva,
   cleanupExpiredSessions,
   deleteUserByIdHash,
   EmailNaoAutorizadoError,

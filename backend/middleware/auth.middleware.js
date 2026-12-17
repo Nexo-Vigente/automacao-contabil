@@ -4,7 +4,8 @@
  */
 
 const jwt = require('jsonwebtoken');
-const { getUserByIdHash } = require('../services/auth.service');
+const { getUserByIdHash, sessaoAtiva } = require('../services/auth.service');
+const { emailAutorizadoNoEscritorio } = require('../nucleo/seguranca/email-autorizado');
 const logger = require('../utils/logger');
 const segredos = require('../nucleo/seguranca/segredos');
 
@@ -53,6 +54,20 @@ async function validateJWT(req, res, next) {
         detalhe: 'Este usuário não pertence a este escritório.',
       });
     }
+    // Tirar o e-mail da lista do escritório corta o acesso já, sem esperar o
+    // token vencer (7 dias).
+    if (req.tenant && !emailAutorizadoNoEscritorio(req.tenant, user.email)) {
+      logger.request(req, 'AUTH_EMAIL_REVOGADO', [`Email: ${user.email}`]);
+      return res.status(403).json({
+        error: 'Acesso negado',
+        detalhe: 'Este e-mail não está mais liberado neste escritório.',
+      });
+    }
+    // Logout de verdade: token cuja sessão foi encerrada não vale mais.
+    if (!(await sessaoAtiva(token))) {
+      logger.request(req, 'AUTH_SESSAO_ENCERRADA', [`Email: ${user.email}`]);
+      return res.status(401).json({ error: 'Sessão encerrada. Faça login novamente.' });
+    }
     req.user = user;
     req.userId = user.id;
     req.token = token;
@@ -96,7 +111,8 @@ async function optionalJWT(req, res, next) {
     const token = parts[1];
     const decoded = jwt.verify(token, segredos.obter('JWT_SECRET'));
     const user = await getUserByIdHash(decoded.userId);
-    if (user && decoded.email === user.email) {
+    if (user && decoded.email === user.email && (await sessaoAtiva(token))
+      && (!req.tenant || (user.escritorio_id === req.tenant.id && emailAutorizadoNoEscritorio(req.tenant, user.email)))) {
       req.user = user;
       req.userId = user.id;
       req.token = token;

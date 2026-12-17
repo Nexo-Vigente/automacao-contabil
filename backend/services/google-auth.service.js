@@ -51,6 +51,12 @@ async function verifyGoogleToken(token) {
         audience,
       });
       const payload = ticket.getPayload();
+      // A lista de liberados é por e-mail: só vale e-mail que o Google comprovou.
+      // Sem isso, alguém criaria uma conta Google com o e-mail de outra pessoa
+      // (sem confirmar) e entraria no lugar dela.
+      if (payload.email_verified !== true) {
+        throw new Error('E-mail da conta Google não verificado');
+      }
       return {
         googleId: payload.sub,
         email: payload.email,

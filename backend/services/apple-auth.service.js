@@ -67,7 +67,7 @@ async function verifyAppleToken(identityToken) {
 
     // Validação manual de audience (iOS usa Bundle ID)
     const tokenAudience = decoded.payload?.aud;
-    if (tokenAudience && !isAudienceValid(tokenAudience)) {
+    if (!tokenAudience || !isAudienceValid(tokenAudience)) {
       throw new Error(
         `Token Apple inválido: audience não corresponde. Esperado: ${BUNDLE_ID_IOS} ou APPLE_CLIENT_ID, Recebido: ${tokenAudience}`
       );
@@ -78,6 +78,10 @@ async function verifyAppleToken(identityToken) {
       issuer: 'https://appleid.apple.com',
       audience: false, // Validado manualmente acima
     });
+
+    if (payload.email && !(payload.email_verified === 'true' || payload.email_verified === true)) {
+      throw new Error('Token Apple inválido: e-mail não verificado');
+    }
 
     return {
       appleId: payload.sub,
