@@ -17,7 +17,8 @@
   background: var(--strip-bg-view);
 }
 .ui-input.comunicados__modelo {
-  width: min(240px, 40vw);
+  width: clamp(76px, calc(100vw - 260px), 240px);
+  min-width: 0;
   height: var(--ctrl-h);
   min-height: var(--ctrl-h);
   padding: var(--ctrl-pad);
@@ -25,8 +26,10 @@
   font-size: var(--fs-strip);
   text-overflow: ellipsis;
 }
-.eh-chip-btn.comunicados__salvar {
-  min-width: 116px;
+.comunicados__acoes { display: flex; gap: var(--strip-gap); }
+.eh-chip-btn.comunicados__salvar { min-width: 110px; justify-content: center; }
+.eh-chip-btn.comunicados__pdf {
+  min-width: 94px;
   justify-content: center;
   background: var(--accent);
   color: white;

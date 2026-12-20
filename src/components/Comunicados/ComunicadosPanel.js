@@ -15,6 +15,10 @@ function modeloSimples({ conteudo }) {
     && conteudo.blocos[0].tipo === 'paragrafo' && conteudo.titulo.length <= 160;
 }
 
+function conteudoAtual(titulo, texto) {
+  return { titulo: titulo.trim(), exibir_destinatario: false, blocos: [{ tipo: 'paragrafo', texto }] };
+}
+
 function Previa({ titulo, texto }) {
   const [html, setHtml] = useState('');
   const [erro, setErro] = useState('');
@@ -25,7 +29,7 @@ function Previa({ titulo, texto }) {
     const timer = setTimeout(async () => {
       try {
         const resultado = await contabilService.previewComunicado({
-          conteudo: { titulo: titulo.trim(), exibir_destinatario: false, blocos: [{ tipo: 'paragrafo', texto }] },
+          conteudo: conteudoAtual(titulo, texto),
         });
         if (ativo) { setHtml(resultado); setErro(''); }
       } catch (e) {
@@ -53,6 +57,8 @@ export default function ComunicadosPanel({ embedded = false }) {
   const [texto, setTexto] = useState('');
   const [carregando, setCarregando] = useState(true);
   const [salvando, setSalvando] = useState(false);
+  const [gerando, setGerando] = useState(false);
+  const ocupado = carregando || salvando || gerando;
   const alterado = titulo !== (modelo?.conteudo.titulo ?? '') || texto !== (modelo?.conteudo.blocos[0].texto ?? '');
 
   useEffect(() => {
@@ -76,7 +82,31 @@ export default function ComunicadosPanel({ embedded = false }) {
     abrir(modelos.find((item) => String(item.id) === id) ?? null);
   }
 
-  const podeSalvar = !carregando && !salvando && alterado && titulo.trim() && texto.trim();
+  const podeGerar = !ocupado && !!titulo.trim() && !!texto.trim();
+  const podeSalvar = podeGerar && alterado;
+
+  async function gerarPdf() {
+    if (!podeGerar) return;
+    setGerando(true);
+    try {
+      const documento = await contabilService.criarComunicado({
+        nome: titulo.trim(), conteudo: conteudoAtual(titulo, texto),
+      });
+      const { blob, filename } = await contabilService.gerarPdfComunicado(documento.id);
+      if (!blob.size || blob.type !== 'application/pdf') throw new Error('O servidor não retornou um PDF válido.');
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(blob);
+      link.download = filename;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+      notificarToast('PDF gerado. Download iniciado.');
+    } catch (e) {
+      notificarToast(e.message || 'Não foi possível gerar o PDF.', 'erro');
+    } finally { setGerando(false); }
+  }
+
   async function salvar() {
     if (!podeSalvar) return;
     setSalvando(true);
@@ -94,15 +124,20 @@ export default function ComunicadosPanel({ embedded = false }) {
 
   const seletor = (
     <select className="ui-input comunicados__modelo" aria-label="Modelo" value={modelo?.id ?? ''}
-      disabled={carregando || salvando} onChange={(e) => selecionar(e.target.value)}>
+      disabled={ocupado} onChange={(e) => selecionar(e.target.value)}>
       <option value="">Novo modelo</option>
       {modelos.map((item) => <option key={item.id} value={item.id}>{item.nome}</option>)}
     </select>
   );
   const acao = (
-    <HubStripChipButton active className="comunicados__salvar" disabled={!podeSalvar} onClick={salvar}>
-      {salvando ? 'Salvando…' : 'Salvar modelo'}
-    </HubStripChipButton>
+    <div className="comunicados__acoes">
+      <HubStripChipButton className="comunicados__salvar" disabled={!podeSalvar} onClick={salvar}>
+        {salvando ? 'Salvando…' : 'Salvar modelo'}
+      </HubStripChipButton>
+      <HubStripChipButton active className="comunicados__pdf" disabled={!podeGerar} onClick={gerarPdf}>
+        {gerando ? 'Gerando…' : 'Gerar PDF'}
+      </HubStripChipButton>
+    </div>
   );
   useRegisterHubModuleStrip(embedded, seletor, acao);
 
@@ -113,11 +148,11 @@ export default function ComunicadosPanel({ embedded = false }) {
       <div className="comunicados__layout">
         <div className="comunicados__editor">
           <label>Título
-            <input className="ui-input" value={titulo} disabled={salvando} maxLength={160}
+            <input className="ui-input" value={titulo} disabled={ocupado} maxLength={160}
               placeholder="Título do comunicado" onChange={(e) => setTitulo(e.target.value)} />
           </label>
           <label>Parágrafo
-            <textarea className="ui-input" value={texto} disabled={salvando} maxLength={12000}
+            <textarea className="ui-input" value={texto} disabled={ocupado} maxLength={12000}
               placeholder="Escreva o comunicado" onChange={(e) => setTexto(e.target.value)} />
           </label>
         </div>

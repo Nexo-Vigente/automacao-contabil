@@ -1172,7 +1172,7 @@ Textos oficiais usados pelo leitor de lei. A redação publicada não foi reescr
 - `src/components/CnaeSearch/CnaeSearch.js` — Implementa o componente de interface CnaeSearch.
 - `src/components/CnaeSearch/LinkContabilizeiCnae.js` — Implementa o componente de interface LinkContabilizeiCnae.
 - `src/components/Comunicados/Comunicados.css` — Define estilos da interface de Comunicados.
-- `src/components/Comunicados/ComunicadosPanel.js` — Edita título e parágrafo, mostra a prévia e salva ou reabre modelos do escritório.
+- `src/components/Comunicados/ComunicadosPanel.js` — Edita título e parágrafo, mostra a prévia, gera o PDF do texto atual e salva ou reabre modelos do escritório.
 - `src/components/ConfigEscritorio/ConsultorIACard.js` — Implementa o componente de interface ConsultorIACard.
 - `src/components/ConfigEscritorio/DadosEscritorioCard.js` — Implementa o componente de interface DadosEscritorioCard.
 - `src/components/ConfigEscritorio/EscritorioContratanteCard.js` — Implementa o componente de interface EscritorioContratanteCard.
