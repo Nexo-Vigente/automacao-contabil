@@ -233,7 +233,7 @@ async function dadosRender(db, userId, comunicado) {
   return { empresa: empresa || {}, competencia: comunicado.competencia || '' };
 }
 
-async function montarHtml(db, userId, comunicadoOuId, tenantSlug) {
+async function montarDocumento(db, userId, comunicadoOuId, tenantSlug, imprimir = false) {
   const c = typeof comunicadoOuId === 'object' ? comunicadoOuId : await buscar(db, comunicadoOuId);
   const dados = await dadosRender(db, userId, c);
   const theme = await docPdf.getPdfTheme(tenantSlug);
@@ -246,7 +246,7 @@ async function montarHtml(db, userId, comunicadoOuId, tenantSlug) {
       ? `Destinatário: <b>${conteudo.esc(dados.empresa.razao_social)}</b>`
       : 'Modelo sem empresa vinculada');
   const css = `<style>
-    .com-doc .body{padding-top:24px}.com-doc .title{margin-bottom:6px}
+    .com-doc .body{padding-top:24px;overflow-wrap:anywhere}.com-doc .title{margin-bottom:6px}
     .com-meta{font-size:9.5px;color:var(--muted);margin-bottom:20px}
     .com-bloco{font-size:11px;line-height:1.65;margin:0 0 14px;color:var(--ink)}
     .com-bloco h2{font-size:11px;color:var(--title-safe);margin:0 0 7px;text-transform:uppercase;letter-spacing:.5px}
@@ -256,15 +256,46 @@ async function montarHtml(db, userId, comunicadoOuId, tenantSlug) {
     .com-bloco--quadro p{margin:0}
     .com-bloco--fontes{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:9px}
     .com-bloco--fontes h2{font-size:9px;color:var(--muted)}
+    @media print {
+      @page {size:A4;margin:29mm 0 24mm}
+      .page.com-doc{width:auto;min-height:0;padding:0}
+      .com-doc .body{padding-top:0;padding-bottom:0}
+      .com-doc .sigbox{break-inside:avoid;break-before:avoid}
+      .com-doc .com-bloco{orphans:2;widows:2}
+    }
   </style>`;
   const assinatura = `<div class="sigbox"><div class="k">Profissional contábil responsável</div>
     <div class="n">${conteudo.esc(theme.contadora || '')}</div>
     <div class="crc">${conteudo.esc(theme.crc || '')}</div></div>`;
-  const page = `<div class="page com-doc">${head}<div class="body">
+  const corpo = `<div class="body">
     <div class="title">${titulo}</div>${empresaLabel ? `<div class="com-meta">${empresaLabel}</div>` : ''}${blocos}
-    ${assinatura}</div>${docPdf.footHtml('Comunicado', theme)}</div>`;
-  const html = await docPdf.wrapDocumentHtml(page, tenantSlug);
-  return html.replace('</head>', `${css}</head>`);
+    ${assinatura}</div>`;
+  const rodape = docPdf.footHtml('Comunicado', theme);
+  const page = `<div class="page com-doc">${imprimir ? corpo : head + corpo + rodape}</div>`;
+  const base = await docPdf.wrapDocumentHtml(page, tenantSlug);
+  const html = base.replace('</head>', `${css}</head>`);
+  if (!imprimir) return { html };
+
+  // O Chromium imprime as faixas em contextos separados, sem herdar o CSS do corpo.
+  const estilo = `<style>${await docPdf.cssDocumento(tenantSlug)}
+    html,body{background:transparent}
+    #header,#footer{padding:0!important}
+    .faixa{width:100%;font-family:Arial,sans-serif;-webkit-print-color-adjust:exact}
+    .foot{position:static;width:100%}
+  </style>`;
+  return {
+    html,
+    opcoes: {
+      displayHeaderFooter: true,
+      margin: { top: '29mm', bottom: '24mm', left: '0', right: '0' },
+      headerTemplate: `${estilo}<div class="faixa">${head}</div>`,
+      footerTemplate: `${estilo}<div class="faixa">${rodape}</div>`,
+    },
+  };
+}
+
+async function montarHtml(db, userId, comunicadoOuId, tenantSlug) {
+  return (await montarDocumento(db, userId, comunicadoOuId, tenantSlug)).html;
 }
 
 async function preview(db, userId, id, tenantSlug) {
@@ -273,8 +304,8 @@ async function preview(db, userId, id, tenantSlug) {
 
 async function gerarPdf(db, userId, id, tenantSlug) {
   const c = await buscar(db, id);
-  const html = await montarHtml(db, userId, c, tenantSlug);
-  const pdf = await docPdf.htmlToPdf(html, { waitUntil: 'domcontentloaded', timeout: 45000 });
+  const { html, opcoes } = await montarDocumento(db, userId, c, tenantSlug, true);
+  const pdf = await docPdf.htmlToPdf(html, { ...opcoes, waitUntil: 'domcontentloaded', timeout: 45000 });
   const nomeArquivo = `${conteudo.nomeArquivoSeguro(c.nome)}.pdf`;
   const hash = crypto.createHash('sha256').update(pdf).digest('hex');
   const client = await db.connect();
