@@ -16,6 +16,8 @@ const iaLimiter = rateLimit({
 router.get('/', controller.listar);
 router.post('/', controller.criar);
 router.post('/preview', controller.previewLive);
+router.post('/modelos', controller.gravarModelo);
+router.put('/modelos/:id', controller.gravarModelo);
 router.post('/modelos/:id/aplicar', controller.aplicarModelo);
 router.post('/modelos/:id/duplicar', controller.duplicarModelo);
 router.get('/geracoes/:id/pdf', controller.baixarGeracao);

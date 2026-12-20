@@ -1172,7 +1172,7 @@ Textos oficiais usados pelo leitor de lei. A redação publicada não foi reescr
 - `src/components/CnaeSearch/CnaeSearch.js` — Implementa o componente de interface CnaeSearch.
 - `src/components/CnaeSearch/LinkContabilizeiCnae.js` — Implementa o componente de interface LinkContabilizeiCnae.
 - `src/components/Comunicados/Comunicados.css` — Define estilos da interface de Comunicados.
-- `src/components/Comunicados/ComunicadosPanel.js` — Implementa o componente de interface ComunicadosPanel.
+- `src/components/Comunicados/ComunicadosPanel.js` — Edita título e parágrafo, mostra a prévia e salva ou reabre modelos do escritório.
 - `src/components/ConfigEscritorio/ConsultorIACard.js` — Implementa o componente de interface ConsultorIACard.
 - `src/components/ConfigEscritorio/DadosEscritorioCard.js` — Implementa o componente de interface DadosEscritorioCard.
 - `src/components/ConfigEscritorio/EscritorioContratanteCard.js` — Implementa o componente de interface EscritorioContratanteCard.
@@ -1874,7 +1874,7 @@ Textos oficiais usados pelo leitor de lei. A redação publicada não foi reescr
 - `backend/modulos/comunicados/comunicados-conteudo.js` — Normaliza blocos e variáveis do comunicado.
 - `backend/modulos/comunicados/comunicados-ia.service.js` — Gera rascunho de comunicado por IA; a chave vem do cofre, não do arquivo.
 - `backend/modulos/comunicados/comunicados-pesquisa.service.js` — Pesquisa jurídica somente leitura para o comunicado.
-- `backend/modulos/comunicados/comunicados.service.js` — CRUD, prévia e PDF dos comunicados.
+- `backend/modulos/comunicados/comunicados.service.js` — Salva modelos diretamente, verifica conflitos de edição e mantém os recursos anteriores de prévia e PDF.
 - `backend/modulos/contabilidade/calibracao-contabil.service.js` — Diagnóstico somente leitura e simulação sombra de partidas.
 - `backend/modulos/contabilidade/ciclos/depreciacao.js` — Calcula depreciação linear em centavos.
 - `backend/modulos/contabilidade/ciclos/depreciacao.service.js` — Persiste bens e a depreciação mensal.

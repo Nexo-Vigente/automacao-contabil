@@ -3916,6 +3916,11 @@ class ContabilService {
     return this.makeRequest(`/api/comunicados/${id}`, { method: 'PUT', body: JSON.stringify(payload) });
   }
 
+  async gravarModeloComunicado(id, payload) {
+    const url = id ? `/api/comunicados/modelos/${id}` : '/api/comunicados/modelos';
+    return this.makeRequest(url, { method: id ? 'PUT' : 'POST', body: JSON.stringify(payload) });
+  }
+
   async salvarComunicadoComoModelo(id, payload) {
     return this.makeRequest(`/api/comunicados/${id}/salvar-modelo`, { method: 'POST', body: JSON.stringify(payload) });
   }

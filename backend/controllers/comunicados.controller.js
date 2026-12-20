@@ -56,6 +56,12 @@ async function atualizar(req, res) {
   try { return res.json(await service.atualizar(db(req), uid(req), req.params.id, req.body)); }
   catch (e) { return enviarErro(req, res, e, 'COMUNICADOS_ATUALIZAR'); }
 }
+async function gravarModelo(req, res) {
+  try {
+    const modelo = await service.gravarModelo(db(req), uid(req), req.params.id, req.body);
+    return res.status(req.params.id ? 200 : 201).json(modelo);
+  } catch (e) { return enviarErro(req, res, e, 'COMUNICADOS_GRAVAR_MODELO'); }
+}
 async function salvarModelo(req, res) {
   try { return res.status(201).json(await service.salvarComoModelo(db(req), uid(req), req.params.id, req.body)); }
   catch (e) { return enviarErro(req, res, e, 'COMUNICADOS_MODELO'); }
@@ -167,6 +173,6 @@ async function ia(req, res) {
 }
 
 module.exports = {
-  listar, buscar, criar, atualizar, salvarModelo, aplicarModelo, duplicarModelo,
+  listar, buscar, criar, atualizar, gravarModelo, salvarModelo, aplicarModelo, duplicarModelo,
   restaurar, preview, previewLive, gerarPdf, baixarGeracao, ia,
 };

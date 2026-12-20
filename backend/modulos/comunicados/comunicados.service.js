@@ -135,12 +135,48 @@ async function salvarComoModelo(db, userId, id, payload = {}) {
   const c = await buscar(db, id);
   const nome = String(payload.nome || c.nome).trim().slice(0, 160);
   if (!nome) throw erro(400, 'Informe o nome do modelo.');
+  return inserirModelo(db, userId, nome, payload.descricao, conteudo.normalizarConteudo(c.conteudo));
+}
+
+async function gravarModelo(db, userId, id, payload = {}) {
+  const titulo = typeof payload.titulo === 'string' ? payload.titulo.trim() : '';
+  const texto = typeof payload.texto === 'string' ? payload.texto : '';
+  if (!titulo || titulo.length > 160) throw erro(400, 'Informe um título de até 160 caracteres.');
+  if (!texto.trim() || texto.length > 12000) throw erro(400, 'Informe um parágrafo de até 12.000 caracteres.');
+  const documento = conteudo.normalizarConteudo({
+    titulo, exibir_destinatario: false, blocos: [{ tipo: 'paragrafo', texto }],
+  });
+  if (documento.titulo !== titulo || documento.blocos[0].texto !== texto) {
+    throw erro(400, 'Remova os caracteres de controle do texto.');
+  }
+  if (id == null) return inserirModelo(db, userId, titulo, null, documento);
+  if (typeof payload.atualizado_em !== 'string' || !Number.isFinite(Date.parse(payload.atualizado_em))) {
+    throw erro(400, 'Reabra o modelo antes de salvar.');
+  }
+  try {
+    const r = await db.query(`UPDATE comunicado_modelos
+      SET nome=$2, conteudo=$3::jsonb, atualizado_por=$4, atualizado_em=NOW()
+      WHERE id=$1 AND arquivado_em IS NULL
+        AND date_trunc('milliseconds', atualizado_em)=$5::timestamptz
+        AND jsonb_array_length(conteudo->'blocos')=1
+        AND conteudo #>> '{blocos,0,tipo}'='paragrafo'
+        AND conteudo->>'exibir_destinatario'='false'
+      RETURNING *`, [parseId(id, 'Modelo'), titulo, JSON.stringify(documento), userId, payload.atualizado_em]);
+    if (!r.rows[0]) throw erro(409, 'Modelo alterado ou indisponível. Copie seu texto e recarregue a página.');
+    return r.rows[0];
+  } catch (e) {
+    if (e.code === '23505') throw erro(409, 'Já existe um modelo com esse título.');
+    throw e;
+  }
+}
+
+async function inserirModelo(db, userId, nome, descricao, documento) {
   try {
     const r = await db.query(`INSERT INTO comunicado_modelos
       (nome, descricao, conteudo, criado_por, atualizado_por)
       VALUES ($1,$2,$3::jsonb,$4,$4) RETURNING *`, [
-      nome, String(payload.descricao || '').trim().slice(0, 500) || null,
-      JSON.stringify(conteudo.normalizarConteudo(c.conteudo)), userId,
+      nome, String(descricao || '').trim().slice(0, 500) || null,
+      JSON.stringify(documento), userId,
     ]);
     return r.rows[0];
   } catch (e) {
@@ -266,7 +302,7 @@ async function baixarGeracao(db, geracaoId) {
 }
 
 module.exports = {
-  listar, buscar, criar, atualizar, salvarComoModelo, aplicarModelo,
+  listar, buscar, criar, atualizar, gravarModelo, salvarComoModelo, aplicarModelo,
   duplicarModelo, restaurarVersao, preview, gerarPdf, baixarGeracao,
   montarHtml,
 };
