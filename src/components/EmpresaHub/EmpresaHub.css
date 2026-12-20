@@ -1877,27 +1877,7 @@
   overflow-x: auto;
   overflow-y: hidden;
   background: var(--strip-bg-modulos);
-  /* Sem scrollbar-width no Chromium/Edge: `thin` vira barra cinza ~10px
-     e sobrescreve ::-webkit-scrollbar. Altura fina só via webkit. */
-}
-.eh-tabs::-webkit-scrollbar {
-  height: 2px;
-}
-.eh-tabs::-webkit-scrollbar-track {
-  background: transparent;
-}
-.eh-tabs::-webkit-scrollbar-thumb {
-  background: var(--scroll-thumb);
-  border-radius: 99px;
-}
-.eh-tabs::-webkit-scrollbar-corner {
-  background: transparent;
-}
-@supports (-moz-appearance: none) {
-  .eh-tabs {
-    scrollbar-width: thin;
-    scrollbar-color: var(--scroll-thumb) transparent;
-  }
+  --scroll-size: 6px;
 }
 
 /* Um único tratamento de «selecionado» em toda a plataforma: pílula com

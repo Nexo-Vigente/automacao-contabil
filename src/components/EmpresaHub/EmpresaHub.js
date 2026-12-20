@@ -1216,7 +1216,7 @@ export default function EmpresaHub() {
                   onEscolher={abrirEmpresaNoModulo}
                 />
 
-                <nav className="eh-tabs" aria-label="Módulos da empresa">
+                <nav className="eh-tabs ui-scroll-x" aria-label="Módulos da empresa">
                   {/* Abre a carteira quando ela está sobreposta (layout B e
                       mobile). O CSS esconde nos layouts com coluna fixa. */}
                   <button
