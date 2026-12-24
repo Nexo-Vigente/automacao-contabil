@@ -45,6 +45,8 @@ const TABELAS_POR_AMBIENTE = Object.freeze([
   // Auditoria (entregas de todos os regimes)
   'empresa_obrigacao_entrega',
   // eSocial
+  'empresa_prolabore_mensal',
+  'esocial_folha_empresa_mes',
   'esocial_eventos',
   'esocial_transmissao_log',
   'esocial_consulta_nacional',
@@ -91,6 +93,12 @@ async function prepararCompartimento(poolPublico) {
       if (!existe.rows[0].sim) {
         await client.query(`CREATE TABLE ${SCHEMA}.${tabela} (LIKE public.${tabela} INCLUDING ALL)`);
       }
+      // LIKE preserva o default nextval do SERIAL de origem. Nunca consumir a sequência real.
+      const seriais = await client.query(
+        `SELECT a.attname, pg_get_serial_sequence($1, a.attname) AS sequencia
+           FROM pg_attribute a WHERE a.attrelid = $1::regclass AND a.attnum > 0
+             AND NOT a.attisdropped AND a.attidentity = ''
+             AND pg_get_serial_sequence($1, a.attname) IS NOT NULL`, [`public.${tabela}`]);
       // Colunas novas do public
       const faltam = await client.query(
         `SELECT a.attname, format_type(a.atttypid, a.atttypmod) AS tipo,
@@ -107,6 +115,18 @@ async function prepararCompartimento(poolPublico) {
         const padrao = c.padrao ? ` DEFAULT ${c.padrao}` : '';
         await client.query(
           `ALTER TABLE ${SCHEMA}.${tabela} ADD COLUMN "${c.attname}" ${c.tipo}${padrao}${c.attnotnull && c.padrao ? ' NOT NULL' : ''}`,
+        );
+      }
+      for (const { attname } of seriais.rows) {
+        const coluna = nomeSeguro(attname);
+        const seq = nomeSeguro(`${tabela}_${coluna}_seq`);
+        await client.query(`CREATE SEQUENCE IF NOT EXISTS ${SCHEMA}.${seq} OWNED BY ${SCHEMA}.${tabela}.${coluna}`);
+        await client.query(`ALTER TABLE ${SCHEMA}.${tabela} ALTER COLUMN ${coluna} SET DEFAULT nextval('${SCHEMA}.${seq}')`);
+        // Simulado que já tinha registros: a numeração própria continua depois do maior existente.
+        await client.query(
+          `SELECT setval('${SCHEMA}.${seq}', m.maior)
+             FROM (SELECT MAX(${coluna}) AS maior FROM ${SCHEMA}.${tabela}) m, ${SCHEMA}.${seq} s
+            WHERE m.maior >= s.last_value`
         );
       }
       // Chaves estrangeiras: as que apontam para tabelas separadas apontam
@@ -139,10 +159,13 @@ async function prepararCompartimento(poolPublico) {
 
 function poolSimulado(databaseName) {
   if (!poolsSimulados.has(databaseName)) {
-    poolsSimulados.set(databaseName, new Pool({
+    const pool = new Pool({
       ...configBase(databaseName),
       options: `-c search_path=${SCHEMA},public`,
-    }));
+      max: 4,
+    });
+    pool.on('error', (err) => console.error('Pool de simulação:', err.message));
+    poolsSimulados.set(databaseName, pool);
   }
   return poolsSimulados.get(databaseName);
 }
@@ -186,10 +209,20 @@ async function poolDoEscritorio(tenant, poolPublico) {
  */
 function pastaDoAmbiente(pastaBase) {
   const tenant = getTenantContext()?.tenant;
-  return usaCompartimentoSimulado(tenant) ? path.join(pastaBase, SCHEMA) : pastaBase;
+  if (!usaCompartimentoSimulado(tenant)) return pastaBase;
+  if (!/^[a-z0-9-]{2,40}$/.test(tenant.slug || '')) throw new Error('Escritório não identificado.');
+  return path.join(pastaBase, SCHEMA, tenant.slug);
+}
+
+async function encerrarSimulados() {
+  const pools = [...poolsSimulados.values()];
+  poolsSimulados.clear();
+  preparos.clear();
+  await Promise.all(pools.map((pool) => pool.end()));
 }
 
 module.exports = {
+  encerrarSimulados,
   SCHEMA,
   TABELAS_POR_AMBIENTE,
   usaCompartimentoSimulado,

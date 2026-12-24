@@ -161,7 +161,7 @@ export default function CertificadoModal({
           const { nome, doc } = separarTitular(status.titular);
           const alerta = status.expirado || status.cnpjOk === false;
           const aviso = !alerta && status.venceEmBreve;
-          const estado = status.expirado ? 'Expirado' : aviso ? 'Vence em breve' : 'Ativo';
+          const estado = status.expirado ? 'Expirado' : status.cnpjOk === false ? 'CNPJ divergente' : aviso ? 'Vence em breve' : 'Ativo';
           return (
             <div className={`cert-modal__status${alerta ? ' cert-modal__status--erro' : aviso ? ' cert-modal__status--aviso' : ' cert-modal__status--ok'}`}>
               <span className="cert-modal__status-icone"><IconeCertificado /></span>

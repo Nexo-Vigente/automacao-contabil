@@ -90,6 +90,7 @@ export default function EscritorioHeaderStatus() {
   const [trocaPara, setTrocaPara] = useState(null);
   const [trocaErro, setTrocaErro] = useState('');
   const [trocaLoading, setTrocaLoading] = useState(false);
+  const trocaEmCurso = useRef(false);
   const wrapRef = useRef(null);
 
   const carregarPilulas = useCallback(async () => {
@@ -98,6 +99,7 @@ export default function EscritorioHeaderStatus() {
         contabilService.getEscritorioStatus(),
         contabilService.getEscritorioMarca().catch(() => null),
       ]);
+      contabilService.registrarAmbienteFiscal(st?.serpro?.ambiente);
       setStatus(st || { configurado: false, serpro: { ready: false } });
       setMarca(mk);
     } catch {
@@ -149,7 +151,7 @@ export default function EscritorioHeaderStatus() {
     if (origem && /^[a-z0-9-]{2,40}$/.test(origem)) {
       sessionStorage.setItem('ci-demo-origem', origem);
     }
-  }, [ambienteDemo]);
+  }, [ambienteDemo, slug]);
 
   useEffect(() => {
     if (!menuAberto) return undefined;
@@ -157,8 +159,18 @@ export default function EscritorioHeaderStatus() {
     const fechar = (e) => {
       if (wrapRef.current && !wrapRef.current.contains(e.target)) setMenuAberto(false);
     };
+    const escapar = (e) => {
+      if (e.key === 'Escape') {
+        setMenuAberto(false);
+        wrapRef.current?.querySelector('button')?.focus();
+      }
+    };
     document.addEventListener('mousedown', fechar);
-    return () => document.removeEventListener('mousedown', fechar);
+    document.addEventListener('keydown', escapar);
+    return () => {
+      document.removeEventListener('mousedown', fechar);
+      document.removeEventListener('keydown', escapar);
+    };
   }, [menuAberto, carregarDetalhesMenu]);
 
   if (status === null) return null;
@@ -171,14 +183,16 @@ export default function EscritorioHeaderStatus() {
     consultor?.chaves?.anthropicNoBanco || consultor?.chaves?.openaiNoBanco
   );
 
-  const ambiente = status?.serpro?.ambiente || 'mock';
+  const ambiente = status?.serpro?.ambiente;
   const amb = ambienteDemo
     ? { rotulo: 'Demonstração', tone: 'mock', cls: 'mock' }
     : ambiente === 'producao'
       ? { rotulo: 'Produção', tone: 'producao', cls: 'producao' }
       : ambiente === 'trial'
         ? { rotulo: 'Testes', tone: 'trial', cls: 'trial' }
-        : { rotulo: 'Simulado', tone: 'mock', cls: 'mock' };
+        : ambiente === 'mock'
+          ? { rotulo: 'Simulado', tone: 'mock', cls: 'mock' }
+          : { rotulo: 'Indisponível', cls: 'neutro' };
 
   const explicaCadastro = esc.ok
     ? 'Bolinha verde: dados e marca dos PDFs completos.'
@@ -190,7 +204,11 @@ export default function EscritorioHeaderStatus() {
     ? 'Escritório de demonstração: tudo é fictício.'
     : ambiente === 'producao'
       ? 'Tudo é real: transmissões vão à Receita e ao eSocial, e as consultas são cobradas.'
-      : 'Nada sai para o governo e nada custa. As respostas são fictícias e ficam separadas das reais.';
+      : ambiente === 'trial'
+        ? 'Conexão com o ambiente de testes da Receita.'
+        : ambiente === 'mock'
+          ? 'Nada sai para o governo e nada custa. As respostas são fictícias e ficam separadas das reais.'
+          : 'Não foi possível confirmar o ambiente. Confira a configuração.';
 
   const ready = !!status?.serpro?.ready;
   const validada = !!status?.serpro?.conexaoValidada;
@@ -243,7 +261,7 @@ export default function EscritorioHeaderStatus() {
   };
 
   const pedirTroca = (destino) => {
-    if (ambienteDemo || destino === ambiente) return;
+    if (ambienteDemo || !slug || !ambiente || destino === ambiente || trocaEmCurso.current) return;
     setMenuAberto(false);
     setTrocaErro('');
     setTrocaPara(destino);
@@ -251,10 +269,12 @@ export default function EscritorioHeaderStatus() {
 
   const confirmarTroca = async () => {
     if (trocaErro) { irConfig(); return; }
-    if (!trocaPara || trocaLoading) return;
+    if (!trocaPara || trocaEmCurso.current) return;
+    trocaEmCurso.current = true;
     setTrocaLoading(true);
     try {
-      await contabilService.salvarEscritorioAmbiente(trocaPara, false);
+      const resposta = await contabilService.salvarEscritorioAmbiente(trocaPara, false);
+      if (resposta?.serpro?.ambiente !== trocaPara) throw new Error('Confira o ambiente em Configuração.');
       contabilService.clearTenantRuntimeCaches();
       notificarToast(trocaPara === 'producao' ? 'Ambiente: Produção.' : 'Ambiente: Simulado.');
       // Cada ambiente é uma plataforma à parte: recarrega para todas as telas
@@ -262,7 +282,9 @@ export default function EscritorioHeaderStatus() {
       window.location.reload();
     } catch (err) {
       setTrocaErro(err?.message || 'Não foi possível trocar o ambiente.');
+      trocaEmCurso.current = false;
       setTrocaLoading(false);
+      carregarPilulas();
     }
   };
 

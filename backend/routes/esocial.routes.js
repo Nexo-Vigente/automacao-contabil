@@ -5,15 +5,20 @@ const express = require('express');
 const esocialController = require('../controllers/esocial.controller');
 const { exigirModuloEmpresa } = require('../middleware/empresaModulo.middleware');
 
-const { resolveModoOperacao } = require('../modulos/esocial/esocial-transmissao.service');
-
 const router = express.Router();
 
-// Chave única: o modo do eSocial vem do Ambiente do escritório (Simulado → sandbox,
-// Produção → producao). O que a tela mandar é sobrescrito aqui, antes de qualquer rota.
-router.use((req, _res, next) => {
-  const modo = resolveModoOperacao(req.body?.modoOperacao || req.query?.modoOperacao);
-  if (req.body && typeof req.body === 'object') req.body.modoOperacao = modo;
+router.use((req, res, next) => {
+  const { resolveModoOperacao } = require('../modulos/esocial/esocial-transmissao.service');
+  const modo = resolveModoOperacao();
+  const solicitado = req.body?.modoOperacao || req.query?.modoOperacao;
+  if (req.method !== 'GET' && solicitado && solicitado !== modo) {
+    return res.status(409).json({ error: 'O ambiente do escritório mudou. Reabra a tela antes de continuar.' });
+  }
+  if (modo !== 'producao' && req.path.endsWith('/s1000-novo-periodo')) {
+    return res.status(409).json({ error: 'Novo período de S-1000 exige o ambiente de Produção.' });
+  }
+  // A ausência de um modo no corpo jamais autoriza um envio em produção.
+  if (req.body && modo === 'sandbox') req.body.modoOperacao = modo;
   if (req.query) req.query.modoOperacao = modo;
   next();
 });

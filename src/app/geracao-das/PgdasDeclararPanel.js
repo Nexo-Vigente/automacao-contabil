@@ -262,6 +262,7 @@ export default function PgdasDeclararPanel({
           valor: String(l.valor ?? 0),
           sugestao: l.sugestao,
           salvo: l.salvo,
+          origem: l.origem,
           editado: false,
         }))
       );
@@ -311,6 +312,7 @@ export default function PgdasDeclararPanel({
             valor: String(l.valor ?? 0),
             sugestao: l.sugestao,
             salvo: l.salvo,
+            origem: l.origem,
             editado: false,
           }))
         );
@@ -1527,8 +1529,10 @@ export default function PgdasDeclararPanel({
                 {folhaLinhasVisiveis.map((l) => {
                   const fonte = l.editado
                     ? 'Editado manualmente'
-                    : l.salvo
-                      ? 'Salvo'
+                    : l.origem === 'esocial'
+                      ? 'Pró-labore transmitido (eSocial)'
+                      : l.salvo
+                        ? 'Salvo'
                       : l.sugestao != null
                         ? 'Pró-labore/eSocial'
                         : 'Preencher manualmente';

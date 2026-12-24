@@ -42,7 +42,7 @@ function configureCORS(app) {
     res.setHeader('Access-Control-Allow-Methods', 'GET, POST, PUT, PATCH, DELETE, OPTIONS');
     res.setHeader(
       'Access-Control-Allow-Headers',
-      'Content-Type, Authorization, X-App-Secret, X-Tenant-Slug'
+      'Content-Type, Authorization, X-App-Secret, X-Tenant-Slug, X-CI-Ambiente'
     );
     res.setHeader('Access-Control-Expose-Headers', 'Content-Disposition, X-Filename, X-Serpro-Custo, X-Serpro-Chamadas, X-Serpro-Resumo');
     res.setHeader('Access-Control-Allow-Credentials', 'true');

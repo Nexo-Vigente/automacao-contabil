@@ -37,13 +37,14 @@ const ENDPOINTS = {
  */
 /**
  * O modo do eSocial segue a chave única do escritório (nucleo/ambiente/simulacao):
- * Simulado → sandbox (nada sai), Produção → produção. O valor vindo da tela só vale
- * fora de um escritório (scripts sem contexto).
+ * Simulado → sandbox (nada sai), Produção → produção. Um pedido explícito de teste
+ * continua sendo teste, mesmo com o escritório em Produção.
  */
 function resolveModoOperacao(modoOperacao) {
   const ambiente = ambienteDoEscritorio();
-  if (ambiente === 'mock') return 'sandbox';
-  if (ambiente === 'producao') return 'producao';
+  if (ambiente === 'mock' || ambiente === 'trial') return 'sandbox';
+  // Nunca converter uma solicitação explícita de teste em transmissão real.
+  if (ambiente === 'producao' && !modoOperacao) return 'producao';
   if (modoOperacao === 'sandbox') return 'sandbox';
   if (modoOperacao === 'producao') return 'producao';
   const envMock = String(process.env.ESOCIAL_MOCK ?? 'true').toLowerCase() !== 'false';

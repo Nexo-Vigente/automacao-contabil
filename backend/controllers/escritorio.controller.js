@@ -243,7 +243,7 @@ async function getMarcaLogo(req, res) {
         ? 'image/webp'
         : 'image/png';
     res.setHeader('Content-Type', mime);
-    res.setHeader('Cache-Control', 'private, max-age=300');
+    res.setHeader('Cache-Control', 'private, no-store');
     return res.send(fs.readFileSync(m.logo_path));
   } catch (err) {
     logger.error('ESCRITORIO_MARCA_LOGO', err.message, req);

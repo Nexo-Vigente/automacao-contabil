@@ -349,11 +349,15 @@ async function salvarEmpregadorConfig(req, res) {
   if (!userId) return res.status(401).json({ error: 'Não autenticado.' });
   const empresaId = parseInt(req.params.empresaId, 10);
   if (Number.isNaN(empresaId)) return res.status(400).json({ error: 'empresaId inválido.' });
-  const { fpas, codTercs, classTrib, iniValid, cnaePrep } = req.body || {};
+  const {
+    fpas, codTercs, classTrib, iniValid, cnaePrep, indCoop, indConstr, indDesFolha, indPorte, fap,
+  } = req.body || {};
   try {
     const empresa = await empresasService.buscarPorId(empresaId, userId);
     if (!empresa) return res.status(404).json({ error: 'Empresa não encontrada.' });
-    const cfg = await esocialEmpregador.salvarConfigEmpregador(empresaId, { fpas, codTercs, classTrib, iniValid, cnaePrep });
+    const cfg = await esocialEmpregador.salvarConfigEmpregador(empresaId, {
+      fpas, codTercs, classTrib, iniValid, cnaePrep, indCoop, indConstr, indDesFolha, indPorte, fap,
+    });
     return res.json(cfg);
   } catch (err) {
     logger.error('ESOCIAL_EMPREGADOR_SAVE', err.message, req);

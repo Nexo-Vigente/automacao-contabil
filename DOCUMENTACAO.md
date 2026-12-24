@@ -1498,6 +1498,7 @@ Textos oficiais usados pelo leitor de lei. A redação publicada não foi reescr
 - `backend/migrations/multi/tenant-109-financeiro-contas-pagar.js` — Cria as despesas e as baixas do contas a pagar do escritório.
 - `backend/migrations/multi/tenant-110-financeiro-recebivel-avulso.js` — Permite recebível avulso sem empresa cadastrada na carteira.
 - `backend/migrations/multi/tenant-111-sieg-lote.js` — Guarda no servidor a fila do lote de importação SIEG.
+- `backend/migrations/multi/tenant-114-esocial-folha-empresa-mes.js` — Cria a tabela do histórico de folha do eSocial por empresa e mês.
 - `backend/nodemon.json` — Diz ao nodemon quais pastas do backend observar e quais ignorar.
 - `backend/nucleo/consultor/catalogo-documentos.js` — Gera os PDFs e as planilhas que o consultor pode entregar na conversa.
 - `backend/nucleo/consultor/consultor-maestro-log.js` — Escreve o log didático de cada turno do consultor.

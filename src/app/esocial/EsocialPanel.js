@@ -88,9 +88,9 @@ export default function EsocialPanel({ embedded = false, empresaIdFixo = null, c
   const [salvando, setSalvando] = useState(false);
   const [salvandoEmpresa, setSalvandoEmpresa] = useState(false);
   const empresaDadosRef = useRef(null);
-  const [configEsocial, setConfigEsocial] = useState(null);
+  const [erroAmbiente, setErroAmbiente] = useState(false);
   const [listaRefresh, setListaRefresh] = useState(0);
-  const [modoOperacao, setModoOperacao] = useState('sandbox');
+  const [modoOperacao, setModoOperacao] = useState(null);
   const [temRecibosSandbox, setTemRecibosSandbox] = useState(false);
 
   const competencia = competenciaFromAnoMes(ano, mes);
@@ -98,12 +98,16 @@ export default function EsocialPanel({ embedded = false, empresaIdFixo = null, c
   useEffect(() => {
     if (!token) return;
     // Modo do eSocial = Ambiente do escritório (Configuração do escritório). Sem chave própria.
+    let cancelado = false;
+    setErroAmbiente(false);
+    setModoOperacao(null);
     contabilService.getEsocialConfig({ force: true }).then((cfg) => {
-      setConfigEsocial(cfg);
+      if (cancelado) return;
       if (cfg?.modoOperacaoPadrao === 'sandbox' || cfg?.modoOperacaoPadrao === 'producao') {
         setModoOperacao(cfg.modoOperacaoPadrao);
-      }
-    }).catch(() => {});
+      } else setErroAmbiente(true);
+    }).catch(() => { if (!cancelado) setErroAmbiente(true); });
+    return () => { cancelado = true; };
   }, [token]);
 
   const carregar = useCallback(() => {
@@ -241,7 +245,7 @@ export default function EsocialPanel({ embedded = false, empresaIdFixo = null, c
     if (screen !== 'enviar') setTemRecibosSandbox(false);
   }, [screen]);
 
-  const ambienteRotulo = modoOperacao === 'producao' ? 'Produção' : 'Simulado';
+  const ambienteRotulo = !modoOperacao ? '—' : modoOperacao === 'producao' ? 'Produção' : 'Simulado';
   const ambienteDica = modoOperacao === 'producao'
     ? 'Envio real ao eSocial. Para testar sem enviar, mude o Ambiente para Simulado em Configuração do escritório.'
     : 'Nada é enviado ao eSocial e os recibos são fictícios. Para enviar de verdade, mude o Ambiente para Produção em Configuração do escritório.';
@@ -299,6 +303,9 @@ export default function EsocialPanel({ embedded = false, empresaIdFixo = null, c
   useRegisterHubModuleStrip(embedded && !!empresaIdFixo, stripLeading, stripTrailing);
 
   if (!embedded && !authLoading && !token) return <LoginPrompt />;
+
+  if (erroAmbiente) return <p role="alert">Não foi possível confirmar o ambiente do eSocial. Reabra o módulo.</p>;
+  if (!modoOperacao) return <p role="status">Conferindo o ambiente do escritório…</p>;
 
   const linhasTodas = dados?.linhas || [];
   const linhas = embedded && cartao?.empresa_id

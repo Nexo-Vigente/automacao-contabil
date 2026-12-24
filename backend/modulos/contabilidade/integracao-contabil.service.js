@@ -490,6 +490,7 @@ async function importarFiscal(userId, empresaId, ano, mes) {
 }
 
 async function importarProlabore(userId, empresaId, ano, mes) {
+  if (emSimulacao()) return { ...PULADO_SIMULADO };
   const empresa = await assertEmpresa(userId, empresaId);
   if (!empresa) return null;
   const comp = competenciaParam(ano, mes);

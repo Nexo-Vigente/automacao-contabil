@@ -13,6 +13,7 @@ const {
   montarFolha12Meses,
   normalizarLinhasFolha,
   numOrZero,
+  prolaboreTransmitido,
 } = require('../../utils/pgdasFolhaAnterior');
 
 const LIMITE = 0.28;
@@ -36,7 +37,8 @@ async function carregarFs12(pool, empresaId, pa) {
   try {
     const comps = pas.map((p) => `${String(p).slice(0, 4)}-${String(p).slice(4, 6)}`);
     const r = await pool.query(
-      `SELECT substring(pm.competencia::text from 1 for 7) AS comp, pm.valor, pm.inss_patronal
+      `SELECT substring(pm.competencia::text from 1 for 7) AS comp, pm.valor, pm.inss_patronal,
+              pm.status, pm.recibo
          FROM empresa_prolabore_mensal pm
          INNER JOIN empresa_socios s ON s.id = pm.socio_id
         WHERE s.empresa_id = $1
@@ -47,7 +49,11 @@ async function carregarFs12(pool, empresaId, pa) {
       const p = Number(String(row.comp).replace('-', '').slice(0, 6));
       if (!p) continue;
       const v = numOrZero(row.valor) + numOrZero(row.inss_patronal);
-      sugestoes[p] = { valor: Math.round(((sugestoes[p]?.valor || 0) + v) * 100) / 100 };
+      const atual = sugestoes[p] || { valor: 0, transmitido: 0 };
+      atual.valor = Math.round((atual.valor + v) * 100) / 100;
+      // Mesma regra da folha do PGDAS: pró-labore transmitido entra sozinho.
+      if (prolaboreTransmitido(row)) atual.transmitido = Math.round((atual.transmitido + v) * 100) / 100;
+      sugestoes[p] = atual;
     }
   } catch {
     /* sem pró-labore → sem sugestão */

@@ -361,6 +361,9 @@ a.eh-chip-btn {
 /* Colunas com a mesma largura nas duas tabelas, para alinharem uma embaixo da outra. */
 .fin-table--receber { table-layout: fixed; }
 .fin-table--receber .fin-col-data { width: 96px; }
+.fin-table--pagar .fin-col-data { width: 136px; }
+.fin-selecao { display: inline-flex; align-items: center; gap: var(--strip-gap); }
+.fin-selecao input { margin: 0; cursor: pointer; accent-color: var(--accent); }
 .fin-table--receber .fin-col-status { width: 96px; }
 .fin-table--receber .fin-col-acoes { width: 200px; }
 .fin-table--receber th:nth-child(2) { width: 28%; }

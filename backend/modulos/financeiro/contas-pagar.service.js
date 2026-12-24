@@ -249,7 +249,60 @@ async function atualizarStatus(chave, body = {}) {
   return { chave, status, pagoEm, valorPago };
 }
 
+// A seleção pode incluir atrasados. Nunca substituir uma baixa ou cancelamento concorrente.
+async function baixarLote(body) {
+  const { categoria, itens } = body || {};
+  if (!CATEGORIAS.includes(categoria) || !Array.isArray(itens) || !itens.length) {
+    throw erro(400, 'Selecione contas de um grupo.');
+  }
+  const chaves = new Set();
+  const ids = itens.map((item) => {
+    const m = /^despesa:([1-9]\d*):(\d{4}-(?:0[1-9]|1[0-2]))$/.exec(item?.chave);
+    if (!m || typeof item.chave !== 'string' || !Number.isSafeInteger(Number(m[1])) || chaves.has(item.chave)
+      || isoDate(item.vencimento) !== item.vencimento || !item.vencimento?.startsWith(m[2])
+      || !Number.isFinite(item.valor) || item.valor <= 0) {
+      throw erro(400, 'Seleção inválida ou repetida.');
+    }
+    chaves.add(item.chave);
+    return Number(m[1]);
+  });
+  const conflito = () => erro(409, 'Uma conta mudou. Atualize a lista e confira a seleção.');
+  const db = await pool.connect();
+  try {
+    await db.query('BEGIN');
+    const { rows } = await db.query(
+      'SELECT * FROM financeiro_despesas WHERE ativo AND categoria=$1 AND id=ANY($2::bigint[]) ORDER BY id FOR UPDATE',
+      [categoria, ids]
+    );
+    const despesas = new Map(rows.map((d) => [Number(d.id), d]));
+    const pagoEm = hojeIso();
+    for (const [i, item] of itens.entries()) {
+      const d = despesas.get(ids[i]);
+      const periodo = { inicio: item.vencimento, fim: item.vencimento };
+      if (!d || Number(d.valor) !== item.valor || d.descricao !== item.descricao
+        || ocorrencias(d, periodo)[0]?.chave !== item.chave) throw conflito();
+    }
+    const result = await db.query(
+      `INSERT INTO financeiro_pagamentos (despesa_id, chave, vencimento, valor, status, pago_em, valor_pago)
+       SELECT d.id, i.chave, i.vencimento, d.valor, 'pago', $4, d.valor
+         FROM unnest($1::bigint[], $2::text[], $3::date[]) AS i(id, chave, vencimento)
+         JOIN financeiro_despesas d ON d.id = i.id
+       ON CONFLICT (chave) DO NOTHING`,
+      [ids, itens.map((t) => t.chave), itens.map((t) => t.vencimento), pagoEm]
+    );
+    if (result.rowCount !== itens.length) throw conflito();
+    await db.query('COMMIT');
+    return { quantidade: itens.length, pagoEm };
+  } catch (err) {
+    await db.query('ROLLBACK');
+    throw err;
+  } finally {
+    db.release();
+  }
+}
+
 module.exports = {
+  baixarLote,
   CATEGORIAS,
   listar,
   criar,

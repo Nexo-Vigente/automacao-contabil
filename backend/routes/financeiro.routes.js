@@ -16,6 +16,7 @@ router.delete('/recebiveis/:chave', financeiroController.excluirRecebivel);
 
 // Contas a pagar
 router.get('/pagaveis', financeiroController.pagaveis);
+router.post('/pagaveis/baixar-lote', financeiroController.baixarLote);
 router.patch('/pagaveis/:chave', financeiroController.atualizarPagavel);
 router.post('/despesas', financeiroController.criarDespesa);
 router.put('/despesas/:id', financeiroController.atualizarDespesa);

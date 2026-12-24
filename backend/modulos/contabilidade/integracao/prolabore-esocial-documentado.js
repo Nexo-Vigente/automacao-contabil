@@ -1,6 +1,6 @@
 const { DOMParser } = require('@xmldom/xmldom');
 const { createHash } = require('node:crypto');
-const { decryptSocioRows } = require('../../../utils/encryptFields');
+const { decryptSocioRows, decryptEsocialEventoRows } = require('../../../utils/encryptFields');
 const nodes = (node, tag) => Array.from(node.getElementsByTagName(tag));
 const value = (node, tag) => nodes(node, tag)[0]?.textContent?.trim() || '';
 const json = x => typeof x === 'string' ? JSON.parse(x) : x;
@@ -78,6 +78,7 @@ async function buscar(pool, empresaId, comp) {
     pool.query('SELECT * FROM empresa_socios WHERE empresa_id=$1',[empresaId]),
     pool.query('SELECT cnpj FROM empresas WHERE id=$1',[empresaId]),
   ]);
-  return resolver(eventos.rows,decryptSocioRows(socios.rows),empresa.rows[0],comp);
+  // O `xml` de esocial_eventos é gravado cifrado: sem decifrar, a leitura do XML falha.
+  return resolver(decryptEsocialEventoRows(eventos.rows),decryptSocioRows(socios.rows),empresa.rows[0],comp);
 }
 module.exports = { buscar, resolver };

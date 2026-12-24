@@ -21,6 +21,7 @@ const {
   montarFolhaPorPas,
   listarCompetenciasFolhaDeclaracao,
   numOrZero,
+  prolaboreTransmitido,
 } = require('../../utils/pgdasFolhaAnterior');
 const { paDeData } = require('../../utils/pgdasReceitasOpcao');
 
@@ -49,7 +50,7 @@ async function sugerirFolhaPorPas(empresaId, pas) {
   const comps = pas.map((pa) => `${String(pa).slice(0, 4)}-${String(pa).slice(4, 6)}`);
   const r = await pool.query(
     `SELECT substring(pm.competencia::text from 1 for 7) AS comp,
-            pm.valor, pm.inss_patronal
+            pm.valor, pm.inss_patronal, pm.status, pm.recibo
        FROM empresa_prolabore_mensal pm
        INNER JOIN empresa_socios s ON s.id = pm.socio_id
       WHERE s.empresa_id = $1
@@ -61,9 +62,19 @@ async function sugerirFolhaPorPas(empresaId, pas) {
     const pa = Number(String(row.comp).replace('-', '').slice(0, 6));
     if (!pa) continue;
     const valor = numOrZero(row.valor) + numOrZero(row.inss_patronal);
-    sug[pa] = { valor: Math.round(((sug[pa]?.valor || 0) + valor) * 100) / 100 };
+    const atual = sug[pa] || { valor: 0, transmitido: 0 };
+    atual.valor = Math.round((atual.valor + valor) * 100) / 100;
+    if (prolaboreTransmitido(row)) {
+      atual.transmitido = Math.round((atual.transmitido + valor) * 100) / 100;
+    }
+    sug[pa] = atual;
   }
   return sug;
+}
+
+/** Mês resolvido: informado pelo operador ou vindo do pró-labore transmitido. */
+function linhaResolvida(fonte) {
+  return fonte === 'salvo' || fonte === 'esocial';
 }
 
 async function obterContexto(userId, empresaId, periodoApuracao) {
@@ -79,16 +90,24 @@ async function obterContexto(userId, empresaId, periodoApuracao) {
 
   const salvo = await buscarLinhasSalvas(empresaId);
   const linhasSalvas = normalizarLinhasFolha(salvo?.linhas || []);
-  const pas = listarCompetenciasFolhaDeclaracao(pa);
+  // Empresa aberta há menos de 12 meses não tem folha antes da abertura.
+  const inicioAtividade = empresa.data_inicio_atividade || null;
+  const pas = listarCompetenciasFolhaDeclaracao(pa, { inicioAtividade });
   const sugestoes = await sugerirFolhaPorPas(empresaId, pas);
-  const montado = montarFolhaDeclaracao({ periodoApuracao: pa, linhasSalvas, sugestoesPorPa: sugestoes });
+  const montado = montarFolhaDeclaracao({
+    periodoApuracao: pa,
+    linhasSalvas,
+    sugestoesPorPa: sugestoes,
+    inicioAtividade,
+  });
 
   const linhas = montado.linhas.map((l) => ({
     pa: l.pa,
     label: paLabel(l.pa),
     valor: l.valor,
     sugestao: sugestoes[l.pa]?.valor ?? null,
-    salvo: l.fonte === 'salvo',
+    salvo: linhaResolvida(l.fonte),
+    origem: l.fonte,
   }));
   const janelaSalva = linhas.length === pas.length && linhas.every((l) => l.salvo);
 
@@ -104,9 +123,11 @@ async function obterContexto(userId, empresaId, periodoApuracao) {
       .reduce((total, l) => total + l.valor, 0),
     quantidadeObrigatoria: pas.length,
     salvoEm: salvo?.atualizado_em || null,
+    dataInicioAtividade: empresa.data_inicio_atividade || null,
     janelaSalva,
     hint:
-      'Folha de salários (pró-labore + encargos) dos 12 meses anteriores ao período. '
+      'Folha de salários (pró-labore + encargos) dos 12 meses anteriores ao período '
+      + '(ou desde o início de atividade, se a empresa tem menos de 12 meses). '
       + 'Informe R$ 0,00 nos meses sem folha. Obrigatória em toda declaração a partir do '
       + 'PA 11/2026 e usada no cálculo do Fator R quando aplicável.',
   };
@@ -194,12 +215,13 @@ async function obterHistorico(userId, empresaId, ano) {
       mes: l.pa % 100,
       valor: l.valor,
       sugestao: sugestoes[l.pa]?.valor ?? null,
-      salvo: l.fonte === 'salvo',
+      salvo: linhaResolvida(l.fonte),
+      origem: l.fonte,
       futuro,
       corrente,
       anteriorInicio,
       // Só cobra mês já fechado: a folha do mês corrente pode ainda não ter sido paga.
-      pendente: !futuro && !corrente && !anteriorInicio && l.fonte !== 'salvo',
+      pendente: !futuro && !corrente && !anteriorInicio && !linhaResolvida(l.fonte),
     };
   });
 
@@ -245,10 +267,16 @@ async function montarParaDeclaracao(userId, empresaId, periodoApuracao) {
 
   const salvo = await buscarLinhasSalvas(empresaId);
   const linhasSalvas = normalizarLinhasFolha(salvo?.linhas || []);
-  const salvasPorPa = new Set(linhasSalvas.map((l) => l.pa));
-  const pas = listarCompetenciasFolhaDeclaracao(pa);
+  // Empresa aberta há menos de 12 meses não tem folha antes da abertura.
+  const inicioAtividade = empresa.data_inicio_atividade || null;
+  const pas = listarCompetenciasFolhaDeclaracao(pa, { inicioAtividade });
   const sugestoes = await sugerirFolhaPorPas(empresaId, pas);
-  const montado = montarFolhaDeclaracao({ periodoApuracao: pa, linhasSalvas, sugestoesPorPa: sugestoes });
+  const montado = montarFolhaDeclaracao({
+    periodoApuracao: pa,
+    linhasSalvas,
+    sugestoesPorPa: sugestoes,
+    inicioAtividade,
+  });
 
   return {
     periodoApuracao: pa,
@@ -256,7 +284,9 @@ async function montarParaDeclaracao(userId, empresaId, periodoApuracao) {
     fs12: montado.linhas
       .filter((l) => l.pa !== pa)
       .reduce((total, l) => total + l.valor, 0),
-    temSalvo: pa >= 202611 ? pas.every((p) => salvasPorPa.has(p)) : linhasSalvas.length > 0,
+    temSalvo: pa >= 202611
+      ? montado.linhas.every((l) => linhaResolvida(l.fonte))
+      : linhasSalvas.length > 0 || montado.linhas.some((l) => l.fonte === 'esocial'),
     payload: montado.linhas.map(({ pa: p, valor }) => ({ pa: p, valor })),
   };
 }

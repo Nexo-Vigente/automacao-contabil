@@ -207,6 +207,7 @@ export default function FinanceiroPage() {
   const [loading, setLoading] = useState(true);
   const [erroCarga, setErroCarga] = useState('');
   const [filtroReceber, setFiltroReceber] = useState('todos');
+  const [selecao, setSelecao] = useState(() => new Set());
   const [filtroPagar, setFiltroPagar] = useState('todos');
   const [filtroCliente, setFiltroCliente] = useState('todos');
   const [busy, setBusy] = useState('');
@@ -249,6 +250,7 @@ export default function FinanceiroPage() {
   }, []);
 
   const changeView = (next) => {
+    setSelecao(new Set());
     setView(next);
     const url = new URL(window.location.href);
     url.searchParams.set('view', next);
@@ -271,6 +273,7 @@ export default function FinanceiroPage() {
         contabilService.getFinanceiroRecebiveis(pIni, pFim),
         contabilService.getFinanceiroPagaveis(pIni, pFim),
       ]);
+      setSelecao(new Set());
       setSummary(s); setReceber(r); setPagar(p); setProj({ receber: pr.titulos || [], pagar: pp.titulos || [] });
       return true;
     } catch (e) {
@@ -496,19 +499,56 @@ export default function FinanceiroPage() {
   }
 
   // Um card por grupo do contas a pagar (cartão, parcelamentos, fixas, tributos, pessoal).
-  function TabelaPagar({ categoria, titulo, lista }) {
-    const aberto = lista.filter((t) => t.status === 'aberto').reduce((acc, t) => acc + t.valor, 0);
+  function tabelaPagar(categoria, titulo, lista) {
+    const abertas = lista.filter((t) => t.status === 'aberto');
+    const marcadas = abertas.filter((t) => selecao.has(t.chave));
+    const todas = marcadas.length === abertas.length;
+    const total = marcadas.reduce((s, t) => s + Math.round(t.valor * 100), 0) / 100;
+    const bloqueado = loading || !!busy;
+    function marcar(contas, incluir) {
+      setSelecao((anterior) => {
+        const nova = new Set(anterior);
+        for (const t of contas) {
+          if (incluir) nova.add(t.chave);
+          else nova.delete(t.chave);
+        }
+        return nova;
+      });
+    }
+    function confirmarLote() {
+      const itens = marcadas.map(({ chave, descricao, vencimento, valor }) => ({ chave, descricao, vencimento, valor }));
+      const anteriores = itens.filter((t) => t.vencimento < `${mes}-01`).length;
+      const quantidade = itens.length === 1 ? '1 conta' : `${itens.length} contas`;
+      linhaRef.current = itens[0].chave;
+      setConfirmar({
+        titulo: 'Marcar como pago?',
+        mensagem: `${titulo} · ${rotuloMes(mes)} · ${quantidade} · ${money(total)}`,
+        detalhe: `${anteriores ? `Vencimentos de meses anteriores incluídos: ${anteriores}. ` : ''}A baixa será registrada hoje, sem movimentar o banco.`,
+        label: 'Confirmar baixa',
+        acao: () => contabilService.baixarFinanceiroLote({ categoria, itens }),
+        sucesso: `Baixa registrada em ${quantidade} · ${money(total)}.`,
+      });
+    }
+    const aberto = abertas.reduce((acc, t) => acc + t.valor, 0);
     const pago = lista.filter((t) => t.status === 'pago').reduce((acc, t) => acc + (t.valorPago ?? t.valor), 0);
     return (
-      <div className="fis-card">
+      <div key={categoria} className="fis-card">
         <div className="fin-card-head">
           <div><h2>{titulo}</h2></div>
           <div className="fin-card-head__acoes">
             <span className="fin-subtotal">{lista.length} {lista.length === 1 ? 'conta' : 'contas'} · em aberto <strong>{money(aberto)}</strong> · pago <strong>{money(pago)}</strong></span>
+            {abertas.length > 0 && <>
+              <HubStripChipButton disabled={bloqueado} onClick={() => marcar(abertas, !todas)}>
+                {todas ? 'Desmarcar todos' : 'Selecionar todos'}
+              </HubStripChipButton>
+              <HubStripChipButton gold disabled={bloqueado || !marcadas.length} onClick={confirmarLote}>
+                Pagar selecionados{marcadas.length > 0 && ` (${marcadas.length}) · ${money(total)}`}
+              </HubStripChipButton>
+            </>}
             <HubStripChipButton onClick={() => abrirDespesa(null, categoria)}>+ Adicionar</HubStripChipButton>
           </div>
         </div>
-        <div className="fin-table-wrap"><table className="fis-table fin-table fin-table--receber">
+        <div className="fin-table-wrap"><table className="fis-table fin-table fin-table--receber fin-table--pagar">
           <thead><tr><th className="fin-col-data">Vencimento</th><th className="fin-col-conta">Conta</th><th>Observação</th><th className="fin-col-num">Valor</th><th className="fin-col-status">Status</th><th className="fin-col-num fin-col-acoes">Ações</th></tr></thead>
           <tbody>
             {lista.map((t) => {
@@ -516,7 +556,11 @@ export default function FinanceiroPage() {
               const despesa = despesaPorId.get(t.despesaId);
               return (
                 <tr key={t.chave} data-fin-chave={t.chave} className={`${vencido ? 'fin-row--vencido' : ''}${t.status === 'cancelado' ? ' fin-row--apagado' : ''}`}>
-                  <td className="fin-data">{t.diaDefinido ? dateBr(t.vencimento) : `até ${dateBr(t.vencimento)}`}</td>
+                  <td className="fin-data"><span className="fin-selecao">
+                    {t.status === 'aberto' && <input type="checkbox" disabled={bloqueado}
+                      aria-label={`Selecionar ${t.descricao} · ${dateBr(t.vencimento)}`}
+                      checked={selecao.has(t.chave)} onChange={(e) => marcar([t], e.target.checked)} />}
+                    {t.diaDefinido ? dateBr(t.vencimento) : `até ${dateBr(t.vencimento)}`}</span></td>
                   <td><span className="fin-nome">{t.descricao}</span>{t.parcela ? <span className="fin-sub">parcela {String(t.parcela).padStart(2, '0')} de {t.totalParcelas || '?'}</span> : <span className="fin-sub">{t.recorrente ? 'todo mês' : 'uma vez'}</span>}</td>
                   <td><span className="fin-sub fin-sub--obs">{t.observacao || '—'}</span></td>
                   <td className="fin-col-num fin-valor">{money(t.status === 'pago' ? (t.valorPago ?? t.valor) : t.valor)}</td>
@@ -556,7 +600,7 @@ export default function FinanceiroPage() {
         </div>
         <div className="fin-strip__acoes">
           {view !== 'cps' && view !== 'clientes' && (
-            <HubStripPillSelect label="Mês" id="fin-mes" value={mes} onChange={(e) => setMes(e.target.value)}>
+            <HubStripPillSelect label="Mês" id="fin-mes" value={mes} onChange={(e) => { setSelecao(new Set()); setMes(e.target.value); }}>
               {meses.map((m) => <option key={m} value={m}>{rotuloMes(m)}</option>)}
             </HubStripPillSelect>
           )}
@@ -654,7 +698,7 @@ export default function FinanceiroPage() {
             <div className="fis-card">
               <div className="fin-card-head">
                 <div><h2>Contas a pagar · {rotuloMes(mes)}</h2><p>Separadas por grupo. Parceladas aparecem todo mês até a última parcela; atrasadas de meses anteriores também aparecem.</p></div>
-                <div className="fin-card-head__acoes"><FiltroStatus value={filtroPagar} onChange={setFiltroPagar} /></div>
+                <div className="fin-card-head__acoes"><FiltroStatus value={filtroPagar} onChange={(f) => { setSelecao(new Set()); setFiltroPagar(f); }} /></div>
               </div>
               <div className="fin-kpis fin-kpis--4 fin-kpis--sem-margem">
                 <Kpi label="Em aberto no mês" value={money(tot.aPagar)} hint="ainda não pago" />
@@ -667,7 +711,7 @@ export default function FinanceiroPage() {
             {CATEGORIAS.map(([cat, label]) => {
               const lista = pagarLista.filter((t) => t.categoria === cat);
               if (!lista.length) return null;
-              return <TabelaPagar key={cat} categoria={cat} titulo={label} lista={lista} />;
+              return tabelaPagar(cat, label, lista);
             })}
           </>}
 
@@ -746,7 +790,7 @@ export default function FinanceiroPage() {
         variant={confirmar?.perigo ? 'danger' : 'primary'}
         loading={busy === 'confirm'}
         onConfirm={confirmarAcao}
-        onCancel={() => setConfirmar(null)}
+        onCancel={() => { if (!busy) setConfirmar(null); }}
       />
 
       <ConfirmModal

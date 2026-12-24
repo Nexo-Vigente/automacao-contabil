@@ -65,6 +65,7 @@ export default function EscritorioContratanteGroup({ onSaved, onStatusChange }) 
   const [temCertificado, setTemCertificado] = useState(false);
   const [certArquivoHint, setCertArquivoHint] = useState('');
   const [certInfo, setCertInfo] = useState(null);
+  const [possuiSecretSalvo, setPossuiSecretSalvo] = useState(false);
   const [jaCadastrado, setJaCadastrado] = useState(false);
   const [editando, setEditando] = useState(true);
   const [ambienteSalvo, setAmbienteSalvo] = useState('mock');
@@ -84,7 +85,7 @@ export default function EscritorioContratanteGroup({ onSaved, onStatusChange }) 
   // Produção só libera com tudo preenchido: chave, senha, certificado e senha do certificado.
   const conexaoCompleta = !!(
     consumerKey.trim()
-    && (consumerSecret.trim() || jaCadastrado)
+    && (consumerSecret.trim() || possuiSecretSalvo)
     && (arquivoCert ? senhaCert.trim() : temCertificado)
   );
   // "Testes" (trial) só aparece se já estava salvo assim; não é mais oferecido.
@@ -144,6 +145,7 @@ export default function EscritorioContratanteGroup({ onSaved, onStatusChange }) 
         setTeste(null);
       }
 
+      setPossuiSecretSalvo(!!form.consumerSecret);
       const temSerpro = !!(form.temCertificado || form.consumerKey);
       if (temSerpro) {
         setJaCadastrado(true);
@@ -184,6 +186,10 @@ export default function EscritorioContratanteGroup({ onSaved, onStatusChange }) 
   async function handleSalvar(e) {
     e.preventDefault();
     if (!editando) return;
+    if (ambiente !== 'mock' && !conexaoCompleta) {
+      notificarToast('Complete a conexão antes de salvar o ambiente.', 'erro');
+      return;
+    }
     if (!temDadosEscritorio) {
       notificarToast('Salve primeiro os Dados do escritório (CNPJ).', 'erro');
       return;
@@ -200,7 +206,8 @@ export default function EscritorioContratanteGroup({ onSaved, onStatusChange }) 
         senhaCertificado: senhaCert.trim() || undefined,
         ambiente,
       });
-      setTemCertificado(true);
+      setPossuiSecretSalvo(!!consumerSecret.trim() || possuiSecretSalvo);
+      setTemCertificado(!!arquivoCert || temCertificado);
       setArquivoCert(null);
       setCertArquivoHint('');
       if (res?.certificado) {
@@ -427,7 +434,7 @@ export default function EscritorioContratanteGroup({ onSaved, onStatusChange }) 
                     Cancelar
                   </button>
                 )}
-                <button type="submit" className="ui-btn-primary" disabled={salvando || !temDadosEscritorio}>
+                <button type="submit" className="ui-btn-primary" disabled={salvando || !temDadosEscritorio || (ambiente !== 'mock' && !conexaoCompleta)}>
                   {salvando ? 'Salvando…' : 'Salvar conexão'}
                 </button>
               </>

@@ -196,6 +196,7 @@ export default function DadosEscritorioCard({ onSaved }) {
   }, []);
 
   const aplicar = useCallback((data) => {
+    setLogoFile(null);
     if (!data?.configurado) {
       setMarcaCompleta(false);
       setEditando(true);
@@ -260,6 +261,7 @@ export default function DadosEscritorioCard({ onSaved }) {
       url = URL.createObjectURL(logoFile);
       setLogoPreview(url);
     } else if (temLogo) {
+      setLogoPreview('');
       contabilService.getEscritorioMarcaLogoBlob()
         .then((blob) => {
           if (cancelado || !blob) return;
@@ -387,7 +389,7 @@ export default function DadosEscritorioCard({ onSaved }) {
   async function handleEnviarPdfCnpj(e) {
     const file = e.target.files && e.target.files[0];
     e.target.value = '';
-    if (!editando || !file) return;
+    if (!editando || !file || buscandoCnpj || salvando) return;
     if (file.type && file.type !== 'application/pdf') {
       notificarToast('Envie um arquivo PDF.', 'erro');
       return;
@@ -400,7 +402,8 @@ export default function DadosEscritorioCard({ onSaved }) {
     try {
       const base64 = await readFileAsBase64(file);
       const d = await contabilService.consultarCnpjPdf(base64, file.name);
-      aplicarDadosReceita(d, onlyDigits(cnpj), 'Endereço preenchido pelo Comprovante de Inscrição (PDF). Ajuste se estiver desatualizado ou use Buscar CEP.');
+      if (onlyDigits(d?.cnpj).length !== 14) throw new Error('O PDF não contém um CNPJ válido.');
+      aplicarDadosReceita(d, onlyDigits(d.cnpj), 'Endereço preenchido pelo Comprovante de Inscrição (PDF). Ajuste se estiver desatualizado ou use Buscar CEP.');
       notificarToast('Dados do PDF preenchidos — confira o endereço.');
     } catch (err) {
       notificarToast(err.message || 'Não consegui ler o PDF.', 'erro');
@@ -426,7 +429,7 @@ export default function DadosEscritorioCard({ onSaved }) {
 
   async function handleSalvar(e) {
     e?.preventDefault?.();
-    if (!editando) return;
+    if (!editando || buscandoCnpj || salvando) return;
     const cnpjDigits = onlyDigits(cnpj);
     if (cnpjDigits.length > 0 && cnpjDigits.length !== 14) {
       notificarToast('CNPJ incompleto — use 14 dígitos ou deixe em branco no rascunho.', 'erro');
@@ -441,7 +444,6 @@ export default function DadosEscritorioCard({ onSaved }) {
     try {
       const payload = await montarPayload();
       const data = await contabilService.salvarEscritorioMarca(payload);
-      setLogoFile(null);
       setLogoVersao((v) => v + 1);
       aplicar(data);
       notificarToast(
@@ -733,7 +735,7 @@ export default function DadosEscritorioCard({ onSaved }) {
                 type="button"
                 className="ui-btn-ghost"
                 onClick={handlePreview}
-                disabled={previewing}
+                disabled={previewing || buscandoCnpj || salvando}
               >
                 {previewing ? 'Gerando preview…' : 'Ver preview PDF'}
               </button>
@@ -745,11 +747,11 @@ export default function DadosEscritorioCard({ onSaved }) {
                 <>
                   {marcaCompleta ? (
                     <button type="button" className="ui-btn-ghost"
-                      onClick={() => { setEditando(false); carregar(); }}>
+                      disabled={buscandoCnpj || salvando} onClick={() => { setEditando(false); carregar(); }}>
                       Cancelar
                     </button>
                   ) : null}
-                  <button type="submit" className="ui-btn-primary" disabled={salvando}>
+                  <button type="submit" className="ui-btn-primary" disabled={salvando || buscandoCnpj}>
                     {salvando
                       ? 'Salvando…'
                       : (marcaCompleta ? 'Salvar' : 'Salvar rascunho')}

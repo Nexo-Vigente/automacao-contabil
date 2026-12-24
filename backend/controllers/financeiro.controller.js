@@ -83,6 +83,8 @@ const atualizarDespesa = handler('FINANCEIRO_DESPESA_ATUALIZAR', 'Erro ao salvar
   (req) => contasPagarService.atualizar(req.params.id, req.body));
 const excluirDespesa = handler('FINANCEIRO_DESPESA_EXCLUIR', 'Erro ao excluir a conta.',
   (req) => contasPagarService.excluir(req.params.id));
+const baixarLote = handler('FINANCEIRO_PAGAVEIS_LOTE', 'Erro ao baixar as contas.',
+  (req) => contasPagarService.baixarLote(req.body));
 const atualizarPagavel = handler('FINANCEIRO_PAGAVEL_STATUS', 'Erro ao atualizar a conta.',
   (req) => contasPagarService.atualizarStatus(req.params.chave, req.body));
 
@@ -98,4 +100,5 @@ module.exports = {
   atualizarDespesa,
   excluirDespesa,
   atualizarPagavel,
+  baixarLote,
 };

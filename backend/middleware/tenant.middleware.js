@@ -32,7 +32,9 @@ function continuarComContexto(req, next) {
 
 async function tenantMiddleware(req, res, next) {
   try {
-    const tenant = await resolverTenant(req);
+    // O resolver compartilha o objeto em cache. Uma troca não pode alterar requisições já iniciadas.
+    const resolvido = await resolverTenant(req);
+    const tenant = resolvido ? { ...resolvido } : null;
 
     if (!tenant) {
       if (isProd) {
@@ -47,6 +49,12 @@ async function tenantMiddleware(req, res, next) {
 
     // Ponto único da chave Simulado/Produção: em Simulado, as tabelas de entregas
     // e respostas do governo vêm do compartimento simulado (fail-closed: 503).
+    // Uma aba aberta antes da troca não pode escrever no ambiente novo.
+    const esperado = req.headers['x-ci-ambiente'];
+    if (esperado && !['GET', 'HEAD', 'OPTIONS'].includes(req.method)
+        && esperado !== require('../nucleo/serpro/resolver-serpro-config').resolveAmbienteTenant(tenant)) {
+      return res.status(409).json({ error: 'O ambiente mudou. Recarregue a página antes de continuar.' });
+    }
     let tenantPool;
     try {
       tenantPool = await poolDoEscritorio(tenant, getTenantPool(tenant.database_name));

@@ -6,6 +6,7 @@ const logger = require('../utils/logger');
 const obrigacoesMes = require('../modulos/serpro/obrigacoes-mes.service');
 const telegram = require('./telegram.service');
 const telegramConfig = require('./telegram-config.service');
+const { poolDoEscritorio } = require('../nucleo/ambiente/compartimento-simulado');
 const { getCentralPool, getTenantPool } = require('../config/conexao');
 const { runWithTenantContext } = require('../nucleo/tenant/tenant-context');
 const { isEmpresaSandbox } = require('../utils/empresa-sandbox');
@@ -506,12 +507,12 @@ async function enviarTeste(centralPool, escritorioId, userId) {
   }
 
   const escRes = await centralPool.query(
-    'SELECT database_name, slug FROM escritorios WHERE id = $1 LIMIT 1',
+    'SELECT id, database_name, slug, ambiente_tipo, serpro_ambiente FROM escritorios WHERE id = $1 LIMIT 1',
     [escritorioId]
   );
   const ctx = {
     centralPool,
-    tenantPool: getTenantPool(escRes.rows[0]?.database_name),
+    tenantPool: await poolDoEscritorio(escRes.rows[0], getTenantPool(escRes.rows[0].database_name)),
     escritorioId,
     slug: escRes.rows[0]?.slug,
   };
@@ -549,7 +550,12 @@ async function enviarTeste(centralPool, escritorioId, userId) {
 
 async function dispararEscritorio(escritorio) {
   const centralPool = getCentralPool();
-  const tenantPool = getTenantPool(escritorio.databaseName);
+  const { rows: [tenant] } = await centralPool.query(
+    "SELECT id, slug, database_name, serpro_ambiente, ambiente_tipo FROM escritorios WHERE id=$1 AND status='ativo'",
+    [escritorio.id]
+  );
+  if (!tenant || tenant.database_name !== escritorio.databaseName) throw new Error('Escritório de notificação inválido.');
+  const tenantPool = await poolDoEscritorio(tenant, getTenantPool(tenant.database_name));
   const ctx = {
     centralPool,
     tenantPool,
@@ -567,7 +573,7 @@ async function dispararEscritorio(escritorio) {
   // escritório ERRADO (vazamento entre clientes). Rodar dentro do contexto do tenant
   // deste escritório faz o `pool` global resolver o banco certo mesmo no código que
   // ainda usa `pool` (ex.: obrigacoes-mes.listarMes).
-  return runWithTenantContext({ tenantPool }, () => {
+  return runWithTenantContext({ tenantPool, tenant }, () => {
     if (modo === 'por_empresa' && ctx.token) {
       return enviarPorEmpresaEscritorio(ctx);
     }

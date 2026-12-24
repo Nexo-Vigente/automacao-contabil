@@ -468,7 +468,11 @@ function parseNfseXmlMany(xmlRaw, opts = {}) {
   if (comps.length && comps.length === qtdInfNfse) {
     return comps.map((bloco) => {
       const parsed = parseNfseXml(bloco, opts);
-      if (/<NfseCancelamento\b/i.test(bloco)) {
+      // ABRASF 1.x (ex.: Betha) traz o bloco em toda nota; Sucesso=false = não cancelada.
+      const temCanc = /<NfseCancelamento\b/i.test(bloco);
+      const blocoCanc = (bloco.match(/<NfseCancelamento\b[\s\S]*?<\/NfseCancelamento>/i) || [''])[0];
+      const sucessoCanc = String((blocoCanc.match(/<Sucesso>\s*([^<]*)/i) || [])[1] || '').trim().toLowerCase();
+      if (temCanc && sucessoCanc !== 'false' && sucessoCanc !== '0') {
         parsed.situacao = 'cancelada';
         parsed.status_original = 'NfseCancelamento';
         parsed.dados_parseados = {

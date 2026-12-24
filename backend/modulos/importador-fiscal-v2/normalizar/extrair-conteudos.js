@@ -35,6 +35,11 @@ function cancelamentoMunicipalIrmao(no) {
   const compNfse = ancestral(no, 'CompNfse');
   const cancelamento = compNfse ? descendente(compNfse, 'NfseCancelamento') : null;
   if (!cancelamento) return false;
+  // ABRASF 1.x (ex.: Betha) exporta o bloco em toda NFS-e e informa o resultado
+  // em InfConfirmacaoCancelamento/Sucesso. "false" = nota não cancelada.
+  // ABRASF 2.x não tem Sucesso: a presença do bloco segue valendo como cancelamento.
+  const sucesso = String(texto(cancelamento, 'Sucesso') || '').trim().toLowerCase();
+  if (sucesso === 'false' || sucesso === '0') return false;
   const identificacao = descendente(cancelamento, 'IdentificacaoNfse') || cancelamento;
   const numeroCancelado = String(texto(identificacao, 'Numero') || '').trim();
   const numeroDocumento = String(texto(no, 'Numero') || texto(no, 'NumeroNfse') || '').trim();

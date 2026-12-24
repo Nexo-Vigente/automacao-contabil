@@ -592,20 +592,19 @@ async function salvarAmbiente(ctx = {}, ambienteRaw) {
     throw err;
   }
 
-  // Fora do simulado a plataforma autentica de verdade: só com a conexão completa
-  // (chave, senha, certificado .pfx e senha do certificado) já salva.
+  if (ctx.tenant.ambiente_tipo === 'demo') {
+    throw Object.assign(new Error('O modo de apresentação é sempre simulado.'), { status: 403 });
+  }
   if (ambiente !== 'mock') {
     const row = await getRowByEscritorioCentral(escritorioId);
-    const completa = !!(row
-      && row.serpro_consumer_key_enc
-      && row.serpro_consumer_secret_enc
-      && row.pfx_criptografado
-      && row.senha_criptografada);
-    if (!completa) {
-      const err = new Error('Preencha e salve chave, senha, certificado .pfx e senha do certificado antes de sair do simulado.');
-      err.status = 400;
-      throw err;
+    const cfg = row && buildSerproConfigFromRow(row);
+    if (!cfg?.ready || !cfg.certPfxBuffer || !cfg.certPassword || !cfg.consumerKey || !cfg.consumerSecret) {
+      throw Object.assign(new Error('Complete e salve a conexão com a Receita antes da troca.'), { status: 400 });
     }
+  } else if (ctx.tenant.serpro_ambiente !== 'mock') {
+    const { getTenantPool } = require('../../config/conexao');
+    const { poolDoEscritorio } = require('../../nucleo/ambiente/compartimento-simulado');
+    await poolDoEscritorio({ ...ctx.tenant, serpro_ambiente: 'mock' }, getTenantPool(ctx.tenant.database_name));
   }
 
   // Compat com flags antigas + coluna nova

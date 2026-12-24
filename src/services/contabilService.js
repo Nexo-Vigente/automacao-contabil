@@ -110,12 +110,23 @@ class ContabilService {
     return {
       ...(token ? { Authorization: `Bearer ${token}` } : {}),
       ...this._devTenantHeader(),
+      ...(this._ambienteFiscal ? { 'X-CI-Ambiente': this._ambienteFiscal } : {}),
       ...extra,
     };
   }
 
+  registrarAmbienteFiscal(ambiente) {
+    if (!['mock', 'trial', 'producao'].includes(ambiente)) return;
+    if (this._ambienteFiscal && this._ambienteFiscal !== ambiente) {
+      this.clearTenantRuntimeCaches();
+      window.location.reload();
+      return;
+    }
+    this._ambienteFiscal = ambiente;
+  }
+
   _storageCacheKey(key) {
-    return `ci-cache:${this._tenantCacheScope()}:${key}`;
+    return `ci-cache:${this._tenantCacheScope()}:${this._ambienteFiscal || "inicial"}:${key}`;
   }
 
   _empresasStorageKey() {
@@ -125,7 +136,7 @@ class ContabilService {
   // 🗄️ Cache genérico de leitura (stale-while-revalidate), por chave.
   _readCacheEntry(key) {
     if (this._cache[key]) return this._cache[key];
-    if (typeof window === 'undefined') return null;
+    if (typeof window === 'undefined' || !this._ambienteFiscal) return null;
     if (this._somenteMemoria(key)) {
       // Resíduo de versões anteriores que gravavam estas chaves em disco.
       try { localStorage.removeItem(this._storageCacheKey(key)); } catch (_) {}
@@ -158,7 +169,7 @@ class ContabilService {
   _writeCacheEntry(key, data) {
     const entry = { data, ts: Date.now() };
     this._cache[key] = entry;
-    if (typeof window !== 'undefined' && !this._somenteMemoria(key)) {
+    if (typeof window !== 'undefined' && this._ambienteFiscal && !this._somenteMemoria(key)) {
       try { localStorage.setItem(this._storageCacheKey(key), JSON.stringify(entry)); } catch (_) {}
     }
   }
@@ -193,7 +204,7 @@ class ContabilService {
         const rm = [];
         for (let i = 0; i < localStorage.length; i++) {
           const k = localStorage.key(i);
-          if (k && k.startsWith(`ci-cache:${this._tenantCacheScope()}:${prefix}`)) rm.push(k);
+          if (k && k.startsWith(this._storageCacheKey(prefix))) rm.push(k);
         }
         rm.forEach((k) => localStorage.removeItem(k));
       } catch (_) {}
@@ -266,6 +277,7 @@ class ContabilService {
     this._empresasInflight = null;
     this._cache = {};
     this._inflight = {};
+    this._ambienteFiscal = null;
     if (typeof window === 'undefined') return;
     try {
       const remover = [];
@@ -2958,6 +2970,10 @@ class ContabilService {
   async getFinanceiroPagaveis(inicio, fim) {
     const params = new URLSearchParams({ inicio, fim });
     return this.makeRequest(`/api/financeiro/pagaveis?${params.toString()}`, { method: 'GET' });
+  }
+
+  async baixarFinanceiroLote(dados) {
+    return this.makeRequest('/api/financeiro/pagaveis/baixar-lote', { method: 'POST', body: JSON.stringify(dados) });
   }
 
   async atualizarFinanceiroPagavel(chave, dados) {

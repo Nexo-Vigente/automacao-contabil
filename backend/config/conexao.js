@@ -103,6 +103,8 @@ async function recriarBanco(nomeBanco) {
 
 async function encerrarPools() {
   const fechar = [];
+  const simulados = require.cache[require.resolve('../nucleo/ambiente/compartimento-simulado')];
+  if (simulados) fechar.push(simulados.exports.encerrarSimulados());
   if (global.__poolCentral) fechar.push(global.__poolCentral.end());
   if (global.__poolReferencia) fechar.push(global.__poolReferencia.end());
   for (const p of poolsTenant.values()) fechar.push(p.end());

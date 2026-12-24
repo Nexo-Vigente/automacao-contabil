@@ -158,6 +158,11 @@ export default function Consultor() {
   }, []);
 
   useEffect(() => {
+    setFocoDados(null);
+    setEvidenciasDados([]);
+  }, [ativaId]);
+
+  useEffect(() => {
     const ferramentas = (ultimaAssist?.passos || []).filter((p) => p.tipo === 'ferramenta' && p.saida != null
       && ['listar_empresas', 'dados_empresa', 'faturamento'].includes(p.nome));
     if (!ferramentas.length) return;
@@ -193,9 +198,6 @@ export default function Consultor() {
     rolarParaFim(enviando);
   }, [mensagens.length, passosSnap, ferrSnap, ferrExecSnap, streamFim, enviando, textoLenSnap]);
 
-  useEffect(() => {
-    setEvidenciasDados([]);
-  }, [ativaId]);
 
   // Sessões: banco (logado) ou localStorage (fallback)
   useEffect(() => {
