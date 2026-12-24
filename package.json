@@ -1,6 +1,6 @@
 {
   "name": "nexo-automacao-contabil",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Nexo Automação Contábil - 100% offline, Windows, Next.js + Node.js + PostgreSQL + Ollama",
   "private": true,
   "license": "SEE LICENSE IN LICENSE",

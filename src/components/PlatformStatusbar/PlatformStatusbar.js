@@ -2,6 +2,7 @@
 
 import './PlatformStatusbar.css';
 import { plataforma } from '@/lib/plataforma';
+import VersaoSistema from './VersaoSistema';
 
 export default function PlatformStatusbar() {
   return (
@@ -17,6 +18,7 @@ export default function PlatformStatusbar() {
       {plataforma.email ? (
         <a className="platform-statusbar__item platform-statusbar__link" href={`mailto:${plataforma.email}`}>{plataforma.email}</a>
       ) : null}
+      <VersaoSistema />
       <a className="platform-statusbar__item platform-statusbar__link" href="/suporte">Suporte</a>
       <a className="platform-statusbar__item platform-statusbar__link platform-statusbar__opcional" href="/termos">Termos</a>
       <a className="platform-statusbar__item platform-statusbar__link platform-statusbar__opcional" href="/privacidade">Privacidade</a>

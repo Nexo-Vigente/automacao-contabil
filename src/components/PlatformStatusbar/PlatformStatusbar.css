@@ -8,6 +8,7 @@
 .platform-statusbar__item--acc { color: var(--accent-text); background: var(--accent-soft); }
 .platform-statusbar__link { color: var(--text-tertiary); text-decoration: none; }
 .platform-statusbar__link:hover { color: var(--accent-text); background: var(--accent-soft); }
+.platform-statusbar__nova { color: var(--accent-text); background: var(--accent-soft); font-weight: 600; }
 .platform-statusbar__push { margin-left: auto; }
 @media (max-width: 640px) {
   .platform-statusbar { overflow-x: auto; }

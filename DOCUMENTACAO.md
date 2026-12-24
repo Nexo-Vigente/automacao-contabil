@@ -1278,6 +1278,7 @@ Textos oficiais usados pelo leitor de lei. A redação publicada não foi reescr
 - `src/components/Mei/MeiPanel.js` — Painel do MEI: guia DAS, declaração anual e pendências.
 - `src/components/PlatformStatusbar/PlatformStatusbar.css` — Estilo da barra de status do rodapé.
 - `src/components/PlatformStatusbar/PlatformStatusbar.js` — Barra de status do rodapé com a identidade da plataforma.
+- `src/components/PlatformStatusbar/VersaoSistema.js` — Mostra no rodapé a versão instalada e avisa quando há uma nova no GitHub.
 - `src/components/Reforma/CnpjTechSimulator.js` — Simulador do CNPJ técnico: pessoa física, MEI, Simples e regime regular.
 - `src/components/Reforma/Reforma.css` — Reforma hub — HTML idêntico ao PDF + tokens da plataforma (DESIGN.md).
 - `src/components/Reforma/ReformaMeiPanel.js` — Comunicado MEI (preview + Gerar PDF). UX espelha ReformaPanel (toolbar Recarregar / Gerar PDF + rt-doc).

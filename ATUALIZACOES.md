@@ -18,7 +18,7 @@ npm i
 cd ..
 ```
 
-4. Veja na lista abaixo as versões que saíram depois da sua. Se alguma tiver **Banco**, rode o comando dela, da mais antiga para a mais nova. Repetir um comando não causa problema.
+4. Veja na lista abaixo as versões que saíram depois da sua (o número fica no rodapé do sistema; se não aparece, é anterior à 1.1.0). Se alguma tiver **Banco**, rode o comando dela, da mais antiga para a mais nova. Repetir um comando não causa problema.
 5. Monte a tela e clique no ícone **Nexo**:
 
 ```bash
@@ -31,13 +31,14 @@ Usa o Claude Code, o Codex ou o Cursor? Abra a pasta do sistema e peça: "atuali
 
 ## Versões
 
-### 23/12/2026
+### 1.1.0 — 23/12/2026
 
 - **Financeiro:** baixa de várias contas a pagar de uma vez, por grupo.
 - **eSocial:** novos campos do empregador e histórico de folha por mês.
 - **DAS e Fator R:** a folha anterior já considera o pró-labore transmitido e as empresas com menos de 12 meses.
 - **Notas de serviço:** nota ativa não aparece mais como cancelada em alguns XML municipais.
 - **Simulado:** numeração própria, e uma aba antiga não grava mais no ambiente errado.
+- **Versão no rodapé:** o sistema mostra a versão instalada e avisa quando sai uma nova. Ele só lê o número no GitHub; nenhum dado do escritório é enviado.
 - **Banco:** na pasta do projeto, rode:
 
 ```bash
@@ -46,12 +47,12 @@ node migrations/multi/tenant-114-esocial-folha-empresa-mes.js
 cd ..
 ```
 
-### 20/12/2026
+### 1.0.1 — 20/12/2026
 
 - **Comunicados:** edição mais simples, PDF do texto atual sem precisar salvar modelo, cabeçalho e rodapé em todas as páginas.
 - **Tela inicial:** barra de módulos mais fácil de arrastar.
 - **Banco:** nada a fazer.
 
-### 17/12/2026
+### 1.0.0 — 17/12/2026
 
 - Primeira versão pública.

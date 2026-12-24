@@ -2,6 +2,9 @@
 const nextConfig = {
   reactStrictMode: true,
 
+  // Versão mostrada no rodapé: vem do package.json
+  env: { NEXT_PUBLIC_VERSAO_SISTEMA: require('./package.json').version },
+
   async redirects() {
     return [
       {
