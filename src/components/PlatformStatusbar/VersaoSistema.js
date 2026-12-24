@@ -1,11 +1,13 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 
 const VERSAO = process.env.NEXT_PUBLIC_VERSAO_SISTEMA || '';
 const ULTIMA_VERSAO_URL = 'https://api.github.com/repos/Nexo-Vigente/automacao-contabil/releases/latest';
 const DIARIO_URL = 'https://github.com/Nexo-Vigente/automacao-contabil/blob/main/ATUALIZACOES.md';
 const CHAVE = 'nexo_ultima_versao';
+const CHAVE_AVISADA = 'nexo_versao_avisada';
 const VALIDADE_MS = 12 * 60 * 60 * 1000;
 
 function numeros(versao) {
@@ -45,21 +47,55 @@ async function buscarUltimaVersao() {
   return versao;
 }
 
+// A janelinha aparece uma vez por versão. Depois de fechada, fica só o aviso do rodapé.
+function jaAvisada(versao) {
+  try {
+    return localStorage.getItem(CHAVE_AVISADA) === versao;
+  } catch {
+    return false;
+  }
+}
+
+function marcarAvisada(versao) {
+  try {
+    localStorage.setItem(CHAVE_AVISADA, versao);
+  } catch { /* guarda local indisponível */ }
+}
+
 export default function VersaoSistema() {
   const [nova, setNova] = useState(null);
+  const [janela, setJanela] = useState(false);
 
   useEffect(() => {
     if (!VERSAO) return undefined;
     let ativo = true;
     buscarUltimaVersao().then((versao) => {
-      if (ativo && ehMaisNova(versao, VERSAO)) setNova(versao);
+      if (!ativo || !ehMaisNova(versao, VERSAO)) return;
+      setNova(versao);
+      setJanela(!jaAvisada(versao));
     });
     return () => { ativo = false; };
   }, []);
 
+  function fecharJanela() {
+    marcarAvisada(nova);
+    setJanela(false);
+  }
+
   if (!VERSAO) return null;
   return (
     <>
+      {nova && janela ? createPortal(
+        <section className="aviso-versao" role="status" aria-label="Versão nova disponível">
+          <strong className="aviso-versao__titulo">Saiu a versão {nova} da Nexo</strong>
+          <p className="aviso-versao__texto">A sua é a {VERSAO}. Veja o que mudou e como atualizar.</p>
+          <div className="aviso-versao__acoes">
+            <button type="button" className="aviso-versao__botao" onClick={fecharJanela}>Depois</button>
+            <a className="aviso-versao__botao aviso-versao__botao--principal" href={DIARIO_URL} target="_blank" rel="noopener noreferrer" onClick={fecharJanela}>Ver o que mudou</a>
+          </div>
+        </section>,
+        document.body
+      ) : null}
       {nova ? (
         <a className="platform-statusbar__item platform-statusbar__link platform-statusbar__nova" href={DIARIO_URL} target="_blank" rel="noopener noreferrer">
           Saiu a versão {nova}

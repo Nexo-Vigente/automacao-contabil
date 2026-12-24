@@ -31,6 +31,11 @@ Usa o Claude Code, o Codex ou o Cursor? Abra a pasta do sistema e peça: "atuali
 
 ## Versões
 
+### 1.2.0 — 23/12/2026
+
+- **Aviso de versão nova:** quando sair uma versão, aparece uma janelinha no canto da tela, com o link do que mudou. Ela aparece uma vez por versão; depois fica só o aviso do rodapé.
+- **Banco:** nada a fazer.
+
 ### 1.1.0 — 23/12/2026
 
 - **Financeiro:** baixa de várias contas a pagar de uma vez, por grupo.
