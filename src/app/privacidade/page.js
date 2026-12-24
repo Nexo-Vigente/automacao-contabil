@@ -21,7 +21,7 @@ export default function PrivacidadePage() {
         </p><p>
           Para dados de conta, segurança, suporte e contratação, a {plataforma.nome} atua como
           controladora. Nos dados de clientes, sócios, empregados e documentos da carteira inseridos pelo
-          escritório, em regra o escritório contratante define as finalidades e atua como controlador, e a
+          escritório, em regra o escritório contratante define as finalidades e atua como controlador, e a{' '}
           {plataforma.nome} realiza o tratamento como operadora, segundo suas instruções e o contrato.
         </p></section>
 

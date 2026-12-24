@@ -65,25 +65,11 @@
   mix-blend-mode: normal;
 }
 
-.app-sidebar__brand-n {
+/* Símbolo da marca: aparece só com o menu recolhido. */
+.app-sidebar__brand-mark .app-sidebar__brand-icone {
   display: none;
-  font-size: 28px;
-  font-weight: 600;
-  line-height: 1;
-  letter-spacing: -0.04em;
-  background-image: linear-gradient(
-    108deg,
-    #0e383b 0%,
-    #174a4e 22%,
-    #8fd4d8 44%,
-    #ffffff 52%,
-    #174a4e 68%,
-    #c06b3e 100%
-  );
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  filter: drop-shadow(0 0 1px rgba(23, 74, 78, 0.28));
+  width: 32px;
+  height: 32px;
 }
 
 /* Logo do escritório: tinta por análise (luminância × fundo do tema). */
@@ -575,31 +561,16 @@ html[data-theme="dark"] .app-sidebar__brand-copy strong {
 }
 
 .app-sidebar--collapsed .app-sidebar__brand-mark {
-  width: 36px;
-  height: 36px;
-  flex: 0 0 36px;
-  margin: 0 auto;
-  overflow: visible;
+  width: 32px;
+  height: 32px;
 }
 
-.app-sidebar--collapsed .app-sidebar__brand-mark img {
+.app-sidebar--collapsed .app-sidebar__brand-mark .app-sidebar__brand-logo {
   display: none;
 }
 
-.app-sidebar--collapsed .app-sidebar__brand-n {
+.app-sidebar--collapsed .app-sidebar__brand-mark .app-sidebar__brand-icone {
   display: block;
-  font-size: 24px;
-}
-
-html[data-theme="dark"] .app-sidebar__brand-n {
-  background-image: linear-gradient(
-    115deg,
-    #f7fbfb 0%,
-    #d7ecee 34%,
-    #ffffff 50%,
-    #9ec8cb 72%,
-    #c06b3e 100%
-  );
 }
 
 .app-sidebar--collapsed .app-sidebar__link,

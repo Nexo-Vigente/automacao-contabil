@@ -604,7 +604,11 @@ export default function LucroPresumidoPanel({
     }
     // O CPF pendente vem sempre do QSA atual da empresa (não da apuração salva,
     // que guarda o estado da época). Revalida para pegar edição recente do QSA.
+    let ativo = true;
+    cpfResponsavelRef.current = '';
+    setCpfPendente(true);
     const aplicarSocio = (emp) => {
+      if (!ativo) return;
       const socio = pickSocioCpf(emp?.qsa);
       cpfResponsavelRef.current = socio.cpf || '';
       setNomeResponsavel(socio.nome || '');
@@ -614,10 +618,12 @@ export default function LucroPresumidoPanel({
       .getEmpresaDetalhes(empresaId, { onRevalidate: aplicarSocio })
       .then(aplicarSocio)
       .catch(() => {
+        if (!ativo) return;
         cpfResponsavelRef.current = '';
         setNomeResponsavel('');
         setCpfPendente(true);
       });
+    return () => { ativo = false; };
   }, [empresaId]);
 
   function cpfParaApi() {

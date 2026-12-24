@@ -1389,7 +1389,7 @@ export default function EmpresaHub() {
                       apenasComentarios
                       onEtiquetasChange={recarregarQuadro}
                       onEmpresaExcluida={handleEmpresaExcluida}
-                      abrirQsaAoCarregar={searchParams.get('foco') === 'qsa'}
+                      abrirQsaAoCarregar={searchParams.get('foco') === 'qsa' && String(selected.empresa_id) === searchParams.get('empresa')}
                       onClose={() => { setSelectedId(null); recarregarQuadro(); }}
                     />
                   ) : abaEfetiva === 'mei' ? (

@@ -34,6 +34,10 @@ Usa o Claude Code, o Codex ou o Cursor? Abra a pasta do sistema e peça: "atuali
 ### 1.2.0 — 23/12/2026
 
 - **Aviso de versão nova:** quando sair uma versão, aparece uma janelinha no canto da tela, com o link do que mudou. Ela aparece uma vez por versão; depois fica só o aviso do rodapé.
+- **Menu fechado:** o símbolo da Nexo entrou no lugar do "N" solto.
+- **Gasto do Serpro no topo:** agora aparece como "Serpro: R$ 0,00 hoje", sem repetir o nome do ambiente.
+- **Lucro Presumido:** ao trocar de empresa rápido, o CPF do responsável da empresa anterior não aparece mais.
+- **Quadro de sócios:** o link abre só na empresa pedida.
 - **Banco:** nada a fazer.
 
 ### 1.1.0 — 23/12/2026

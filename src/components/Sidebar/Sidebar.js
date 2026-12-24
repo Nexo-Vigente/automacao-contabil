@@ -286,8 +286,8 @@ export default function Sidebar() {
             aria-label={brand.nome}
           >
             <span className="app-sidebar__brand-mark" aria-hidden="true">
-              <img src={brand.logoSrc} alt="" />
-              <span className="app-sidebar__brand-n">N</span>
+              <img className="app-sidebar__brand-logo" src={brand.logoSrc} alt="" />
+              <img className="app-sidebar__brand-icone" src="/icone-nexo.svg" alt="" />
             </span>
             {expanded && (
               <span className="app-sidebar__brand-copy">

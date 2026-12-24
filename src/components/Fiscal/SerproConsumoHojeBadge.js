@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useCallback } from 'react';
 import contabilService from '@/services/contabilService';
+import useTenantModulos from '@/hooks/useTenantModulos';
 import './SerproConsumoHojeBadge.css';
 
 /**
@@ -9,6 +10,7 @@ import './SerproConsumoHojeBadge.css';
  * Sem cadastro Serpro → não renderiza (o status "Receita · não configurada" já avisa).
  */
 export default function SerproConsumoHojeBadge() {
+  const { ambienteDemo } = useTenantModulos();
   const [dados, setDados] = useState(null);
 
   const carregar = useCallback(async () => {
@@ -44,7 +46,8 @@ export default function SerproConsumoHojeBadge() {
     };
   }, [carregar]);
 
-  if (!dados) return null;
+  // Na demonstração nunca há gasto; o ambiente já aparece no escritório, ao lado.
+  if (!dados || ambienteDemo) return null;
 
   const temCadastro = dados.configurado !== false; // API nova manda false; antiga omite (= true)
   // Sem Receita configurada: não mostra o card (evita duplicar o aviso de "Receita · não configurada")
@@ -56,11 +59,6 @@ export default function SerproConsumoHojeBadge() {
     : ambiente === 'trial'
       ? 'Testes'
       : 'Produção';
-  const ambienteMod = ambiente === 'mock'
-    ? 'simulado'
-    : ambiente === 'trial'
-      ? 'testes'
-      : 'producao';
 
   const custo = Number(dados.custoEstimado || 0);
   const chamadas = Number(dados.chamadas || 0);
@@ -84,12 +82,9 @@ export default function SerproConsumoHojeBadge() {
         'Valor é estimativa; o real sai na fatura.'
       }
     >
-      <span className={`serpro-consumo-badge__amb serpro-consumo-badge__amb--${ambienteMod}`}>
-        {rotuloAmbiente}
-      </span>
-      <span className="serpro-consumo-badge__valor">R$ {custo.toFixed(2)} hoje</span>
+      <span className="serpro-consumo-badge__valor">Serpro: R$ {custo.toFixed(2).replace('.', ',')} hoje</span>
       <span className="serpro-consumo-badge__sep" aria-hidden="true">·</span>
-      <span className="serpro-consumo-badge__valor">R$ {cicloCusto.toFixed(2)} mês</span>
+      <span className="serpro-consumo-badge__valor">R$ {cicloCusto.toFixed(2).replace('.', ',')} mês</span>
     </span>
   );
 }
