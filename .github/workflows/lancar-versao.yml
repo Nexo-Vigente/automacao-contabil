@@ -1,0 +1,35 @@
+# Lança a versão no GitHub quando o número do package.json muda.
+# O texto vem da seção da mesma versão em ATUALIZACOES.md.
+name: Lançar versão
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lancar-versao
+
+jobs:
+  lancar:
+    if: github.repository == 'Nexo-Vigente/automacao-contabil'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lançar se a versão ainda não existe
+        run: |
+          set -euo pipefail
+          VERSAO="$(jq -r .version package.json)"
+          [[ "$VERSAO" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "Versão inválida no package.json"; exit 1; }
+          if gh release view "v$VERSAO" >/dev/null 2>&1; then
+            echo "A versão $VERSAO já foi lançada."
+            exit 0
+          fi
+          awk -v v="### $VERSAO " 'index($0, v) == 1 { dentro = 1; next } /^### / { dentro = 0 } dentro' ATUALIZACOES.md > notas.md
+          grep -q '[^[:space:]]' notas.md || { echo "Falta a seção $VERSAO em ATUALIZACOES.md"; exit 1; }
+          printf '\nJá tem o sistema instalado? Veja como atualizar em [ATUALIZACOES.md](https://github.com/%s/blob/main/ATUALIZACOES.md).\n' "$GITHUB_REPOSITORY" >> notas.md
+          gh release create "v$VERSAO" --target "$GITHUB_SHA" --title "Nexo Automação Contábil $VERSAO" --notes-file notas.md --latest

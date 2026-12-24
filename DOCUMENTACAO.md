@@ -15,6 +15,7 @@ Mapa do repositório. Cada linha nomeia um arquivo e diz o que ele faz.
 - `README.md` — apresentação com capa e telas: de onde veio a Nexo, o que resolve, o que o sistema faz e como começar.
 - `docs/imagens/` — capa e fotos das telas usadas no README (escritório de demonstração, nomes fictícios).
 - `INSTALACAO.md` — instalação do zero, no Mac ou no Windows, até o primeiro login.
+- `.github/workflows/lancar-versao.yml` — lança a versão no GitHub quando o número do `package.json` muda, com o texto do `ATUALIZACOES.md`.
 - `ATUALIZACOES.md` — o que mudou em cada versão e como atualizar um sistema já instalado.
 - `AGENTS.md` — instruções para a IA que ajuda o escritório: seguir o `INSTALACAO.md` e as regras que não se quebram (segredos fora do chat, nunca `--recriar`, ficar no Simulado).
 - `CLAUDE.md` — só aponta para o `AGENTS.md`, para o Claude Code ler as mesmas regras.
