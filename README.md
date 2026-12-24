@@ -80,7 +80,8 @@ Vitor foi automatizando uma etapa de cada vez, até a operação inteira caber n
 
 ## Documentação
 
-- [`INSTALACAO.md`](INSTALACAO.md) — instalar do zero e atualizar para a versão nova, passo a passo.
+- [`INSTALACAO.md`](INSTALACAO.md) — instalar do zero, passo a passo.
+- [`ATUALIZACOES.md`](ATUALIZACOES.md) — o que mudou em cada versão e como atualizar quem já instalou.
 - [`DOCUMENTACAO.md`](DOCUMENTACAO.md) — mapa do repositório: cada arquivo e o que ele faz.
 - [`AGENTS.md`](AGENTS.md) — instruções para a IA que ajudar na instalação (Claude, Codex, Cursor): ela já sabe seguir o guia e o que nunca pode fazer.
 

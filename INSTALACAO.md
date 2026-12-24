@@ -432,38 +432,7 @@ Para o backup proteger de verdade:
 - **Copie a pasta `~/Nexo/backups` para fora do computador**: pendrive, HD externo ou Drive do escritório. Backup que fica só no computador se perde junto com ele.
 - **Guarde junto a cópia da `ENCRYPTION_KEY` e da senha do banco (`DB_PASS`).** Os dados das empresas estão criptografados: sem a chave, o backup não serve para nada.
 
-## Atualizar para a versão nova
-
-O sistema instalado não se atualiza sozinho. Quando sair uma versão nova:
-
-1. Faça o **backup** da seção acima.
-2. Desligue o sistema (etapa 7, "Desligar").
-3. Na pasta do projeto, baixe a versão nova e as bibliotecas:
-
-```bash
-git pull --ff-only
-npm i
-cd backend
-npm i
-```
-
-4. Ainda na pasta `backend`, atualize o banco do escritório (é o que está em `DB_NAME`, no `backend/.env`):
-
-```bash
-node migrations/multi/tenant-113-empresas-qsa-cifrado.js
-node migrations/multi/tenant-114-esocial-folha-empresa-mes.js
-cd ..
-```
-
-O primeiro protege o CPF dos sócios no banco; o segundo cria a tabela do histórico de folha do eSocial. Os dois podem ser repetidos sem problema: o que já foi feito não é refeito, e nenhum cadastro é apagado.
-
-5. Monte a tela de novo e clique no ícone **Nexo**:
-
-```bash
-npm run build
-```
-
-O `backend/.env`, o banco e a pasta `storage` continuam como estavam. Se o `git pull` recusar por causa de um arquivo que você alterou, pare e peça ajuda antes de descartar qualquer coisa.
+Já tem o sistema instalado e quer a versão nova? Veja [`ATUALIZACOES.md`](ATUALIZACOES.md).
 
 ## Se algo estranho acontecer
 

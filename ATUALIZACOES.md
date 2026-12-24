@@ -1,0 +1,57 @@
+# Atualizações — Nexo Automação Contábil
+
+Para quem **já tem o sistema instalado**. Quem está instalando agora já baixa a versão mais nova: siga o [`INSTALACAO.md`](INSTALACAO.md).
+
+## Como atualizar
+
+O passo a passo é sempre o mesmo. Suas empresas, notas, senhas e documentos continuam no computador.
+
+1. Faça o **backup** (seção "Backup" do `INSTALACAO.md`).
+2. Desligue o sistema (etapa 7 do `INSTALACAO.md`, "Desligar").
+3. Na pasta do projeto, baixe a versão nova e as bibliotecas:
+
+```bash
+git pull --ff-only
+npm i
+cd backend
+npm i
+cd ..
+```
+
+4. Veja na lista abaixo as versões que saíram depois da sua. Se alguma tiver **Banco**, rode o comando dela, da mais antiga para a mais nova. Repetir um comando não causa problema.
+5. Monte a tela e clique no ícone **Nexo**:
+
+```bash
+npm run build
+```
+
+Se o `git pull` recusar por causa de um arquivo que você alterou, pare e peça ajuda antes de descartar qualquer coisa.
+
+Usa o Claude Code, o Codex ou o Cursor? Abra a pasta do sistema e peça: "atualize o sistema seguindo o ATUALIZACOES.md".
+
+## Versões
+
+### 23/12/2026
+
+- **Financeiro:** baixa de várias contas a pagar de uma vez, por grupo.
+- **eSocial:** novos campos do empregador e histórico de folha por mês.
+- **DAS e Fator R:** a folha anterior já considera o pró-labore transmitido e as empresas com menos de 12 meses.
+- **Notas de serviço:** nota ativa não aparece mais como cancelada em alguns XML municipais.
+- **Simulado:** numeração própria, e uma aba antiga não grava mais no ambiente errado.
+- **Banco:** na pasta do projeto, rode:
+
+```bash
+cd backend
+node migrations/multi/tenant-114-esocial-folha-empresa-mes.js
+cd ..
+```
+
+### 20/12/2026
+
+- **Comunicados:** edição mais simples, PDF do texto atual sem precisar salvar modelo, cabeçalho e rodapé em todas as páginas.
+- **Tela inicial:** barra de módulos mais fácil de arrastar.
+- **Banco:** nada a fazer.
+
+### 17/12/2026
+
+- Primeira versão pública.
